@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { Pack } from "../../shared/schemas";
 import { api } from "./api";
 import { useSettings } from "./store";
@@ -10,7 +10,34 @@ export function Home({
 }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [summary, setSummary] = useState<{ due: number; errors: number } | null>(null);
   const { phonetics, cyclePhonetics, sound, toggleSound } = useSettings();
+
+  useEffect(() => {
+    api<{ due: number; errors: number }>("/api/review/summary")
+      .then(setSummary)
+      .catch(() => {});
+  }, []);
+
+  async function startReview() {
+    setBusy(true);
+    setError(null);
+    try {
+      const res = await api<{ empty?: true; id?: number; data?: Pack }>("/api/review/start", {
+        method: "POST",
+        body: "{}",
+      });
+      if (res.empty || !res.id || !res.data) {
+        setError("Nothing to review yet — play a lesson first.");
+        return;
+      }
+      onStartPack(res.id, res.data);
+    } catch {
+      setError("Couldn't build a review session.");
+    } finally {
+      setBusy(false);
+    }
+  }
 
   async function startPack(id: number) {
     setBusy(true);
@@ -48,6 +75,23 @@ export function Home({
       </header>
 
       <div className="flex flex-col gap-4">
+        <button
+          onClick={() => void startReview()}
+          disabled={busy || !summary || summary.due + summary.errors === 0}
+          className="btn3d rounded-2xl border-b-4 border-b-amber-700 bg-gold px-6 py-5 text-left text-bg disabled:border-line disabled:bg-panel disabled:text-muted"
+        >
+          <div className="text-xl font-extrabold">Review</div>
+          <div className="text-sm font-semibold opacity-80">
+            {summary === null
+              ? "…"
+              : summary.due > 0
+                ? `${summary.due} due${summary.errors ? ` · ${summary.errors} trouble spots` : ""}`
+                : summary.errors > 0
+                  ? `${summary.errors} trouble spots to drill`
+                  : "All caught up"}
+          </div>
+        </button>
+
         <button
           onClick={() => void startPack(1)}
           disabled={busy}

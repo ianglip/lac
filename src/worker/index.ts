@@ -1,6 +1,8 @@
 import { Hono } from "hono";
 import { safeEqual } from "../../shared/auth";
 import { Pack } from "../../shared/schemas";
+import { applyReview, initSeen } from "../../shared/srs";
+import { buildReviewPack, reviewSummary } from "./review";
 import { getOrSynthesize } from "./tts-cache";
 
 export type Env = {
@@ -160,8 +162,60 @@ app.post("/api/attempts", async (c) => {
       );
     }
   }
+
+  // FSRS mastery update per item. Teaching cards only initialize (first sight);
+  // graded exercises always review.
+  if (itemIds.length > 0) {
+    const isCard = (body.detail as { card?: boolean } | undefined)?.card === true;
+    const now = new Date();
+    const placeholders = itemIds.map(() => "?").join(",");
+    const existing = await c.env.DB.prepare(
+      `SELECT item_id, state FROM mastery WHERE item_id IN (${placeholders})`,
+    )
+      .bind(...itemIds)
+      .all<{ item_id: number; state: string }>();
+    const prevById = new Map(existing.results.map((r) => [r.item_id, r.state]));
+    for (const itemId of itemIds) {
+      const prev = prevById.get(itemId) ?? null;
+      if (isCard && prev) continue; // re-reading a card doesn't reschedule
+      const next = isCard ? initSeen(now) : applyReview(prev, body.correct, now);
+      stmts.push(
+        c.env.DB.prepare(
+          "INSERT INTO mastery (item_id, state, due_at, last_review_at, source) VALUES (?,?,?,unixepoch(),'session') " +
+            "ON CONFLICT(item_id) DO UPDATE SET state=excluded.state, due_at=excluded.due_at, last_review_at=unixepoch()",
+        ).bind(itemId, next.card, next.dueAt),
+      );
+    }
+  }
   await c.env.DB.batch(stmts);
   return c.json({ ok: true });
+});
+
+// ---------- items & reviews ----------
+
+// Resolve traditional forms to item ids (words preferred, then chars).
+app.get("/api/items/resolve", async (c) => {
+  const trads = (c.req.query("trads") ?? "").split(",").map((s) => s.trim()).filter(Boolean);
+  if (trads.length === 0 || trads.length > 200) return c.json({ error: "trads=a,b,c (≤200)" }, 400);
+  const placeholders = trads.map(() => "?").join(",");
+  const rows = await c.env.DB.prepare(
+    `SELECT id, kind, trad FROM items WHERE trad IN (${placeholders}) AND kind IN ('word','char')`,
+  )
+    .bind(...trads)
+    .all<{ id: number; kind: string; trad: string }>();
+  const map: Record<string, number> = {};
+  for (const r of rows.results) {
+    if (r.kind === "word" || !(r.trad in map)) map[r.trad] = r.id;
+  }
+  return c.json({ items: map });
+});
+
+app.get("/api/review/summary", async (c) => c.json(await reviewSummary(c.env)));
+
+app.post("/api/review/start", async (c) => {
+  const built = await buildReviewPack(c.env);
+  if (!built) return c.json({ empty: true });
+  return c.json(built);
 });
 
 app.notFound((c) => c.json({ error: "not found" }, 404));

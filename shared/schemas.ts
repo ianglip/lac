@@ -68,6 +68,23 @@ export const Exercise = z.discriminatedUnion("type", [
     type: z.literal("speak"),
     sentence: Sentence,
   }),
+  // Auto-buildable review: what does this word mean?
+  z.object({
+    ...base,
+    type: z.literal("choice_gloss"),
+    word: Token,
+    audio: z.string().optional(),
+    options: z.array(z.string()).min(2).max(5),
+    answer: z.string(),
+  }),
+  // Auto-buildable review: which word means this?
+  z.object({
+    ...base,
+    type: z.literal("choice_word"),
+    gloss: z.string(),
+    options: z.array(Token).min(2).max(5),
+    answer: z.string(), // trad of correct option
+  }),
   // Teaching card: character etymology / component breakdown.
   z.object({
     ...base,

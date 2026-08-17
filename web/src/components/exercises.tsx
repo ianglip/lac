@@ -340,6 +340,111 @@ export function Speak({ exercise, status, onWire }: Props<"speak">) {
   );
 }
 
+// ---------- choice_gloss ----------
+export function ChoiceGloss({ exercise, status, onWire }: Props<"choice_gloss">) {
+  const [choice, setChoice] = useState<number | null>(null);
+  const phonetics = useSettings((s) => s.phonetics);
+  useEffect(() => {
+    if (exercise.audio) playClip(exercise.audio);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [exercise.id]);
+  useEffect(() => {
+    onWire({
+      ready: choice !== null,
+      grade: () => ({
+        correct: choice !== null && exercise.options[choice] === exercise.answer,
+        correctAnswer: exercise.answer,
+        detail: { given: choice !== null ? exercise.options[choice] : null },
+      }),
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [choice]);
+  return (
+    <div>
+      <Instruction>What does this mean?</Instruction>
+      <div className="mb-7 flex items-center gap-4">
+        {exercise.audio && (
+          <button
+            aria-label="Play audio"
+            onClick={() => playClip(exercise.audio)}
+            className="btn3d rounded-xl border-b-4 border-b-blue-900/70 bg-bluesoft px-3 py-2 text-lg"
+          >
+            🔊
+          </button>
+        )}
+        <span className="inline-flex flex-col items-center">
+          {phonetics !== "off" && (
+            <Reading token={exercise.word} mode={phonetics} className="text-sm" />
+          )}
+          <span className="text-5xl font-bold">{exercise.word.t}</span>
+        </span>
+      </div>
+      <div className="flex flex-col gap-2.5">
+        {exercise.options.map((opt, i) => (
+          <button
+            key={i}
+            disabled={status !== "active"}
+            data-tile={i + 1}
+            onClick={() => {
+              setChoice(i);
+              playSfx("tap");
+            }}
+            className={`btn3d rounded-xl border-2 border-b-4 px-4 py-3 text-left text-lg font-semibold ${
+              choice === i ? "border-blue bg-bluesoft" : "border-line bg-panel"
+            }`}
+          >
+            {opt}
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+// ---------- choice_word ----------
+export function ChoiceWord({ exercise, status, onWire }: Props<"choice_word">) {
+  const [choice, setChoice] = useState<number | null>(null);
+  const phonetics = useSettings((s) => s.phonetics);
+  useEffect(() => {
+    onWire({
+      ready: choice !== null,
+      grade: () => ({
+        correct: choice !== null && exercise.options[choice]!.t === exercise.answer,
+        correctAnswer: exercise.answer,
+        detail: { given: choice !== null ? exercise.options[choice]!.t : null },
+      }),
+    });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [choice]);
+  return (
+    <div>
+      <Instruction>Which word means…</Instruction>
+      <p className="mb-7 text-3xl font-bold">“{exercise.gloss}”</p>
+      <div className="flex flex-wrap gap-2.5">
+        {exercise.options.map((opt, i) => (
+          <button
+            key={i}
+            disabled={status !== "active"}
+            data-tile={i + 1}
+            onClick={() => {
+              setChoice(i);
+              playSfx("tap");
+            }}
+            className={`btn3d rounded-xl border-2 border-b-4 px-4 py-3 text-2xl font-semibold ${
+              choice === i ? "border-blue bg-bluesoft" : "border-line bg-panel"
+            }`}
+          >
+            <span className="inline-flex flex-col items-center">
+              {phonetics !== "off" && <Reading token={opt} mode={phonetics} className="text-xs" />}
+              {opt.t}
+            </span>
+          </button>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 // ---------- etym_card ----------
 export function EtymCard({ exercise, onWire }: Props<"etym_card">) {
   useEffect(() => {
@@ -422,6 +527,10 @@ export function ExerciseView({
       return <Cloze exercise={exercise} status={status} onWire={onWire} />;
     case "match_pairs":
       return <MatchPairs exercise={exercise} status={status} onWire={onWire} />;
+    case "choice_gloss":
+      return <ChoiceGloss exercise={exercise} status={status} onWire={onWire} />;
+    case "choice_word":
+      return <ChoiceWord exercise={exercise} status={status} onWire={onWire} />;
     case "speak":
       return <Speak exercise={exercise} status={status} onWire={onWire} />;
     case "etym_card":
@@ -443,4 +552,5 @@ export function isCard(e: Exercise): boolean {
 
 export function replayExercise(e: Exercise): void {
   if ("sentence" in e) playClip(e.sentence.audio);
+  else if ("audio" in e && typeof e.audio === "string") playClip(e.audio);
 }

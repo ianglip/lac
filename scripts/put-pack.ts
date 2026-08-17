@@ -64,6 +64,40 @@ for (const ex of raw.exercises as Array<Record<string, unknown>>) {
   if (Array.isArray(ex.pairs)) for (const p of ex.pairs as Array<{ zh: Token }>) fillToken(p.zh);
 }
 
+// Attribute exercises to items (answer-side Chinese only) so attempts feed FSRS.
+const HAN = /[㐀-鿿]/;
+const perExercise: Array<{ ex: Record<string, unknown>; trads: string[] }> = [];
+const all = new Set<string>();
+for (const ex of raw.exercises as Array<Record<string, unknown>>) {
+  const trads = new Set<string>();
+  const addTok = (t?: { t?: string }) => {
+    const v = t?.t;
+    if (v && HAN.test(v)) trads.add(v);
+  };
+  if (ex.sentence && ex.type !== "pattern_card") {
+    (ex.sentence as Sentence).tokens.forEach(addTok);
+  }
+  if (Array.isArray(ex.pairs)) for (const p of ex.pairs as Array<{ zh: Token }>) addTok(p.zh);
+  if (ex.type === "choice_word" && typeof ex.answer === "string") trads.add(ex.answer);
+  if (ex.type === "choice_gloss") addTok(ex.word as Token);
+  if (ex.type === "etym_card" && typeof ex.char === "string") trads.add(ex.char);
+  perExercise.push({ ex, trads: [...trads] });
+  for (const t of trads) all.add(t);
+}
+if (all.size > 0) {
+  const res = await fetch(
+    `${BASE}/api/items/resolve?trads=${encodeURIComponent([...all].join(","))}`,
+    { headers: { Authorization: `Bearer ${TOKEN}` } },
+  );
+  if (!res.ok) throw new Error(`resolve ${res.status}: ${await res.text()}`);
+  const { items } = (await res.json()) as { items: Record<string, number> };
+  for (const { ex, trads } of perExercise) {
+    const ids = trads.map((t) => items[t]).filter((n): n is number => typeof n === "number");
+    if (ids.length) ex.itemIds = ids;
+  }
+  console.log(`item attribution: ${Object.keys(items).length}/${all.size} trads resolved`);
+}
+
 const parsed = Pack.parse(raw);
 const id = idArg ? Number(idArg) : undefined;
 const result = await apiPost<{ id: number }>("/api/pack", { id, pack: parsed });
