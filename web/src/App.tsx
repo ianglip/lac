@@ -12,7 +12,11 @@ export function App() {
       return;
     }
     api("/api/health")
-      .then(() => setPhase("ready"))
+      .then(() => {
+        // refresh the cookie session so <audio> requests authenticate
+        void api("/api/session", { method: "POST", body: "{}" }).catch(() => {});
+        setPhase("ready");
+      })
       .catch(() => {
         clearToken();
         setPhase("login");
@@ -42,6 +46,7 @@ function Login({ onDone }: { onDone: () => void }) {
     setToken(value.trim());
     try {
       await api("/api/health");
+      await api("/api/session", { method: "POST", body: "{}" }).catch(() => {});
       onDone();
     } catch {
       clearToken();

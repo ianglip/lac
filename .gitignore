@@ -5,3 +5,4 @@ dist/
 .dev.vars.*
 data/raw/
 *.log
+data/tts-samples/

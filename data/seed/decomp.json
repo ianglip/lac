@@ -1,0 +1,17266 @@
+[
+ {
+  "char": "你",
+  "components": [
+   "亻",
+   "尔"
+  ]
+ },
+ {
+  "char": "他",
+  "components": [
+   "亻",
+   "也"
+  ]
+ },
+ {
+  "char": "們",
+  "components": [
+   "亻",
+   "門"
+  ]
+ },
+ {
+  "char": "您",
+  "components": [
+   "你",
+   "心"
+  ]
+ },
+ {
+  "char": "誰",
+  "components": [
+   "言",
+   "隹"
+  ]
+ },
+ {
+  "char": "中",
+  "components": [
+   "口",
+   "丨"
+  ]
+ },
+ {
+  "char": "國",
+  "components": [
+   "囗",
+   "或"
+  ]
+ },
+ {
+  "char": "美",
+  "components": [
+   "𦍌",
+   "大"
+  ]
+ },
+ {
+  "char": "台",
+  "components": [
+   "厶",
+   "口"
+  ]
+ },
+ {
+  "char": "灣",
+  "components": [
+   "氵",
+   "彎"
+  ]
+ },
+ {
+  "char": "名",
+  "components": [
+   "夕",
+   "口"
+  ]
+ },
+ {
+  "char": "字",
+  "components": [
+   "宀",
+   "子"
+  ]
+ },
+ {
+  "char": "家",
+  "components": [
+   "宀",
+   "豕"
+  ]
+ },
+ {
+  "char": "電",
+  "components": [
+   "雨",
+   "日",
+   "乚"
+  ]
+ },
+ {
+  "char": "話",
+  "components": [
+   "言",
+   "舌"
+  ]
+ },
+ {
+  "char": "現",
+  "components": [
+   "王",
+   "見"
+  ]
+ },
+ {
+  "char": "在",
+  "components": [
+   "土"
+  ]
+ },
+ {
+  "char": "今",
+  "components": [
+   "亽"
+  ]
+ },
+ {
+  "char": "天",
+  "components": [
+   "一",
+   "大"
+  ]
+ },
+ {
+  "char": "明",
+  "components": [
+   "日",
+   "月"
+  ]
+ },
+ {
+  "char": "昨",
+  "components": [
+   "日",
+   "乍"
+  ]
+ },
+ {
+  "char": "早",
+  "components": [
+   "日",
+   "十"
+  ]
+ },
+ {
+  "char": "上",
+  "components": [
+   "⺊",
+   "一"
+  ]
+ },
+ {
+  "char": "午",
+  "components": [
+   "𠂉",
+   "十"
+  ]
+ },
+ {
+  "char": "下",
+  "components": [
+   "一",
+   "卜"
+  ]
+ },
+ {
+  "char": "晚",
+  "components": [
+   "日",
+   "免"
+  ]
+ },
+ {
+  "char": "二",
+  "components": [
+   "一",
+   "一"
+  ]
+ },
+ {
+  "char": "三",
+  "components": [
+   "一",
+   "二"
+  ]
+ },
+ {
+  "char": "四",
+  "components": [
+   "囗",
+   "儿"
+  ]
+ },
+ {
+  "char": "五",
+  "components": [
+   "一",
+   "𫝀"
+  ]
+ },
+ {
+  "char": "六",
+  "components": [
+   "亠",
+   "八"
+  ]
+ },
+ {
+  "char": "七",
+  "components": [
+   "乚"
+  ]
+ },
+ {
+  "char": "零",
+  "components": [
+   "雨",
+   "令"
+  ]
+ },
+ {
+  "char": "兩",
+  "components": [
+   "一",
+   "巾",
+   "𠓜"
+  ]
+ },
+ {
+  "char": "時",
+  "components": [
+   "日",
+   "寺"
+  ]
+ },
+ {
+  "char": "候",
+  "components": [
+   "亻",
+   "丨",
+   "矢"
+  ]
+ },
+ {
+  "char": "百",
+  "components": [
+   "一",
+   "白"
+  ]
+ },
+ {
+  "char": "半",
+  "components": [
+   "丷",
+   "二",
+   "丨"
+  ]
+ },
+ {
+  "char": "爸",
+  "components": [
+   "父",
+   "巴"
+  ]
+ },
+ {
+  "char": "媽",
+  "components": [
+   "女",
+   "馬"
+  ]
+ },
+ {
+  "char": "哥",
+  "components": [
+   "可",
+   "可"
+  ]
+ },
+ {
+  "char": "弟",
+  "components": [
+   "丷",
+   "𢎨"
+  ]
+ },
+ {
+  "char": "姊",
+  "components": [
+   "女",
+   "𠂔"
+  ]
+ },
+ {
+  "char": "妹",
+  "components": [
+   "女",
+   "未"
+  ]
+ },
+ {
+  "char": "的",
+  "components": [
+   "白",
+   "勺"
+  ]
+ },
+ {
+  "char": "第",
+  "components": [
+   "竹",
+   "𢎨"
+  ]
+ },
+ {
+  "char": "分",
+  "components": [
+   "八",
+   "刀"
+  ]
+ },
+ {
+  "char": "點",
+  "components": [
+   "黑",
+   "占"
+  ]
+ },
+ {
+  "char": "個",
+  "components": [
+   "亻",
+   "固"
+  ]
+ },
+ {
+  "char": "歲",
+  "components": [
+   "止",
+   "戌",
+   "𣥂"
+  ]
+ },
+ {
+  "char": "住",
+  "components": [
+   "亻",
+   "主"
+  ]
+ },
+ {
+  "char": "來",
+  "components": [
+   "木",
+   "从"
+  ]
+ },
+ {
+  "char": "是",
+  "components": [
+   "日",
+   "𤴓"
+  ]
+ },
+ {
+  "char": "姓",
+  "components": [
+   "女",
+   "生"
+  ]
+ },
+ {
+  "char": "覺",
+  "components": [
+   "𦥯",
+   "見"
+  ]
+ },
+ {
+  "char": "得",
+  "components": [
+   "彳",
+   "㝵"
+  ]
+ },
+ {
+  "char": "喜",
+  "components": [
+   "壴",
+   "口"
+  ]
+ },
+ {
+  "char": "歡",
+  "components": [
+   "雚",
+   "欠"
+  ]
+ },
+ {
+  "char": "打",
+  "components": [
+   "扌",
+   "丁"
+  ]
+ },
+ {
+  "char": "高",
+  "components": [
+   "亠",
+   "口",
+   "冋"
+  ]
+ },
+ {
+  "char": "興",
+  "components": [
+   "𦥑",
+   "一",
+   "八",
+   "同"
+  ]
+ },
+ {
+  "char": "漂",
+  "components": [
+   "氵",
+   "票"
+  ]
+ },
+ {
+  "char": "亮",
+  "components": [
+   "亠",
+   "口",
+   "冖",
+   "几"
+  ]
+ },
+ {
+  "char": "好",
+  "components": [
+   "女",
+   "子"
+  ]
+ },
+ {
+  "char": "很",
+  "components": [
+   "彳",
+   "艮"
+  ]
+ },
+ {
+  "char": "真",
+  "components": [
+   "十",
+   "具"
+  ]
+ },
+ {
+  "char": "腦",
+  "components": [
+   "月",
+   "𡿺"
+  ]
+ },
+ {
+  "char": "老",
+  "components": [
+   "耂",
+   "匕"
+  ]
+ },
+ {
+  "char": "師",
+  "components": [
+   "𠂤",
+   "帀"
+  ]
+ },
+ {
+  "char": "買",
+  "components": [
+   "罒",
+   "貝"
+  ]
+ },
+ {
+  "char": "忙",
+  "components": [
+   "忄",
+   "亡"
+  ]
+ },
+ {
+  "char": "學",
+  "components": [
+   "𦥯",
+   "子"
+  ]
+ },
+ {
+  "char": "大",
+  "components": [
+   "一",
+   "人"
+  ]
+ },
+ {
+  "char": "校",
+  "components": [
+   "木",
+   "交"
+  ]
+ },
+ {
+  "char": "筆",
+  "components": [
+   "竹",
+   "聿"
+  ]
+ },
+ {
+  "char": "問",
+  "components": [
+   "門",
+   "口"
+  ]
+ },
+ {
+  "char": "說",
+  "components": [
+   "言",
+   "兌"
+  ]
+ },
+ {
+  "char": "寫",
+  "components": [
+   "宀",
+   "舄"
+  ]
+ },
+ {
+  "char": "聽",
+  "components": [
+   "耳",
+   "壬",
+   "𢛳"
+  ]
+ },
+ {
+  "char": "練",
+  "components": [
+   "糹",
+   "柬"
+  ]
+ },
+ {
+  "char": "習",
+  "components": [
+   "羽",
+   "白"
+  ]
+ },
+ {
+  "char": "能",
+  "components": [
+   "䏍",
+   "𫧇"
+  ]
+ },
+ {
+  "char": "可",
+  "components": [
+   "丁",
+   "口"
+  ]
+ },
+ {
+  "char": "課",
+  "components": [
+   "言",
+   "果"
+  ]
+ },
+ {
+  "char": "知",
+  "components": [
+   "矢",
+   "口"
+  ]
+ },
+ {
+  "char": "道",
+  "components": [
+   "辶",
+   "首"
+  ]
+ },
+ {
+  "char": "視",
+  "components": [
+   "礻",
+   "見"
+  ]
+ },
+ {
+  "char": "水",
+  "components": [
+   "亅",
+   "乀",
+   "丿"
+  ]
+ },
+ {
+  "char": "再",
+  "components": [
+   "一",
+   "冉"
+  ]
+ },
+ {
+  "char": "書",
+  "components": [
+   "𦘒",
+   "一",
+   "日"
+  ]
+ },
+ {
+  "char": "影",
+  "components": [
+   "景",
+   "彡"
+  ]
+ },
+ {
+  "char": "前",
+  "components": [
+   "䒑",
+   "刖"
+  ]
+ },
+ {
+  "char": "後",
+  "components": [
+   "彳",
+   "幺",
+   "夂"
+  ]
+ },
+ {
+  "char": "走",
+  "components": [
+   "土",
+   "龰"
+  ]
+ },
+ {
+  "char": "等",
+  "components": [
+   "竹",
+   "寺"
+  ]
+ },
+ {
+  "char": "看",
+  "components": [
+   "龵",
+   "目"
+  ]
+ },
+ {
+  "char": "什",
+  "components": [
+   "亻",
+   "十"
+  ]
+ },
+ {
+  "char": "麼",
+  "components": [
+   "麻",
+   "幺"
+  ]
+ },
+ {
+  "char": "朋",
+  "components": [
+   "月",
+   "月"
+  ]
+ },
+ {
+  "char": "友",
+  "components": [
+   "𠂇",
+   "又"
+  ]
+ },
+ {
+  "char": "西",
+  "components": [
+   "一",
+   "𠁤"
+  ]
+ },
+ {
+  "char": "吧",
+  "components": [
+   "口",
+   "巴"
+  ]
+ },
+ {
+  "char": "呢",
+  "components": [
+   "口",
+   "尼"
+  ]
+ },
+ {
+  "char": "嗎",
+  "components": [
+   "口",
+   "馬"
+  ]
+ },
+ {
+  "char": "找",
+  "components": [
+   "扌",
+   "戈"
+  ]
+ },
+ {
+  "char": "做",
+  "components": [
+   "亻",
+   "故"
+  ]
+ },
+ {
+  "char": "見",
+  "components": [
+   "目",
+   "儿"
+  ]
+ },
+ {
+  "char": "怎",
+  "components": [
+   "乍",
+   "心"
+  ]
+ },
+ {
+  "char": "樣",
+  "components": [
+   "木",
+   "羕"
+  ]
+ },
+ {
+  "char": "叫",
+  "components": [
+   "口",
+   "丩"
+  ]
+ },
+ {
+  "char": "謝",
+  "components": [
+   "言",
+   "射"
+  ]
+ },
+ {
+  "char": "對",
+  "components": [
+   "业",
+   "𦍌",
+   "寸"
+  ]
+ },
+ {
+  "char": "不",
+  "components": [
+   "一"
+  ]
+ },
+ {
+  "char": "起",
+  "components": [
+   "走",
+   "巳"
+  ]
+ },
+ {
+  "char": "請",
+  "components": [
+   "言",
+   "青"
+  ]
+ },
+ {
+  "char": "這",
+  "components": [
+   "辶",
+   "言"
+  ]
+ },
+ {
+  "char": "那",
+  "components": [
+   "刀",
+   "二",
+   "阝"
+  ]
+ },
+ {
+  "char": "公",
+  "components": [
+   "八",
+   "厶"
+  ]
+ },
+ {
+  "char": "共",
+  "components": [
+   "龷",
+   "八"
+  ]
+ },
+ {
+  "char": "汽",
+  "components": [
+   "氵",
+   "气"
+  ]
+ },
+ {
+  "char": "到",
+  "components": [
+   "至",
+   "刂"
+  ]
+ },
+ {
+  "char": "去",
+  "components": [
+   "土",
+   "厶"
+  ]
+ },
+ {
+  "char": "回",
+  "components": [
+   "囗",
+   "口"
+  ]
+ },
+ {
+  "char": "坐",
+  "components": [
+   "土",
+   "从"
+  ]
+ },
+ {
+  "char": "開",
+  "components": [
+   "門",
+   "开"
+  ]
+ },
+ {
+  "char": "錢",
+  "components": [
+   "金",
+   "戔"
+  ]
+ },
+ {
+  "char": "多",
+  "components": [
+   "夕",
+   "夕"
+  ]
+ },
+ {
+  "char": "少",
+  "components": [
+   "小",
+   "丿"
+  ]
+ },
+ {
+  "char": "給",
+  "components": [
+   "糹",
+   "合"
+  ]
+ },
+ {
+  "char": "貴",
+  "components": [
+   "𠀐",
+   "貝"
+  ]
+ },
+ {
+  "char": "便",
+  "components": [
+   "亻",
+   "更"
+  ]
+ },
+ {
+  "char": "宜",
+  "components": [
+   "宀",
+   "且"
+  ]
+ },
+ {
+  "char": "難",
+  "components": [
+   "廿",
+   "口",
+   "夫",
+   "隹"
+  ]
+ },
+ {
+  "char": "容",
+  "components": [
+   "宀",
+   "谷"
+  ]
+ },
+ {
+  "char": "易",
+  "components": [
+   "日",
+   "勿"
+  ]
+ },
+ {
+  "char": "有",
+  "components": [
+   "𠂇",
+   "月"
+  ]
+ },
+ {
+  "char": "想",
+  "components": [
+   "相",
+   "心"
+  ]
+ },
+ {
+  "char": "幾",
+  "components": [
+   "戈",
+   "𢆶",
+   "人"
+  ]
+ },
+ {
+  "char": "塊",
+  "components": [
+   "土",
+   "鬼"
+  ]
+ },
+ {
+  "char": "飯",
+  "components": [
+   "飠",
+   "反"
+  ]
+ },
+ {
+  "char": "吃",
+  "components": [
+   "口",
+   "乞"
+  ]
+ },
+ {
+  "char": "沒",
+  "components": [
+   "氵",
+   "勹",
+   "又"
+  ]
+ },
+ {
+  "char": "都",
+  "components": [
+   "者",
+   "阝"
+  ]
+ },
+ {
+  "char": "只",
+  "components": [
+   "口",
+   "八"
+  ]
+ },
+ {
+  "char": "還",
+  "components": [
+   "辶",
+   "睘"
+  ]
+ },
+ {
+  "char": "了",
+  "components": [
+   "乛",
+   "亅"
+  ]
+ },
+ {
+  "char": "過",
+  "components": [
+   "辶",
+   "咼"
+  ]
+ },
+ {
+  "char": "男",
+  "components": [
+   "田",
+   "力"
+  ]
+ },
+ {
+  "char": "孩",
+  "components": [
+   "子",
+   "亥"
+  ]
+ },
+ {
+  "char": "姐",
+  "components": [
+   "女",
+   "且"
+  ]
+ },
+ {
+  "char": "先",
+  "components": [
+   "𠂒",
+   "儿"
+  ]
+ },
+ {
+  "char": "太",
+  "components": [
+   "大",
+   "丶"
+  ]
+ },
+ {
+  "char": "兒",
+  "components": [
+   "臼",
+   "儿"
+  ]
+ },
+ {
+  "char": "路",
+  "components": [
+   "𧾷",
+   "各"
+  ]
+ },
+ {
+  "char": "機",
+  "components": [
+   "木",
+   "幾"
+  ]
+ },
+ {
+  "char": "號",
+  "components": [
+   "号",
+   "虎"
+  ]
+ },
+ {
+  "char": "碼",
+  "components": [
+   "石",
+   "馬"
+  ]
+ },
+ {
+  "char": "星",
+  "components": [
+   "日",
+   "生"
+  ]
+ },
+ {
+  "char": "期",
+  "components": [
+   "其",
+   "月"
+  ]
+ },
+ {
+  "char": "週",
+  "components": [
+   "辶",
+   "周"
+  ]
+ },
+ {
+  "char": "從",
+  "components": [
+   "彳",
+   "从",
+   "龰"
+  ]
+ },
+ {
+  "char": "笑",
+  "components": [
+   "竹",
+   "夭"
+  ]
+ },
+ {
+  "char": "愛",
+  "components": [
+   "爫",
+   "冖",
+   "𢖻"
+  ]
+ },
+ {
+  "char": "快",
+  "components": [
+   "忄",
+   "夬"
+  ]
+ },
+ {
+  "char": "樂",
+  "components": [
+   "幺",
+   "白",
+   "幺",
+   "木"
+  ]
+ },
+ {
+  "char": "常",
+  "components": [
+   "𫩠",
+   "巾"
+  ]
+ },
+ {
+  "char": "作",
+  "components": [
+   "亻",
+   "乍"
+  ]
+ },
+ {
+  "char": "醫",
+  "components": [
+   "殹",
+   "酉"
+  ]
+ },
+ {
+  "char": "院",
+  "components": [
+   "阝",
+   "完"
+  ]
+ },
+ {
+  "char": "司",
+  "components": [
+   "𠃌",
+   "𠮛"
+  ]
+ },
+ {
+  "char": "賣",
+  "components": [
+   "士",
+   "買"
+  ]
+ },
+ {
+  "char": "準",
+  "components": [
+   "淮",
+   "十"
+  ]
+ },
+ {
+  "char": "備",
+  "components": [
+   "亻",
+   "𤰇"
+  ]
+ },
+ {
+  "char": "些",
+  "components": [
+   "此",
+   "二"
+  ]
+ },
+ {
+  "char": "張",
+  "components": [
+   "弓",
+   "長"
+  ]
+ },
+ {
+  "char": "級",
+  "components": [
+   "糹",
+   "及"
+  ]
+ },
+ {
+  "char": "英",
+  "components": [
+   "艹",
+   "央"
+  ]
+ },
+ {
+  "char": "文",
+  "components": [
+   "亠",
+   "乂"
+  ]
+ },
+ {
+  "char": "紙",
+  "components": [
+   "糹",
+   "氏"
+  ]
+ },
+ {
+  "char": "題",
+  "components": [
+   "是",
+   "頁"
+  ]
+ },
+ {
+  "char": "意",
+  "components": [
+   "音",
+   "心"
+  ]
+ },
+ {
+  "char": "思",
+  "components": [
+   "田",
+   "心"
+  ]
+ },
+ {
+  "char": "圖",
+  "components": [
+   "囗",
+   "啚"
+  ]
+ },
+ {
+  "char": "館",
+  "components": [
+   "飠",
+   "官"
+  ]
+ },
+ {
+  "char": "數",
+  "components": [
+   "婁",
+   "攵"
+  ]
+ },
+ {
+  "char": "歷",
+  "components": [
+   "厤",
+   "止"
+  ]
+ },
+ {
+  "char": "餐",
+  "components": [
+   "𣦼",
+   "食"
+  ]
+ },
+ {
+  "char": "廳",
+  "components": [
+   "广",
+   "聽"
+  ]
+ },
+ {
+  "char": "參",
+  "components": [
+   "𠫯",
+   "彡"
+  ]
+ },
+ {
+  "char": "加",
+  "components": [
+   "力",
+   "口"
+  ]
+ },
+ {
+  "char": "畫",
+  "components": [
+   "𦘒",
+   "一",
+   "田",
+   "一"
+  ]
+ },
+ {
+  "char": "讀",
+  "components": [
+   "言",
+   "賣"
+  ]
+ },
+ {
+  "char": "會",
+  "components": [
+   "亼",
+   "𭥴"
+  ]
+ },
+ {
+  "char": "趣",
+  "components": [
+   "走",
+   "取"
+  ]
+ },
+ {
+  "char": "考",
+  "components": [
+   "耂",
+   "丂"
+  ]
+ },
+ {
+  "char": "試",
+  "components": [
+   "言",
+   "式"
+  ]
+ },
+ {
+  "char": "懂",
+  "components": [
+   "忄",
+   "董"
+  ]
+ },
+ {
+  "char": "氣",
+  "components": [
+   "气",
+   "米"
+  ]
+ },
+ {
+  "char": "房",
+  "components": [
+   "户",
+   "方"
+  ]
+ },
+ {
+  "char": "門",
+  "components": [
+   "𠁣",
+   "𠃛"
+  ]
+ },
+ {
+  "char": "客",
+  "components": [
+   "宀",
+   "各"
+  ]
+ },
+ {
+  "char": "河",
+  "components": [
+   "氵",
+   "可"
+  ]
+ },
+ {
+  "char": "狗",
+  "components": [
+   "犭",
+   "句"
+  ]
+ },
+ {
+  "char": "花",
+  "components": [
+   "艹",
+   "化"
+  ]
+ },
+ {
+  "char": "風",
+  "components": [
+   "几",
+   "䖝"
+  ]
+ },
+ {
+  "char": "海",
+  "components": [
+   "氵",
+   "每"
+  ]
+ },
+ {
+  "char": "魚",
+  "components": [
+   "𠂊",
+   "田",
+   "灬"
+  ]
+ },
+ {
+  "char": "樹",
+  "components": [
+   "木",
+   "尌"
+  ]
+ },
+ {
+  "char": "冷",
+  "components": [
+   "冫",
+   "令"
+  ]
+ },
+ {
+  "char": "熱",
+  "components": [
+   "埶",
+   "灬"
+  ]
+ },
+ {
+  "char": "洗",
+  "components": [
+   "氵",
+   "先"
+  ]
+ },
+ {
+  "char": "澡",
+  "components": [
+   "氵",
+   "喿"
+  ]
+ },
+ {
+  "char": "咖",
+  "components": [
+   "口",
+   "加"
+  ]
+ },
+ {
+  "char": "啡",
+  "components": [
+   "口",
+   "非"
+  ]
+ },
+ {
+  "char": "茶",
+  "components": [
+   "艹",
+   "人",
+   "朩"
+  ]
+ },
+ {
+  "char": "活",
+  "components": [
+   "氵",
+   "舌"
+  ]
+ },
+ {
+  "char": "用",
+  "components": [
+   "冂",
+   "二",
+   "丨"
+  ]
+ },
+ {
+  "char": "穿",
+  "components": [
+   "穴",
+   "牙"
+  ]
+ },
+ {
+  "char": "床",
+  "components": [
+   "广",
+   "木"
+  ]
+ },
+ {
+  "char": "方",
+  "components": [
+   "亠",
+   "丿",
+   "𠃌"
+  ]
+ },
+ {
+  "char": "睡",
+  "components": [
+   "目",
+   "垂"
+  ]
+ },
+ {
+  "char": "每",
+  "components": [
+   "𠂉",
+   "母"
+  ]
+ },
+ {
+  "char": "次",
+  "components": [
+   "冫",
+   "欠"
+  ]
+ },
+ {
+  "char": "音",
+  "components": [
+   "立",
+   "日"
+  ]
+ },
+ {
+  "char": "票",
+  "components": [
+   "覀",
+   "示"
+  ]
+ },
+ {
+  "char": "照",
+  "components": [
+   "昭",
+   "灬"
+  ]
+ },
+ {
+  "char": "玩",
+  "components": [
+   "王",
+   "元"
+  ]
+ },
+ {
+  "char": "跑",
+  "components": [
+   "𧾷",
+   "包"
+  ]
+ },
+ {
+  "char": "運",
+  "components": [
+   "辶",
+   "軍"
+  ]
+ },
+ {
+  "char": "動",
+  "components": [
+   "重",
+   "力"
+  ]
+ },
+ {
+  "char": "始",
+  "components": [
+   "女",
+   "台"
+  ]
+ },
+ {
+  "char": "唱",
+  "components": [
+   "口",
+   "昌"
+  ]
+ },
+ {
+  "char": "歌",
+  "components": [
+   "哥",
+   "欠"
+  ]
+ },
+ {
+  "char": "信",
+  "components": [
+   "亻",
+   "言"
+  ]
+ },
+ {
+  "char": "喂",
+  "components": [
+   "口",
+   "畏"
+  ]
+ },
+ {
+  "char": "介",
+  "components": [
+   "人",
+   "丿",
+   "丨"
+  ]
+ },
+ {
+  "char": "紹",
+  "components": [
+   "糹",
+   "召"
+  ]
+ },
+ {
+  "char": "換",
+  "components": [
+   "扌",
+   "奐"
+  ]
+ },
+ {
+  "char": "認",
+  "components": [
+   "言",
+   "忍"
+  ]
+ },
+ {
+  "char": "識",
+  "components": [
+   "言",
+   "戠"
+  ]
+ },
+ {
+  "char": "關",
+  "components": [
+   "門",
+   "𢇇"
+  ]
+ },
+ {
+  "char": "係",
+  "components": [
+   "亻",
+   "系"
+  ]
+ },
+ {
+  "char": "哪",
+  "components": [
+   "口",
+   "那"
+  ]
+ },
+ {
+  "char": "裡",
+  "components": [
+   "衤",
+   "里"
+  ]
+ },
+ {
+  "char": "外",
+  "components": [
+   "夕",
+   "卜"
+  ]
+ },
+ {
+  "char": "右",
+  "components": [
+   "𠂇",
+   "口"
+  ]
+ },
+ {
+  "char": "邊",
+  "components": [
+   "辶",
+   "臱"
+  ]
+ },
+ {
+  "char": "左",
+  "components": [
+   "𠂇",
+   "工"
+  ]
+ },
+ {
+  "char": "旁",
+  "components": [
+   "亠",
+   "丷",
+   "冖",
+   "方"
+  ]
+ },
+ {
+  "char": "間",
+  "components": [
+   "門",
+   "日"
+  ]
+ },
+ {
+  "char": "地",
+  "components": [
+   "土",
+   "也"
+  ]
+ },
+ {
+  "char": "鐵",
+  "components": [
+   "金",
+   "𢧜"
+  ]
+ },
+ {
+  "char": "附",
+  "components": [
+   "阝",
+   "付"
+  ]
+ },
+ {
+  "char": "近",
+  "components": [
+   "辶",
+   "斤"
+  ]
+ },
+ {
+  "char": "離",
+  "components": [
+   "离",
+   "隹"
+  ]
+ },
+ {
+  "char": "往",
+  "components": [
+   "彳",
+   "主"
+  ]
+ },
+ {
+  "char": "送",
+  "components": [
+   "辶",
+   "关"
+  ]
+ },
+ {
+  "char": "帶",
+  "components": [
+   "冖",
+   "巾"
+  ]
+ },
+ {
+  "char": "放",
+  "components": [
+   "方",
+   "攵"
+  ]
+ },
+ {
+  "char": "拿",
+  "components": [
+   "合",
+   "手"
+  ]
+ },
+ {
+  "char": "進",
+  "components": [
+   "辶",
+   "隹"
+  ]
+ },
+ {
+  "char": "出",
+  "components": [
+   "屮",
+   "凵"
+  ]
+ },
+ {
+  "char": "站",
+  "components": [
+   "立",
+   "占"
+  ]
+ },
+ {
+  "char": "慢",
+  "components": [
+   "忄",
+   "曼"
+  ]
+ },
+ {
+  "char": "遠",
+  "components": [
+   "辶",
+   "袁"
+  ]
+ },
+ {
+  "char": "體",
+  "components": [
+   "骨",
+   "豊"
+  ]
+ },
+ {
+  "char": "眼",
+  "components": [
+   "目",
+   "艮"
+  ]
+ },
+ {
+  "char": "睛",
+  "components": [
+   "目",
+   "青"
+  ]
+ },
+ {
+  "char": "藥",
+  "components": [
+   "艹",
+   "樂"
+  ]
+ },
+ {
+  "char": "累",
+  "components": [
+   "田",
+   "糸"
+  ]
+ },
+ {
+  "char": "雙",
+  "components": [
+   "雔",
+   "又"
+  ]
+ },
+ {
+  "char": "元",
+  "components": [
+   "一",
+   "兀"
+  ]
+ },
+ {
+  "char": "鞋",
+  "components": [
+   "革",
+   "圭"
+  ]
+ },
+ {
+  "char": "褲",
+  "components": [
+   "衤",
+   "庫"
+  ]
+ },
+ {
+  "char": "市",
+  "components": [
+   "亠",
+   "巾"
+  ]
+ },
+ {
+  "char": "場",
+  "components": [
+   "土",
+   "昜"
+  ]
+ },
+ {
+  "char": "衣",
+  "components": [
+   "亠",
+   "𧘇"
+  ]
+ },
+ {
+  "char": "服",
+  "components": [
+   "月",
+   "𠬝"
+  ]
+ },
+ {
+  "char": "要",
+  "components": [
+   "覀",
+   "女"
+  ]
+ },
+ {
+  "char": "長",
+  "components": [
+   "一",
+   "𠄌",
+   "乀",
+   "丿"
+  ]
+ },
+ {
+  "char": "新",
+  "components": [
+   "亲",
+   "斤"
+  ]
+ },
+ {
+  "char": "件",
+  "components": [
+   "亻",
+   "牛"
+  ]
+ },
+ {
+  "char": "杯",
+  "components": [
+   "木",
+   "不"
+  ]
+ },
+ {
+  "char": "瓶",
+  "components": [
+   "并",
+   "瓦"
+  ]
+ },
+ {
+  "char": "菜",
+  "components": [
+   "艹",
+   "采"
+  ]
+ },
+ {
+  "char": "蘋",
+  "components": [
+   "艹",
+   "頻"
+  ]
+ },
+ {
+  "char": "果",
+  "components": [
+   "日",
+   "木"
+  ]
+ },
+ {
+  "char": "酒",
+  "components": [
+   "氵",
+   "酉"
+  ]
+ },
+ {
+  "char": "喝",
+  "components": [
+   "口",
+   "曷"
+  ]
+ },
+ {
+  "char": "因",
+  "components": [
+   "囗",
+   "大"
+  ]
+ },
+ {
+  "char": "和",
+  "components": [
+   "禾",
+   "口"
+  ]
+ },
+ {
+  "char": "所",
+  "components": [
+   "戶",
+   "斤"
+  ]
+ },
+ {
+  "char": "跟",
+  "components": [
+   "𧾷",
+   "艮"
+  ]
+ },
+ {
+  "char": "著",
+  "components": [
+   "艹",
+   "者"
+  ]
+ },
+ {
+  "char": "園",
+  "components": [
+   "囗",
+   "袁"
+  ]
+ },
+ {
+  "char": "城",
+  "components": [
+   "土",
+   "成"
+  ]
+ },
+ {
+  "char": "街",
+  "components": [
+   "彳",
+   "圭",
+   "亍"
+  ]
+ },
+ {
+  "char": "郵",
+  "components": [
+   "垂",
+   "阝"
+  ]
+ },
+ {
+  "char": "結",
+  "components": [
+   "糹",
+   "吉"
+  ]
+ },
+ {
+  "char": "婚",
+  "components": [
+   "女",
+   "昏"
+  ]
+ },
+ {
+  "char": "鐘",
+  "components": [
+   "金",
+   "童"
+  ]
+ },
+ {
+  "char": "夏",
+  "components": [
+   "𦣻",
+   "夂"
+  ]
+ },
+ {
+  "char": "冬",
+  "components": [
+   "夂",
+   "⺀"
+  ]
+ },
+ {
+  "char": "秋",
+  "components": [
+   "禾",
+   "火"
+  ]
+ },
+ {
+  "char": "春",
+  "components": [
+   "𡗗",
+   "日"
+  ]
+ },
+ {
+  "char": "輕",
+  "components": [
+   "車",
+   "巠"
+  ]
+ },
+ {
+  "char": "緊",
+  "components": [
+   "臤",
+   "糸"
+  ]
+ },
+ {
+  "char": "胖",
+  "components": [
+   "月",
+   "半"
+  ]
+ },
+ {
+  "char": "矮",
+  "components": [
+   "矢",
+   "委"
+  ]
+ },
+ {
+  "char": "瘦",
+  "components": [
+   "疒",
+   "叟"
+  ]
+ },
+ {
+  "char": "千",
+  "components": [
+   "丿",
+   "十"
+  ]
+ },
+ {
+  "char": "萬",
+  "components": [
+   "艹",
+   "禺"
+  ]
+ },
+ {
+  "char": "辦",
+  "components": [
+   "辛",
+   "力",
+   "辛"
+  ]
+ },
+ {
+  "char": "室",
+  "components": [
+   "宀",
+   "至"
+  ]
+ },
+ {
+  "char": "廠",
+  "components": [
+   "广",
+   "敞"
+  ]
+ },
+ {
+  "char": "護",
+  "components": [
+   "言",
+   "蒦"
+  ]
+ },
+ {
+  "char": "士",
+  "components": [
+   "十",
+   "一"
+  ]
+ },
+ {
+  "char": "闆",
+  "components": [
+   "門",
+   "品"
+  ]
+ },
+ {
+  "char": "同",
+  "components": [
+   "𠔼",
+   "口"
+  ]
+ },
+ {
+  "char": "班",
+  "components": [
+   "王",
+   "王"
+  ]
+ },
+ {
+  "char": "業",
+  "components": [
+   "业",
+   "𦍎"
+  ]
+ },
+ {
+  "char": "功",
+  "components": [
+   "工",
+   "力"
+  ]
+ },
+ {
+  "char": "假",
+  "components": [
+   "亻",
+   "叚"
+  ]
+ },
+ {
+  "char": "教",
+  "components": [
+   "孝",
+   "攵"
+  ]
+ },
+ {
+  "char": "語",
+  "components": [
+   "言",
+   "吾"
+  ]
+ },
+ {
+  "char": "科",
+  "components": [
+   "禾",
+   "斗"
+  ]
+ },
+ {
+  "char": "華",
+  "components": [
+   "艹"
+  ]
+ },
+ {
+  "char": "黑",
+  "components": [
+   "灬"
+  ]
+ },
+ {
+  "char": "板",
+  "components": [
+   "木",
+   "反"
+  ]
+ },
+ {
+  "char": "句",
+  "components": [
+   "勹",
+   "口"
+  ]
+ },
+ {
+  "char": "注",
+  "components": [
+   "氵",
+   "主"
+  ]
+ },
+ {
+  "char": "答",
+  "components": [
+   "竹",
+   "合"
+  ]
+ },
+ {
+  "char": "休",
+  "components": [
+   "亻",
+   "木"
+  ]
+ },
+ {
+  "char": "息",
+  "components": [
+   "自",
+   "心"
+  ]
+ },
+ {
+  "char": "決",
+  "components": [
+   "氵",
+   "夬"
+  ]
+ },
+ {
+  "char": "定",
+  "components": [
+   "宀",
+   "𤴓"
+  ]
+ },
+ {
+  "char": "記",
+  "components": [
+   "言",
+   "己"
+  ]
+ },
+ {
+  "char": "廚",
+  "components": [
+   "广",
+   "尌"
+  ]
+ },
+ {
+  "char": "窗",
+  "components": [
+   "穴",
+   "囱"
+  ]
+ },
+ {
+  "char": "樓",
+  "components": [
+   "木",
+   "婁"
+  ]
+ },
+ {
+  "char": "梯",
+  "components": [
+   "木",
+   "弟"
+  ]
+ },
+ {
+  "char": "具",
+  "components": [
+   "且",
+   "一",
+   "八"
+  ]
+ },
+ {
+  "char": "椅",
+  "components": [
+   "木",
+   "奇"
+  ]
+ },
+ {
+  "char": "桌",
+  "components": [
+   "⺊",
+   "杲"
+  ]
+ },
+ {
+  "char": "沙",
+  "components": [
+   "氵",
+   "少"
+  ]
+ },
+ {
+  "char": "發",
+  "components": [
+   "癶",
+   "𭚧"
+  ]
+ },
+ {
+  "char": "安",
+  "components": [
+   "宀",
+   "女"
+  ]
+ },
+ {
+  "char": "靜",
+  "components": [
+   "青",
+   "爭"
+  ]
+ },
+ {
+  "char": "錯",
+  "components": [
+   "金",
+   "昔"
+  ]
+ },
+ {
+  "char": "湖",
+  "components": [
+   "氵",
+   "胡"
+  ]
+ },
+ {
+  "char": "馬",
+  "components": [
+   "灬"
+  ]
+ },
+ {
+  "char": "鳥",
+  "components": [
+   "灬"
+  ]
+ },
+ {
+  "char": "貓",
+  "components": [
+   "豸",
+   "苗"
+  ]
+ },
+ {
+  "char": "雞",
+  "components": [
+   "奚",
+   "隹"
+  ]
+ },
+ {
+  "char": "陽",
+  "components": [
+   "阝",
+   "昜"
+  ]
+ },
+ {
+  "char": "雨",
+  "components": [
+   "一",
+   "𠕒"
+  ]
+ },
+ {
+  "char": "雪",
+  "components": [
+   "雨",
+   "彐"
+  ]
+ },
+ {
+  "char": "游",
+  "components": [
+   "氵",
+   "斿"
+  ]
+ },
+ {
+  "char": "泳",
+  "components": [
+   "氵",
+   "永"
+  ]
+ },
+ {
+  "char": "踢",
+  "components": [
+   "𧾷",
+   "易"
+  ]
+ },
+ {
+  "char": "足",
+  "components": [
+   "口",
+   "龰"
+  ]
+ },
+ {
+  "char": "球",
+  "components": [
+   "王",
+   "求"
+  ]
+ },
+ {
+  "char": "籃",
+  "components": [
+   "竹",
+   "監"
+  ]
+ },
+ {
+  "char": "網",
+  "components": [
+   "糹",
+   "罔"
+  ]
+ },
+ {
+  "char": "棒",
+  "components": [
+   "木",
+   "奉"
+  ]
+ },
+ {
+  "char": "賽",
+  "components": [
+   "𡨄",
+   "貝"
+  ]
+ },
+ {
+  "char": "騎",
+  "components": [
+   "馬",
+   "奇"
+  ]
+ },
+ {
+  "char": "腳",
+  "components": [
+   "月",
+   "卻"
+  ]
+ },
+ {
+  "char": "踏",
+  "components": [
+   "𧾷",
+   "沓"
+  ]
+ },
+ {
+  "char": "步",
+  "components": [
+   "止",
+   "𣥂"
+  ]
+ },
+ {
+  "char": "表",
+  "components": [
+   "龶",
+   "𧘇"
+  ]
+ },
+ {
+  "char": "演",
+  "components": [
+   "氵",
+   "寅"
+  ]
+ },
+ {
+  "char": "輸",
+  "components": [
+   "車",
+   "俞"
+  ]
+ },
+ {
+  "char": "贏",
+  "components": [
+   "吂",
+   "月",
+   "貝",
+   "凡"
+  ]
+ },
+ {
+  "char": "報",
+  "components": [
+   "幸",
+   "𠬝"
+  ]
+ },
+ {
+  "char": "禮",
+  "components": [
+   "礻",
+   "豊"
+  ]
+ },
+ {
+  "char": "物",
+  "components": [
+   "牛",
+   "勿"
+  ]
+ },
+ {
+  "char": "迎",
+  "components": [
+   "辶",
+   "卬"
+  ]
+ },
+ {
+  "char": "封",
+  "components": [
+   "圭",
+   "寸"
+  ]
+ },
+ {
+  "char": "寄",
+  "components": [
+   "宀",
+   "奇"
+  ]
+ },
+ {
+  "char": "接",
+  "components": [
+   "扌",
+   "妾"
+  ]
+ },
+ {
+  "char": "局",
+  "components": [
+   "尸",
+   "𠃌",
+   "口"
+  ]
+ },
+ {
+  "char": "銀",
+  "components": [
+   "金",
+   "艮"
+  ]
+ },
+ {
+  "char": "行",
+  "components": [
+   "彳",
+   "亍"
+  ]
+ },
+ {
+  "char": "警",
+  "components": [
+   "敬",
+   "言"
+  ]
+ },
+ {
+  "char": "察",
+  "components": [
+   "宀",
+   "祭"
+  ]
+ },
+ {
+  "char": "壞",
+  "components": [
+   "土",
+   "褱"
+  ]
+ },
+ {
+  "char": "幫",
+  "components": [
+   "封",
+   "帛"
+  ]
+ },
+ {
+  "char": "計",
+  "components": [
+   "言",
+   "十"
+  ]
+ },
+ {
+  "char": "程",
+  "components": [
+   "禾",
+   "呈"
+  ]
+ },
+ {
+  "char": "火",
+  "components": [
+   "八",
+   "人"
+  ]
+ },
+ {
+  "char": "面",
+  "components": [
+   "丆",
+   "囬"
+  ]
+ },
+ {
+  "char": "旅",
+  "components": [
+   "方",
+   "𠂉"
+  ]
+ },
+ {
+  "char": "店",
+  "components": [
+   "广",
+   "占"
+  ]
+ },
+ {
+  "char": "觀",
+  "components": [
+   "雚",
+   "見"
+  ]
+ },
+ {
+  "char": "相",
+  "components": [
+   "木",
+   "目"
+  ]
+ },
+ {
+  "char": "景",
+  "components": [
+   "日",
+   "京"
+  ]
+ },
+ {
+  "char": "頭",
+  "components": [
+   "豆",
+   "頁"
+  ]
+ },
+ {
+  "char": "髮",
+  "components": [
+   "髟",
+   "犮"
+  ]
+ },
+ {
+  "char": "朵",
+  "components": [
+   "几",
+   "木"
+  ]
+ },
+ {
+  "char": "指",
+  "components": [
+   "扌",
+   "旨"
+  ]
+ },
+ {
+  "char": "肚",
+  "components": [
+   "月",
+   "土"
+  ]
+ },
+ {
+  "char": "健",
+  "components": [
+   "亻",
+   "建"
+  ]
+ },
+ {
+  "char": "康",
+  "components": [
+   "广",
+   "隶"
+  ]
+ },
+ {
+  "char": "感",
+  "components": [
+   "咸",
+   "心"
+  ]
+ },
+ {
+  "char": "冒",
+  "components": [
+   "冃",
+   "目"
+  ]
+ },
+ {
+  "char": "病",
+  "components": [
+   "疒",
+   "丙"
+  ]
+ },
+ {
+  "char": "受",
+  "components": [
+   "爫",
+   "冖",
+   "又"
+  ]
+ },
+ {
+  "char": "傷",
+  "components": [
+   "亻",
+   "𬀷"
+  ]
+ },
+ {
+  "char": "餓",
+  "components": [
+   "飠",
+   "我"
+  ]
+ },
+ {
+  "char": "渴",
+  "components": [
+   "氵",
+   "曷"
+  ]
+ },
+ {
+  "char": "舒",
+  "components": [
+   "舍",
+   "予"
+  ]
+ },
+ {
+  "char": "鏡",
+  "components": [
+   "金",
+   "竟"
+  ]
+ },
+ {
+  "char": "痛",
+  "components": [
+   "疒",
+   "甬"
+  ]
+ },
+ {
+  "char": "希",
+  "components": [
+   "㐅",
+   "布"
+  ]
+ },
+ {
+  "char": "望",
+  "components": [
+   "亡",
+   "月",
+   "王"
+  ]
+ },
+ {
+  "char": "商",
+  "components": [
+   "亠",
+   "丷",
+   "冏"
+  ]
+ },
+ {
+  "char": "斤",
+  "components": [
+   "𠂆",
+   "丅"
+  ]
+ },
+ {
+  "char": "顏",
+  "components": [
+   "彥",
+   "頁"
+  ]
+ },
+ {
+  "char": "色",
+  "components": [
+   "𠂊",
+   "巴"
+  ]
+ },
+ {
+  "char": "黃",
+  "components": [
+   "廿",
+   "一",
+   "由",
+   "八"
+  ]
+ },
+ {
+  "char": "襪",
+  "components": [
+   "衤",
+   "蔑"
+  ]
+ },
+ {
+  "char": "裙",
+  "components": [
+   "衤",
+   "君"
+  ]
+ },
+ {
+  "char": "短",
+  "components": [
+   "矢",
+   "豆"
+  ]
+ },
+ {
+  "char": "奶",
+  "components": [
+   "女",
+   "乃"
+  ]
+ },
+ {
+  "char": "蛋",
+  "components": [
+   "疋",
+   "虫"
+  ]
+ },
+ {
+  "char": "餃",
+  "components": [
+   "飠",
+   "交"
+  ]
+ },
+ {
+  "char": "麵",
+  "components": [
+   "麥",
+   "面"
+  ]
+ },
+ {
+  "char": "湯",
+  "components": [
+   "氵",
+   "昜"
+  ]
+ },
+ {
+  "char": "包",
+  "components": [
+   "勹",
+   "巳"
+  ]
+ },
+ {
+  "char": "糕",
+  "components": [
+   "米",
+   "羔"
+  ]
+ },
+ {
+  "char": "香",
+  "components": [
+   "禾",
+   "日"
+  ]
+ },
+ {
+  "char": "蕉",
+  "components": [
+   "艹",
+   "焦"
+  ]
+ },
+ {
+  "char": "食",
+  "components": [
+   "人",
+   "良"
+  ]
+ },
+ {
+  "char": "飲",
+  "components": [
+   "飠",
+   "欠"
+  ]
+ },
+ {
+  "char": "料",
+  "components": [
+   "米",
+   "斗"
+  ]
+ },
+ {
+  "char": "汁",
+  "components": [
+   "氵",
+   "十"
+  ]
+ },
+ {
+  "char": "甜",
+  "components": [
+   "舌",
+   "甘"
+  ]
+ },
+ {
+  "char": "單",
+  "components": [
+   "吅",
+   "甲",
+   "一"
+  ]
+ },
+ {
+  "char": "巧",
+  "components": [
+   "工",
+   "丂"
+  ]
+ },
+ {
+  "char": "克",
+  "components": [
+   "古",
+   "儿"
+  ]
+ },
+ {
+  "char": "力",
+  "components": [
+   "丿",
+   "𠃌"
+  ]
+ },
+ {
+  "char": "碗",
+  "components": [
+   "石",
+   "宛"
+  ]
+ },
+ {
+  "char": "盤",
+  "components": [
+   "般",
+   "皿"
+  ]
+ },
+ {
+  "char": "址",
+  "components": [
+   "土",
+   "止"
+  ]
+ },
+ {
+  "char": "傳",
+  "components": [
+   "亻",
+   "專"
+  ]
+ },
+ {
+  "char": "留",
+  "components": [
+   "刀",
+   "田"
+  ]
+ },
+ {
+  "char": "夜",
+  "components": [
+   "亠",
+   "亻",
+   "夂",
+   "丶"
+  ]
+ },
+ {
+  "char": "拜",
+  "components": [
+   "龵",
+   "一",
+   "丰"
+  ]
+ },
+ {
+  "char": "剛",
+  "components": [
+   "岡",
+   "刂"
+  ]
+ },
+ {
+  "char": "當",
+  "components": [
+   "𫩠",
+   "田"
+  ]
+ },
+ {
+  "char": "然",
+  "components": [
+   "𠂊",
+   "冫",
+   "犬",
+   "灬"
+  ]
+ },
+ {
+  "char": "別",
+  "components": [
+   "𠮠",
+   "刂"
+  ]
+ },
+ {
+  "char": "紀",
+  "components": [
+   "糹",
+   "己"
+  ]
+ },
+ {
+  "char": "慣",
+  "components": [
+   "忄",
+   "貫"
+  ]
+ },
+ {
+  "char": "庭",
+  "components": [
+   "广",
+   "廷"
+  ]
+ },
+ {
+  "char": "父",
+  "components": [
+   "八",
+   "乂"
+  ]
+ },
+ {
+  "char": "親",
+  "components": [
+   "亲",
+   "見"
+  ]
+ },
+ {
+  "char": "爺",
+  "components": [
+   "父",
+   "耶"
+  ]
+ },
+ {
+  "char": "堂",
+  "components": [
+   "𫩠",
+   "土"
+  ]
+ },
+ {
+  "char": "最",
+  "components": [
+   "日",
+   "取"
+  ]
+ },
+ {
+  "char": "更",
+  "components": [
+   "一",
+   "日",
+   "乂"
+  ]
+ },
+ {
+  "char": "愉",
+  "components": [
+   "忄",
+   "俞"
+  ]
+ },
+ {
+  "char": "急",
+  "components": [
+   "刍",
+   "心"
+  ]
+ },
+ {
+  "char": "擔",
+  "components": [
+   "扌",
+   "詹"
+  ]
+ },
+ {
+  "char": "怕",
+  "components": [
+   "忄",
+   "白"
+  ]
+ },
+ {
+  "char": "哭",
+  "components": [
+   "吅",
+   "犬"
+  ]
+ },
+ {
+  "char": "麗",
+  "components": [
+   "丽",
+   "鹿"
+  ]
+ },
+ {
+  "char": "聰",
+  "components": [
+   "耳",
+   "悤"
+  ]
+ },
+ {
+  "char": "勇",
+  "components": [
+   "甬",
+   "力"
+  ]
+ },
+ {
+  "char": "敢",
+  "components": [
+   "乛",
+   "耳",
+   "攵"
+  ]
+ },
+ {
+  "char": "貌",
+  "components": [
+   "豸",
+   "皃"
+  ]
+ },
+ {
+  "char": "害",
+  "components": [
+   "𫲸",
+   "口"
+  ]
+ },
+ {
+  "char": "羞",
+  "components": [
+   "羊",
+   "丑"
+  ]
+ },
+ {
+  "char": "應",
+  "components": [
+   "䧹",
+   "心"
+  ]
+ },
+ {
+  "char": "該",
+  "components": [
+   "言",
+   "亥"
+  ]
+ },
+ {
+  "char": "經",
+  "components": [
+   "糹",
+   "巠"
+  ]
+ },
+ {
+  "char": "驗",
+  "components": [
+   "馬",
+   "僉"
+  ]
+ },
+ {
+  "char": "辛",
+  "components": [
+   "立",
+   "十"
+  ]
+ },
+ {
+  "char": "苦",
+  "components": [
+   "艹",
+   "古"
+  ]
+ },
+ {
+  "char": "願",
+  "components": [
+   "原",
+   "頁"
+  ]
+ },
+ {
+  "char": "情",
+  "components": [
+   "忄",
+   "青"
+  ]
+ },
+ {
+  "char": "幸",
+  "components": [
+   "土",
+   "𢆉"
+  ]
+ },
+ {
+  "char": "福",
+  "components": [
+   "礻",
+   "畐"
+  ]
+ },
+ {
+  "char": "憐",
+  "components": [
+   "忄",
+   "粦"
+  ]
+ },
+ {
+  "char": "差",
+  "components": [
+   "羊",
+   "工"
+  ]
+ },
+ {
+  "char": "職",
+  "components": [
+   "耳",
+   "戠"
+  ]
+ },
+ {
+  "char": "理",
+  "components": [
+   "王",
+   "里"
+  ]
+ },
+ {
+  "char": "者",
+  "components": [
+   "耂",
+   "日"
+  ]
+ },
+ {
+  "char": "務",
+  "components": [
+   "矛",
+   "务"
+  ]
+ },
+ {
+  "char": "員",
+  "components": [
+   "口",
+   "貝"
+  ]
+ },
+ {
+  "char": "顧",
+  "components": [
+   "雇",
+   "頁"
+  ]
+ },
+ {
+  "char": "危",
+  "components": [
+   "厃",
+   "㔾"
+  ]
+ },
+ {
+  "char": "險",
+  "components": [
+   "阝",
+   "僉"
+  ]
+ },
+ {
+  "char": "全",
+  "components": [
+   "人",
+   "王"
+  ]
+ },
+ {
+  "char": "成",
+  "components": [
+   "戊",
+   "𠃌"
+  ]
+ },
+ {
+  "char": "告",
+  "components": [
+   "𠂒",
+   "口"
+  ]
+ },
+ {
+  "char": "算",
+  "components": [
+   "竹",
+   "𥃲"
+  ]
+ },
+ {
+  "char": "如",
+  "components": [
+   "女",
+   "口"
+  ]
+ },
+ {
+  "char": "努",
+  "components": [
+   "奴",
+   "力"
+  ]
+ },
+ {
+  "char": "管",
+  "components": [
+   "竹",
+   "官"
+  ]
+ },
+ {
+  "char": "畢",
+  "components": [
+   "一"
+  ]
+ },
+ {
+  "char": "績",
+  "components": [
+   "糹",
+   "責"
+  ]
+ },
+ {
+  "char": "費",
+  "components": [
+   "弗",
+   "貝"
+  ]
+ },
+ {
+  "char": "暑",
+  "components": [
+   "日",
+   "者"
+  ]
+ },
+ {
+  "char": "寒",
+  "components": [
+   "𡨄",
+   "⺀"
+  ]
+ },
+ {
+  "char": "宿",
+  "components": [
+   "宀",
+   "佰"
+  ]
+ },
+ {
+  "char": "舍",
+  "components": [
+   "人",
+   "舌"
+  ]
+ },
+ {
+  "char": "操",
+  "components": [
+   "扌",
+   "喿"
+  ]
+ },
+ {
+  "char": "化",
+  "components": [
+   "亻",
+   "𠤎"
+  ]
+ },
+ {
+  "char": "法",
+  "components": [
+   "氵",
+   "去"
+  ]
+ },
+ {
+  "char": "漢",
+  "components": [
+   "氵",
+   "廿",
+   "口",
+   "夫"
+  ]
+ },
+ {
+  "char": "典",
+  "components": [
+   "八"
+  ]
+ },
+ {
+  "char": "鉛",
+  "components": [
+   "金",
+   "𠘧",
+   "口"
+  ]
+ },
+ {
+  "char": "毛",
+  "components": [
+   "丿",
+   "二",
+   "乚"
+  ]
+ },
+ {
+  "char": "講",
+  "components": [
+   "言",
+   "冓"
+  ]
+ },
+ {
+  "char": "訴",
+  "components": [
+   "言",
+   "斥"
+  ]
+ },
+ {
+  "char": "念",
+  "components": [
+   "今",
+   "心"
+  ]
+ },
+ {
+  "char": "討",
+  "components": [
+   "言",
+   "寸"
+  ]
+ },
+ {
+  "char": "論",
+  "components": [
+   "言",
+   "侖"
+  ]
+ },
+ {
+  "char": "解",
+  "components": [
+   "角",
+   "𭷔"
+  ]
+ },
+ {
+  "char": "釋",
+  "components": [
+   "釆",
+   "睪"
+  ]
+ },
+ {
+  "char": "清",
+  "components": [
+   "氵",
+   "青"
+  ]
+ },
+ {
+  "char": "楚",
+  "components": [
+   "林",
+   "疋"
+  ]
+ },
+ {
+  "char": "無",
+  "components": [
+   "𠂉",
+   "卌",
+   "一",
+   "灬"
+  ]
+ },
+ {
+  "char": "聊",
+  "components": [
+   "耳",
+   "卯"
+  ]
+ },
+ {
+  "char": "遍",
+  "components": [
+   "辶",
+   "扁"
+  ]
+ },
+ {
+  "char": "交",
+  "components": [
+   "亠",
+   "父"
+  ]
+ },
+ {
+  "char": "借",
+  "components": [
+   "亻",
+   "昔"
+  ]
+ },
+ {
+  "char": "忘",
+  "components": [
+   "亡",
+   "心"
+  ]
+ },
+ {
+  "char": "寓",
+  "components": [
+   "宀",
+   "禺"
+  ]
+ },
+ {
+  "char": "臥",
+  "components": [
+   "臣",
+   "人"
+  ]
+ },
+ {
+  "char": "浴",
+  "components": [
+   "氵",
+   "谷"
+  ]
+ },
+ {
+  "char": "牆",
+  "components": [
+   "爿",
+   "嗇"
+  ]
+ },
+ {
+  "char": "冰",
+  "components": [
+   "冫",
+   "水"
+  ]
+ },
+ {
+  "char": "箱",
+  "components": [
+   "竹",
+   "相"
+  ]
+ },
+ {
+  "char": "燈",
+  "components": [
+   "火",
+   "登"
+  ]
+ },
+ {
+  "char": "盒",
+  "components": [
+   "合",
+   "皿"
+  ]
+ },
+ {
+  "char": "鄰",
+  "components": [
+   "粦",
+   "阝"
+  ]
+ },
+ {
+  "char": "居",
+  "components": [
+   "尸",
+   "古"
+  ]
+ },
+ {
+  "char": "鬧",
+  "components": [
+   "鬥",
+   "市"
+  ]
+ },
+ {
+  "char": "吵",
+  "components": [
+   "口",
+   "少"
+  ]
+ },
+ {
+  "char": "滿",
+  "components": [
+   "氵",
+   "㒼"
+  ]
+ },
+ {
+  "char": "乾",
+  "components": [
+   "𠦝",
+   "乞"
+  ]
+ },
+ {
+  "char": "淨",
+  "components": [
+   "氵",
+   "爭"
+  ]
+ },
+ {
+  "char": "租",
+  "components": [
+   "禾",
+   "且"
+  ]
+ },
+ {
+  "char": "鄉",
+  "components": [
+   "乡",
+   "郎"
+  ]
+ },
+ {
+  "char": "森",
+  "components": [
+   "木",
+   "林"
+  ]
+ },
+ {
+  "char": "林",
+  "components": [
+   "木",
+   "木"
+  ]
+ },
+ {
+  "char": "草",
+  "components": [
+   "艹",
+   "早"
+  ]
+ },
+ {
+  "char": "枝",
+  "components": [
+   "木",
+   "支"
+  ]
+ },
+ {
+  "char": "隻",
+  "components": [
+   "隹",
+   "又"
+  ]
+ },
+ {
+  "char": "虎",
+  "components": [
+   "虍",
+   "几"
+  ]
+ },
+ {
+  "char": "羊",
+  "components": [
+   "䒑",
+   "二",
+   "丨"
+  ]
+ },
+ {
+  "char": "豬",
+  "components": [
+   "豕",
+   "者"
+  ]
+ },
+ {
+  "char": "雲",
+  "components": [
+   "雨",
+   "云"
+  ]
+ },
+ {
+  "char": "界",
+  "components": [
+   "田",
+   "介"
+  ]
+ },
+ {
+  "char": "環",
+  "components": [
+   "王",
+   "睘"
+  ]
+ },
+ {
+  "char": "境",
+  "components": [
+   "土",
+   "竟"
+  ]
+ },
+ {
+  "char": "晴",
+  "components": [
+   "日",
+   "青"
+  ]
+ },
+ {
+  "char": "暖",
+  "components": [
+   "日",
+   "爰"
+  ]
+ },
+ {
+  "char": "涼",
+  "components": [
+   "氵",
+   "京"
+  ]
+ },
+ {
+  "char": "溫",
+  "components": [
+   "氵",
+   "𥁕"
+  ]
+ },
+ {
+  "char": "度",
+  "components": [
+   "广",
+   "廿",
+   "又"
+  ]
+ },
+ {
+  "char": "空",
+  "components": [
+   "穴",
+   "工"
+  ]
+ },
+ {
+  "char": "掃",
+  "components": [
+   "扌",
+   "帚"
+  ]
+ },
+ {
+  "char": "搬",
+  "components": [
+   "扌",
+   "般"
+  ]
+ },
+ {
+  "char": "掛",
+  "components": [
+   "扌",
+   "卦"
+  ]
+ },
+ {
+  "char": "完",
+  "components": [
+   "宀",
+   "元"
+  ]
+ },
+ {
+  "char": "散",
+  "components": [
+   "龷",
+   "⺼",
+   "攵"
+  ]
+ },
+ {
+  "char": "爬",
+  "components": [
+   "爪",
+   "巴"
+  ]
+ },
+ {
+  "char": "跳",
+  "components": [
+   "𧾷",
+   "兆"
+  ]
+ },
+ {
+  "char": "座",
+  "components": [
+   "广",
+   "坐"
+  ]
+ },
+ {
+  "char": "位",
+  "components": [
+   "亻",
+   "立"
+  ]
+ },
+ {
+  "char": "博",
+  "components": [
+   "十",
+   "尃"
+  ]
+ },
+ {
+  "char": "節",
+  "components": [
+   "竹",
+   "即"
+  ]
+ },
+ {
+  "char": "聞",
+  "components": [
+   "門",
+   "耳"
+  ]
+ },
+ {
+  "char": "政",
+  "components": [
+   "正",
+   "攵"
+  ]
+ },
+ {
+  "char": "治",
+  "components": [
+   "氵",
+   "台"
+  ]
+ },
+ {
+  "char": "育",
+  "components": [
+   "𠫓",
+   "月"
+  ]
+ },
+ {
+  "char": "平",
+  "components": [
+   "干",
+   "丷"
+  ]
+ },
+ {
+  "char": "總",
+  "components": [
+   "糹",
+   "悤"
+  ]
+ },
+ {
+  "char": "各",
+  "components": [
+   "夂",
+   "口"
+  ]
+ },
+ {
+  "char": "雜",
+  "components": [
+   "𠅃",
+   "木",
+   "隹"
+  ]
+ },
+ {
+  "char": "誌",
+  "components": [
+   "言",
+   "志"
+  ]
+ },
+ {
+  "char": "章",
+  "components": [
+   "立",
+   "早"
+  ]
+ },
+ {
+  "char": "故",
+  "components": [
+   "古",
+   "攵"
+  ]
+ },
+ {
+  "char": "術",
+  "components": [
+   "彳",
+   "术",
+   "亍"
+  ]
+ },
+ {
+  "char": "藝",
+  "components": [
+   "蓺",
+   "云"
+  ]
+ },
+ {
+  "char": "收",
+  "components": [
+   "丩",
+   "攵"
+  ]
+ },
+ {
+  "char": "談",
+  "components": [
+   "言",
+   "炎"
+  ]
+ },
+ {
+  "char": "遲",
+  "components": [
+   "辶",
+   "犀"
+  ]
+ },
+ {
+  "char": "變",
+  "components": [
+   "䜌",
+   "攵"
+  ]
+ },
+ {
+  "char": "舞",
+  "components": [
+   "𠂉",
+   "卌",
+   "一",
+   "舛"
+  ]
+ },
+ {
+  "char": "器",
+  "components": [
+   "吅",
+   "犬",
+   "吅"
+  ]
+ },
+ {
+  "char": "吉",
+  "components": [
+   "士",
+   "口"
+  ]
+ },
+ {
+  "char": "鋼",
+  "components": [
+   "金",
+   "岡"
+  ]
+ },
+ {
+  "char": "琴",
+  "components": [
+   "玨",
+   "今"
+  ]
+ },
+ {
+  "char": "就",
+  "components": [
+   "京",
+   "尤"
+  ]
+ },
+ {
+  "char": "消",
+  "components": [
+   "氵",
+   "肖"
+  ]
+ },
+ {
+  "char": "慶",
+  "components": [
+   "广",
+   "丨",
+   "丨",
+   "乛",
+   "𢖻"
+  ]
+ },
+ {
+  "char": "祝",
+  "components": [
+   "礻",
+   "兄"
+  ]
+ },
+ {
+  "char": "約",
+  "components": [
+   "糹",
+   "勺"
+  ]
+ },
+ {
+  "char": "卡",
+  "components": [
+   "上",
+   "卜"
+  ]
+ },
+ {
+  "char": "弄",
+  "components": [
+   "王",
+   "廾"
+  ]
+ },
+ {
+  "char": "檢",
+  "components": [
+   "木",
+   "僉"
+  ]
+ },
+ {
+  "char": "查",
+  "components": [
+   "木",
+   "旦"
+  ]
+ },
+ {
+  "char": "通",
+  "components": [
+   "辶",
+   "甬"
+  ]
+ },
+ {
+  "char": "麻",
+  "components": [
+   "广",
+   "林"
+  ]
+ },
+ {
+  "char": "煩",
+  "components": [
+   "火",
+   "頁"
+  ]
+ },
+ {
+  "char": "偷",
+  "components": [
+   "亻",
+   "俞"
+  ]
+ },
+ {
+  "char": "拉",
+  "components": [
+   "扌",
+   "立"
+  ]
+ },
+ {
+  "char": "丟",
+  "components": [
+   "王",
+   "厶"
+  ]
+ },
+ {
+  "char": "啊",
+  "components": [
+   "口",
+   "阿"
+  ]
+ },
+ {
+  "char": "輛",
+  "components": [
+   "車",
+   "兩"
+  ]
+ },
+ {
+  "char": "船",
+  "components": [
+   "舟",
+   "𠘧",
+   "口"
+  ]
+ },
+ {
+  "char": "停",
+  "components": [
+   "亻",
+   "亭"
+  ]
+ },
+ {
+  "char": "搭",
+  "components": [
+   "扌",
+   "荅"
+  ]
+ },
+ {
+  "char": "紅",
+  "components": [
+   "糹",
+   "工"
+  ]
+ },
+ {
+  "char": "綠",
+  "components": [
+   "糹",
+   "彔"
+  ]
+ },
+ {
+  "char": "橋",
+  "components": [
+   "木",
+   "喬"
+  ]
+ },
+ {
+  "char": "遊",
+  "components": [
+   "辶",
+   "斿"
+  ]
+ },
+ {
+  "char": "向",
+  "components": [
+   "丿",
+   "冂",
+   "口"
+  ]
+ },
+ {
+  "char": "南",
+  "components": [
+   "十",
+   "冂",
+   "𢆉"
+  ]
+ },
+ {
+  "char": "部",
+  "components": [
+   "咅",
+   "阝"
+  ]
+ },
+ {
+  "char": "北",
+  "components": [
+   "匕"
+  ]
+ },
+ {
+  "char": "轉",
+  "components": [
+   "車",
+   "專"
+  ]
+ },
+ {
+  "char": "掉",
+  "components": [
+   "扌",
+   "卓"
+  ]
+ },
+ {
+  "char": "直",
+  "components": [
+   "十",
+   "且",
+   "一"
+  ]
+ },
+ {
+  "char": "躺",
+  "components": [
+   "身",
+   "尚"
+  ]
+ },
+ {
+  "char": "李",
+  "components": [
+   "木",
+   "子"
+  ]
+ },
+ {
+  "char": "油",
+  "components": [
+   "氵",
+   "由"
+  ]
+ },
+ {
+  "char": "鑰",
+  "components": [
+   "金",
+   "龠"
+  ]
+ },
+ {
+  "char": "匙",
+  "components": [
+   "是",
+   "匕"
+  ]
+ },
+ {
+  "char": "袋",
+  "components": [
+   "代",
+   "衣"
+  ]
+ },
+ {
+  "char": "里",
+  "components": [
+   "甲",
+   "一",
+   "一"
+  ]
+ },
+ {
+  "char": "臉",
+  "components": [
+   "月",
+   "僉"
+  ]
+ },
+ {
+  "char": "腿",
+  "components": [
+   "月",
+   "退"
+  ]
+ },
+ {
+  "char": "鼻",
+  "components": [
+   "自",
+   "畀"
+  ]
+ },
+ {
+  "char": "背",
+  "components": [
+   "北",
+   "月"
+  ]
+ },
+ {
+  "char": "嘴",
+  "components": [
+   "口",
+   "觜"
+  ]
+ },
+ {
+  "char": "脖",
+  "components": [
+   "月",
+   "孛"
+  ]
+ },
+ {
+  "char": "救",
+  "components": [
+   "求",
+   "攵"
+  ]
+ },
+ {
+  "char": "咳",
+  "components": [
+   "口",
+   "亥"
+  ]
+ },
+ {
+  "char": "嗽",
+  "components": [
+   "口",
+   "欶"
+  ]
+ },
+ {
+  "char": "燒",
+  "components": [
+   "火",
+   "堯"
+  ]
+ },
+ {
+  "char": "疼",
+  "components": [
+   "疒",
+   "冬"
+  ]
+ },
+ {
+  "char": "保",
+  "components": [
+   "亻",
+   "呆"
+  ]
+ },
+ {
+  "char": "刷",
+  "components": [
+   "𡰯",
+   "刂"
+  ]
+ },
+ {
+  "char": "剪",
+  "components": [
+   "前",
+   "刀"
+  ]
+ },
+ {
+  "char": "恢",
+  "components": [
+   "忄",
+   "灰"
+  ]
+ },
+ {
+  "char": "復",
+  "components": [
+   "彳",
+   "复"
+  ]
+ },
+ {
+  "char": "命",
+  "components": [
+   "亼",
+   "叩"
+  ]
+ },
+ {
+  "char": "響",
+  "components": [
+   "鄉",
+   "音"
+  ]
+ },
+ {
+  "char": "飽",
+  "components": [
+   "飠",
+   "包"
+  ]
+ },
+ {
+  "char": "簡",
+  "components": [
+   "竹",
+   "間"
+  ]
+ },
+ {
+  "char": "超",
+  "components": [
+   "走",
+   "召"
+  ]
+ },
+ {
+  "char": "戴",
+  "components": [
+   "𢦏",
+   "異"
+  ]
+ },
+ {
+  "char": "流",
+  "components": [
+   "氵",
+   "㐬"
+  ]
+ },
+ {
+  "char": "藍",
+  "components": [
+   "艹",
+   "監"
+  ]
+ },
+ {
+  "char": "付",
+  "components": [
+   "亻",
+   "寸"
+  ]
+ },
+ {
+  "char": "襯",
+  "components": [
+   "衤",
+   "親"
+  ]
+ },
+ {
+  "char": "衫",
+  "components": [
+   "衤",
+   "彡"
+  ]
+ },
+ {
+  "char": "仔",
+  "components": [
+   "亻",
+   "子"
+  ]
+ },
+ {
+  "char": "內",
+  "components": [
+   "冂",
+   "入"
+  ]
+ },
+ {
+  "char": "帽",
+  "components": [
+   "巾",
+   "冒"
+  ]
+ },
+ {
+  "char": "套",
+  "components": [
+   "大",
+   "镸"
+  ]
+ },
+ {
+  "char": "舊",
+  "components": [
+   "萑",
+   "臼"
+  ]
+ },
+ {
+  "char": "價",
+  "components": [
+   "亻",
+   "賈"
+  ]
+ },
+ {
+  "char": "格",
+  "components": [
+   "木",
+   "各"
+  ]
+ },
+ {
+  "char": "排",
+  "components": [
+   "扌",
+   "非"
+  ]
+ },
+ {
+  "char": "隊",
+  "components": [
+   "阝",
+   "㒸"
+  ]
+ },
+ {
+  "char": "較",
+  "components": [
+   "車",
+   "交"
+  ]
+ },
+ {
+  "char": "特",
+  "components": [
+   "牛",
+   "寺"
+  ]
+ },
+ {
+  "char": "般",
+  "components": [
+   "舟",
+   "殳"
+  ]
+ },
+ {
+  "char": "圓",
+  "components": [
+   "囗",
+   "員"
+  ]
+ },
+ {
+  "char": "光",
+  "components": [
+   "⺌",
+   "兀"
+  ]
+ },
+ {
+  "char": "其",
+  "components": [
+   "一",
+   "八"
+  ]
+ },
+ {
+  "char": "聲",
+  "components": [
+   "殸",
+   "耳"
+  ]
+ },
+ {
+  "char": "像",
+  "components": [
+   "亻",
+   "象"
+  ]
+ },
+ {
+  "char": "奇",
+  "components": [
+   "大",
+   "可"
+  ]
+ },
+ {
+  "char": "怪",
+  "components": [
+   "忄",
+   "圣"
+  ]
+ },
+ {
+  "char": "死",
+  "components": [
+   "歹",
+   "匕"
+  ]
+ },
+ {
+  "char": "髒",
+  "components": [
+   "骨",
+   "葬"
+  ]
+ },
+ {
+  "char": "需",
+  "components": [
+   "雨",
+   "而"
+  ]
+ },
+ {
+  "char": "啤",
+  "components": [
+   "口",
+   "卑"
+  ]
+ },
+ {
+  "char": "酸",
+  "components": [
+   "酉",
+   "夋"
+  ]
+ },
+ {
+  "char": "鹹",
+  "components": [
+   "鹵",
+   "咸"
+  ]
+ },
+ {
+  "char": "辣",
+  "components": [
+   "辛",
+   "束"
+  ]
+ },
+ {
+  "char": "淇",
+  "components": [
+   "氵",
+   "其"
+  ]
+ },
+ {
+  "char": "淋",
+  "components": [
+   "氵",
+   "林"
+  ]
+ },
+ {
+  "char": "餅",
+  "components": [
+   "飠",
+   "并"
+  ]
+ },
+ {
+  "char": "堡",
+  "components": [
+   "保",
+   "土"
+  ]
+ },
+ {
+  "char": "青",
+  "components": [
+   "龶",
+   "月"
+  ]
+ },
+ {
+  "char": "鹽",
+  "components": [
+   "臣",
+   "𠂉",
+   "鹵",
+   "皿"
+  ]
+ },
+ {
+  "char": "糖",
+  "components": [
+   "米",
+   "唐"
+  ]
+ },
+ {
+  "char": "煮",
+  "components": [
+   "者",
+   "灬"
+  ]
+ },
+ {
+  "char": "條",
+  "components": [
+   "亻",
+   "丨",
+   "条"
+  ]
+ },
+ {
+  "char": "種",
+  "components": [
+   "禾",
+   "重"
+  ]
+ },
+ {
+  "char": "夠",
+  "components": [
+   "多",
+   "句"
+  ]
+ },
+ {
+  "char": "任",
+  "components": [
+   "亻",
+   "壬"
+  ]
+ },
+ {
+  "char": "何",
+  "components": [
+   "亻",
+   "可"
+  ]
+ },
+ {
+  "char": "味",
+  "components": [
+   "口",
+   "未"
+  ]
+ },
+ {
+  "char": "許",
+  "components": [
+   "言",
+   "午"
+  ]
+ },
+ {
+  "char": "鮮",
+  "components": [
+   "魚",
+   "羊"
+  ]
+ },
+ {
+  "char": "烤",
+  "components": [
+   "火",
+   "考"
+  ]
+ },
+ {
+  "char": "嚐",
+  "components": [
+   "口",
+   "嘗"
+  ]
+ },
+ {
+  "char": "裝",
+  "components": [
+   "壯",
+   "衣"
+  ]
+ },
+ {
+  "char": "刀",
+  "components": [
+   "𠃌",
+   "丿"
+  ]
+ },
+ {
+  "char": "叉",
+  "components": [
+   "又",
+   "丶"
+  ]
+ },
+ {
+  "char": "筷",
+  "components": [
+   "竹",
+   "快"
+  ]
+ },
+ {
+  "char": "但",
+  "components": [
+   "亻",
+   "旦"
+  ]
+ },
+ {
+  "char": "正",
+  "components": [
+   "一",
+   "止"
+  ]
+ },
+ {
+  "char": "把",
+  "components": [
+   "扌",
+   "巴"
+  ]
+ },
+ {
+  "char": "被",
+  "components": [
+   "衤",
+   "皮"
+  ]
+ },
+ {
+  "char": "讓",
+  "components": [
+   "言",
+   "襄"
+  ]
+ },
+ {
+  "char": "或",
+  "components": [
+   "戈",
+   "口",
+   "一"
+  ]
+ },
+ {
+  "char": "而",
+  "components": [
+   "一",
+   "𦓐"
+  ]
+ },
+ {
+  "char": "雖",
+  "components": [
+   "虽",
+   "隹"
+  ]
+ },
+ {
+  "char": "原",
+  "components": [
+   "厂",
+   "白",
+   "小"
+  ]
+ },
+ {
+  "char": "必",
+  "components": [
+   "心",
+   "丿"
+  ]
+ },
+ {
+  "char": "須",
+  "components": [
+   "彡",
+   "頁"
+  ]
+ },
+ {
+  "char": "阿",
+  "components": [
+   "阝",
+   "可"
+  ]
+ },
+ {
+  "char": "姨",
+  "components": [
+   "女",
+   "夷"
+  ]
+ },
+ {
+  "char": "哎",
+  "components": [
+   "口",
+   "艾"
+  ]
+ },
+ {
+  "char": "唉",
+  "components": [
+   "口",
+   "矣"
+  ]
+ },
+ {
+  "char": "惜",
+  "components": [
+   "忄",
+   "昔"
+  ]
+ },
+ {
+  "char": "按",
+  "components": [
+   "扌",
+   "安"
+  ]
+ },
+ {
+  "char": "握",
+  "components": [
+   "扌",
+   "屋"
+  ]
+ },
+ {
+  "char": "擺",
+  "components": [
+   "扌",
+   "罷"
+  ]
+ },
+ {
+  "char": "貨",
+  "components": [
+   "化",
+   "貝"
+  ]
+ },
+ {
+  "char": "助",
+  "components": [
+   "且",
+   "力"
+  ]
+ },
+ {
+  "char": "榜",
+  "components": [
+   "木",
+   "旁"
+  ]
+ },
+ {
+  "char": "含",
+  "components": [
+   "今",
+   "口"
+  ]
+ },
+ {
+  "char": "寶",
+  "components": [
+   "𡩧",
+   "貝"
+  ]
+ },
+ {
+  "char": "貝",
+  "components": [
+   "目",
+   "八"
+  ]
+ },
+ {
+  "char": "守",
+  "components": [
+   "宀",
+   "寸"
+  ]
+ },
+ {
+  "char": "養",
+  "components": [
+   "𦍌",
+   "食"
+  ]
+ },
+ {
+  "char": "證",
+  "components": [
+   "言",
+   "登"
+  ]
+ },
+ {
+  "char": "抱",
+  "components": [
+   "扌",
+   "包"
+  ]
+ },
+ {
+  "char": "怨",
+  "components": [
+   "夗",
+   "心"
+  ]
+ },
+ {
+  "char": "輩",
+  "components": [
+   "非",
+   "車"
+  ]
+ },
+ {
+  "char": "笨",
+  "components": [
+   "竹",
+   "本"
+  ]
+ },
+ {
+  "char": "逼",
+  "components": [
+   "辶",
+   "畐"
+  ]
+ },
+ {
+  "char": "竟",
+  "components": [
+   "音",
+   "儿"
+  ]
+ },
+ {
+  "char": "避",
+  "components": [
+   "辶",
+   "辟"
+  ]
+ },
+ {
+  "char": "免",
+  "components": [
+   "𠂊"
+  ]
+ },
+ {
+  "char": "鞭",
+  "components": [
+   "革",
+   "便"
+  ]
+ },
+ {
+  "char": "炮",
+  "components": [
+   "火",
+   "包"
+  ]
+ },
+ {
+  "char": "標",
+  "components": [
+   "木",
+   "票"
+  ]
+ },
+ {
+  "char": "達",
+  "components": [
+   "辶",
+   "𦍒"
+  ]
+ },
+ {
+  "char": "伯",
+  "components": [
+   "亻",
+   "白"
+  ]
+ },
+ {
+  "char": "播",
+  "components": [
+   "扌",
+   "番"
+  ]
+ },
+ {
+  "char": "斷",
+  "components": [
+   "㡭",
+   "斤"
+  ]
+ },
+ {
+  "char": "布",
+  "components": [
+   "𠂇",
+   "巾"
+  ]
+ },
+ {
+  "char": "擦",
+  "components": [
+   "扌",
+   "察"
+  ]
+ },
+ {
+  "char": "猜",
+  "components": [
+   "犭",
+   "青"
+  ]
+ },
+ {
+  "char": "材",
+  "components": [
+   "木",
+   "才"
+  ]
+ },
+ {
+  "char": "採",
+  "components": [
+   "扌",
+   "采"
+  ]
+ },
+ {
+  "char": "層",
+  "components": [
+   "尸",
+   "曾"
+  ]
+ },
+ {
+  "char": "曾",
+  "components": [
+   "丷",
+   "𭥴"
+  ]
+ },
+ {
+  "char": "異",
+  "components": [
+   "田",
+   "共"
+  ]
+ },
+ {
+  "char": "產",
+  "components": [
+   "文",
+   "厂",
+   "生"
+  ]
+ },
+ {
+  "char": "品",
+  "components": [
+   "口",
+   "吅"
+  ]
+ },
+ {
+  "char": "嘗",
+  "components": [
+   "𫩠",
+   "旨"
+  ]
+ },
+ {
+  "char": "炒",
+  "components": [
+   "火",
+   "少"
+  ]
+ },
+ {
+  "char": "架",
+  "components": [
+   "加",
+   "木"
+  ]
+ },
+ {
+  "char": "禍",
+  "components": [
+   "礻",
+   "咼"
+  ]
+ },
+ {
+  "char": "趁",
+  "components": [
+   "走",
+   "㐱"
+  ]
+ },
+ {
+  "char": "熟",
+  "components": [
+   "孰",
+   "灬"
+  ]
+ },
+ {
+  "char": "誠",
+  "components": [
+   "言",
+   "成"
+  ]
+ },
+ {
+  "char": "實",
+  "components": [
+   "宀",
+   "貫"
+  ]
+ },
+ {
+  "char": "充",
+  "components": [
+   "𠫓",
+   "儿"
+  ]
+ },
+ {
+  "char": "蟲",
+  "components": [
+   "虫",
+   "䖵"
+  ]
+ },
+ {
+  "char": "抽",
+  "components": [
+   "扌",
+   "由"
+  ]
+ },
+ {
+  "char": "醜",
+  "components": [
+   "酉",
+   "鬼"
+  ]
+ },
+ {
+  "char": "臭",
+  "components": [
+   "自",
+   "犬"
+  ]
+ },
+ {
+  "char": "初",
+  "components": [
+   "衤",
+   "刀"
+  ]
+ },
+ {
+  "char": "版",
+  "components": [
+   "片",
+   "反"
+  ]
+ },
+ {
+  "char": "除",
+  "components": [
+   "阝",
+   "余"
+  ]
+ },
+ {
+  "char": "夕",
+  "components": [
+   "𠂊",
+   "丶"
+  ]
+ },
+ {
+  "char": "處",
+  "components": [
+   "虍",
+   "処"
+  ]
+ },
+ {
+  "char": "統",
+  "components": [
+   "糹",
+   "充"
+  ]
+ },
+ {
+  "char": "串",
+  "components": [
+   "吕",
+   "丨"
+  ]
+ },
+ {
+  "char": "創",
+  "components": [
+   "倉",
+   "刂"
+  ]
+ },
+ {
+  "char": "造",
+  "components": [
+   "辶",
+   "告"
+  ]
+ },
+ {
+  "char": "吹",
+  "components": [
+   "口",
+   "欠"
+  ]
+ },
+ {
+  "char": "詞",
+  "components": [
+   "言",
+   "司"
+  ]
+ },
+ {
+  "char": "此",
+  "components": [
+   "止",
+   "匕"
+  ]
+ },
+ {
+  "char": "刺",
+  "components": [
+   "朿",
+   "刂"
+  ]
+ },
+ {
+  "char": "激",
+  "components": [
+   "氵",
+   "敫"
+  ]
+ },
+ {
+  "char": "醋",
+  "components": [
+   "酉",
+   "昔"
+  ]
+ },
+ {
+  "char": "存",
+  "components": [
+   "子"
+  ]
+ },
+ {
+  "char": "誤",
+  "components": [
+   "言",
+   "吴"
+  ]
+ },
+ {
+  "char": "挫",
+  "components": [
+   "扌",
+   "坐"
+  ]
+ },
+ {
+  "char": "折",
+  "components": [
+   "扌",
+   "斤"
+  ]
+ },
+ {
+  "char": "仗",
+  "components": [
+   "亻",
+   "丈"
+  ]
+ },
+ {
+  "char": "概",
+  "components": [
+   "木",
+   "既"
+  ]
+ },
+ {
+  "char": "陸",
+  "components": [
+   "阝",
+   "坴"
+  ]
+ },
+ {
+  "char": "代",
+  "components": [
+   "亻",
+   "弋"
+  ]
+ },
+ {
+  "char": "替",
+  "components": [
+   "㚘",
+   "日"
+  ]
+ },
+ {
+  "char": "領",
+  "components": [
+   "令",
+   "頁"
+  ]
+ },
+ {
+  "char": "純",
+  "components": [
+   "糹",
+   "屯"
+  ]
+ },
+ {
+  "char": "淡",
+  "components": [
+   "氵",
+   "炎"
+  ]
+ },
+ {
+  "char": "倒",
+  "components": [
+   "亻",
+   "到"
+  ]
+ },
+ {
+  "char": "島",
+  "components": [
+   "山"
+  ]
+ },
+ {
+  "char": "導",
+  "components": [
+   "道",
+   "寸"
+  ]
+ },
+ {
+  "char": "底",
+  "components": [
+   "广",
+   "氐"
+  ]
+ },
+ {
+  "char": "德",
+  "components": [
+   "彳",
+   "𢛳"
+  ]
+ },
+ {
+  "char": "歉",
+  "components": [
+   "兼",
+   "欠"
+  ]
+ },
+ {
+  "char": "待",
+  "components": [
+   "彳",
+   "寺"
+  ]
+ },
+ {
+  "char": "低",
+  "components": [
+   "亻",
+   "氐"
+  ]
+ },
+ {
+  "char": "敵",
+  "components": [
+   "啇",
+   "攵"
+  ]
+ },
+ {
+  "char": "抵",
+  "components": [
+   "扌",
+   "氐"
+  ]
+ },
+ {
+  "char": "區",
+  "components": [
+   "匚",
+   "品"
+  ]
+ },
+ {
+  "char": "攤",
+  "components": [
+   "扌",
+   "難"
+  ]
+ },
+ {
+  "char": "形",
+  "components": [
+   "开",
+   "彡"
+  ]
+ },
+ {
+  "char": "池",
+  "components": [
+   "氵",
+   "也"
+  ]
+ },
+ {
+  "char": "調",
+  "components": [
+   "言",
+   "周"
+  ]
+ },
+ {
+  "char": "訂",
+  "components": [
+   "言",
+   "丁"
+  ]
+ },
+ {
+  "char": "逗",
+  "components": [
+   "辶",
+   "豆"
+  ]
+ },
+ {
+  "char": "腐",
+  "components": [
+   "府",
+   "肉"
+  ]
+ },
+ {
+  "char": "漿",
+  "components": [
+   "將",
+   "水"
+  ]
+ },
+ {
+  "char": "毒",
+  "components": [
+   "龶",
+   "母"
+  ]
+ },
+ {
+  "char": "獨",
+  "components": [
+   "犭",
+   "蜀"
+  ]
+ },
+ {
+  "char": "段",
+  "components": [
+   "殳"
+  ]
+ },
+ {
+  "char": "堆",
+  "components": [
+   "土",
+   "隹"
+  ]
+ },
+ {
+  "char": "象",
+  "components": [
+   "𠂊",
+   "𫩏",
+   "𧰨"
+  ]
+ },
+ {
+  "char": "頓",
+  "components": [
+   "屯",
+   "頁"
+  ]
+ },
+ {
+  "char": "嗯",
+  "components": [
+   "口",
+   "恩"
+  ]
+ },
+ {
+  "char": "童",
+  "components": [
+   "立",
+   "里"
+  ]
+ },
+ {
+  "char": "財",
+  "components": [
+   "貝",
+   "才"
+  ]
+ },
+ {
+  "char": "揮",
+  "components": [
+   "扌",
+   "軍"
+  ]
+ },
+ {
+  "char": "脾",
+  "components": [
+   "月",
+   "卑"
+  ]
+ },
+ {
+  "char": "律",
+  "components": [
+   "彳",
+   "聿"
+  ]
+ },
+ {
+  "char": "翻",
+  "components": [
+   "番",
+   "羽"
+  ]
+ },
+ {
+  "char": "譯",
+  "components": [
+   "言",
+   "睪"
+  ]
+ },
+ {
+  "char": "惱",
+  "components": [
+   "忄",
+   "𡿺"
+  ]
+ },
+ {
+  "char": "反",
+  "components": [
+   "𠂆",
+   "又"
+  ]
+ },
+ {
+  "char": "犯",
+  "components": [
+   "犭",
+   "㔾"
+  ]
+ },
+ {
+  "char": "範",
+  "components": [
+   "竹",
+   "𨊠"
+  ]
+ },
+ {
+  "char": "圍",
+  "components": [
+   "囗",
+   "韋"
+  ]
+ },
+ {
+  "char": "式",
+  "components": [
+   "弋",
+   "工"
+  ]
+ },
+ {
+  "char": "屋",
+  "components": [
+   "尸",
+   "至"
+  ]
+ },
+ {
+  "char": "訪",
+  "components": [
+   "言",
+   "方"
+  ]
+ },
+ {
+  "char": "份",
+  "components": [
+   "亻",
+   "分"
+  ]
+ },
+ {
+  "char": "豐",
+  "components": [
+   "𠁳",
+   "豆"
+  ]
+ },
+ {
+  "char": "富",
+  "components": [
+   "宀",
+   "畐"
+  ]
+ },
+ {
+  "char": "俗",
+  "components": [
+   "亻",
+   "谷"
+  ]
+ },
+ {
+  "char": "佛",
+  "components": [
+   "亻",
+   "弗"
+  ]
+ },
+ {
+  "char": "否",
+  "components": [
+   "不",
+   "口"
+  ]
+ },
+ {
+  "char": "則",
+  "components": [
+   "貝",
+   "刂"
+  ]
+ },
+ {
+  "char": "夫",
+  "components": [
+   "二",
+   "人"
+  ]
+ },
+ {
+  "char": "婦",
+  "components": [
+   "女",
+   "帚"
+  ]
+ },
+ {
+  "char": "符",
+  "components": [
+   "竹",
+   "付"
+  ]
+ },
+ {
+  "char": "合",
+  "components": [
+   "亼",
+   "口"
+  ]
+ },
+ {
+  "char": "利",
+  "components": [
+   "禾",
+   "刂"
+  ]
+ },
+ {
+  "char": "敗",
+  "components": [
+   "貝",
+   "攵"
+  ]
+ },
+ {
+  "char": "負",
+  "components": [
+   "𠂊",
+   "貝"
+  ]
+ },
+ {
+  "char": "責",
+  "components": [
+   "龶",
+   "貝"
+  ]
+ },
+ {
+  "char": "複",
+  "components": [
+   "衤",
+   "复"
+  ]
+ },
+ {
+  "char": "改",
+  "components": [
+   "己",
+   "攵"
+  ]
+ },
+ {
+  "char": "善",
+  "components": [
+   "羊",
+   "䒑",
+   "口"
+  ]
+ },
+ {
+  "char": "蓋",
+  "components": [
+   "艹",
+   "盍"
+  ]
+ },
+ {
+  "char": "趕",
+  "components": [
+   "走",
+   "旱"
+  ]
+ },
+ {
+  "char": "速",
+  "components": [
+   "辶",
+   "束"
+  ]
+ },
+ {
+  "char": "搞",
+  "components": [
+   "扌",
+   "高"
+  ]
+ },
+ {
+  "char": "隔",
+  "components": [
+   "阝",
+   "鬲"
+  ]
+ },
+ {
+  "char": "壁",
+  "components": [
+   "辟",
+   "土"
+  ]
+ },
+ {
+  "char": "根",
+  "components": [
+   "木",
+   "艮"
+  ]
+ },
+ {
+  "char": "據",
+  "components": [
+   "扌",
+   "豦"
+  ]
+ },
+ {
+  "char": "恭",
+  "components": [
+   "共",
+   "㣺"
+  ]
+ },
+ {
+  "char": "貢",
+  "components": [
+   "工",
+   "貝"
+  ]
+ },
+ {
+  "char": "獻",
+  "components": [
+   "鬳",
+   "犬"
+  ]
+ },
+ {
+  "char": "溝",
+  "components": [
+   "氵",
+   "冓"
+  ]
+ },
+ {
+  "char": "購",
+  "components": [
+   "貝",
+   "冓"
+  ]
+ },
+ {
+  "char": "姑",
+  "components": [
+   "女",
+   "古"
+  ]
+ },
+ {
+  "char": "娘",
+  "components": [
+   "女",
+   "良"
+  ]
+ },
+ {
+  "char": "古",
+  "components": [
+   "十",
+   "口"
+  ]
+ },
+ {
+  "char": "蹟",
+  "components": [
+   "𧾷",
+   "責"
+  ]
+ },
+ {
+  "char": "刮",
+  "components": [
+   "舌",
+   "刂"
+  ]
+ },
+ {
+  "char": "乖",
+  "components": [
+   "千",
+   "北"
+  ]
+ },
+ {
+  "char": "眾",
+  "components": [
+   "罒",
+   "乑"
+  ]
+ },
+ {
+  "char": "罐",
+  "components": [
+   "缶",
+   "雚"
+  ]
+ },
+ {
+  "char": "廣",
+  "components": [
+   "广",
+   "黄"
+  ]
+ },
+ {
+  "char": "逛",
+  "components": [
+   "辶",
+   "狂"
+  ]
+ },
+ {
+  "char": "規",
+  "components": [
+   "夫",
+   "見"
+  ]
+ },
+ {
+  "char": "矩",
+  "components": [
+   "矢",
+   "巨"
+  ]
+ },
+ {
+  "char": "模",
+  "components": [
+   "木",
+   "莫"
+  ]
+ },
+ {
+  "char": "鬼",
+  "components": [
+   "甶",
+   "儿",
+   "厶"
+  ]
+ },
+ {
+  "char": "櫃",
+  "components": [
+   "木",
+   "匱"
+  ]
+ },
+ {
+  "char": "王",
+  "components": [
+   "一",
+   "土"
+  ]
+ },
+ {
+  "char": "嗨",
+  "components": [
+   "口",
+   "海"
+  ]
+ },
+ {
+  "char": "灘",
+  "components": [
+   "氵",
+   "難"
+  ]
+ },
+ {
+  "char": "洋",
+  "components": [
+   "氵",
+   "羊"
+  ]
+ },
+ {
+  "char": "航",
+  "components": [
+   "舟",
+   "亢"
+  ]
+ },
+ {
+  "char": "恨",
+  "components": [
+   "忄",
+   "艮"
+  ]
+ },
+ {
+  "char": "厚",
+  "components": [
+   "厂",
+   "㫗"
+  ]
+ },
+ {
+  "char": "忽",
+  "components": [
+   "勿",
+   "心"
+  ]
+ },
+ {
+  "char": "糊",
+  "components": [
+   "米",
+   "胡"
+  ]
+ },
+ {
+  "char": "塗",
+  "components": [
+   "涂",
+   "土"
+  ]
+ },
+ {
+  "char": "互",
+  "components": [
+   "一",
+   "彑"
+  ]
+ },
+ {
+  "char": "滑",
+  "components": [
+   "氵",
+   "骨"
+  ]
+ },
+ {
+  "char": "妝",
+  "components": [
+   "爿",
+   "女"
+  ]
+ },
+ {
+  "char": "議",
+  "components": [
+   "言",
+   "義"
+  ]
+ },
+ {
+  "char": "姻",
+  "components": [
+   "女",
+   "因"
+  ]
+ },
+ {
+  "char": "混",
+  "components": [
+   "氵",
+   "昆"
+  ]
+ },
+ {
+  "char": "亂",
+  "components": [
+   "𤔔",
+   "乚"
+  ]
+ },
+ {
+  "char": "基",
+  "components": [
+   "其",
+   "土"
+  ]
+ },
+ {
+  "char": "礎",
+  "components": [
+   "石",
+   "楚"
+  ]
+ },
+ {
+  "char": "督",
+  "components": [
+   "叔",
+   "目"
+  ]
+ },
+ {
+  "char": "烈",
+  "components": [
+   "列",
+   "灬"
+  ]
+ },
+ {
+  "char": "積",
+  "components": [
+   "禾",
+   "責"
+  ]
+ },
+ {
+  "char": "極",
+  "components": [
+   "木",
+   "亟"
+  ]
+ },
+ {
+  "char": "擠",
+  "components": [
+   "扌",
+   "齊"
+  ]
+ },
+ {
+  "char": "既",
+  "components": [
+   "旡"
+  ]
+ },
+ {
+  "char": "錄",
+  "components": [
+   "金",
+   "彔"
+  ]
+ },
+ {
+  "char": "憶",
+  "components": [
+   "忄",
+   "意"
+  ]
+ },
+ {
+  "char": "季",
+  "components": [
+   "禾",
+   "子"
+  ]
+ },
+ {
+  "char": "技",
+  "components": [
+   "扌",
+   "支"
+  ]
+ },
+ {
+  "char": "繼",
+  "components": [
+   "糹",
+   "㡭"
+  ]
+ },
+ {
+  "char": "續",
+  "components": [
+   "糹",
+   "賣"
+  ]
+ },
+ {
+  "char": "強",
+  "components": [
+   "弓",
+   "𧈧"
+  ]
+ },
+ {
+  "char": "值",
+  "components": [
+   "亻",
+   "直"
+  ]
+ },
+ {
+  "char": "肩",
+  "components": [
+   "户",
+   "月"
+  ]
+ },
+ {
+  "char": "膀",
+  "components": [
+   "月",
+   "旁"
+  ]
+ },
+ {
+  "char": "堅",
+  "components": [
+   "臤",
+   "土"
+  ]
+ },
+ {
+  "char": "持",
+  "components": [
+   "扌",
+   "寺"
+  ]
+ },
+ {
+  "char": "減",
+  "components": [
+   "氵",
+   "咸"
+  ]
+ },
+ {
+  "char": "建",
+  "components": [
+   "廴",
+   "聿"
+  ]
+ },
+ {
+  "char": "立",
+  "components": [
+   "亠",
+   "丷",
+   "一"
+  ]
+ },
+ {
+  "char": "設",
+  "components": [
+   "言",
+   "殳"
+  ]
+ },
+ {
+  "char": "將",
+  "components": [
+   "爿",
+   "𠂊",
+   "冫",
+   "寸"
+  ]
+ },
+ {
+  "char": "究",
+  "components": [
+   "穴",
+   "九"
+  ]
+ },
+ {
+  "char": "獎",
+  "components": [
+   "將",
+   "犬"
+  ]
+ },
+ {
+  "char": "金",
+  "components": [
+   "人",
+   "王",
+   "丷"
+  ]
+ },
+ {
+  "char": "降",
+  "components": [
+   "阝",
+   "夅"
+  ]
+ },
+ {
+  "char": "醬",
+  "components": [
+   "將",
+   "酉"
+  ]
+ },
+ {
+  "char": "驕",
+  "components": [
+   "馬",
+   "喬"
+  ]
+ },
+ {
+  "char": "傲",
+  "components": [
+   "亻",
+   "敖"
+  ]
+ },
+ {
+  "char": "郊",
+  "components": [
+   "交",
+   "阝"
+  ]
+ },
+ {
+  "char": "授",
+  "components": [
+   "扌",
+   "受"
+  ]
+ },
+ {
+  "char": "訓",
+  "components": [
+   "言",
+   "川"
+  ]
+ },
+ {
+  "char": "觸",
+  "components": [
+   "角",
+   "蜀"
+  ]
+ },
+ {
+  "char": "僅",
+  "components": [
+   "亻",
+   "堇"
+  ]
+ },
+ {
+  "char": "儘",
+  "components": [
+   "亻",
+   "盡"
+  ]
+ },
+ {
+  "char": "盡",
+  "components": [
+   "𭴘",
+   "皿"
+  ]
+ },
+ {
+  "char": "精",
+  "components": [
+   "米",
+   "青"
+  ]
+ },
+ {
+  "char": "神",
+  "components": [
+   "礻",
+   "申"
+  ]
+ },
+ {
+  "char": "驚",
+  "components": [
+   "敬",
+   "馬"
+  ]
+ },
+ {
+  "char": "訝",
+  "components": [
+   "言",
+   "牙"
+  ]
+ },
+ {
+  "char": "舅",
+  "components": [
+   "臼",
+   "男"
+  ]
+ },
+ {
+  "char": "橘",
+  "components": [
+   "木",
+   "矞"
+  ]
+ },
+ {
+  "char": "舉",
+  "components": [
+   "與",
+   "二",
+   "丨"
+  ]
+ },
+ {
+  "char": "聚",
+  "components": [
+   "取",
+   "乑"
+  ]
+ },
+ {
+  "char": "劇",
+  "components": [
+   "豦",
+   "刂"
+  ]
+ },
+ {
+  "char": "拒",
+  "components": [
+   "扌",
+   "巨"
+  ]
+ },
+ {
+  "char": "絕",
+  "components": [
+   "糹",
+   "刀",
+   "巴"
+  ]
+ },
+ {
+  "char": "距",
+  "components": [
+   "𧾷",
+   "巨"
+  ]
+ },
+ {
+  "char": "軍",
+  "components": [
+   "冖",
+   "車"
+  ]
+ },
+ {
+  "char": "朗",
+  "components": [
+   "丶",
+   "月"
+  ]
+ },
+ {
+  "char": "棵",
+  "components": [
+   "木",
+   "果"
+  ]
+ },
+ {
+  "char": "刻",
+  "components": [
+   "亥",
+   "刂"
+  ]
+ },
+ {
+  "char": "靠",
+  "components": [
+   "告",
+   "非"
+  ]
+ },
+ {
+  "char": "惡",
+  "components": [
+   "亞",
+   "心"
+  ]
+ },
+ {
+  "char": "肯",
+  "components": [
+   "止",
+   "月"
+  ]
+ },
+ {
+  "char": "恐",
+  "components": [
+   "巩",
+   "心"
+  ]
+ },
+ {
+  "char": "誇",
+  "components": [
+   "言",
+   "夸"
+  ]
+ },
+ {
+  "char": "寬",
+  "components": [
+   "宀",
+   "萈"
+  ]
+ },
+ {
+  "char": "況",
+  "components": [
+   "氵",
+   "兄"
+  ]
+ },
+ {
+  "char": "困",
+  "components": [
+   "囗",
+   "木"
+  ]
+ },
+ {
+  "char": "擴",
+  "components": [
+   "扌",
+   "廣"
+  ]
+ },
+ {
+  "char": "啦",
+  "components": [
+   "口",
+   "拉"
+  ]
+ },
+ {
+  "char": "浪",
+  "components": [
+   "氵",
+   "良"
+  ]
+ },
+ {
+  "char": "漫",
+  "components": [
+   "氵",
+   "曼"
+  ]
+ },
+ {
+  "char": "婆",
+  "components": [
+   "波",
+   "女"
+  ]
+ },
+ {
+  "char": "垃",
+  "components": [
+   "土",
+   "立"
+  ]
+ },
+ {
+  "char": "圾",
+  "components": [
+   "土",
+   "及"
+  ]
+ },
+ {
+  "char": "淚",
+  "components": [
+   "氵",
+   "戾"
+  ]
+ },
+ {
+  "char": "類",
+  "components": [
+   "类",
+   "頁"
+  ]
+ },
+ {
+  "char": "裏",
+  "components": [
+   "亠",
+   "里",
+   "𧘇"
+  ]
+ },
+ {
+  "char": "量",
+  "components": [
+   "旦",
+   "里"
+  ]
+ },
+ {
+  "char": "厲",
+  "components": [
+   "厂",
+   "萬"
+  ]
+ },
+ {
+  "char": "例",
+  "components": [
+   "亻",
+   "列"
+  ]
+ },
+ {
+  "char": "益",
+  "components": [
+   "䒑",
+   "八",
+   "皿"
+  ]
+ },
+ {
+  "char": "連",
+  "components": [
+   "辶",
+   "車"
+  ]
+ },
+ {
+  "char": "戀",
+  "components": [
+   "䜌",
+   "心"
+  ]
+ },
+ {
+  "char": "良",
+  "components": [
+   "丶",
+   "艮"
+  ]
+ },
+ {
+  "char": "靈",
+  "components": [
+   "霝",
+   "巫"
+  ]
+ },
+ {
+  "char": "魂",
+  "components": [
+   "云",
+   "鬼"
+  ]
+ },
+ {
+  "char": "域",
+  "components": [
+   "土",
+   "或"
+  ]
+ },
+ {
+  "char": "令",
+  "components": [
+   "亽",
+   "龴"
+  ]
+ },
+ {
+  "char": "汗",
+  "components": [
+   "氵",
+   "干"
+  ]
+ },
+ {
+  "char": "血",
+  "components": [
+   "丿",
+   "皿"
+  ]
+ },
+ {
+  "char": "龍",
+  "components": [
+   "𦚏"
+  ]
+ },
+ {
+  "char": "取",
+  "components": [
+   "耳",
+   "又"
+  ]
+ },
+ {
+  "char": "露",
+  "components": [
+   "雨",
+   "路"
+  ]
+ },
+ {
+  "char": "營",
+  "components": [
+   "𤇾",
+   "呂"
+  ]
+ },
+ {
+  "char": "輪",
+  "components": [
+   "車",
+   "侖"
+  ]
+ },
+ {
+  "char": "胎",
+  "components": [
+   "月",
+   "台"
+  ]
+ },
+ {
+  "char": "桶",
+  "components": [
+   "木",
+   "甬"
+  ]
+ },
+ {
+  "char": "螞",
+  "components": [
+   "虫",
+   "馬"
+  ]
+ },
+ {
+  "char": "蟻",
+  "components": [
+   "虫",
+   "義"
+  ]
+ },
+ {
+  "char": "罵",
+  "components": [
+   "罒",
+   "馬"
+  ]
+ },
+ {
+  "char": "嘛",
+  "components": [
+   "口",
+   "麻"
+  ]
+ },
+ {
+  "char": "貿",
+  "components": [
+   "刀",
+   "貝"
+  ]
+ },
+ {
+  "char": "玫",
+  "components": [
+   "王",
+   "攵"
+  ]
+ },
+ {
+  "char": "瑰",
+  "components": [
+   "王",
+   "鬼"
+  ]
+ },
+ {
+  "char": "夢",
+  "components": [
+   "𦭝",
+   "冖",
+   "夕"
+  ]
+ },
+ {
+  "char": "迷",
+  "components": [
+   "辶",
+   "米"
+  ]
+ },
+ {
+  "char": "粉",
+  "components": [
+   "米",
+   "分"
+  ]
+ },
+ {
+  "char": "秘",
+  "components": [
+   "禾",
+   "必"
+  ]
+ },
+ {
+  "char": "密",
+  "components": [
+   "宓",
+   "山"
+  ]
+ },
+ {
+  "char": "切",
+  "components": [
+   "七",
+   "刀"
+  ]
+ },
+ {
+  "char": "描",
+  "components": [
+   "扌",
+   "苗"
+  ]
+ },
+ {
+  "char": "秒",
+  "components": [
+   "禾",
+   "少"
+  ]
+ },
+ {
+  "char": "廟",
+  "components": [
+   "广",
+   "朝"
+  ]
+ },
+ {
+  "char": "族",
+  "components": [
+   "方",
+   "𠂉",
+   "矢"
+  ]
+ },
+ {
+  "char": "顯",
+  "components": [
+   "㬎",
+   "頁"
+  ]
+ },
+ {
+  "char": "摸",
+  "components": [
+   "扌",
+   "莫"
+  ]
+ },
+ {
+  "char": "摩",
+  "components": [
+   "麻",
+   "手"
+  ]
+ },
+ {
+  "char": "托",
+  "components": [
+   "扌",
+   "乇"
+  ]
+ },
+ {
+  "char": "陌",
+  "components": [
+   "阝",
+   "百"
+  ]
+ },
+ {
+  "char": "某",
+  "components": [
+   "甘",
+   "木"
+  ]
+ },
+ {
+  "char": "耐",
+  "components": [
+   "而",
+   "寸"
+  ]
+ },
+ {
+  "char": "齡",
+  "components": [
+   "齒",
+   "令"
+  ]
+ },
+ {
+  "char": "農",
+  "components": [
+   "曲",
+   "辰"
+  ]
+ },
+ {
+  "char": "喔",
+  "components": [
+   "口",
+   "屋"
+  ]
+ },
+ {
+  "char": "哦",
+  "components": [
+   "口",
+   "我"
+  ]
+ },
+ {
+  "char": "噢",
+  "components": [
+   "口",
+   "奥"
+  ]
+ },
+ {
+  "char": "拍",
+  "components": [
+   "扌",
+   "白"
+  ]
+ },
+ {
+  "char": "牌",
+  "components": [
+   "片",
+   "卑"
+  ]
+ },
+ {
+  "char": "盼",
+  "components": [
+   "目",
+   "分"
+  ]
+ },
+ {
+  "char": "陪",
+  "components": [
+   "阝",
+   "咅"
+  ]
+ },
+ {
+  "char": "培",
+  "components": [
+   "土",
+   "咅"
+  ]
+ },
+ {
+  "char": "配",
+  "components": [
+   "酉",
+   "己"
+  ]
+ },
+ {
+  "char": "碰",
+  "components": [
+   "石",
+   "並"
+  ]
+ },
+ {
+  "char": "批",
+  "components": [
+   "扌",
+   "比"
+  ]
+ },
+ {
+  "char": "評",
+  "components": [
+   "言",
+   "平"
+  ]
+ },
+ {
+  "char": "膚",
+  "components": [
+   "虍",
+   "胃"
+  ]
+ },
+ {
+  "char": "篇",
+  "components": [
+   "竹",
+   "扁"
+  ]
+ },
+ {
+  "char": "騙",
+  "components": [
+   "馬",
+   "扁"
+  ]
+ },
+ {
+  "char": "質",
+  "components": [
+   "斦",
+   "貝"
+  ]
+ },
+ {
+  "char": "坪",
+  "components": [
+   "土",
+   "平"
+  ]
+ },
+ {
+  "char": "破",
+  "components": [
+   "石",
+   "皮"
+  ]
+ },
+ {
+  "char": "葡",
+  "components": [
+   "艹",
+   "匍"
+  ]
+ },
+ {
+  "char": "萄",
+  "components": [
+   "艹",
+   "匋"
+  ]
+ },
+ {
+  "char": "普",
+  "components": [
+   "並",
+   "日"
+  ]
+ },
+ {
+  "char": "欺",
+  "components": [
+   "其",
+   "欠"
+  ]
+ },
+ {
+  "char": "企",
+  "components": [
+   "人",
+   "止"
+  ]
+ },
+ {
+  "char": "簽",
+  "components": [
+   "竹",
+   "僉"
+  ]
+ },
+ {
+  "char": "謙",
+  "components": [
+   "言",
+   "兼"
+  ]
+ },
+ {
+  "char": "虛",
+  "components": [
+   "虍"
+  ]
+ },
+ {
+  "char": "淺",
+  "components": [
+   "氵",
+   "戔"
+  ]
+ },
+ {
+  "char": "盜",
+  "components": [
+   "㳄",
+   "皿"
+  ]
+ },
+ {
+  "char": "搶",
+  "components": [
+   "扌",
+   "倉"
+  ]
+ },
+ {
+  "char": "鬆",
+  "components": [
+   "髟",
+   "松"
+  ]
+ },
+ {
+  "char": "求",
+  "components": [
+   "一",
+   "氺",
+   "丶"
+  ]
+ },
+ {
+  "char": "窮",
+  "components": [
+   "穴",
+   "躬"
+  ]
+ },
+ {
+  "char": "缺",
+  "components": [
+   "缶",
+   "夬"
+  ]
+ },
+ {
+  "char": "卻",
+  "components": [
+   "谷",
+   "卩"
+  ]
+ },
+ {
+  "char": "確",
+  "components": [
+   "石",
+   "隺"
+  ]
+ },
+ {
+  "char": "忍",
+  "components": [
+   "刃",
+   "心"
+  ]
+ },
+ {
+  "char": "扔",
+  "components": [
+   "扌",
+   "乃"
+  ]
+ },
+ {
+  "char": "仍",
+  "components": [
+   "亻",
+   "乃"
+  ]
+ },
+ {
+  "char": "弱",
+  "components": [
+   "弓",
+   "冫",
+   "弓",
+   "冫"
+  ]
+ },
+ {
+  "char": "傘",
+  "components": [
+   "人",
+   "十",
+   "𠈌"
+  ]
+ },
+ {
+  "char": "殺",
+  "components": [
+   "杀",
+   "殳"
+  ]
+ },
+ {
+  "char": "晒",
+  "components": [
+   "日",
+   "西"
+  ]
+ },
+ {
+  "char": "帝",
+  "components": [
+   "亠",
+   "丷",
+   "冖",
+   "巾"
+  ]
+ },
+ {
+  "char": "蛇",
+  "components": [
+   "虫",
+   "它"
+  ]
+ },
+ {
+  "char": "深",
+  "components": [
+   "氵",
+   "罙"
+  ]
+ },
+ {
+  "char": "甚",
+  "components": [
+   "匹"
+  ]
+ },
+ {
+  "char": "至",
+  "components": [
+   "𠫔",
+   "土"
+  ]
+ },
+ {
+  "char": "升",
+  "components": [
+   "丿",
+   "廾"
+  ]
+ },
+ {
+  "char": "省",
+  "components": [
+   "少",
+   "目"
+  ]
+ },
+ {
+  "char": "剩",
+  "components": [
+   "乘",
+   "刂"
+  ]
+ },
+ {
+  "char": "濕",
+  "components": [
+   "氵",
+   "㬎"
+  ]
+ },
+ {
+  "char": "失",
+  "components": [
+   "丿",
+   "夫"
+  ]
+ },
+ {
+  "char": "獅",
+  "components": [
+   "犭",
+   "師"
+  ]
+ },
+ {
+  "char": "石",
+  "components": [
+   "丆",
+   "口"
+  ]
+ },
+ {
+  "char": "際",
+  "components": [
+   "阝",
+   "祭"
+  ]
+ },
+ {
+  "char": "使",
+  "components": [
+   "亻",
+   "吏"
+  ]
+ },
+ {
+  "char": "適",
+  "components": [
+   "辶",
+   "啇"
+  ]
+ },
+ {
+  "char": "穫",
+  "components": [
+   "禾",
+   "蒦"
+  ]
+ },
+ {
+  "char": "首",
+  "components": [
+   "䒑",
+   "自"
+  ]
+ },
+ {
+  "char": "蔬",
+  "components": [
+   "艹",
+   "疏"
+  ]
+ },
+ {
+  "char": "叔",
+  "components": [
+   "尗",
+   "又"
+  ]
+ },
+ {
+  "char": "悉",
+  "components": [
+   "釆",
+   "心"
+  ]
+ },
+ {
+  "char": "帥",
+  "components": [
+   "𠂤",
+   "巾"
+  ]
+ },
+ {
+  "char": "順",
+  "components": [
+   "川",
+   "頁"
+  ]
+ },
+ {
+  "char": "似",
+  "components": [
+   "亻",
+   "以"
+  ]
+ },
+ {
+  "char": "寺",
+  "components": [
+   "土",
+   "寸"
+  ]
+ },
+ {
+  "char": "隨",
+  "components": [
+   "阝",
+   "遀"
+  ]
+ },
+ {
+  "char": "謂",
+  "components": [
+   "言",
+   "胃"
+  ]
+ },
+ {
+  "char": "它",
+  "components": [
+   "宀",
+   "匕"
+  ]
+ },
+ {
+  "char": "抬",
+  "components": [
+   "扌",
+   "台"
+  ]
+ },
+ {
+  "char": "颱",
+  "components": [
+   "風",
+   "台"
+  ]
+ },
+ {
+  "char": "態",
+  "components": [
+   "能",
+   "心"
+  ]
+ },
+ {
+  "char": "厭",
+  "components": [
+   "厂",
+   "猒"
+  ]
+ },
+ {
+  "char": "殊",
+  "components": [
+   "歹",
+   "朱"
+  ]
+ },
+ {
+  "char": "提",
+  "components": [
+   "扌",
+   "是"
+  ]
+ },
+ {
+  "char": "供",
+  "components": [
+   "亻",
+   "共"
+  ]
+ },
+ {
+  "char": "貼",
+  "components": [
+   "貝",
+   "占"
+  ]
+ },
+ {
+  "char": "填",
+  "components": [
+   "土",
+   "真"
+  ]
+ },
+ {
+  "char": "挑",
+  "components": [
+   "扌",
+   "兆"
+  ]
+ },
+ {
+  "char": "戰",
+  "components": [
+   "單",
+   "戈"
+  ]
+ },
+ {
+  "char": "挺",
+  "components": [
+   "扌",
+   "廷"
+  ]
+ },
+ {
+  "char": "投",
+  "components": [
+   "扌",
+   "殳"
+  ]
+ },
+ {
+  "char": "資",
+  "components": [
+   "次",
+   "貝"
+  ]
+ },
+ {
+  "char": "突",
+  "components": [
+   "穴",
+   "犬"
+  ]
+ },
+ {
+  "char": "土",
+  "components": [
+   "十",
+   "一"
+  ]
+ },
+ {
+  "char": "兔",
+  "components": [
+   "免",
+   "丶"
+  ]
+ },
+ {
+  "char": "團",
+  "components": [
+   "囗",
+   "專"
+  ]
+ },
+ {
+  "char": "推",
+  "components": [
+   "扌",
+   "隹"
+  ]
+ },
+ {
+  "char": "薦",
+  "components": [
+   "艹",
+   "廌"
+  ]
+ },
+ {
+  "char": "銷",
+  "components": [
+   "金",
+   "肖"
+  ]
+ },
+ {
+  "char": "退",
+  "components": [
+   "辶",
+   "艮"
+  ]
+ },
+ {
+  "char": "脫",
+  "components": [
+   "月",
+   "兌"
+  ]
+ },
+ {
+  "char": "娃",
+  "components": [
+   "女",
+   "圭"
+  ]
+ },
+ {
+  "char": "維",
+  "components": [
+   "糹",
+   "隹"
+  ]
+ },
+ {
+  "char": "微",
+  "components": [
+   "彳",
+   "𢼸"
+  ]
+ },
+ {
+  "char": "主",
+  "components": [
+   "亠",
+   "土"
+  ]
+ },
+ {
+  "char": "偉",
+  "components": [
+   "亻",
+   "韋"
+  ]
+ },
+ {
+  "char": "置",
+  "components": [
+   "罒",
+   "直"
+  ]
+ },
+ {
+  "char": "柔",
+  "components": [
+   "矛",
+   "木"
+  ]
+ },
+ {
+  "char": "穩",
+  "components": [
+   "禾",
+   "㥯"
+  ]
+ },
+ {
+  "char": "吸",
+  "components": [
+   "口",
+   "及"
+  ]
+ },
+ {
+  "char": "引",
+  "components": [
+   "弓",
+   "丨"
+  ]
+ },
+ {
+  "char": "犧",
+  "components": [
+   "牛",
+   "羲"
+  ]
+ },
+ {
+  "char": "牲",
+  "components": [
+   "牛",
+   "生"
+  ]
+ },
+ {
+  "char": "細",
+  "components": [
+   "糹",
+   "田"
+  ]
+ },
+ {
+  "char": "戲",
+  "components": [
+   "䖒",
+   "戈"
+  ]
+ },
+ {
+  "char": "系",
+  "components": [
+   "丿",
+   "糸"
+  ]
+ },
+ {
+  "char": "嚇",
+  "components": [
+   "口",
+   "赫"
+  ]
+ },
+ {
+  "char": "線",
+  "components": [
+   "糹",
+   "泉"
+  ]
+ },
+ {
+  "char": "限",
+  "components": [
+   "阝",
+   "艮"
+  ]
+ },
+ {
+  "char": "制",
+  "components": [
+   "牛",
+   "冂",
+   "刂"
+  ]
+ },
+ {
+  "char": "詳",
+  "components": [
+   "言",
+   "羊"
+  ]
+ },
+ {
+  "char": "項",
+  "components": [
+   "工",
+   "頁"
+  ]
+ },
+ {
+  "char": "組",
+  "components": [
+   "糹",
+   "且"
+  ]
+ },
+ {
+  "char": "效",
+  "components": [
+   "交",
+   "攵"
+  ]
+ },
+ {
+  "char": "孝",
+  "components": [
+   "耂",
+   "子"
+  ]
+ },
+ {
+  "char": "協",
+  "components": [
+   "十",
+   "劦"
+  ]
+ },
+ {
+  "char": "欣",
+  "components": [
+   "斤",
+   "欠"
+  ]
+ },
+ {
+  "char": "賞",
+  "components": [
+   "𫩠",
+   "貝"
+  ]
+ },
+ {
+  "char": "奮",
+  "components": [
+   "奞",
+   "田"
+  ]
+ },
+ {
+  "char": "醒",
+  "components": [
+   "酉",
+   "星"
+  ]
+ },
+ {
+  "char": "性",
+  "components": [
+   "忄",
+   "生"
+  ]
+ },
+ {
+  "char": "虧",
+  "components": [
+   "雐",
+   "亏"
+  ]
+ },
+ {
+  "char": "兇",
+  "components": [
+   "凶",
+   "儿"
+  ]
+ },
+ {
+  "char": "兄",
+  "components": [
+   "口",
+   "儿"
+  ]
+ },
+ {
+  "char": "熊",
+  "components": [
+   "能",
+   "灬"
+  ]
+ },
+ {
+  "char": "修",
+  "components": [
+   "亻",
+   "丨",
+   "夂",
+   "彡"
+  ]
+ },
+ {
+  "char": "選",
+  "components": [
+   "辶",
+   "巽"
+  ]
+ },
+ {
+  "char": "擇",
+  "components": [
+   "扌",
+   "睪"
+  ]
+ },
+ {
+  "char": "尋",
+  "components": [
+   "彐",
+   "工",
+   "口",
+   "寸"
+  ]
+ },
+ {
+  "char": "呀",
+  "components": [
+   "口",
+   "牙"
+  ]
+ },
+ {
+  "char": "鴨",
+  "components": [
+   "甲",
+   "鳥"
+  ]
+ },
+ {
+  "char": "押",
+  "components": [
+   "扌",
+   "甲"
+  ]
+ },
+ {
+  "char": "齒",
+  "components": [
+   "止",
+   "𠚕"
+  ]
+ },
+ {
+  "char": "煙",
+  "components": [
+   "火",
+   "垔"
+  ]
+ },
+ {
+  "char": "研",
+  "components": [
+   "石",
+   "开"
+  ]
+ },
+ {
+  "char": "嚴",
+  "components": [
+   "吅",
+   "𠪚"
+  ]
+ },
+ {
+  "char": "邀",
+  "components": [
+   "辶",
+   "敫"
+  ]
+ },
+ {
+  "char": "咬",
+  "components": [
+   "口",
+   "交"
+  ]
+ },
+ {
+  "char": "野",
+  "components": [
+   "里",
+   "予"
+  ]
+ },
+ {
+  "char": "依",
+  "components": [
+   "亻",
+   "衣"
+  ]
+ },
+ {
+  "char": "義",
+  "components": [
+   "𦍌",
+   "我"
+  ]
+ },
+ {
+  "char": "陰",
+  "components": [
+   "阝",
+   "侌"
+  ]
+ },
+ {
+  "char": "俊",
+  "components": [
+   "亻",
+   "夋"
+  ]
+ },
+ {
+  "char": "擁",
+  "components": [
+   "扌",
+   "雍"
+  ]
+ },
+ {
+  "char": "優",
+  "components": [
+   "亻",
+   "憂"
+  ]
+ },
+ {
+  "char": "秀",
+  "components": [
+   "禾",
+   "乃"
+  ]
+ },
+ {
+  "char": "幽",
+  "components": [
+   "山",
+   "𢆶"
+  ]
+ },
+ {
+  "char": "默",
+  "components": [
+   "黑",
+   "犬"
+  ]
+ },
+ {
+  "char": "尤",
+  "components": [
+   "尢",
+   "丶"
+  ]
+ },
+ {
+  "char": "於",
+  "components": [
+   "方",
+   "仒"
+  ]
+ },
+ {
+  "char": "誼",
+  "components": [
+   "言",
+   "宜"
+  ]
+ },
+ {
+  "char": "與",
+  "components": [
+   "𦥑",
+   "一",
+   "八",
+   "丿"
+  ]
+ },
+ {
+  "char": "玉",
+  "components": [
+   "王",
+   "丶"
+  ]
+ },
+ {
+  "char": "預",
+  "components": [
+   "予",
+   "頁"
+  ]
+ },
+ {
+  "char": "遇",
+  "components": [
+   "辶",
+   "禺"
+  ]
+ },
+ {
+  "char": "諒",
+  "components": [
+   "言",
+   "京"
+  ]
+ },
+ {
+  "char": "越",
+  "components": [
+   "走",
+   "戉"
+  ]
+ },
+ {
+  "char": "閱",
+  "components": [
+   "門",
+   "兌"
+  ]
+ },
+ {
+  "char": "噪",
+  "components": [
+   "口",
+   "喿"
+  ]
+ },
+ {
+  "char": "增",
+  "components": [
+   "土",
+   "曾"
+  ]
+ },
+ {
+  "char": "炸",
+  "components": [
+   "火",
+   "乍"
+  ]
+ },
+ {
+  "char": "摘",
+  "components": [
+   "扌",
+   "啇"
+  ]
+ },
+ {
+  "char": "暫",
+  "components": [
+   "斬",
+   "日"
+  ]
+ },
+ {
+  "char": "爭",
+  "components": [
+   "爫",
+   "一",
+   "亅"
+  ]
+ },
+ {
+  "char": "掌",
+  "components": [
+   "𫩠",
+   "手"
+  ]
+ },
+ {
+  "char": "障",
+  "components": [
+   "阝",
+   "章"
+  ]
+ },
+ {
+  "char": "礙",
+  "components": [
+   "石",
+   "疑"
+  ]
+ },
+ {
+  "char": "招",
+  "components": [
+   "扌",
+   "召"
+  ]
+ },
+ {
+  "char": "哲",
+  "components": [
+   "折",
+   "口"
+  ]
+ },
+ {
+  "char": "珍",
+  "components": [
+   "王",
+   "㐱"
+  ]
+ },
+ {
+  "char": "整",
+  "components": [
+   "敕",
+   "正"
+  ]
+ },
+ {
+  "char": "齊",
+  "components": [
+   "亠",
+   "刀",
+   "丫",
+   "丿",
+   "二",
+   "丨"
+  ]
+ },
+ {
+  "char": "支",
+  "components": [
+   "十",
+   "又"
+  ]
+ },
+ {
+  "char": "之",
+  "components": [
+   "丶"
+  ]
+ },
+ {
+  "char": "殖",
+  "components": [
+   "歹",
+   "直"
+  ]
+ },
+ {
+  "char": "植",
+  "components": [
+   "木",
+   "直"
+  ]
+ },
+ {
+  "char": "智",
+  "components": [
+   "知",
+   "日"
+  ]
+ },
+ {
+  "char": "慧",
+  "components": [
+   "彗",
+   "心"
+  ]
+ },
+ {
+  "char": "終",
+  "components": [
+   "糹",
+   "冬"
+  ]
+ },
+ {
+  "char": "周",
+  "components": [
+   "⺆",
+   "𠮷"
+  ]
+ },
+ {
+  "char": "抓",
+  "components": [
+   "扌",
+   "爪"
+  ]
+ },
+ {
+  "char": "專",
+  "components": [
+   "寸"
+  ]
+ },
+ {
+  "char": "狀",
+  "components": [
+   "爿",
+   "犬"
+  ]
+ },
+ {
+  "char": "追",
+  "components": [
+   "辶",
+   "𠂤"
+  ]
+ },
+ {
+  "char": "源",
+  "components": [
+   "氵",
+   "原"
+  ]
+ },
+ {
+  "char": "宗",
+  "components": [
+   "宀",
+   "示"
+  ]
+ },
+ {
+  "char": "祖",
+  "components": [
+   "礻",
+   "且"
+  ]
+ },
+ {
+  "char": "醉",
+  "components": [
+   "酉",
+   "卒"
+  ]
+ },
+ {
+  "char": "佳",
+  "components": [
+   "亻",
+   "圭"
+  ]
+ },
+ {
+  "char": "尊",
+  "components": [
+   "酋",
+   "寸"
+  ]
+ },
+ {
+  "char": "敬",
+  "components": [
+   "苟",
+   "攵"
+  ]
+ },
+ {
+  "char": "喲",
+  "components": [
+   "口",
+   "約"
+  ]
+ },
+ {
+  "char": "慰",
+  "components": [
+   "尉",
+   "心"
+  ]
+ },
+ {
+  "char": "暗",
+  "components": [
+   "日",
+   "音"
+  ]
+ },
+ {
+  "char": "骯",
+  "components": [
+   "骨",
+   "亢"
+  ]
+ },
+ {
+  "char": "熬",
+  "components": [
+   "敖",
+   "灬"
+  ]
+ },
+ {
+  "char": "拔",
+  "components": [
+   "扌",
+   "犮"
+  ]
+ },
+ {
+  "char": "罷",
+  "components": [
+   "罒",
+   "能"
+  ]
+ },
+ {
+  "char": "託",
+  "components": [
+   "言",
+   "乇"
+  ]
+ },
+ {
+  "char": "拌",
+  "components": [
+   "扌",
+   "半"
+  ]
+ },
+ {
+  "char": "扮",
+  "components": [
+   "扌",
+   "分"
+  ]
+ },
+ {
+  "char": "傍",
+  "components": [
+   "亻",
+   "旁"
+  ]
+ },
+ {
+  "char": "磅",
+  "components": [
+   "石",
+   "旁"
+  ]
+ },
+ {
+  "char": "裹",
+  "components": [
+   "亠",
+   "果",
+   "𧘇"
+  ]
+ },
+ {
+  "char": "括",
+  "components": [
+   "扌",
+   "舌"
+  ]
+ },
+ {
+  "char": "衛",
+  "components": [
+   "彳",
+   "韋",
+   "亍"
+  ]
+ },
+ {
+  "char": "仇",
+  "components": [
+   "亻",
+   "九"
+  ]
+ },
+ {
+  "char": "社",
+  "components": [
+   "礻",
+   "土"
+  ]
+ },
+ {
+  "char": "暴",
+  "components": [
+   "日",
+   "㳟"
+  ]
+ },
+ {
+  "char": "躁",
+  "components": [
+   "𧾷",
+   "喿"
+  ]
+ },
+ {
+  "char": "爆",
+  "components": [
+   "火",
+   "暴"
+  ]
+ },
+ {
+  "char": "悲",
+  "components": [
+   "非",
+   "心"
+  ]
+ },
+ {
+  "char": "倍",
+  "components": [
+   "亻",
+   "咅"
+  ]
+ },
+ {
+  "char": "奔",
+  "components": [
+   "大",
+   "卉"
+  ]
+ },
+ {
+  "char": "彼",
+  "components": [
+   "彳",
+   "皮"
+  ]
+ },
+ {
+  "char": "閉",
+  "components": [
+   "門",
+   "才"
+  ]
+ },
+ {
+  "char": "編",
+  "components": [
+   "糹",
+   "扁"
+  ]
+ },
+ {
+  "char": "扁",
+  "components": [
+   "户",
+   "𠕁"
+  ]
+ },
+ {
+  "char": "揚",
+  "components": [
+   "扌",
+   "昜"
+  ]
+ },
+ {
+  "char": "丙",
+  "components": [
+   "一",
+   "内"
+  ]
+ },
+ {
+  "char": "並",
+  "components": [
+   "䒑",
+   "业"
+  ]
+ },
+ {
+  "char": "撥",
+  "components": [
+   "扌",
+   "發"
+  ]
+ },
+ {
+  "char": "菠",
+  "components": [
+   "艹",
+   "波"
+  ]
+ },
+ {
+  "char": "波",
+  "components": [
+   "氵",
+   "皮"
+  ]
+ },
+ {
+  "char": "玻",
+  "components": [
+   "王",
+   "皮"
+  ]
+ },
+ {
+  "char": "璃",
+  "components": [
+   "王",
+   "离"
+  ]
+ },
+ {
+  "char": "薄",
+  "components": [
+   "艹",
+   "溥"
+  ]
+ },
+ {
+  "char": "捕",
+  "components": [
+   "扌",
+   "甫"
+  ]
+ },
+ {
+  "char": "補",
+  "components": [
+   "衤",
+   "甫"
+  ]
+ },
+ {
+  "char": "償",
+  "components": [
+   "亻",
+   "賞"
+  ]
+ },
+ {
+  "char": "裁",
+  "components": [
+   "𢦏",
+   "衣"
+  ]
+ },
+ {
+  "char": "判",
+  "components": [
+   "半",
+   "刂"
+  ]
+ },
+ {
+  "char": "踩",
+  "components": [
+   "𧾷",
+   "采"
+  ]
+ },
+ {
+  "char": "彩",
+  "components": [
+   "采",
+   "彡"
+  ]
+ },
+ {
+  "char": "蠶",
+  "components": [
+   "朁",
+   "䖵"
+  ]
+ },
+ {
+  "char": "慚",
+  "components": [
+   "忄",
+   "斬"
+  ]
+ },
+ {
+  "char": "愧",
+  "components": [
+   "忄",
+   "鬼"
+  ]
+ },
+ {
+  "char": "慘",
+  "components": [
+   "忄",
+   "參"
+  ]
+ },
+ {
+  "char": "倉",
+  "components": [
+   "亽",
+   "尸",
+   "一",
+   "口"
+  ]
+ },
+ {
+  "char": "庫",
+  "components": [
+   "广",
+   "車"
+  ]
+ },
+ {
+  "char": "藏",
+  "components": [
+   "艹",
+   "臧"
+  ]
+ },
+ {
+  "char": "冊",
+  "components": [
+   "𦉫",
+   "一"
+  ]
+ },
+ {
+  "char": "策",
+  "components": [
+   "竹",
+   "朿"
+  ]
+ },
+ {
+  "char": "略",
+  "components": [
+   "田",
+   "各"
+  ]
+ },
+ {
+  "char": "測",
+  "components": [
+   "氵",
+   "則"
+  ]
+ },
+ {
+  "char": "插",
+  "components": [
+   "扌",
+   "臿"
+  ]
+ },
+ {
+  "char": "葉",
+  "components": [
+   "艹",
+   "枼"
+  ]
+ },
+ {
+  "char": "拆",
+  "components": [
+   "扌",
+   "斥"
+  ]
+ },
+ {
+  "char": "途",
+  "components": [
+   "辶",
+   "余"
+  ]
+ },
+ {
+  "char": "抄",
+  "components": [
+   "扌",
+   "少"
+  ]
+ },
+ {
+  "char": "鈔",
+  "components": [
+   "金",
+   "少"
+  ]
+ },
+ {
+  "char": "朝",
+  "components": [
+   "𠦝",
+   "月"
+  ]
+ },
+ {
+  "char": "潮",
+  "components": [
+   "氵",
+   "朝"
+  ]
+ },
+ {
+  "char": "溼",
+  "components": [
+   "氵",
+   "𡌥"
+  ]
+ },
+ {
+  "char": "扯",
+  "components": [
+   "扌",
+   "止"
+  ]
+ },
+ {
+  "char": "澈",
+  "components": [
+   "氵",
+   "育",
+   "攵"
+  ]
+ },
+ {
+  "char": "沉",
+  "components": [
+   "氵",
+   "冗"
+  ]
+ },
+ {
+  "char": "陳",
+  "components": [
+   "阝",
+   "東"
+  ]
+ },
+ {
+  "char": "列",
+  "components": [
+   "歹",
+   "刂"
+  ]
+ },
+ {
+  "char": "稱",
+  "components": [
+   "禾",
+   "爯"
+  ]
+ },
+ {
+  "char": "撐",
+  "components": [
+   "扌",
+   "牚"
+  ]
+ },
+ {
+  "char": "乘",
+  "components": [
+   "禾",
+   "北"
+  ]
+ },
+ {
+  "char": "懇",
+  "components": [
+   "貇",
+   "心"
+  ]
+ },
+ {
+  "char": "呈",
+  "components": [
+   "口",
+   "王"
+  ]
+ },
+ {
+  "char": "序",
+  "components": [
+   "广",
+   "予"
+  ]
+ },
+ {
+  "char": "翅",
+  "components": [
+   "支",
+   "羽"
+  ]
+ },
+ {
+  "char": "沖",
+  "components": [
+   "氵",
+   "中"
+  ]
+ },
+ {
+  "char": "崇",
+  "components": [
+   "山",
+   "宗"
+  ]
+ },
+ {
+  "char": "屜",
+  "components": [
+   "尸",
+   "彳",
+   "世"
+  ]
+ },
+ {
+  "char": "愁",
+  "components": [
+   "秋",
+   "心"
+  ]
+ },
+ {
+  "char": "售",
+  "components": [
+   "隹",
+   "口"
+  ]
+ },
+ {
+  "char": "席",
+  "components": [
+   "广",
+   "廿",
+   "巾"
+  ]
+ },
+ {
+  "char": "儲",
+  "components": [
+   "亻",
+   "諸"
+  ]
+ },
+ {
+  "char": "蓄",
+  "components": [
+   "艹",
+   "畜"
+  ]
+ },
+ {
+  "char": "罰",
+  "components": [
+   "罒",
+   "䚯"
+  ]
+ },
+ {
+  "char": "染",
+  "components": [
+   "氿",
+   "木"
+  ]
+ },
+ {
+  "char": "幢",
+  "components": [
+   "巾",
+   "童"
+  ]
+ },
+ {
+  "char": "闖",
+  "components": [
+   "門",
+   "馬"
+  ]
+ },
+ {
+  "char": "磁",
+  "components": [
+   "石",
+   "兹"
+  ]
+ },
+ {
+  "char": "彙",
+  "components": [
+   "彑",
+   "冖",
+   "果"
+  ]
+ },
+ {
+  "char": "辭",
+  "components": [
+   "𤔔",
+   "辛"
+  ]
+ },
+ {
+  "char": "湊",
+  "components": [
+   "氵",
+   "奏"
+  ]
+ },
+ {
+  "char": "粗",
+  "components": [
+   "米",
+   "且"
+  ]
+ },
+ {
+  "char": "促",
+  "components": [
+   "亻",
+   "足"
+  ]
+ },
+ {
+  "char": "催",
+  "components": [
+   "亻",
+   "崔"
+  ]
+ },
+ {
+  "char": "款",
+  "components": [
+   "士",
+   "示",
+   "欠"
+  ]
+ },
+ {
+  "char": "搓",
+  "components": [
+   "扌",
+   "差"
+  ]
+ },
+ {
+  "char": "措",
+  "components": [
+   "扌",
+   "昔"
+  ]
+ },
+ {
+  "char": "施",
+  "components": [
+   "方",
+   "㐌"
+  ]
+ },
+ {
+  "char": "案",
+  "components": [
+   "安",
+   "木"
+  ]
+ },
+ {
+  "char": "擾",
+  "components": [
+   "扌",
+   "憂"
+  ]
+ },
+ {
+  "char": "呼",
+  "components": [
+   "口",
+   "乎"
+  ]
+ },
+ {
+  "char": "針",
+  "components": [
+   "金",
+   "十"
+  ]
+ },
+ {
+  "char": "膽",
+  "components": [
+   "月",
+   "詹"
+  ]
+ },
+ {
+  "char": "嫂",
+  "components": [
+   "女",
+   "叟"
+  ]
+ },
+ {
+  "char": "型",
+  "components": [
+   "刑",
+   "土"
+  ]
+ },
+ {
+  "char": "致",
+  "components": [
+   "至",
+   "攵"
+  ]
+ },
+ {
+  "char": "貸",
+  "components": [
+   "代",
+   "貝"
+  ]
+ },
+ {
+  "char": "耽",
+  "components": [
+   "耳",
+   "冘"
+  ]
+ },
+ {
+  "char": "誕",
+  "components": [
+   "言",
+   "延"
+  ]
+ },
+ {
+  "char": "擋",
+  "components": [
+   "扌",
+   "當"
+  ]
+ },
+ {
+  "char": "檔",
+  "components": [
+   "木",
+   "當"
+  ]
+ },
+ {
+  "char": "楣",
+  "components": [
+   "木",
+   "眉"
+  ]
+ },
+ {
+  "char": "罪",
+  "components": [
+   "罒",
+   "非"
+  ]
+ },
+ {
+  "char": "登",
+  "components": [
+   "癶",
+   "豆"
+  ]
+ },
+ {
+  "char": "凳",
+  "components": [
+   "登",
+   "几"
+  ]
+ },
+ {
+  "char": "滴",
+  "components": [
+   "氵",
+   "啇"
+  ]
+ },
+ {
+  "char": "抗",
+  "components": [
+   "扌",
+   "亢"
+  ]
+ },
+ {
+  "char": "遞",
+  "components": [
+   "辶",
+   "虒"
+  ]
+ },
+ {
+  "char": "毯",
+  "components": [
+   "毛",
+   "炎"
+  ]
+ },
+ {
+  "char": "震",
+  "components": [
+   "雨",
+   "辰"
+  ]
+ },
+ {
+  "char": "燃",
+  "components": [
+   "火",
+   "然"
+  ]
+ },
+ {
+  "char": "墊",
+  "components": [
+   "執",
+   "土"
+  ]
+ },
+ {
+  "char": "扇",
+  "components": [
+   "户",
+   "羽"
+  ]
+ },
+ {
+  "char": "雕",
+  "components": [
+   "周",
+   "隹"
+  ]
+ },
+ {
+  "char": "吊",
+  "components": [
+   "口",
+   "巾"
+  ]
+ },
+ {
+  "char": "釣",
+  "components": [
+   "金",
+   "勺"
+  ]
+ },
+ {
+  "char": "跌",
+  "components": [
+   "𧾷",
+   "失"
+  ]
+ },
+ {
+  "char": "丁",
+  "components": [
+   "一",
+   "亅"
+  ]
+ },
+ {
+  "char": "盯",
+  "components": [
+   "目",
+   "丁"
+  ]
+ },
+ {
+  "char": "頂",
+  "components": [
+   "丁",
+   "頁"
+  ]
+ },
+ {
+  "char": "洞",
+  "components": [
+   "氵",
+   "同"
+  ]
+ },
+ {
+  "char": "凍",
+  "components": [
+   "冫",
+   "東"
+  ]
+ },
+ {
+  "char": "棟",
+  "components": [
+   "木",
+   "東"
+  ]
+ },
+ {
+  "char": "鬥",
+  "components": [
+   "𩰋",
+   "𩰊"
+  ]
+ },
+ {
+  "char": "賭",
+  "components": [
+   "貝",
+   "者"
+  ]
+ },
+ {
+  "char": "端",
+  "components": [
+   "立",
+   "耑"
+  ]
+ },
+ {
+  "char": "鍛",
+  "components": [
+   "金",
+   "段"
+  ]
+ },
+ {
+  "char": "鍊",
+  "components": [
+   "金",
+   "柬"
+  ]
+ },
+ {
+  "char": "岸",
+  "components": [
+   "山",
+   "厈"
+  ]
+ },
+ {
+  "char": "蹲",
+  "components": [
+   "𧾷",
+   "尊"
+  ]
+ },
+ {
+  "char": "噸",
+  "components": [
+   "口",
+   "頓"
+  ]
+ },
+ {
+  "char": "奪",
+  "components": [
+   "奞",
+   "寸"
+  ]
+ },
+ {
+  "char": "躲",
+  "components": [
+   "身",
+   "朵"
+  ]
+ },
+ {
+  "char": "鵝",
+  "components": [
+   "我",
+   "鳥"
+  ]
+ },
+ {
+  "char": "劣",
+  "components": [
+   "少",
+   "力"
+  ]
+ },
+ {
+  "char": "抖",
+  "components": [
+   "扌",
+   "斗"
+  ]
+ },
+ {
+  "char": "射",
+  "components": [
+   "身",
+   "寸"
+  ]
+ },
+ {
+  "char": "展",
+  "components": [
+   "尸",
+   "龷",
+   "𠄌",
+   "乀",
+   "丿"
+  ]
+ },
+ {
+  "char": "番",
+  "components": [
+   "釆",
+   "田"
+  ]
+ },
+ {
+  "char": "繁",
+  "components": [
+   "敏",
+   "糸"
+  ]
+ },
+ {
+  "char": "榮",
+  "components": [
+   "𤇾",
+   "木"
+  ]
+ },
+ {
+  "char": "覆",
+  "components": [
+   "覀",
+   "復"
+  ]
+ },
+ {
+  "char": "映",
+  "components": [
+   "日",
+   "央"
+  ]
+ },
+ {
+  "char": "返",
+  "components": [
+   "辶",
+   "反"
+  ]
+ },
+ {
+  "char": "防",
+  "components": [
+   "阝",
+   "方"
+  ]
+ },
+ {
+  "char": "棄",
+  "components": [
+   "𠫓",
+   "廿",
+   "木"
+  ]
+ },
+ {
+  "char": "肥",
+  "components": [
+   "月",
+   "巴"
+  ]
+ },
+ {
+  "char": "皂",
+  "components": [
+   "白",
+   "七"
+  ]
+ },
+ {
+  "char": "肺",
+  "components": [
+   "月",
+   "巿"
+  ]
+ },
+ {
+  "char": "廢",
+  "components": [
+   "广",
+   "發"
+  ]
+ },
+ {
+  "char": "析",
+  "components": [
+   "木",
+   "斤"
+  ]
+ },
+ {
+  "char": "紛",
+  "components": [
+   "糹",
+   "分"
+  ]
+ },
+ {
+  "char": "吩",
+  "components": [
+   "口",
+   "分"
+  ]
+ },
+ {
+  "char": "咐",
+  "components": [
+   "口",
+   "付"
+  ]
+ },
+ {
+  "char": "憤",
+  "components": [
+   "忄",
+   "賁"
+  ]
+ },
+ {
+  "char": "怒",
+  "components": [
+   "奴",
+   "心"
+  ]
+ },
+ {
+  "char": "蜂",
+  "components": [
+   "虫",
+   "夆"
+  ]
+ },
+ {
+  "char": "蜜",
+  "components": [
+   "宓",
+   "虫"
+  ]
+ },
+ {
+  "char": "瘋",
+  "components": [
+   "疒",
+   "風"
+  ]
+ },
+ {
+  "char": "狂",
+  "components": [
+   "犭",
+   "王"
+  ]
+ },
+ {
+  "char": "逢",
+  "components": [
+   "辶",
+   "夆"
+  ]
+ },
+ {
+  "char": "縫",
+  "components": [
+   "糹",
+   "逢"
+  ]
+ },
+ {
+  "char": "諷",
+  "components": [
+   "言",
+   "風"
+  ]
+ },
+ {
+  "char": "妻",
+  "components": [
+   "十",
+   "一",
+   "女"
+  ]
+ },
+ {
+  "char": "幅",
+  "components": [
+   "巾",
+   "畐"
+  ]
+ },
+ {
+  "char": "扶",
+  "components": [
+   "扌",
+   "夫"
+  ]
+ },
+ {
+  "char": "浮",
+  "components": [
+   "氵",
+   "孚"
+  ]
+ },
+ {
+  "char": "赴",
+  "components": [
+   "走",
+   "卜"
+  ]
+ },
+ {
+  "char": "副",
+  "components": [
+   "畐",
+   "刂"
+  ]
+ },
+ {
+  "char": "輔",
+  "components": [
+   "車",
+   "甫"
+  ]
+ },
+ {
+  "char": "裕",
+  "components": [
+   "衤",
+   "谷"
+  ]
+ },
+ {
+  "char": "製",
+  "components": [
+   "制",
+   "衣"
+  ]
+ },
+ {
+  "char": "肝",
+  "components": [
+   "月",
+   "干"
+  ]
+ },
+ {
+  "char": "脆",
+  "components": [
+   "月",
+   "危"
+  ]
+ },
+ {
+  "char": "恩",
+  "components": [
+   "因",
+   "心"
+  ]
+ },
+ {
+  "char": "幹",
+  "components": [
+   "𠦝",
+   "𫢉"
+  ]
+ },
+ {
+  "char": "港",
+  "components": [
+   "氵",
+   "巷"
+  ]
+ },
+ {
+  "char": "幣",
+  "components": [
+   "敝",
+   "巾"
+  ]
+ },
+ {
+  "char": "峰",
+  "components": [
+   "山",
+   "夆"
+  ]
+ },
+ {
+  "char": "割",
+  "components": [
+   "害",
+   "刂"
+  ]
+ },
+ {
+  "char": "擱",
+  "components": [
+   "扌",
+   "閣"
+  ]
+ },
+ {
+  "char": "構",
+  "components": [
+   "木",
+   "冓"
+  ]
+ },
+ {
+  "char": "孤",
+  "components": [
+   "子",
+   "瓜"
+  ]
+ },
+ {
+  "char": "估",
+  "components": [
+   "亻",
+   "古"
+  ]
+ },
+ {
+  "char": "鼓",
+  "components": [
+   "壴",
+   "支"
+  ]
+ },
+ {
+  "char": "勵",
+  "components": [
+   "厲",
+   "力"
+  ]
+ },
+ {
+  "char": "骨",
+  "components": [
+   "月"
+  ]
+ },
+ {
+  "char": "固",
+  "components": [
+   "囗",
+   "古"
+  ]
+ },
+ {
+  "char": "官",
+  "components": [
+   "宀",
+   "㠯"
+  ]
+ },
+ {
+  "char": "鍵",
+  "components": [
+   "金",
+   "建"
+  ]
+ },
+ {
+  "char": "冠",
+  "components": [
+   "冖",
+   "㝴"
+  ]
+ },
+ {
+  "char": "臨",
+  "components": [
+   "臣",
+   "𠂉",
+   "品"
+  ]
+ },
+ {
+  "char": "泛",
+  "components": [
+   "氵",
+   "乏"
+  ]
+ },
+ {
+  "char": "闊",
+  "components": [
+   "門",
+   "活"
+  ]
+ },
+ {
+  "char": "跪",
+  "components": [
+   "𧾷",
+   "危"
+  ]
+ },
+ {
+  "char": "臺",
+  "components": [
+   "吉",
+   "冖",
+   "至"
+  ]
+ },
+ {
+  "char": "滾",
+  "components": [
+   "氵",
+   "袞"
+  ]
+ },
+ {
+  "char": "鍋",
+  "components": [
+   "金",
+   "咼"
+  ]
+ },
+ {
+  "char": "籍",
+  "components": [
+   "竹",
+   "耤"
+  ]
+ },
+ {
+  "char": "旗",
+  "components": [
+   "方",
+   "𠂉",
+   "其"
+  ]
+ },
+ {
+  "char": "渡",
+  "components": [
+   "氵",
+   "度"
+  ]
+ },
+ {
+  "char": "濾",
+  "components": [
+   "氵",
+   "慮"
+  ]
+ },
+ {
+  "char": "峽",
+  "components": [
+   "山",
+   "夾"
+  ]
+ },
+ {
+  "char": "喊",
+  "components": [
+   "口",
+   "咸"
+  ]
+ },
+ {
+  "char": "毫",
+  "components": [
+   "亠",
+   "口",
+   "冖",
+   "毛"
+  ]
+ },
+ {
+  "char": "耗",
+  "components": [
+   "耒",
+   "毛"
+  ]
+ },
+ {
+  "char": "召",
+  "components": [
+   "刀",
+   "口"
+  ]
+ },
+ {
+  "char": "嘿",
+  "components": [
+   "口",
+   "黑"
+  ]
+ },
+ {
+  "char": "痕",
+  "components": [
+   "疒",
+   "艮"
+  ]
+ },
+ {
+  "char": "跡",
+  "components": [
+   "𧾷",
+   "亦"
+  ]
+ },
+ {
+  "char": "橫",
+  "components": [
+   "木",
+   "黃"
+  ]
+ },
+ {
+  "char": "喉",
+  "components": [
+   "口",
+   "侯"
+  ]
+ },
+ {
+  "char": "嚨",
+  "components": [
+   "口",
+   "龍"
+  ]
+ },
+ {
+  "char": "猴",
+  "components": [
+   "犭",
+   "侯"
+  ]
+ },
+ {
+  "char": "悔",
+  "components": [
+   "忄",
+   "每"
+  ]
+ },
+ {
+  "char": "蝴",
+  "components": [
+   "虫",
+   "胡"
+  ]
+ },
+ {
+  "char": "蝶",
+  "components": [
+   "虫",
+   "枼"
+  ]
+ },
+ {
+  "char": "鬍",
+  "components": [
+   "髟",
+   "胡"
+  ]
+ },
+ {
+  "char": "戶",
+  "components": [
+   "丿",
+   "尸"
+  ]
+ },
+ {
+  "char": "盆",
+  "components": [
+   "分",
+   "皿"
+  ]
+ },
+ {
+  "char": "划",
+  "components": [
+   "戈",
+   "刂"
+  ]
+ },
+ {
+  "char": "僑",
+  "components": [
+   "亻",
+   "喬"
+  ]
+ },
+ {
+  "char": "懷",
+  "components": [
+   "忄",
+   "褱"
+  ]
+ },
+ {
+  "char": "孕",
+  "components": [
+   "乃",
+   "子"
+  ]
+ },
+ {
+  "char": "緩",
+  "components": [
+   "糹",
+   "爰"
+  ]
+ },
+ {
+  "char": "幻",
+  "components": [
+   "幺",
+   "𠃌"
+  ]
+ },
+ {
+  "char": "慌",
+  "components": [
+   "忄",
+   "荒"
+  ]
+ },
+ {
+  "char": "皇",
+  "components": [
+   "白",
+   "王"
+  ]
+ },
+ {
+  "char": "昏",
+  "components": [
+   "氏",
+   "日"
+  ]
+ },
+ {
+  "char": "灰",
+  "components": [
+   "𠂇",
+   "火"
+  ]
+ },
+ {
+  "char": "匯",
+  "components": [
+   "匚",
+   "淮"
+  ]
+ },
+ {
+  "char": "潑",
+  "components": [
+   "氵",
+   "發"
+  ]
+ },
+ {
+  "char": "躍",
+  "components": [
+   "𧾷",
+   "翟"
+  ]
+ },
+ {
+  "char": "柴",
+  "components": [
+   "此",
+   "木"
+  ]
+ },
+ {
+  "char": "災",
+  "components": [
+   "巛",
+   "火"
+  ]
+ },
+ {
+  "char": "獲",
+  "components": [
+   "犭",
+   "蒦"
+  ]
+ },
+ {
+  "char": "肌",
+  "components": [
+   "月",
+   "几"
+  ]
+ },
+ {
+  "char": "械",
+  "components": [
+   "木",
+   "戒"
+  ]
+ },
+ {
+  "char": "即",
+  "components": [
+   "卩"
+  ]
+ },
+ {
+  "char": "集",
+  "components": [
+   "隹",
+   "木"
+  ]
+ },
+ {
+  "char": "疾",
+  "components": [
+   "疒",
+   "矢"
+  ]
+ },
+ {
+  "char": "寂",
+  "components": [
+   "宀",
+   "叔"
+  ]
+ },
+ {
+  "char": "寞",
+  "components": [
+   "宀",
+   "莫"
+  ]
+ },
+ {
+  "char": "載",
+  "components": [
+   "𢦏",
+   "車"
+  ]
+ },
+ {
+  "char": "夾",
+  "components": [
+   "大",
+   "从"
+  ]
+ },
+ {
+  "char": "嫁",
+  "components": [
+   "女",
+   "家"
+  ]
+ },
+ {
+  "char": "駕",
+  "components": [
+   "加",
+   "馬"
+  ]
+ },
+ {
+  "char": "駛",
+  "components": [
+   "馬",
+   "史"
+  ]
+ },
+ {
+  "char": "尖",
+  "components": [
+   "小",
+   "大"
+  ]
+ },
+ {
+  "char": "銳",
+  "components": [
+   "金",
+   "兌"
+  ]
+ },
+ {
+  "char": "兼",
+  "components": [
+   "䒑",
+   "一"
+  ]
+ },
+ {
+  "char": "監",
+  "components": [
+   "臣",
+   "𠂉",
+   "丶",
+   "皿"
+  ]
+ },
+ {
+  "char": "獄",
+  "components": [
+   "犭",
+   "言",
+   "犬"
+  ]
+ },
+ {
+  "char": "揀",
+  "components": [
+   "扌",
+   "柬"
+  ]
+ },
+ {
+  "char": "撿",
+  "components": [
+   "扌",
+   "僉"
+  ]
+ },
+ {
+  "char": "築",
+  "components": [
+   "筑",
+   "木"
+  ]
+ },
+ {
+  "char": "箭",
+  "components": [
+   "竹",
+   "前"
+  ]
+ },
+ {
+  "char": "漸",
+  "components": [
+   "氵",
+   "斬"
+  ]
+ },
+ {
+  "char": "江",
+  "components": [
+   "氵",
+   "工"
+  ]
+ },
+ {
+  "char": "澆",
+  "components": [
+   "氵",
+   "堯"
+  ]
+ },
+ {
+  "char": "落",
+  "components": [
+   "艹",
+   "洛"
+  ]
+ },
+ {
+  "char": "繳",
+  "components": [
+   "糹",
+   "敫"
+  ]
+ },
+ {
+  "char": "階",
+  "components": [
+   "阝",
+   "皆"
+  ]
+ },
+ {
+  "char": "帳",
+  "components": [
+   "巾",
+   "長"
+  ]
+ },
+ {
+  "char": "截",
+  "components": [
+   "𢦏",
+   "隹"
+  ]
+ },
+ {
+  "char": "屆",
+  "components": [
+   "尸",
+   "凷"
+  ]
+ },
+ {
+  "char": "戒",
+  "components": [
+   "戈",
+   "廾"
+  ]
+ },
+ {
+  "char": "額",
+  "components": [
+   "客",
+   "頁"
+  ]
+ },
+ {
+  "char": "融",
+  "components": [
+   "鬲",
+   "虫"
+  ]
+ },
+ {
+  "char": "屬",
+  "components": [
+   "尸",
+   "丨",
+   "丷",
+   "八",
+   "蜀"
+  ]
+ },
+ {
+  "char": "禁",
+  "components": [
+   "林",
+   "示"
+  ]
+ },
+ {
+  "char": "浸",
+  "components": [
+   "氵",
+   "𠬶"
+  ]
+ },
+ {
+  "char": "濟",
+  "components": [
+   "氵",
+   "齊"
+  ]
+ },
+ {
+  "char": "京",
+  "components": [
+   "亠",
+   "口",
+   "小"
+  ]
+ },
+ {
+  "char": "競",
+  "components": [
+   "竞",
+   "竞"
+  ]
+ },
+ {
+  "char": "糾",
+  "components": [
+   "糹",
+   "丩"
+  ]
+ },
+ {
+  "char": "鞠",
+  "components": [
+   "革",
+   "匊"
+  ]
+ },
+ {
+  "char": "躬",
+  "components": [
+   "身",
+   "弓"
+  ]
+ },
+ {
+  "char": "俱",
+  "components": [
+   "亻",
+   "具"
+  ]
+ },
+ {
+  "char": "捐",
+  "components": [
+   "扌",
+   "肙"
+  ]
+ },
+ {
+  "char": "卷",
+  "components": [
+   "龹",
+   "㔾"
+  ]
+ },
+ {
+  "char": "捲",
+  "components": [
+   "扌",
+   "卷"
+  ]
+ },
+ {
+  "char": "悟",
+  "components": [
+   "忄",
+   "吾"
+  ]
+ },
+ {
+  "char": "拓",
+  "components": [
+   "扌",
+   "石"
+  ]
+ },
+ {
+  "char": "砍",
+  "components": [
+   "石",
+   "欠"
+  ]
+ },
+ {
+  "char": "慮",
+  "components": [
+   "虍",
+   "思"
+  ]
+ },
+ {
+  "char": "顆",
+  "components": [
+   "果",
+   "頁"
+  ]
+ },
+ {
+  "char": "怖",
+  "components": [
+   "忄",
+   "布"
+  ]
+ },
+ {
+  "char": "控",
+  "components": [
+   "扌",
+   "空"
+  ]
+ },
+ {
+  "char": "扣",
+  "components": [
+   "扌",
+   "口"
+  ]
+ },
+ {
+  "char": "跨",
+  "components": [
+   "𧾷",
+   "夸"
+  ]
+ },
+ {
+  "char": "喇",
+  "components": [
+   "口",
+   "剌"
+  ]
+ },
+ {
+  "char": "叭",
+  "components": [
+   "口",
+   "八"
+  ]
+ },
+ {
+  "char": "蠟",
+  "components": [
+   "虫",
+   "巤"
+  ]
+ },
+ {
+  "char": "燭",
+  "components": [
+   "火",
+   "蜀"
+  ]
+ },
+ {
+  "char": "椒",
+  "components": [
+   "木",
+   "叔"
+  ]
+ },
+ {
+  "char": "懶",
+  "components": [
+   "忄",
+   "賴"
+  ]
+ },
+ {
+  "char": "爛",
+  "components": [
+   "火",
+   "闌"
+  ]
+ },
+ {
+  "char": "濫",
+  "components": [
+   "氵",
+   "監"
+  ]
+ },
+ {
+  "char": "狼",
+  "components": [
+   "犭",
+   "良"
+  ]
+ },
+ {
+  "char": "撈",
+  "components": [
+   "扌",
+   "勞"
+  ]
+ },
+ {
+  "char": "牢",
+  "components": [
+   "宀",
+   "牛"
+  ]
+ },
+ {
+  "char": "騷",
+  "components": [
+   "馬",
+   "蚤"
+  ]
+ },
+ {
+  "char": "勞",
+  "components": [
+   "𤇾",
+   "力"
+  ]
+ },
+ {
+  "char": "嘮",
+  "components": [
+   "口",
+   "勞"
+  ]
+ },
+ {
+  "char": "叨",
+  "components": [
+   "口",
+   "刀"
+  ]
+ },
+ {
+  "char": "梨",
+  "components": [
+   "利",
+   "木"
+  ]
+ },
+ {
+  "char": "潤",
+  "components": [
+   "氵",
+   "閏"
+  ]
+ },
+ {
+  "char": "粒",
+  "components": [
+   "米",
+   "立"
+  ]
+ },
+ {
+  "char": "聯",
+  "components": [
+   "耳",
+   "𢇇"
+  ]
+ },
+ {
+  "char": "糧",
+  "components": [
+   "米",
+   "量"
+  ]
+ },
+ {
+  "char": "倆",
+  "components": [
+   "亻",
+   "兩"
+  ]
+ },
+ {
+  "char": "裂",
+  "components": [
+   "列",
+   "衣"
+  ]
+ },
+ {
+  "char": "凌",
+  "components": [
+   "冫",
+   "夌"
+  ]
+ },
+ {
+  "char": "晨",
+  "components": [
+   "日",
+   "辰"
+  ]
+ },
+ {
+  "char": "袖",
+  "components": [
+   "衤",
+   "由"
+  ]
+ },
+ {
+  "char": "另",
+  "components": [
+   "口",
+   "力"
+  ]
+ },
+ {
+  "char": "溜",
+  "components": [
+   "氵",
+   "留"
+  ]
+ },
+ {
+  "char": "嘍",
+  "components": [
+   "口",
+   "婁"
+  ]
+ },
+ {
+  "char": "摟",
+  "components": [
+   "扌",
+   "婁"
+  ]
+ },
+ {
+  "char": "伍",
+  "components": [
+   "亻",
+   "五"
+  ]
+ },
+ {
+  "char": "雀",
+  "components": [
+   "小",
+   "隹"
+  ]
+ },
+ {
+  "char": "埋",
+  "components": [
+   "土",
+   "里"
+  ]
+ },
+ {
+  "char": "饅",
+  "components": [
+   "飠",
+   "曼"
+  ]
+ },
+ {
+  "char": "碌",
+  "components": [
+   "石",
+   "录"
+  ]
+ },
+ {
+  "char": "盲",
+  "components": [
+   "亡",
+   "目"
+  ]
+ },
+ {
+  "char": "矛",
+  "components": [
+   "龴",
+   "𠄐",
+   "丿"
+  ]
+ },
+ {
+  "char": "盾",
+  "components": [
+   "𠂆",
+   "𥃭"
+  ]
+ },
+ {
+  "char": "煤",
+  "components": [
+   "火",
+   "某"
+  ]
+ },
+ {
+  "char": "梅",
+  "components": [
+   "木",
+   "每"
+  ]
+ },
+ {
+  "char": "妙",
+  "components": [
+   "女",
+   "少"
+  ]
+ },
+ {
+  "char": "魅",
+  "components": [
+   "鬼",
+   "未"
+  ]
+ },
+ {
+  "char": "診",
+  "components": [
+   "言",
+   "㐱"
+  ]
+ },
+ {
+  "char": "猛",
+  "components": [
+   "犭",
+   "孟"
+  ]
+ },
+ {
+  "char": "棉",
+  "components": [
+   "木",
+   "帛"
+  ]
+ },
+ {
+  "char": "勉",
+  "components": [
+   "免",
+   "力"
+  ]
+ },
+ {
+  "char": "滅",
+  "components": [
+   "氵",
+   "烕"
+  ]
+ },
+ {
+  "char": "亡",
+  "components": [
+   "亠",
+   "𠃊"
+  ]
+ },
+ {
+  "char": "謠",
+  "components": [
+   "言",
+   "䍃"
+  ]
+ },
+ {
+  "char": "磨",
+  "components": [
+   "麻",
+   "石"
+  ]
+ },
+ {
+  "char": "仿",
+  "components": [
+   "亻",
+   "方"
+  ]
+ },
+ {
+  "char": "抹",
+  "components": [
+   "扌",
+   "末"
+  ]
+ },
+ {
+  "char": "筋",
+  "components": [
+   "竹",
+   "肋"
+  ]
+ },
+ {
+  "char": "泥",
+  "components": [
+   "氵",
+   "尼"
+  ]
+ },
+ {
+  "char": "黏",
+  "components": [
+   "黍",
+   "占"
+  ]
+ },
+ {
+  "char": "尿",
+  "components": [
+   "尸",
+   "水"
+  ]
+ },
+ {
+  "char": "捏",
+  "components": [
+   "扌",
+   "圼"
+  ]
+ },
+ {
+  "char": "寧",
+  "components": [
+   "寍",
+   "丁"
+  ]
+ },
+ {
+  "char": "鈕",
+  "components": [
+   "金",
+   "丑"
+  ]
+ },
+ {
+  "char": "村",
+  "components": [
+   "木",
+   "寸"
+  ]
+ },
+ {
+  "char": "濃",
+  "components": [
+   "氵",
+   "農"
+  ]
+ },
+ {
+  "char": "偶",
+  "components": [
+   "亻",
+   "禺"
+  ]
+ },
+ {
+  "char": "斥",
+  "components": [
+   "斤",
+   "丶"
+  ]
+ },
+ {
+  "char": "派",
+  "components": [
+   "氵",
+   "𠂢"
+  ]
+ },
+ {
+  "char": "攀",
+  "components": [
+   "樊",
+   "手"
+  ]
+ },
+ {
+  "char": "泡",
+  "components": [
+   "氵",
+   "包"
+  ]
+ },
+ {
+  "char": "砲",
+  "components": [
+   "石",
+   "包"
+  ]
+ },
+ {
+  "char": "賠",
+  "components": [
+   "貝",
+   "咅"
+  ]
+ },
+ {
+  "char": "佩",
+  "components": [
+   "亻",
+   "𫥞"
+  ]
+ },
+ {
+  "char": "噴",
+  "components": [
+   "口",
+   "賁"
+  ]
+ },
+ {
+  "char": "膨",
+  "components": [
+   "月",
+   "彭"
+  ]
+ },
+ {
+  "char": "脹",
+  "components": [
+   "月",
+   "長"
+  ]
+ },
+ {
+  "char": "捧",
+  "components": [
+   "扌",
+   "奉"
+  ]
+ },
+ {
+  "char": "匹",
+  "components": [
+   "匚",
+   "儿"
+  ]
+ },
+ {
+  "char": "披",
+  "components": [
+   "扌",
+   "皮"
+  ]
+ },
+ {
+  "char": "疲",
+  "components": [
+   "疒",
+   "皮"
+  ]
+ },
+ {
+  "char": "倦",
+  "components": [
+   "亻",
+   "卷"
+  ]
+ },
+ {
+  "char": "屁",
+  "components": [
+   "尸",
+   "比"
+  ]
+ },
+ {
+  "char": "股",
+  "components": [
+   "月",
+   "殳"
+  ]
+ },
+ {
+  "char": "偏",
+  "components": [
+   "亻",
+   "扁"
+  ]
+ },
+ {
+  "char": "飄",
+  "components": [
+   "票",
+   "風"
+  ]
+ },
+ {
+  "char": "拼",
+  "components": [
+   "扌",
+   "并"
+  ]
+ },
+ {
+  "char": "貧",
+  "components": [
+   "分",
+   "貝"
+  ]
+ },
+ {
+  "char": "聘",
+  "components": [
+   "耳",
+   "甹"
+  ]
+ },
+ {
+  "char": "憑",
+  "components": [
+   "馮",
+   "心"
+  ]
+ },
+ {
+  "char": "衡",
+  "components": [
+   "彳",
+   "𩵋",
+   "亍"
+  ]
+ },
+ {
+  "char": "均",
+  "components": [
+   "土",
+   "匀"
+  ]
+ },
+ {
+  "char": "頗",
+  "components": [
+   "皮",
+   "頁"
+  ]
+ },
+ {
+  "char": "迫",
+  "components": [
+   "辶",
+   "白"
+  ]
+ },
+ {
+  "char": "撲",
+  "components": [
+   "扌",
+   "菐"
+  ]
+ },
+ {
+  "char": "鋪",
+  "components": [
+   "金",
+   "甫"
+  ]
+ },
+ {
+  "char": "瀑",
+  "components": [
+   "氵",
+   "暴"
+  ]
+ },
+ {
+  "char": "餘",
+  "components": [
+   "飠",
+   "余"
+  ]
+ },
+ {
+  "char": "棋",
+  "components": [
+   "木",
+   "其"
+  ]
+ },
+ {
+  "char": "袍",
+  "components": [
+   "衤",
+   "包"
+  ]
+ },
+ {
+  "char": "歧",
+  "components": [
+   "止",
+   "支"
+  ]
+ },
+ {
+  "char": "氛",
+  "components": [
+   "气",
+   "分"
+  ]
+ },
+ {
+  "char": "牽",
+  "components": [
+   "亠",
+   "幺",
+   "冖",
+   "牛"
+  ]
+ },
+ {
+  "char": "遷",
+  "components": [
+   "辶",
+   "䙲",
+   "巳"
+  ]
+ },
+ {
+  "char": "槍",
+  "components": [
+   "木",
+   "倉"
+  ]
+ },
+ {
+  "char": "敲",
+  "components": [
+   "高",
+   "攴"
+  ]
+ },
+ {
+  "char": "瞧",
+  "components": [
+   "目",
+   "焦"
+  ]
+ },
+ {
+  "char": "悄",
+  "components": [
+   "忄",
+   "肖"
+  ]
+ },
+ {
+  "char": "戚",
+  "components": [
+   "戊",
+   "尗"
+  ]
+ },
+ {
+  "char": "侵",
+  "components": [
+   "亻",
+   "𠬶"
+  ]
+ },
+ {
+  "char": "勤",
+  "components": [
+   "堇",
+   "力"
+  ]
+ },
+ {
+  "char": "寢",
+  "components": [
+   "宀",
+   "𭷆"
+  ]
+ },
+ {
+  "char": "晰",
+  "components": [
+   "日",
+   "析"
+  ]
+ },
+ {
+  "char": "傾",
+  "components": [
+   "亻",
+   "頃"
+  ]
+ },
+ {
+  "char": "緒",
+  "components": [
+   "糹",
+   "者"
+  ]
+ },
+ {
+  "char": "娶",
+  "components": [
+   "取",
+   "女"
+  ]
+ },
+ {
+  "char": "圈",
+  "components": [
+   "囗",
+   "卷"
+  ]
+ },
+ {
+  "char": "拳",
+  "components": [
+   "龹",
+   "手"
+  ]
+ },
+ {
+  "char": "權",
+  "components": [
+   "木",
+   "雚"
+  ]
+ },
+ {
+  "char": "勸",
+  "components": [
+   "雚",
+   "力"
+  ]
+ },
+ {
+  "char": "乏",
+  "components": [
+   "丿",
+   "之"
+  ]
+ },
+ {
+  "char": "群",
+  "components": [
+   "君",
+   "羊"
+  ]
+ },
+ {
+  "char": "繞",
+  "components": [
+   "糹",
+   "堯"
+  ]
+ },
+ {
+  "char": "惹",
+  "components": [
+   "若",
+   "心"
+  ]
+ },
+ {
+  "char": "軟",
+  "components": [
+   "車",
+   "欠"
+  ]
+ },
+ {
+  "char": "塞",
+  "components": [
+   "𡨄",
+   "土"
+  ]
+ },
+ {
+  "char": "喪",
+  "components": [
+   "土",
+   "吅",
+   "𠄌",
+   "乀",
+   "丿"
+  ]
+ },
+ {
+  "char": "艘",
+  "components": [
+   "舟",
+   "叟"
+  ]
+ },
+ {
+  "char": "漠",
+  "components": [
+   "氵",
+   "莫"
+  ]
+ },
+ {
+  "char": "傻",
+  "components": [
+   "亻",
+   "𡕩"
+  ]
+ },
+ {
+  "char": "曬",
+  "components": [
+   "日",
+   "麗"
+  ]
+ },
+ {
+  "char": "閃",
+  "components": [
+   "門",
+   "人"
+  ]
+ },
+ {
+  "char": "述",
+  "components": [
+   "辶",
+   "术"
+  ]
+ },
+ {
+  "char": "稍",
+  "components": [
+   "禾",
+   "肖"
+  ]
+ },
+ {
+  "char": "舌",
+  "components": [
+   "千",
+   "口"
+  ]
+ },
+ {
+  "char": "捨",
+  "components": [
+   "扌",
+   "舍"
+  ]
+ },
+ {
+  "char": "攝",
+  "components": [
+   "扌",
+   "聶"
+  ]
+ },
+ {
+  "char": "伸",
+  "components": [
+   "亻",
+   "申"
+  ]
+ },
+ {
+  "char": "聖",
+  "components": [
+   "𦔻",
+   "王"
+  ]
+ },
+ {
+  "char": "仙",
+  "components": [
+   "亻",
+   "山"
+  ]
+ },
+ {
+  "char": "審",
+  "components": [
+   "宀",
+   "番"
+  ]
+ },
+ {
+  "char": "慎",
+  "components": [
+   "忄",
+   "真"
+  ]
+ },
+ {
+  "char": "肖",
+  "components": [
+   "⺌",
+   "月"
+  ]
+ },
+ {
+  "char": "繩",
+  "components": [
+   "糹",
+   "黽"
+  ]
+ },
+ {
+  "char": "勝",
+  "components": [
+   "月",
+   "劵"
+  ]
+ },
+ {
+  "char": "眠",
+  "components": [
+   "目",
+   "民"
+  ]
+ },
+ {
+  "char": "詩",
+  "components": [
+   "言",
+   "寺"
+  ]
+ },
+ {
+  "char": "傅",
+  "components": [
+   "亻",
+   "尃"
+  ]
+ },
+ {
+  "char": "威",
+  "components": [
+   "戌",
+   "女"
+  ]
+ },
+ {
+  "char": "勢",
+  "components": [
+   "埶",
+   "力"
+  ]
+ },
+ {
+  "char": "拾",
+  "components": [
+   "扌",
+   "合"
+  ]
+ },
+ {
+  "char": "筒",
+  "components": [
+   "竹",
+   "同"
+  ]
+ },
+ {
+  "char": "壽",
+  "components": [
+   "士",
+   "乛",
+   "工",
+   "一",
+   "吋"
+  ]
+ },
+ {
+  "char": "疏",
+  "components": [
+   "𤴔",
+   "㐬"
+  ]
+ },
+ {
+  "char": "耍",
+  "components": [
+   "而",
+   "女"
+  ]
+ },
+ {
+  "char": "摔",
+  "components": [
+   "扌",
+   "率"
+  ]
+ },
+ {
+  "char": "衰",
+  "components": [
+   "亠",
+   "口",
+   "一",
+   "𧘇"
+  ]
+ },
+ {
+  "char": "甩",
+  "components": [
+   "冂",
+   "二",
+   "乚"
+  ]
+ },
+ {
+  "char": "率",
+  "components": [
+   "玄",
+   "丷",
+   "八",
+   "十"
+  ]
+ },
+ {
+  "char": "胞",
+  "components": [
+   "月",
+   "包"
+  ]
+ },
+ {
+  "char": "稅",
+  "components": [
+   "禾",
+   "兌"
+  ]
+ },
+ {
+  "char": "碩",
+  "components": [
+   "石",
+   "頁"
+  ]
+ },
+ {
+  "char": "絲",
+  "components": [
+   "糹",
+   "糸"
+  ]
+ },
+ {
+  "char": "撕",
+  "components": [
+   "扌",
+   "斯"
+  ]
+ },
+ {
+  "char": "私",
+  "components": [
+   "禾",
+   "厶"
+  ]
+ },
+ {
+  "char": "索",
+  "components": [
+   "十",
+   "冖",
+   "糸"
+  ]
+ },
+ {
+  "char": "飼",
+  "components": [
+   "飠",
+   "司"
+  ]
+ },
+ {
+  "char": "碎",
+  "components": [
+   "石",
+   "卒"
+  ]
+ },
+ {
+  "char": "孫",
+  "components": [
+   "子",
+   "系"
+  ]
+ },
+ {
+  "char": "損",
+  "components": [
+   "扌",
+   "員"
+  ]
+ },
+ {
+  "char": "縮",
+  "components": [
+   "糹",
+   "宿"
+  ]
+ },
+ {
+  "char": "鎖",
+  "components": [
+   "金",
+   "𧴪"
+  ]
+ },
+ {
+  "char": "塌",
+  "components": [
+   "土",
+   "𦐇"
+  ]
+ },
+ {
+  "char": "彈",
+  "components": [
+   "弓",
+   "單"
+  ]
+ },
+ {
+  "char": "探",
+  "components": [
+   "扌",
+   "罙"
+  ]
+ },
+ {
+  "char": "趟",
+  "components": [
+   "走",
+   "尚"
+  ]
+ },
+ {
+  "char": "燙",
+  "components": [
+   "湯",
+   "火"
+  ]
+ },
+ {
+  "char": "掏",
+  "components": [
+   "扌",
+   "匋"
+  ]
+ },
+ {
+  "char": "逃",
+  "components": [
+   "辶",
+   "兆"
+  ]
+ },
+ {
+  "char": "陶",
+  "components": [
+   "阝",
+   "匋"
+  ]
+ },
+ {
+  "char": "瓷",
+  "components": [
+   "次",
+   "瓦"
+  ]
+ },
+ {
+  "char": "淘",
+  "components": [
+   "氵",
+   "匋"
+  ]
+ },
+ {
+  "char": "桃",
+  "components": [
+   "木",
+   "兆"
+  ]
+ },
+ {
+  "char": "訊",
+  "components": [
+   "言",
+   "卂"
+  ]
+ },
+ {
+  "char": "志",
+  "components": [
+   "士",
+   "心"
+  ]
+ },
+ {
+  "char": "銅",
+  "components": [
+   "金",
+   "同"
+  ]
+ },
+ {
+  "char": "透",
+  "components": [
+   "辶",
+   "秀"
+  ]
+ },
+ {
+  "char": "禿",
+  "components": [
+   "禾",
+   "儿"
+  ]
+ },
+ {
+  "char": "徑",
+  "components": [
+   "彳",
+   "巠"
+  ]
+ },
+ {
+  "char": "吐",
+  "components": [
+   "口",
+   "土"
+  ]
+ },
+ {
+  "char": "吞",
+  "components": [
+   "天",
+   "口"
+  ]
+ },
+ {
+  "char": "拖",
+  "components": [
+   "扌",
+   "㐌"
+  ]
+ },
+ {
+  "char": "妥",
+  "components": [
+   "爫",
+   "女"
+  ]
+ },
+ {
+  "char": "哇",
+  "components": [
+   "口",
+   "圭"
+  ]
+ },
+ {
+  "char": "挖",
+  "components": [
+   "扌",
+   "穵"
+  ]
+ },
+ {
+  "char": "歪",
+  "components": [
+   "不",
+   "正"
+  ]
+ },
+ {
+  "char": "彎",
+  "components": [
+   "䜌",
+   "弓"
+  ]
+ },
+ {
+  "char": "腰",
+  "components": [
+   "月",
+   "要"
+  ]
+ },
+ {
+  "char": "脅",
+  "components": [
+   "劦",
+   "月"
+  ]
+ },
+ {
+  "char": "違",
+  "components": [
+   "辶",
+   "韋"
+  ]
+ },
+ {
+  "char": "唯",
+  "components": [
+   "口",
+   "隹"
+  ]
+ },
+ {
+  "char": "尾",
+  "components": [
+   "尸",
+   "毛"
+  ]
+ },
+ {
+  "char": "委",
+  "components": [
+   "禾",
+   "女"
+  ]
+ },
+ {
+  "char": "屈",
+  "components": [
+   "尸",
+   "出"
+  ]
+ },
+ {
+  "char": "蚊",
+  "components": [
+   "虫",
+   "文"
+  ]
+ },
+ {
+  "char": "吻",
+  "components": [
+   "口",
+   "勿"
+  ]
+ },
+ {
+  "char": "汙",
+  "components": [
+   "氵",
+   "于"
+  ]
+ },
+ {
+  "char": "奈",
+  "components": [
+   "大",
+   "示"
+  ]
+ },
+ {
+  "char": "武",
+  "components": [
+   "弋",
+   "一",
+   "止"
+  ]
+ },
+ {
+  "char": "蹈",
+  "components": [
+   "𧾷",
+   "舀"
+  ]
+ },
+ {
+  "char": "勿",
+  "components": [
+   "勹",
+   "丿",
+   "丿"
+  ]
+ },
+ {
+  "char": "霧",
+  "components": [
+   "雨",
+   "務"
+  ]
+ },
+ {
+  "char": "菸",
+  "components": [
+   "艹",
+   "於"
+  ]
+ },
+ {
+  "char": "媳",
+  "components": [
+   "女",
+   "息"
+  ]
+ },
+ {
+  "char": "菌",
+  "components": [
+   "艹",
+   "囷"
+  ]
+ },
+ {
+  "char": "瞎",
+  "components": [
+   "目",
+   "害"
+  ]
+ },
+ {
+  "char": "蝦",
+  "components": [
+   "虫",
+   "叚"
+  ]
+ },
+ {
+  "char": "閒",
+  "components": [
+   "門",
+   "月"
+  ]
+ },
+ {
+  "char": "嫌",
+  "components": [
+   "女",
+   "兼"
+  ]
+ },
+ {
+  "char": "羨",
+  "components": [
+   "𦍌",
+   "㳄"
+  ]
+ },
+ {
+  "char": "慕",
+  "components": [
+   "莫",
+   "㣺"
+  ]
+ },
+ {
+  "char": "腸",
+  "components": [
+   "月",
+   "昜"
+  ]
+ },
+ {
+  "char": "享",
+  "components": [
+   "亠",
+   "口",
+   "子"
+  ]
+ },
+ {
+  "char": "巷",
+  "components": [
+   "共",
+   "巳"
+  ]
+ },
+ {
+  "char": "麥",
+  "components": [
+   "來",
+   "夂"
+  ]
+ },
+ {
+  "char": "曉",
+  "components": [
+   "日",
+   "堯"
+  ]
+ },
+ {
+  "char": "歇",
+  "components": [
+   "曷",
+   "欠"
+  ]
+ },
+ {
+  "char": "斜",
+  "components": [
+   "余",
+   "斗"
+  ]
+ },
+ {
+  "char": "液",
+  "components": [
+   "氵",
+   "夜"
+  ]
+ },
+ {
+  "char": "臟",
+  "components": [
+   "月",
+   "藏"
+  ]
+ },
+ {
+  "char": "郎",
+  "components": [
+   "丶",
+   "阝"
+  ]
+ },
+ {
+  "char": "薪",
+  "components": [
+   "艹",
+   "新"
+  ]
+ },
+ {
+  "char": "仰",
+  "components": [
+   "亻",
+   "卬"
+  ]
+ },
+ {
+  "char": "雄",
+  "components": [
+   "厷",
+   "隹"
+  ]
+ },
+ {
+  "char": "宣",
+  "components": [
+   "宀",
+   "亘"
+  ]
+ },
+ {
+  "char": "懸",
+  "components": [
+   "縣",
+   "心"
+  ]
+ },
+ {
+  "char": "靴",
+  "components": [
+   "革",
+   "化"
+  ]
+ },
+ {
+  "char": "削",
+  "components": [
+   "肖",
+   "刂"
+  ]
+ },
+ {
+  "char": "循",
+  "components": [
+   "彳",
+   "盾"
+  ]
+ },
+ {
+  "char": "迅",
+  "components": [
+   "辶",
+   "卂"
+  ]
+ },
+ {
+  "char": "壓",
+  "components": [
+   "厭",
+   "土"
+  ]
+ },
+ {
+  "char": "膏",
+  "components": [
+   "高",
+   "月"
+  ]
+ },
+ {
+  "char": "沿",
+  "components": [
+   "氵",
+   "几",
+   "口"
+  ]
+ },
+ {
+  "char": "延",
+  "components": [
+   "廴",
+   "丿"
+  ]
+ },
+ {
+  "char": "癌",
+  "components": [
+   "疒",
+   "嵒"
+  ]
+ },
+ {
+  "char": "症",
+  "components": [
+   "疒",
+   "正"
+  ]
+ },
+ {
+  "char": "奏",
+  "components": [
+   "𡗗",
+   "天"
+  ]
+ },
+ {
+  "char": "掩",
+  "components": [
+   "扌",
+   "奄"
+  ]
+ },
+ {
+  "char": "宴",
+  "components": [
+   "宀",
+   "妟"
+  ]
+ },
+ {
+  "char": "癢",
+  "components": [
+   "疒",
+   "養"
+  ]
+ },
+ {
+  "char": "氧",
+  "components": [
+   "气",
+   "羊"
+  ]
+ },
+ {
+  "char": "搖",
+  "components": [
+   "扌",
+   "䍃"
+  ]
+ },
+ {
+  "char": "獸",
+  "components": [
+   "嘼",
+   "犬"
+  ]
+ },
+ {
+  "char": "裳",
+  "components": [
+   "𫩠",
+   "衣"
+  ]
+ },
+ {
+  "char": "旦",
+  "components": [
+   "日",
+   "一"
+  ]
+ },
+ {
+  "char": "移",
+  "components": [
+   "禾",
+   "多"
+  ]
+ },
+ {
+  "char": "疑",
+  "components": [
+   "𠤕",
+   "龴",
+   "疋"
+  ]
+ },
+ {
+  "char": "儀",
+  "components": [
+   "亻",
+   "義"
+  ]
+ },
+ {
+  "char": "億",
+  "components": [
+   "亻",
+   "意"
+  ]
+ },
+ {
+  "char": "素",
+  "components": [
+   "龶",
+   "糸"
+  ]
+ },
+ {
+  "char": "印",
+  "components": [
+   "卩"
+  ]
+ },
+ {
+  "char": "嬰",
+  "components": [
+   "賏",
+   "女"
+  ]
+ },
+ {
+  "char": "硬",
+  "components": [
+   "石",
+   "更"
+  ]
+ },
+ {
+  "char": "憂",
+  "components": [
+   "㥑",
+   "夂"
+  ]
+ },
+ {
+  "char": "鬱",
+  "components": [
+   "木",
+   "缶",
+   "木",
+   "冖",
+   "鬯",
+   "彡"
+  ]
+ },
+ {
+  "char": "惠",
+  "components": [
+   "心"
+  ]
+ },
+ {
+  "char": "膩",
+  "components": [
+   "月",
+   "貳"
+  ]
+ },
+ {
+  "char": "猶",
+  "components": [
+   "犭",
+   "酋"
+  ]
+ },
+ {
+  "char": "豫",
+  "components": [
+   "予",
+   "象"
+  ]
+ },
+ {
+  "char": "娛",
+  "components": [
+   "女",
+   "吳"
+  ]
+ },
+ {
+  "char": "冤",
+  "components": [
+   "冖",
+   "兔"
+  ]
+ },
+ {
+  "char": "枉",
+  "components": [
+   "木",
+   "王"
+  ]
+ },
+ {
+  "char": "緣",
+  "components": [
+   "糹",
+   "彖"
+  ]
+ },
+ {
+  "char": "暈",
+  "components": [
+   "日",
+   "軍"
+  ]
+ },
+ {
+  "char": "允",
+  "components": [
+   "厶",
+   "儿"
+  ]
+ },
+ {
+  "char": "砸",
+  "components": [
+   "石",
+   "匝"
+  ]
+ },
+ {
+  "char": "咱",
+  "components": [
+   "口",
+   "自"
+  ]
+ },
+ {
+  "char": "贊",
+  "components": [
+   "兟",
+   "貝"
+  ]
+ },
+ {
+  "char": "讚",
+  "components": [
+   "言",
+   "贊"
+  ]
+ },
+ {
+  "char": "葬",
+  "components": [
+   "艹",
+   "死",
+   "廾"
+  ]
+ },
+ {
+  "char": "糟",
+  "components": [
+   "米",
+   "曹"
+  ]
+ },
+ {
+  "char": "遭",
+  "components": [
+   "辶",
+   "曹"
+  ]
+ },
+ {
+  "char": "贈",
+  "components": [
+   "貝",
+   "曾"
+  ]
+ },
+ {
+  "char": "窄",
+  "components": [
+   "穴",
+   "乍"
+  ]
+ },
+ {
+  "char": "覽",
+  "components": [
+   "臣",
+   "𠂉",
+   "一",
+   "罒",
+   "見"
+  ]
+ },
+ {
+  "char": "占",
+  "components": [
+   "⺊",
+   "口"
+  ]
+ },
+ {
+  "char": "漲",
+  "components": [
+   "氵",
+   "張"
+  ]
+ },
+ {
+  "char": "偵",
+  "components": [
+   "亻",
+   "貞"
+  ]
+ },
+ {
+  "char": "珠",
+  "components": [
+   "王",
+   "朱"
+  ]
+ },
+ {
+  "char": "枕",
+  "components": [
+   "木",
+   "冘"
+  ]
+ },
+ {
+  "char": "陣",
+  "components": [
+   "阝",
+   "車"
+  ]
+ },
+ {
+  "char": "睜",
+  "components": [
+   "目",
+   "爭"
+  ]
+ },
+ {
+  "char": "徵",
+  "components": [
+   "彳",
+   "𢽠"
+  ]
+ },
+ {
+  "char": "潔",
+  "components": [
+   "氵",
+   "絜"
+  ]
+ },
+ {
+  "char": "黨",
+  "components": [
+   "𫩠",
+   "黑"
+  ]
+ },
+ {
+  "char": "府",
+  "components": [
+   "广",
+   "付"
+  ]
+ },
+ {
+  "char": "援",
+  "components": [
+   "扌",
+   "爰"
+  ]
+ },
+ {
+  "char": "擲",
+  "components": [
+   "扌",
+   "鄭"
+  ]
+ },
+ {
+  "char": "執",
+  "components": [
+   "幸",
+   "丸"
+  ]
+ },
+ {
+  "char": "秩",
+  "components": [
+   "禾",
+   "失"
+  ]
+ },
+ {
+  "char": "腫",
+  "components": [
+   "月",
+   "重"
+  ]
+ },
+ {
+  "char": "粥",
+  "components": [
+   "弓",
+   "米",
+   "弓"
+  ]
+ },
+ {
+  "char": "竹",
+  "components": [
+   "亇",
+   "亇"
+  ]
+ },
+ {
+  "char": "逐",
+  "components": [
+   "辶",
+   "豕"
+  ]
+ },
+ {
+  "char": "賀",
+  "components": [
+   "加",
+   "貝"
+  ]
+ },
+ {
+  "char": "宅",
+  "components": [
+   "宀",
+   "乇"
+  ]
+ },
+ {
+  "char": "註",
+  "components": [
+   "言",
+   "主"
+  ]
+ },
+ {
+  "char": "賺",
+  "components": [
+   "貝",
+   "兼"
+  ]
+ },
+ {
+  "char": "飾",
+  "components": [
+   "飠",
+   "𠂉",
+   "巾"
+  ]
+ },
+ {
+  "char": "壯",
+  "components": [
+   "爿",
+   "士"
+  ]
+ },
+ {
+  "char": "撞",
+  "components": [
+   "扌",
+   "童"
+  ]
+ },
+ {
+  "char": "准",
+  "components": [
+   "冫",
+   "隹"
+  ]
+ },
+ {
+  "char": "捉",
+  "components": [
+   "扌",
+   "足"
+  ]
+ },
+ {
+  "char": "紫",
+  "components": [
+   "此",
+   "糸"
+  ]
+ },
+ {
+  "char": "幕",
+  "components": [
+   "莫",
+   "巾"
+  ]
+ },
+ {
+  "char": "綜",
+  "components": [
+   "糹",
+   "宗"
+  ]
+ },
+ {
+  "char": "織",
+  "components": [
+   "糹",
+   "戠"
+  ]
+ },
+ {
+  "char": "阻",
+  "components": [
+   "阝",
+   "且"
+  ]
+ },
+ {
+  "char": "鑽",
+  "components": [
+   "金",
+   "贊"
+  ]
+ },
+ {
+  "char": "遵",
+  "components": [
+   "辶",
+   "尊"
+  ]
+ },
+ {
+  "char": "挨",
+  "components": [
+   "扌",
+   "矣"
+  ]
+ },
+ {
+  "char": "欸",
+  "components": [
+   "矣",
+   "欠"
+  ]
+ },
+ {
+  "char": "滋",
+  "components": [
+   "氵",
+   "兹"
+  ]
+ },
+ {
+  "char": "撫",
+  "components": [
+   "扌",
+   "無"
+  ]
+ },
+ {
+  "char": "昂",
+  "components": [
+   "日",
+   "卬"
+  ]
+ },
+ {
+  "char": "奧",
+  "components": [
+   "丿",
+   "冂",
+   "釆",
+   "大"
+  ]
+ },
+ {
+  "char": "懊",
+  "components": [
+   "忄",
+   "奥"
+  ]
+ },
+ {
+  "char": "卦",
+  "components": [
+   "圭",
+   "卜"
+  ]
+ },
+ {
+  "char": "頒",
+  "components": [
+   "分",
+   "頁"
+  ]
+ },
+ {
+  "char": "綁",
+  "components": [
+   "糹",
+   "邦"
+  ]
+ },
+ {
+  "char": "袱",
+  "components": [
+   "衤",
+   "伏"
+  ]
+ },
+ {
+  "char": "姆",
+  "components": [
+   "女",
+   "母"
+  ]
+ },
+ {
+  "char": "佑",
+  "components": [
+   "亻",
+   "右"
+  ]
+ },
+ {
+  "char": "酬",
+  "components": [
+   "酉",
+   "州"
+  ]
+ },
+ {
+  "char": "刊",
+  "components": [
+   "干",
+   "刂"
+  ]
+ },
+ {
+  "char": "碑",
+  "components": [
+   "石",
+   "卑"
+  ]
+ },
+ {
+  "char": "哀",
+  "components": [
+   "亠",
+   "口",
+   "𧘇"
+  ]
+ },
+ {
+  "char": "殼",
+  "components": [
+   "壳",
+   "殳"
+  ]
+ },
+ {
+  "char": "誦",
+  "components": [
+   "言",
+   "甬"
+  ]
+ },
+ {
+  "char": "騰",
+  "components": [
+   "月",
+   "駦"
+  ]
+ },
+ {
+  "char": "崩",
+  "components": [
+   "山",
+   "朋"
+  ]
+ },
+ {
+  "char": "潰",
+  "components": [
+   "氵",
+   "貴"
+  ]
+ },
+ {
+  "char": "甭",
+  "components": [
+   "不",
+   "用"
+  ]
+ },
+ {
+  "char": "敝",
+  "components": [
+   "㡀",
+   "攵"
+  ]
+ },
+ {
+  "char": "輯",
+  "components": [
+   "車",
+   "咠"
+  ]
+ },
+ {
+  "char": "貶",
+  "components": [
+   "貝",
+   "乏"
+  ]
+ },
+ {
+  "char": "匾",
+  "components": [
+   "匚",
+   "扁"
+  ]
+ },
+ {
+  "char": "辨",
+  "components": [
+   "辛",
+   "辛"
+  ]
+ },
+ {
+  "char": "辯",
+  "components": [
+   "辛",
+   "言",
+   "辛"
+  ]
+ },
+ {
+  "char": "籤",
+  "components": [
+   "竹",
+   "韱"
+  ]
+ },
+ {
+  "char": "孔",
+  "components": [
+   "子",
+   "乚"
+  ]
+ },
+ {
+  "char": "涕",
+  "components": [
+   "氵",
+   "弟"
+  ]
+ },
+ {
+  "char": "擬",
+  "components": [
+   "扌",
+   "疑"
+  ]
+ },
+ {
+  "char": "喻",
+  "components": [
+   "口",
+   "俞"
+  ]
+ },
+ {
+  "char": "憋",
+  "components": [
+   "敝",
+   "心"
+  ]
+ },
+ {
+  "char": "墅",
+  "components": [
+   "野",
+   "土"
+  ]
+ },
+ {
+  "char": "兵",
+  "components": [
+   "丘",
+   "八"
+  ]
+ },
+ {
+  "char": "賓",
+  "components": [
+   "宀",
+   "一",
+   "𣥂",
+   "貝"
+  ]
+ },
+ {
+  "char": "柄",
+  "components": [
+   "木",
+   "丙"
+  ]
+ },
+ {
+  "char": "併",
+  "components": [
+   "亻",
+   "并"
+  ]
+ },
+ {
+  "char": "剝",
+  "components": [
+   "彔",
+   "刂"
+  ]
+ },
+ {
+  "char": "搏",
+  "components": [
+   "扌",
+   "尃"
+  ]
+ },
+ {
+  "char": "哺",
+  "components": [
+   "口",
+   "甫"
+  ]
+ },
+ {
+  "char": "乳",
+  "components": [
+   "孚",
+   "乚"
+  ]
+ },
+ {
+  "char": "凡",
+  "components": [
+   "几",
+   "丶"
+  ]
+ },
+ {
+  "char": "妨",
+  "components": [
+   "女",
+   "方"
+  ]
+ },
+ {
+  "char": "堪",
+  "components": [
+   "土",
+   "甚"
+  ]
+ },
+ {
+  "char": "懈",
+  "components": [
+   "忄",
+   "解"
+  ]
+ },
+ {
+  "char": "署",
+  "components": [
+   "罒",
+   "者"
+  ]
+ },
+ {
+  "char": "驟",
+  "components": [
+   "馬",
+   "聚"
+  ]
+ },
+ {
+  "char": "忌",
+  "components": [
+   "己",
+   "心"
+  ]
+ },
+ {
+  "char": "納",
+  "components": [
+   "糹",
+   "内"
+  ]
+ },
+ {
+  "char": "繪",
+  "components": [
+   "糹",
+   "會"
+  ]
+ },
+ {
+  "char": "謀",
+  "components": [
+   "言",
+   "某"
+  ]
+ },
+ {
+  "char": "殘",
+  "components": [
+   "歹",
+   "戔"
+  ]
+ },
+ {
+  "char": "酷",
+  "components": [
+   "酉",
+   "告"
+  ]
+ },
+ {
+  "char": "燦",
+  "components": [
+   "火",
+   "粲"
+  ]
+ },
+ {
+  "char": "蒼",
+  "components": [
+   "艹",
+   "倉"
+  ]
+ },
+ {
+  "char": "蠅",
+  "components": [
+   "虫",
+   "黽"
+  ]
+ },
+ {
+  "char": "縱",
+  "components": [
+   "糹",
+   "從"
+  ]
+ },
+ {
+  "char": "叢",
+  "components": [
+   "丵",
+   "取"
+  ]
+ },
+ {
+  "char": "蟬",
+  "components": [
+   "虫",
+   "單"
+  ]
+ },
+ {
+  "char": "饞",
+  "components": [
+   "飠",
+   "毚"
+  ]
+ },
+ {
+  "char": "潺",
+  "components": [
+   "氵",
+   "孱"
+  ]
+ },
+ {
+  "char": "猖",
+  "components": [
+   "犭",
+   "昌"
+  ]
+ },
+ {
+  "char": "獗",
+  "components": [
+   "犭",
+   "厥"
+  ]
+ },
+ {
+  "char": "倡",
+  "components": [
+   "亻",
+   "昌"
+  ]
+ },
+ {
+  "char": "腔",
+  "components": [
+   "月",
+   "空"
+  ]
+ },
+ {
+  "char": "暢",
+  "components": [
+   "申",
+   "昜"
+  ]
+ },
+ {
+  "char": "襲",
+  "components": [
+   "龍",
+   "衣"
+  ]
+ },
+ {
+  "char": "廂",
+  "components": [
+   "广",
+   "相"
+  ]
+ },
+ {
+  "char": "撤",
+  "components": [
+   "扌",
+   "育",
+   "攵"
+  ]
+ },
+ {
+  "char": "塵",
+  "components": [
+   "鹿",
+   "土"
+  ]
+ },
+ {
+  "char": "諾",
+  "components": [
+   "言",
+   "若"
+  ]
+ },
+ {
+  "char": "摯",
+  "components": [
+   "執",
+   "手"
+  ]
+ },
+ {
+  "char": "鈍",
+  "components": [
+   "金",
+   "屯"
+  ]
+ },
+ {
+  "char": "衝",
+  "components": [
+   "彳",
+   "重",
+   "亍"
+  ]
+ },
+ {
+  "char": "擊",
+  "components": [
+   "𣪠",
+   "手"
+  ]
+ },
+ {
+  "char": "憧",
+  "components": [
+   "忄",
+   "童"
+  ]
+ },
+ {
+  "char": "憬",
+  "components": [
+   "忄",
+   "景"
+  ]
+ },
+ {
+  "char": "疊",
+  "components": [
+   "畾",
+   "冝"
+  ]
+ },
+ {
+  "char": "尚",
+  "components": [
+   "⺌",
+   "冋"
+  ]
+ },
+ {
+  "char": "寵",
+  "components": [
+   "宀",
+   "龍"
+  ]
+ },
+ {
+  "char": "稠",
+  "components": [
+   "禾",
+   "周"
+  ]
+ },
+ {
+  "char": "鋤",
+  "components": [
+   "金",
+   "助"
+  ]
+ },
+ {
+  "char": "梭",
+  "components": [
+   "木",
+   "夋"
+  ]
+ },
+ {
+  "char": "喘",
+  "components": [
+   "口",
+   "耑"
+  ]
+ },
+ {
+  "char": "垂",
+  "components": [
+   "丿",
+   "一"
+  ]
+ },
+ {
+  "char": "慈",
+  "components": [
+   "兹",
+   "心"
+  ]
+ },
+ {
+  "char": "伺",
+  "components": [
+   "亻",
+   "司"
+  ]
+ },
+ {
+  "char": "匆",
+  "components": [
+   "勿",
+   "丶"
+  ]
+ },
+ {
+  "char": "糙",
+  "components": [
+   "米",
+   "造"
+  ]
+ },
+ {
+  "char": "魯",
+  "components": [
+   "魚",
+   "日"
+  ]
+ },
+ {
+  "char": "簇",
+  "components": [
+   "竹",
+   "族"
+  ]
+ },
+ {
+  "char": "摧",
+  "components": [
+   "扌",
+   "崔"
+  ]
+ },
+ {
+  "char": "毀",
+  "components": [
+   "臼",
+   "土",
+   "殳"
+  ]
+ },
+ {
+  "char": "磋",
+  "components": [
+   "石",
+   "差"
+  ]
+ },
+ {
+  "char": "撮",
+  "components": [
+   "扌",
+   "最"
+  ]
+ },
+ {
+  "char": "獵",
+  "components": [
+   "犭",
+   "巤"
+  ]
+ },
+ {
+  "char": "烊",
+  "components": [
+   "火",
+   "羊"
+  ]
+ },
+ {
+  "char": "洲",
+  "components": [
+   "氵",
+   "州"
+  ]
+ },
+ {
+  "char": "呆",
+  "components": [
+   "口",
+   "木"
+  ]
+ },
+ {
+  "char": "歹",
+  "components": [
+   "一",
+   "夕"
+  ]
+ },
+ {
+  "char": "徒",
+  "components": [
+   "彳",
+   "走"
+  ]
+ },
+ {
+  "char": "逮",
+  "components": [
+   "辶",
+   "隶"
+  ]
+ },
+ {
+  "char": "怠",
+  "components": [
+   "台",
+   "心"
+  ]
+ },
+ {
+  "char": "醇",
+  "components": [
+   "酉",
+   "享"
+  ]
+ },
+ {
+  "char": "嶼",
+  "components": [
+   "山",
+   "與"
+  ]
+ },
+ {
+  "char": "籠",
+  "components": [
+   "竹",
+   "龍"
+  ]
+ },
+ {
+  "char": "瞪",
+  "components": [
+   "目",
+   "登"
+  ]
+ },
+ {
+  "char": "嘀",
+  "components": [
+   "口",
+   "啇"
+  ]
+ },
+ {
+  "char": "咕",
+  "components": [
+   "口",
+   "古"
+  ]
+ },
+ {
+  "char": "締",
+  "components": [
+   "糹",
+   "帝"
+  ]
+ },
+ {
+  "char": "顛",
+  "components": [
+   "真",
+   "頁"
+  ]
+ },
+ {
+  "char": "雅",
+  "components": [
+   "牙",
+   "隹"
+  ]
+ },
+ {
+  "char": "奠",
+  "components": [
+   "酋",
+   "大"
+  ]
+ },
+ {
+  "char": "惦",
+  "components": [
+   "忄",
+   "店"
+  ]
+ },
+ {
+  "char": "凋",
+  "components": [
+   "冫",
+   "周"
+  ]
+ },
+ {
+  "char": "釘",
+  "components": [
+   "金",
+   "丁"
+  ]
+ },
+ {
+  "char": "穴",
+  "components": [
+   "宀",
+   "八"
+  ]
+ },
+ {
+  "char": "脈",
+  "components": [
+   "月",
+   "𠂢"
+  ]
+ },
+ {
+  "char": "陡",
+  "components": [
+   "阝",
+   "走"
+  ]
+ },
+ {
+  "char": "堵",
+  "components": [
+   "土",
+   "者"
+  ]
+ },
+ {
+  "char": "兌",
+  "components": [
+   "八",
+   "兄"
+  ]
+ },
+ {
+  "char": "峙",
+  "components": [
+   "山",
+   "寺"
+  ]
+ },
+ {
+  "char": "寡",
+  "components": [
+   "宀",
+   "丆",
+   "且",
+   "分"
+  ]
+ },
+ {
+  "char": "媒",
+  "components": [
+   "女",
+   "某"
+  ]
+ },
+ {
+  "char": "魁",
+  "components": [
+   "鬼",
+   "斗"
+  ]
+ },
+ {
+  "char": "墮",
+  "components": [
+   "隋",
+   "土"
+  ]
+ },
+ {
+  "char": "掘",
+  "components": [
+   "扌",
+   "屈"
+  ]
+ },
+ {
+  "char": "誓",
+  "components": [
+   "折",
+   "言"
+  ]
+ },
+ {
+  "char": "炎",
+  "components": [
+   "火",
+   "火"
+  ]
+ },
+ {
+  "char": "藩",
+  "components": [
+   "艹",
+   "潘"
+  ]
+ },
+ {
+  "char": "籬",
+  "components": [
+   "竹",
+   "離"
+  ]
+ },
+ {
+  "char": "販",
+  "components": [
+   "貝",
+   "反"
+  ]
+ },
+ {
+  "char": "禦",
+  "components": [
+   "御",
+   "示"
+  ]
+ },
+ {
+  "char": "紡",
+  "components": [
+   "糹",
+   "方"
+  ]
+ },
+ {
+  "char": "蕩",
+  "components": [
+   "艹",
+   "湯"
+  ]
+ },
+ {
+  "char": "翔",
+  "components": [
+   "羊",
+   "羽"
+  ]
+ },
+ {
+  "char": "墟",
+  "components": [
+   "土",
+   "虚"
+  ]
+ },
+ {
+  "char": "沸",
+  "components": [
+   "氵",
+   "弗"
+  ]
+ },
+ {
+  "char": "泌",
+  "components": [
+   "氵",
+   "必"
+  ]
+ },
+ {
+  "char": "墳",
+  "components": [
+   "土",
+   "賁"
+  ]
+ },
+ {
+  "char": "墓",
+  "components": [
+   "莫",
+   "土"
+  ]
+ },
+ {
+  "char": "糞",
+  "components": [
+   "米",
+   "異"
+  ]
+ },
+ {
+  "char": "鋒",
+  "components": [
+   "金",
+   "夆"
+  ]
+ },
+ {
+  "char": "盛",
+  "components": [
+   "成",
+   "皿"
+  ]
+ },
+ {
+  "char": "奉",
+  "components": [
+   "𡗗",
+   "二",
+   "丨"
+  ]
+ },
+ {
+  "char": "敷",
+  "components": [
+   "旉",
+   "攵"
+  ]
+ },
+ {
+  "char": "衍",
+  "components": [
+   "彳",
+   "氵",
+   "亍"
+  ]
+ },
+ {
+  "char": "俘",
+  "components": [
+   "亻",
+   "孚"
+  ]
+ },
+ {
+  "char": "虜",
+  "components": [
+   "虍",
+   "男"
+  ]
+ },
+ {
+  "char": "刑",
+  "components": [
+   "开",
+   "刂"
+  ]
+ },
+ {
+  "char": "輻",
+  "components": [
+   "車",
+   "畐"
+  ]
+ },
+ {
+  "char": "斧",
+  "components": [
+   "父",
+   "斤"
+  ]
+ },
+ {
+  "char": "蝕",
+  "components": [
+   "飠",
+   "虫"
+  ]
+ },
+ {
+  "char": "朽",
+  "components": [
+   "木",
+   "丂"
+  ]
+ },
+ {
+  "char": "甦",
+  "components": [
+   "更",
+   "生"
+  ]
+ },
+ {
+  "char": "賦",
+  "components": [
+   "貝",
+   "武"
+  ]
+ },
+ {
+  "char": "予",
+  "components": [
+   "龴",
+   "𠄐"
+  ]
+ },
+ {
+  "char": "鈣",
+  "components": [
+   "金",
+   "丐"
+  ]
+ },
+ {
+  "char": "尷",
+  "components": [
+   "尢",
+   "監"
+  ]
+ },
+ {
+  "char": "尬",
+  "components": [
+   "尢",
+   "介"
+  ]
+ },
+ {
+  "char": "涉",
+  "components": [
+   "氵",
+   "步"
+  ]
+ },
+ {
+  "char": "燥",
+  "components": [
+   "火",
+   "喿"
+  ]
+ },
+ {
+  "char": "綱",
+  "components": [
+   "糹",
+   "岡"
+  ]
+ },
+ {
+  "char": "崗",
+  "components": [
+   "山",
+   "岡"
+  ]
+ },
+ {
+  "char": "胳",
+  "components": [
+   "月",
+   "各"
+  ]
+ },
+ {
+  "char": "膊",
+  "components": [
+   "月",
+   "尃"
+  ]
+ },
+ {
+  "char": "頌",
+  "components": [
+   "公",
+   "頁"
+  ]
+ },
+ {
+  "char": "疙",
+  "components": [
+   "疒",
+   "乞"
+  ]
+ },
+ {
+  "char": "瘩",
+  "components": [
+   "疒",
+   "荅"
+  ]
+ },
+ {
+  "char": "鴿",
+  "components": [
+   "合",
+   "鳥"
+  ]
+ },
+ {
+  "char": "閡",
+  "components": [
+   "門",
+   "亥"
+  ]
+ },
+ {
+  "char": "耕",
+  "components": [
+   "耒",
+   "井"
+  ]
+ },
+ {
+  "char": "債",
+  "components": [
+   "亻",
+   "責"
+  ]
+ },
+ {
+  "char": "攻",
+  "components": [
+   "工",
+   "攵"
+  ]
+ },
+ {
+  "char": "宮",
+  "components": [
+   "宀",
+   "呂"
+  ]
+ },
+ {
+  "char": "殿",
+  "components": [
+   "𡱒",
+   "殳"
+  ]
+ },
+ {
+  "char": "鞏",
+  "components": [
+   "巩",
+   "革"
+  ]
+ },
+ {
+  "char": "鳴",
+  "components": [
+   "口",
+   "鳥"
+  ]
+ },
+ {
+  "char": "勾",
+  "components": [
+   "勹",
+   "厶"
+  ]
+ },
+ {
+  "char": "辜",
+  "components": [
+   "古",
+   "辛"
+  ]
+ },
+ {
+  "char": "雇",
+  "components": [
+   "户",
+   "隹"
+  ]
+ },
+ {
+  "char": "蝸",
+  "components": [
+   "虫",
+   "咼"
+  ]
+ },
+ {
+  "char": "拐",
+  "components": [
+   "扌",
+   "另"
+  ]
+ },
+ {
+  "char": "棺",
+  "components": [
+   "木",
+   "官"
+  ]
+ },
+ {
+  "char": "貫",
+  "components": [
+   "毌",
+   "貝"
+  ]
+ },
+ {
+  "char": "徹",
+  "components": [
+   "彳",
+   "育",
+   "攵"
+  ]
+ },
+ {
+  "char": "灌",
+  "components": [
+   "氵",
+   "雚"
+  ]
+ },
+ {
+  "char": "溉",
+  "components": [
+   "氵",
+   "既"
+  ]
+ },
+ {
+  "char": "輝",
+  "components": [
+   "光",
+   "軍"
+  ]
+ },
+ {
+  "char": "芒",
+  "components": [
+   "艹",
+   "亡"
+  ]
+ },
+ {
+  "char": "歸",
+  "components": [
+   "𠂤",
+   "止",
+   "帚"
+  ]
+ },
+ {
+  "char": "軌",
+  "components": [
+   "車",
+   "九"
+  ]
+ },
+ {
+  "char": "棍",
+  "components": [
+   "木",
+   "昆"
+  ]
+ },
+ {
+  "char": "君",
+  "components": [
+   "尹",
+   "口"
+  ]
+ },
+ {
+  "char": "敏",
+  "components": [
+   "每",
+   "攵"
+  ]
+ },
+ {
+  "char": "癮",
+  "components": [
+   "疒",
+   "隱"
+  ]
+ },
+ {
+  "char": "嘯",
+  "components": [
+   "口",
+   "肅"
+  ]
+ },
+ {
+  "char": "睦",
+  "components": [
+   "目",
+   "坴"
+  ]
+ },
+ {
+  "char": "諧",
+  "components": [
+   "言",
+   "皆"
+  ]
+ },
+ {
+  "char": "核",
+  "components": [
+   "木",
+   "亥"
+  ]
+ },
+ {
+  "char": "狠",
+  "components": [
+   "犭",
+   "艮"
+  ]
+ },
+ {
+  "char": "哼",
+  "components": [
+   "口",
+   "亨"
+  ]
+ },
+ {
+  "char": "轟",
+  "components": [
+   "車",
+   "䡛"
+  ]
+ },
+ {
+  "char": "洪",
+  "components": [
+   "氵",
+   "共"
+  ]
+ },
+ {
+  "char": "宏",
+  "components": [
+   "宀",
+   "厷"
+  ]
+ },
+ {
+  "char": "哄",
+  "components": [
+   "口",
+   "共"
+  ]
+ },
+ {
+  "char": "籲",
+  "components": [
+   "竹",
+   "龥"
+  ]
+ },
+ {
+  "char": "壺",
+  "components": [
+   "士",
+   "冖",
+   "一"
+  ]
+ },
+ {
+  "char": "胡",
+  "components": [
+   "古",
+   "月"
+  ]
+ },
+ {
+  "char": "狐",
+  "components": [
+   "犭",
+   "瓜"
+  ]
+ },
+ {
+  "char": "瓣",
+  "components": [
+   "辛",
+   "瓜",
+   "辛"
+  ]
+ },
+ {
+  "char": "卉",
+  "components": [
+   "十",
+   "廾"
+  ]
+ },
+ {
+  "char": "紋",
+  "components": [
+   "糹",
+   "文"
+  ]
+ },
+ {
+  "char": "裔",
+  "components": [
+   "衣",
+   "冏"
+  ]
+ },
+ {
+  "char": "劃",
+  "components": [
+   "畫",
+   "刂"
+  ]
+ },
+ {
+  "char": "患",
+  "components": [
+   "串",
+   "心"
+  ]
+ },
+ {
+  "char": "荒",
+  "components": [
+   "艹",
+   "巟"
+  ]
+ },
+ {
+  "char": "唐",
+  "components": [
+   "广",
+   "肀",
+   "口"
+  ]
+ },
+ {
+  "char": "惶",
+  "components": [
+   "忄",
+   "皇"
+  ]
+ },
+ {
+  "char": "恍",
+  "components": [
+   "忄",
+   "光"
+  ]
+ },
+ {
+  "char": "惚",
+  "components": [
+   "忄",
+   "忽"
+  ]
+ },
+ {
+  "char": "煌",
+  "components": [
+   "火",
+   "皇"
+  ]
+ },
+ {
+  "char": "迴",
+  "components": [
+   "辶",
+   "回"
+  ]
+ },
+ {
+  "char": "賄",
+  "components": [
+   "貝",
+   "有"
+  ]
+ },
+ {
+  "char": "賂",
+  "components": [
+   "貝",
+   "各"
+  ]
+ },
+ {
+  "char": "彗",
+  "components": [
+   "丰",
+   "丰",
+   "彐"
+  ]
+ },
+ {
+  "char": "渾",
+  "components": [
+   "氵",
+   "軍"
+  ]
+ },
+ {
+  "char": "淆",
+  "components": [
+   "氵",
+   "肴"
+  ]
+ },
+ {
+  "char": "濁",
+  "components": [
+   "氵",
+   "蜀"
+  ]
+ },
+ {
+  "char": "焰",
+  "components": [
+   "火",
+   "臽"
+  ]
+ },
+ {
+  "char": "伙",
+  "components": [
+   "亻",
+   "火"
+  ]
+ },
+ {
+  "char": "伴",
+  "components": [
+   "亻",
+   "半"
+  ]
+ },
+ {
+  "char": "豁",
+  "components": [
+   "害",
+   "谷"
+  ]
+ },
+ {
+  "char": "飢",
+  "components": [
+   "飠",
+   "几"
+  ]
+ },
+ {
+  "char": "畸",
+  "components": [
+   "田",
+   "奇"
+  ]
+ },
+ {
+  "char": "祥",
+  "components": [
+   "礻",
+   "羊"
+  ]
+ },
+ {
+  "char": "汲",
+  "components": [
+   "氵",
+   "及"
+  ]
+ },
+ {
+  "char": "嫉",
+  "components": [
+   "女",
+   "疾"
+  ]
+ },
+ {
+  "char": "妒",
+  "components": [
+   "女",
+   "户"
+  ]
+ },
+ {
+  "char": "暨",
+  "components": [
+   "既",
+   "旦"
+  ]
+ },
+ {
+  "char": "劑",
+  "components": [
+   "齊",
+   "刂"
+  ]
+ },
+ {
+  "char": "祭",
+  "components": [
+   "𠂊",
+   "冫",
+   "示"
+  ]
+ },
+ {
+  "char": "祀",
+  "components": [
+   "礻",
+   "巳"
+  ]
+ },
+ {
+  "char": "傢",
+  "components": [
+   "亻",
+   "家"
+  ]
+ },
+ {
+  "char": "枷",
+  "components": [
+   "木",
+   "加"
+  ]
+ },
+ {
+  "char": "若",
+  "components": [
+   "艹",
+   "右"
+  ]
+ },
+ {
+  "char": "煎",
+  "components": [
+   "前",
+   "灬"
+  ]
+ },
+ {
+  "char": "艱",
+  "components": [
+   "廿",
+   "口",
+   "夫",
+   "艮"
+  ]
+ },
+ {
+  "char": "鉅",
+  "components": [
+   "金",
+   "巨"
+  ]
+ },
+ {
+  "char": "賤",
+  "components": [
+   "貝",
+   "戔"
+  ]
+ },
+ {
+  "char": "濺",
+  "components": [
+   "氵",
+   "賤"
+  ]
+ },
+ {
+  "char": "焦",
+  "components": [
+   "隹",
+   "灬"
+  ]
+ },
+ {
+  "char": "攪",
+  "components": [
+   "扌",
+   "覺"
+  ]
+ },
+ {
+  "char": "轎",
+  "components": [
+   "車",
+   "喬"
+  ]
+ },
+ {
+  "char": "誨",
+  "components": [
+   "言",
+   "每"
+  ]
+ },
+ {
+  "char": "皆",
+  "components": [
+   "比",
+   "白"
+  ]
+ },
+ {
+  "char": "坊",
+  "components": [
+   "土",
+   "方"
+  ]
+ },
+ {
+  "char": "洽",
+  "components": [
+   "氵",
+   "合"
+  ]
+ },
+ {
+  "char": "揭",
+  "components": [
+   "扌",
+   "曷"
+  ]
+ },
+ {
+  "char": "儉",
+  "components": [
+   "亻",
+   "僉"
+  ]
+ },
+ {
+  "char": "竭",
+  "components": [
+   "立",
+   "曷"
+  ]
+ },
+ {
+  "char": "捷",
+  "components": [
+   "扌",
+   "疌"
+  ]
+ },
+ {
+  "char": "剖",
+  "components": [
+   "咅",
+   "刂"
+  ]
+ },
+ {
+  "char": "藉",
+  "components": [
+   "艹",
+   "耤"
+  ]
+ },
+ {
+  "char": "津",
+  "components": [
+   "氵",
+   "聿"
+  ]
+ },
+ {
+  "char": "謹",
+  "components": [
+   "言",
+   "堇"
+  ]
+ },
+ {
+  "char": "勁",
+  "components": [
+   "巠",
+   "力"
+  ]
+ },
+ {
+  "char": "晉",
+  "components": [
+   "一",
+   "厸",
+   "一",
+   "日"
+  ]
+ },
+ {
+  "char": "髓",
+  "components": [
+   "骨",
+   "遀"
+  ]
+ },
+ {
+  "char": "緻",
+  "components": [
+   "糹",
+   "致"
+  ]
+ },
+ {
+  "char": "鯨",
+  "components": [
+   "魚",
+   "京"
+  ]
+ },
+ {
+  "char": "惕",
+  "components": [
+   "忄",
+   "易"
+  ]
+ },
+ {
+  "char": "揪",
+  "components": [
+   "扌",
+   "秋"
+  ]
+ },
+ {
+  "char": "沮",
+  "components": [
+   "氵",
+   "且"
+  ]
+ },
+ {
+  "char": "抉",
+  "components": [
+   "扌",
+   "夬"
+  ]
+ },
+ {
+  "char": "勻",
+  "components": [
+   "勹",
+   "二"
+  ]
+ },
+ {
+  "char": "閥",
+  "components": [
+   "門",
+   "伐"
+  ]
+ },
+ {
+  "char": "艦",
+  "components": [
+   "舟",
+   "監"
+  ]
+ },
+ {
+  "char": "闢",
+  "components": [
+   "門",
+   "辟"
+  ]
+ },
+ {
+  "char": "啟",
+  "components": [
+   "启",
+   "攵"
+  ]
+ },
+ {
+  "char": "慷",
+  "components": [
+   "忄",
+   "康"
+  ]
+ },
+ {
+  "char": "慨",
+  "components": [
+   "忄",
+   "既"
+  ]
+ },
+ {
+  "char": "扛",
+  "components": [
+   "扌",
+   "工"
+  ]
+ },
+ {
+  "char": "苛",
+  "components": [
+   "艹",
+   "可"
+  ]
+ },
+ {
+  "char": "吭",
+  "components": [
+   "口",
+   "亢"
+  ]
+ },
+ {
+  "char": "曠",
+  "components": [
+   "日",
+   "廣"
+  ]
+ },
+ {
+  "char": "懼",
+  "components": [
+   "忄",
+   "瞿"
+  ]
+ },
+ {
+  "char": "衷",
+  "components": [
+   "亠",
+   "中",
+   "𧘇"
+  ]
+ },
+ {
+  "char": "耀",
+  "components": [
+   "光",
+   "翟"
+  ]
+ },
+ {
+  "char": "妄",
+  "components": [
+   "亡",
+   "女"
+  ]
+ },
+ {
+  "char": "礦",
+  "components": [
+   "石",
+   "廣"
+  ]
+ },
+ {
+  "char": "昆",
+  "components": [
+   "日",
+   "比"
+  ]
+ },
+ {
+  "char": "捆",
+  "components": [
+   "扌",
+   "困"
+  ]
+ },
+ {
+  "char": "臘",
+  "components": [
+   "月",
+   "巤"
+  ]
+ },
+ {
+  "char": "欄",
+  "components": [
+   "木",
+   "闌"
+  ]
+ },
+ {
+  "char": "攔",
+  "components": [
+   "扌",
+   "闌"
+  ]
+ },
+ {
+  "char": "惰",
+  "components": [
+   "忄",
+   "左",
+   "月"
+  ]
+ },
+ {
+  "char": "鼠",
+  "components": [
+   "臼"
+  ]
+ },
+ {
+  "char": "雷",
+  "components": [
+   "雨",
+   "田"
+  ]
+ },
+ {
+  "char": "勒",
+  "components": [
+   "革",
+   "力"
+  ]
+ },
+ {
+  "char": "哩",
+  "components": [
+   "口",
+   "里"
+  ]
+ },
+ {
+  "char": "黎",
+  "components": [
+   "𥝢",
+   "人",
+   "氺"
+  ]
+ },
+ {
+  "char": "罹",
+  "components": [
+   "罒",
+   "惟"
+  ]
+ },
+ {
+  "char": "弊",
+  "components": [
+   "敝",
+   "廾"
+  ]
+ },
+ {
+  "char": "盟",
+  "components": [
+   "明",
+   "皿"
+  ]
+ },
+ {
+  "char": "繫",
+  "components": [
+   "𣪠",
+   "糸"
+  ]
+ },
+ {
+  "char": "廉",
+  "components": [
+   "广",
+   "兼"
+  ]
+ },
+ {
+  "char": "龐",
+  "components": [
+   "广",
+   "龍"
+  ]
+ },
+ {
+  "char": "譜",
+  "components": [
+   "言",
+   "普"
+  ]
+ },
+ {
+  "char": "遼",
+  "components": [
+   "辶",
+   "尞"
+  ]
+ },
+ {
+  "char": "鈴",
+  "components": [
+   "金",
+   "令"
+  ]
+ },
+ {
+  "char": "氓",
+  "components": [
+   "亡",
+   "民"
+  ]
+ },
+ {
+  "char": "柳",
+  "components": [
+   "木",
+   "卯"
+  ]
+ },
+ {
+  "char": "罩",
+  "components": [
+   "罒",
+   "卓"
+  ]
+ },
+ {
+  "char": "壟",
+  "components": [
+   "龍",
+   "土"
+  ]
+ },
+ {
+  "char": "漏",
+  "components": [
+   "氵",
+   "屚"
+  ]
+ },
+ {
+  "char": "爐",
+  "components": [
+   "火",
+   "盧"
+  ]
+ },
+ {
+  "char": "廓",
+  "components": [
+   "广",
+   "郭"
+  ]
+ },
+ {
+  "char": "倫",
+  "components": [
+   "亻",
+   "侖"
+  ]
+ },
+ {
+  "char": "淪",
+  "components": [
+   "氵",
+   "侖"
+  ]
+ },
+ {
+  "char": "陷",
+  "components": [
+   "阝",
+   "臽"
+  ]
+ },
+ {
+  "char": "卵",
+  "components": [
+   "𠂑",
+   "卪"
+  ]
+ },
+ {
+  "char": "囉",
+  "components": [
+   "口",
+   "羅"
+  ]
+ },
+ {
+  "char": "嗦",
+  "components": [
+   "口",
+   "索"
+  ]
+ },
+ {
+  "char": "鑼",
+  "components": [
+   "金",
+   "羅"
+  ]
+ },
+ {
+  "char": "邏",
+  "components": [
+   "辶",
+   "羅"
+  ]
+ },
+ {
+  "char": "魄",
+  "components": [
+   "白",
+   "鬼"
+  ]
+ },
+ {
+  "char": "駱",
+  "components": [
+   "馬",
+   "各"
+  ]
+ },
+ {
+  "char": "駝",
+  "components": [
+   "馬",
+   "它"
+  ]
+ },
+ {
+  "char": "驢",
+  "components": [
+   "馬",
+   "盧"
+  ]
+ },
+ {
+  "char": "鋁",
+  "components": [
+   "金",
+   "吕"
+  ]
+ },
+ {
+  "char": "履",
+  "components": [
+   "尸",
+   "復"
+  ]
+ },
+ {
+  "char": "薯",
+  "components": [
+   "艹",
+   "署"
+  ]
+ },
+ {
+  "char": "伏",
+  "components": [
+   "亻",
+   "犬"
+  ]
+ },
+ {
+  "char": "邁",
+  "components": [
+   "辶",
+   "萬"
+  ]
+ },
+ {
+  "char": "瞞",
+  "components": [
+   "目",
+   "㒼"
+  ]
+ },
+ {
+  "char": "蠻",
+  "components": [
+   "䜌",
+   "虫"
+  ]
+ },
+ {
+  "char": "蔓",
+  "components": [
+   "艹",
+   "曼"
+  ]
+ },
+ {
+  "char": "茫",
+  "components": [
+   "艹",
+   "汒"
+  ]
+ },
+ {
+  "char": "茂",
+  "components": [
+   "艹",
+   "戊"
+  ]
+ },
+ {
+  "char": "枚",
+  "components": [
+   "木",
+   "攵"
+  ]
+ },
+ {
+  "char": "眉",
+  "components": [
+   "𠃜",
+   "目"
+  ]
+ },
+ {
+  "char": "悶",
+  "components": [
+   "門",
+   "心"
+  ]
+ },
+ {
+  "char": "蒙",
+  "components": [
+   "艹",
+   "冡"
+  ]
+ },
+ {
+  "char": "謎",
+  "components": [
+   "言",
+   "迷"
+  ]
+ },
+ {
+  "char": "惑",
+  "components": [
+   "或",
+   "心"
+  ]
+ },
+ {
+  "char": "彌",
+  "components": [
+   "弓",
+   "爾"
+  ]
+ },
+ {
+  "char": "冥",
+  "components": [
+   "冖",
+   "昗"
+  ]
+ },
+ {
+  "char": "綿",
+  "components": [
+   "糹",
+   "帛"
+  ]
+ },
+ {
+  "char": "疫",
+  "components": [
+   "疒",
+   "殳"
+  ]
+ },
+ {
+  "char": "魔",
+  "components": [
+   "麻",
+   "鬼"
+  ]
+ },
+ {
+  "char": "墨",
+  "components": [
+   "黑",
+   "土"
+  ]
+ },
+ {
+  "char": "契",
+  "components": [
+   "㓞",
+   "大"
+  ]
+ },
+ {
+  "char": "畝",
+  "components": [
+   "亩",
+   "久"
+  ]
+ },
+ {
+  "char": "沐",
+  "components": [
+   "氵",
+   "木"
+  ]
+ },
+ {
+  "char": "睹",
+  "components": [
+   "目",
+   "者"
+  ]
+ },
+ {
+  "char": "牧",
+  "components": [
+   "牛",
+   "攵"
+  ]
+ },
+ {
+  "char": "募",
+  "components": [
+   "莫",
+   "力"
+  ]
+ },
+ {
+  "char": "乃",
+  "components": [
+   "𠄎",
+   "丿"
+  ]
+ },
+ {
+  "char": "囊",
+  "components": [
+   "一",
+   "中",
+   "冖",
+   "吅",
+   "𠀎",
+   "𧘇"
+  ]
+ },
+ {
+  "char": "閣",
+  "components": [
+   "門",
+   "各"
+  ]
+ },
+ {
+  "char": "涵",
+  "components": [
+   "氵",
+   "函"
+  ]
+ },
+ {
+  "char": "凝",
+  "components": [
+   "冫",
+   "疑"
+  ]
+ },
+ {
+  "char": "扭",
+  "components": [
+   "扌",
+   "丑"
+  ]
+ },
+ {
+  "char": "奴",
+  "components": [
+   "女",
+   "又"
+  ]
+ },
+ {
+  "char": "隸",
+  "components": [
+   "柰",
+   "隶"
+  ]
+ },
+ {
+  "char": "挪",
+  "components": [
+   "扌",
+   "那"
+  ]
+ },
+ {
+  "char": "懦",
+  "components": [
+   "忄",
+   "需"
+  ]
+ },
+ {
+  "char": "虐",
+  "components": [
+   "虍",
+   "匚",
+   "一"
+  ]
+ },
+ {
+  "char": "歐",
+  "components": [
+   "區",
+   "欠"
+  ]
+ },
+ {
+  "char": "趴",
+  "components": [
+   "𧾷",
+   "八"
+  ]
+ },
+ {
+  "char": "遣",
+  "components": [
+   "辶",
+   "𠳋"
+  ]
+ },
+ {
+  "char": "拋",
+  "components": [
+   "扌",
+   "𡯄"
+  ]
+ },
+ {
+  "char": "沫",
+  "components": [
+   "氵",
+   "末"
+  ]
+ },
+ {
+  "char": "漆",
+  "components": [
+   "氵",
+   "桼"
+  ]
+ },
+ {
+  "char": "蓬",
+  "components": [
+   "艹",
+   "逢"
+  ]
+ },
+ {
+  "char": "勃",
+  "components": [
+   "孛",
+   "力"
+  ]
+ },
+ {
+  "char": "憊",
+  "components": [
+   "備",
+   "心"
+  ]
+ },
+ {
+  "char": "譬",
+  "components": [
+   "辟",
+   "言"
+  ]
+ },
+ {
+  "char": "乒",
+  "components": [
+   "丘",
+   "丿"
+  ]
+ },
+ {
+  "char": "乓",
+  "components": [
+   "丘",
+   "丶"
+  ]
+ },
+ {
+  "char": "樸",
+  "components": [
+   "木",
+   "菐"
+  ]
+ },
+ {
+  "char": "曝",
+  "components": [
+   "日",
+   "暴"
+  ]
+ },
+ {
+  "char": "淒",
+  "components": [
+   "氵",
+   "妻"
+  ]
+ },
+ {
+  "char": "侮",
+  "components": [
+   "亻",
+   "每"
+  ]
+ },
+ {
+  "char": "幟",
+  "components": [
+   "巾",
+   "戠"
+  ]
+ },
+ {
+  "char": "乞",
+  "components": [
+   "𠂉",
+   "乙"
+  ]
+ },
+ {
+  "char": "恰",
+  "components": [
+   "忄",
+   "合"
+  ]
+ },
+ {
+  "char": "遜",
+  "components": [
+   "辶",
+   "孫"
+  ]
+ },
+ {
+  "char": "潛",
+  "components": [
+   "氵",
+   "朁"
+  ]
+ },
+ {
+  "char": "虔",
+  "components": [
+   "虍",
+   "文"
+  ]
+ },
+ {
+  "char": "樑",
+  "components": [
+   "木",
+   "梁"
+  ]
+ },
+ {
+  "char": "俏",
+  "components": [
+   "亻",
+   "肖"
+  ]
+ },
+ {
+  "char": "翹",
+  "components": [
+   "堯",
+   "羽"
+  ]
+ },
+ {
+  "char": "峭",
+  "components": [
+   "山",
+   "肖"
+  ]
+ },
+ {
+  "char": "竊",
+  "components": [
+   "穴",
+   "釆",
+   "⺊",
+   "𠔿",
+   "禸"
+  ]
+ },
+ {
+  "char": "賊",
+  "components": [
+   "貝",
+   "戎"
+  ]
+ },
+ {
+  "char": "欽",
+  "components": [
+   "金",
+   "欠"
+  ]
+ },
+ {
+  "char": "翠",
+  "components": [
+   "羽",
+   "卒"
+  ]
+ },
+ {
+  "char": "蛙",
+  "components": [
+   "虫",
+   "圭"
+  ]
+ },
+ {
+  "char": "蔑",
+  "components": [
+   "𦭝",
+   "戍"
+  ]
+ },
+ {
+  "char": "侶",
+  "components": [
+   "亻",
+   "呂"
+  ]
+ },
+ {
+  "char": "陵",
+  "components": [
+   "阝",
+   "夌"
+  ]
+ },
+ {
+  "char": "趨",
+  "components": [
+   "走",
+   "芻"
+  ]
+ },
+ {
+  "char": "渠",
+  "components": [
+   "洰",
+   "木"
+  ]
+ },
+ {
+  "char": "悅",
+  "components": [
+   "忄",
+   "兌"
+  ]
+ },
+ {
+  "char": "泉",
+  "components": [
+   "白",
+   "水"
+  ]
+ },
+ {
+  "char": "嚷",
+  "components": [
+   "口",
+   "襄"
+  ]
+ },
+ {
+  "char": "饒",
+  "components": [
+   "飠",
+   "堯"
+  ]
+ },
+ {
+  "char": "仁",
+  "components": [
+   "亻",
+   "二"
+  ]
+ },
+ {
+  "char": "溶",
+  "components": [
+   "氵",
+   "容"
+  ]
+ },
+ {
+  "char": "譽",
+  "components": [
+   "與",
+   "言"
+  ]
+ },
+ {
+  "char": "揉",
+  "components": [
+   "扌",
+   "柔"
+  ]
+ },
+ {
+  "char": "儒",
+  "components": [
+   "亻",
+   "需"
+  ]
+ },
+ {
+  "char": "撒",
+  "components": [
+   "扌",
+   "散"
+  ]
+ },
+ {
+  "char": "謊",
+  "components": [
+   "言",
+   "荒"
+  ]
+ },
+ {
+  "char": "灑",
+  "components": [
+   "氵",
+   "麗"
+  ]
+ },
+ {
+  "char": "嗓",
+  "components": [
+   "口",
+   "桑"
+  ]
+ },
+ {
+  "char": "澤",
+  "components": [
+   "氵",
+   "睪"
+  ]
+ },
+ {
+  "char": "剎",
+  "components": [
+   "𣏂",
+   "刂"
+  ]
+ },
+ {
+  "char": "啞",
+  "components": [
+   "口",
+   "亞"
+  ]
+ },
+ {
+  "char": "爍",
+  "components": [
+   "火",
+   "樂"
+  ]
+ },
+ {
+  "char": "擅",
+  "components": [
+   "扌",
+   "亶"
+  ]
+ },
+ {
+  "char": "榷",
+  "components": [
+   "木",
+   "隺"
+  ]
+ },
+ {
+  "char": "旬",
+  "components": [
+   "勹",
+   "日"
+  ]
+ },
+ {
+  "char": "奢",
+  "components": [
+   "大",
+   "者"
+  ]
+ },
+ {
+  "char": "侈",
+  "components": [
+   "亻",
+   "多"
+  ]
+ },
+ {
+  "char": "滲",
+  "components": [
+   "氵",
+   "參"
+  ]
+ },
+ {
+  "char": "賢",
+  "components": [
+   "臤",
+   "貝"
+  ]
+ },
+ {
+  "char": "蹤",
+  "components": [
+   "𧾷",
+   "從"
+  ]
+ },
+ {
+  "char": "屍",
+  "components": [
+   "尸",
+   "死"
+  ]
+ },
+ {
+  "char": "髦",
+  "components": [
+   "髟",
+   "毛"
+  ]
+ },
+ {
+  "char": "踐",
+  "components": [
+   "𧾷",
+   "戔"
+  ]
+ },
+ {
+  "char": "屎",
+  "components": [
+   "尸",
+   "米"
+  ]
+ },
+ {
+  "char": "喚",
+  "components": [
+   "口",
+   "奐"
+  ]
+ },
+ {
+  "char": "仕",
+  "components": [
+   "亻",
+   "士"
+  ]
+ },
+ {
+  "char": "逝",
+  "components": [
+   "辶",
+   "折"
+  ]
+ },
+ {
+  "char": "嗜",
+  "components": [
+   "口",
+   "耆"
+  ]
+ },
+ {
+  "char": "狩",
+  "components": [
+   "犭",
+   "守"
+  ]
+ },
+ {
+  "char": "梳",
+  "components": [
+   "木",
+   "㐬"
+  ]
+ },
+ {
+  "char": "縛",
+  "components": [
+   "糹",
+   "尃"
+  ]
+ },
+ {
+  "char": "苗",
+  "components": [
+   "艹",
+   "田"
+  ]
+ },
+ {
+  "char": "霜",
+  "components": [
+   "雨",
+   "相"
+  ]
+ },
+ {
+  "char": "爽",
+  "components": [
+   "大",
+   "㸚"
+  ]
+ },
+ {
+  "char": "稻",
+  "components": [
+   "禾",
+   "舀"
+  ]
+ },
+ {
+  "char": "晶",
+  "components": [
+   "日",
+   "昍"
+  ]
+ },
+ {
+  "char": "蒸",
+  "components": [
+   "艹",
+   "烝"
+  ]
+ },
+ {
+  "char": "瞬",
+  "components": [
+   "目",
+   "舜"
+  ]
+ },
+ {
+  "char": "斯",
+  "components": [
+   "其",
+   "斤"
+  ]
+ },
+ {
+  "char": "賜",
+  "components": [
+   "貝",
+   "易"
+  ]
+ },
+ {
+  "char": "松",
+  "components": [
+   "木",
+   "公"
+  ]
+ },
+ {
+  "char": "慫",
+  "components": [
+   "從",
+   "心"
+  ]
+ },
+ {
+  "char": "恿",
+  "components": [
+   "甬",
+   "心"
+  ]
+ },
+ {
+  "char": "搜",
+  "components": [
+   "扌",
+   "叟"
+  ]
+ },
+ {
+  "char": "塑",
+  "components": [
+   "朔",
+   "土"
+  ]
+ },
+ {
+  "char": "膠",
+  "components": [
+   "月",
+   "翏"
+  ]
+ },
+ {
+  "char": "隧",
+  "components": [
+   "阝",
+   "遂"
+  ]
+ },
+ {
+  "char": "瑣",
+  "components": [
+   "王",
+   "𧴪"
+  ]
+ },
+ {
+  "char": "牠",
+  "components": [
+   "牛",
+   "也"
+  ]
+ },
+ {
+  "char": "塔",
+  "components": [
+   "土",
+   "荅"
+  ]
+ },
+ {
+  "char": "貪",
+  "components": [
+   "今",
+   "貝"
+  ]
+ },
+ {
+  "char": "痰",
+  "components": [
+   "疒",
+   "炎"
+  ]
+ },
+ {
+  "char": "坦",
+  "components": [
+   "土",
+   "旦"
+  ]
+ },
+ {
+  "char": "倘",
+  "components": [
+   "亻",
+   "尚"
+  ]
+ },
+ {
+  "char": "汰",
+  "components": [
+   "氵",
+   "太"
+  ]
+ },
+ {
+  "char": "剔",
+  "components": [
+   "易",
+   "刂"
+  ]
+ },
+ {
+  "char": "啼",
+  "components": [
+   "口",
+   "帝"
+  ]
+ },
+ {
+  "char": "添",
+  "components": [
+   "氵",
+   "忝"
+  ]
+ },
+ {
+  "char": "滯",
+  "components": [
+   "氵",
+   "帶"
+  ]
+ },
+ {
+  "char": "緝",
+  "components": [
+   "糹",
+   "咠"
+  ]
+ },
+ {
+  "char": "兀",
+  "components": [
+   "一",
+   "儿"
+  ]
+ },
+ {
+  "char": "壤",
+  "components": [
+   "土",
+   "襄"
+  ]
+ },
+ {
+  "char": "頑",
+  "components": [
+   "元",
+   "頁"
+  ]
+ },
+ {
+  "char": "挽",
+  "components": [
+   "扌",
+   "免"
+  ]
+ },
+ {
+  "char": "惋",
+  "components": [
+   "忄",
+   "宛"
+  ]
+ },
+ {
+  "char": "旺",
+  "components": [
+   "日",
+   "王"
+  ]
+ },
+ {
+  "char": "萎",
+  "components": [
+   "艹",
+   "委"
+  ]
+ },
+ {
+  "char": "胃",
+  "components": [
+   "田",
+   "月"
+  ]
+ },
+ {
+  "char": "馴",
+  "components": [
+   "馬",
+   "川"
+  ]
+ },
+ {
+  "char": "瘟",
+  "components": [
+   "疒",
+   "昷"
+  ]
+ },
+ {
+  "char": "壇",
+  "components": [
+   "土",
+   "亶"
+  ]
+ },
+ {
+  "char": "紊",
+  "components": [
+   "文",
+   "糸"
+  ]
+ },
+ {
+  "char": "烏",
+  "components": [
+   "灬"
+  ]
+ },
+ {
+  "char": "鴉",
+  "components": [
+   "牙",
+   "鳥"
+  ]
+ },
+ {
+  "char": "辱",
+  "components": [
+   "辰",
+   "寸"
+  ]
+ },
+ {
+  "char": "溪",
+  "components": [
+   "氵",
+   "奚"
+  ]
+ },
+ {
+  "char": "錫",
+  "components": [
+   "金",
+   "易"
+  ]
+ },
+ {
+  "char": "昔",
+  "components": [
+   "龷",
+   "日"
+  ]
+ },
+ {
+  "char": "瑕",
+  "components": [
+   "王",
+   "叚"
+  ]
+ },
+ {
+  "char": "疵",
+  "components": [
+   "疒",
+   "此"
+  ]
+ },
+ {
+  "char": "狹",
+  "components": [
+   "犭",
+   "夾"
+  ]
+ },
+ {
+  "char": "掀",
+  "components": [
+   "扌",
+   "欣"
+  ]
+ },
+ {
+  "char": "驅",
+  "components": [
+   "馬",
+   "區"
+  ]
+ },
+ {
+  "char": "艶",
+  "components": [
+   "豊",
+   "色"
+  ]
+ },
+ {
+  "char": "纖",
+  "components": [
+   "糹",
+   "韱"
+  ]
+ },
+ {
+  "char": "憲",
+  "components": [
+   "𫲸",
+   "罒",
+   "心"
+  ]
+ },
+ {
+  "char": "鑲",
+  "components": [
+   "金",
+   "襄"
+  ]
+ },
+ {
+  "char": "嚮",
+  "components": [
+   "鄉",
+   "向"
+  ]
+ },
+ {
+  "char": "瀟",
+  "components": [
+   "氵",
+   "蕭"
+  ]
+ },
+ {
+  "char": "逍",
+  "components": [
+   "辶",
+   "肖"
+  ]
+ },
+ {
+  "char": "遙",
+  "components": [
+   "辶",
+   "䍃"
+  ]
+ },
+ {
+  "char": "忠",
+  "components": [
+   "中",
+   "心"
+  ]
+ },
+ {
+  "char": "嘻",
+  "components": [
+   "口",
+   "喜"
+  ]
+ },
+ {
+  "char": "洩",
+  "components": [
+   "氵",
+   "曳"
+  ]
+ },
+ {
+  "char": "胸",
+  "components": [
+   "月",
+   "匈"
+  ]
+ },
+ {
+  "char": "穎",
+  "components": [
+   "匕",
+   "禾",
+   "頁"
+  ]
+ },
+ {
+  "char": "賴",
+  "components": [
+   "束",
+   "負"
+  ]
+ },
+ {
+  "char": "辰",
+  "components": [
+   "厂",
+   "二",
+   "𠄌",
+   "乀",
+   "丿"
+  ]
+ },
+ {
+  "char": "隆",
+  "components": [
+   "阝",
+   "㚅"
+  ]
+ },
+ {
+  "char": "繡",
+  "components": [
+   "糹",
+   "肅"
+  ]
+ },
+ {
+  "char": "酗",
+  "components": [
+   "酉",
+   "凶"
+  ]
+ },
+ {
+  "char": "敘",
+  "components": [
+   "余",
+   "攵"
+  ]
+ },
+ {
+  "char": "旋",
+  "components": [
+   "方",
+   "𭻾"
+  ]
+ },
+ {
+  "char": "崖",
+  "components": [
+   "山",
+   "厓"
+  ]
+ },
+ {
+  "char": "巡",
+  "components": [
+   "辶",
+   "巛"
+  ]
+ },
+ {
+  "char": "詢",
+  "components": [
+   "言",
+   "旬"
+  ]
+ },
+ {
+  "char": "芽",
+  "components": [
+   "艹",
+   "牙"
+  ]
+ },
+ {
+  "char": "亞",
+  "components": [
+   "一",
+   "一"
+  ]
+ },
+ {
+  "char": "淹",
+  "components": [
+   "氵",
+   "奄"
+  ]
+ },
+ {
+  "char": "岩",
+  "components": [
+   "山",
+   "石"
+  ]
+ },
+ {
+  "char": "燕",
+  "components": [
+   "廿",
+   "北",
+   "口",
+   "灬"
+  ]
+ },
+ {
+  "char": "窩",
+  "components": [
+   "穴",
+   "咼"
+  ]
+ },
+ {
+  "char": "窯",
+  "components": [
+   "穴",
+   "羔"
+  ]
+ },
+ {
+  "char": "晃",
+  "components": [
+   "日",
+   "光"
+  ]
+ },
+ {
+  "char": "療",
+  "components": [
+   "疒",
+   "尞"
+  ]
+ },
+ {
+  "char": "咦",
+  "components": [
+   "口",
+   "夷"
+  ]
+ },
+ {
+  "char": "遺",
+  "components": [
+   "辶",
+   "貴"
+  ]
+ },
+ {
+  "char": "憾",
+  "components": [
+   "忄",
+   "感"
+  ]
+ },
+ {
+  "char": "倚",
+  "components": [
+   "亻",
+   "奇"
+  ]
+ },
+ {
+  "char": "亦",
+  "components": [
+   "亠"
+  ]
+ },
+ {
+  "char": "抑",
+  "components": [
+   "扌",
+   "卬"
+  ]
+ },
+ {
+  "char": "毅",
+  "components": [
+   "豙",
+   "殳"
+  ]
+ },
+ {
+  "char": "翌",
+  "components": [
+   "羽",
+   "立"
+  ]
+ },
+ {
+  "char": "擎",
+  "components": [
+   "敬",
+   "手"
+  ]
+ },
+ {
+  "char": "隱",
+  "components": [
+   "阝",
+   "㥯"
+  ]
+ },
+ {
+  "char": "櫻",
+  "components": [
+   "木",
+   "嬰"
+  ]
+ },
+ {
+  "char": "鷹",
+  "components": [
+   "䧹",
+   "鳥"
+  ]
+ },
+ {
+  "char": "唷",
+  "components": [
+   "口",
+   "育"
+  ]
+ },
+ {
+  "char": "湧",
+  "components": [
+   "氵",
+   "勇"
+  ]
+ },
+ {
+  "char": "踴",
+  "components": [
+   "𧾷",
+   "勇"
+  ]
+ },
+ {
+  "char": "悠",
+  "components": [
+   "攸",
+   "心"
+  ]
+ },
+ {
+  "char": "鈾",
+  "components": [
+   "金",
+   "由"
+  ]
+ },
+ {
+  "char": "誘",
+  "components": [
+   "言",
+   "秀"
+  ]
+ },
+ {
+  "char": "幼",
+  "components": [
+   "幺",
+   "力"
+  ]
+ },
+ {
+  "char": "稚",
+  "components": [
+   "禾",
+   "隹"
+  ]
+ },
+ {
+  "char": "逾",
+  "components": [
+   "辶",
+   "俞"
+  ]
+ },
+ {
+  "char": "愚",
+  "components": [
+   "禺",
+   "心"
+  ]
+ },
+ {
+  "char": "蠢",
+  "components": [
+   "春",
+   "䖵"
+  ]
+ },
+ {
+  "char": "輿",
+  "components": [
+   "𦥑",
+   "一",
+   "八",
+   "車"
+  ]
+ },
+ {
+  "char": "漁",
+  "components": [
+   "氵",
+   "魚"
+  ]
+ },
+ {
+  "char": "宇",
+  "components": [
+   "宀",
+   "于"
+  ]
+ },
+ {
+  "char": "宙",
+  "components": [
+   "宀",
+   "由"
+  ]
+ },
+ {
+  "char": "愈",
+  "components": [
+   "俞",
+   "心"
+  ]
+ },
+ {
+  "char": "醞",
+  "components": [
+   "酉",
+   "𥁕"
+  ]
+ },
+ {
+  "char": "釀",
+  "components": [
+   "酉",
+   "襄"
+  ]
+ },
+ {
+  "char": "栽",
+  "components": [
+   "𢦏",
+   "木"
+  ]
+ },
+ {
+  "char": "嘆",
+  "components": [
+   "口",
+   "廿",
+   "口",
+   "夫"
+  ]
+ },
+ {
+  "char": "贓",
+  "components": [
+   "貝",
+   "臧"
+  ]
+ },
+ {
+  "char": "扎",
+  "components": [
+   "扌",
+   "乚"
+  ]
+ },
+ {
+  "char": "沾",
+  "components": [
+   "氵",
+   "占"
+  ]
+ },
+ {
+  "char": "盞",
+  "components": [
+   "戔",
+   "皿"
+  ]
+ },
+ {
+  "char": "嶄",
+  "components": [
+   "山",
+   "斬"
+  ]
+ },
+ {
+  "char": "顫",
+  "components": [
+   "亶",
+   "頁"
+  ]
+ },
+ {
+  "char": "兢",
+  "components": [
+   "克",
+   "克"
+  ]
+ },
+ {
+  "char": "篷",
+  "components": [
+   "竹",
+   "逢"
+  ]
+ },
+ {
+  "char": "沼",
+  "components": [
+   "氵",
+   "召"
+  ]
+ },
+ {
+  "char": "遮",
+  "components": [
+   "辶",
+   "庶"
+  ]
+ },
+ {
+  "char": "蔽",
+  "components": [
+   "艹",
+   "敝"
+  ]
+ },
+ {
+  "char": "灸",
+  "components": [
+   "久",
+   "火"
+  ]
+ },
+ {
+  "char": "鎮",
+  "components": [
+   "金",
+   "真"
+  ]
+ },
+ {
+  "char": "振",
+  "components": [
+   "扌",
+   "辰"
+  ]
+ },
+ {
+  "char": "掙",
+  "components": [
+   "扌",
+   "爭"
+  ]
+ },
+ {
+  "char": "券",
+  "components": [
+   "龹",
+   "刀"
+  ]
+ },
+ {
+  "char": "脂",
+  "components": [
+   "月",
+   "旨"
+  ]
+ },
+ {
+  "char": "肪",
+  "components": [
+   "月",
+   "方"
+  ]
+ },
+ {
+  "char": "庸",
+  "components": [
+   "广",
+   "𬎾"
+  ]
+ },
+ {
+  "char": "皺",
+  "components": [
+   "芻",
+   "皮"
+  ]
+ },
+ {
+  "char": "株",
+  "components": [
+   "木",
+   "朱"
+  ]
+ },
+ {
+  "char": "諸",
+  "components": [
+   "言",
+   "者"
+  ]
+ },
+ {
+  "char": "翁",
+  "components": [
+   "公",
+   "羽"
+  ]
+ },
+ {
+  "char": "宰",
+  "components": [
+   "宀",
+   "辛"
+  ]
+ },
+ {
+  "char": "旨",
+  "components": [
+   "匕",
+   "日"
+  ]
+ },
+ {
+  "char": "軸",
+  "components": [
+   "車",
+   "由"
+  ]
+ },
+ {
+  "char": "囑",
+  "components": [
+   "口",
+   "屬"
+  ]
+ },
+ {
+  "char": "矚",
+  "components": [
+   "目",
+   "屬"
+  ]
+ },
+ {
+  "char": "柱",
+  "components": [
+   "木",
+   "主"
+  ]
+ },
+ {
+  "char": "佇",
+  "components": [
+   "亻",
+   "宁"
+  ]
+ },
+ {
+  "char": "駐",
+  "components": [
+   "馬",
+   "主"
+  ]
+ },
+ {
+  "char": "磚",
+  "components": [
+   "石",
+   "專"
+  ]
+ },
+ {
+  "char": "撰",
+  "components": [
+   "扌",
+   "巽"
+  ]
+ },
+ {
+  "char": "莊",
+  "components": [
+   "艹",
+   "壯"
+  ]
+ },
+ {
+  "char": "潢",
+  "components": [
+   "氵",
+   "黄"
+  ]
+ },
+ {
+  "char": "卓",
+  "components": [
+   "⺊",
+   "早"
+  ]
+ },
+ {
+  "char": "酌",
+  "components": [
+   "酉",
+   "勺"
+  ]
+ },
+ {
+  "char": "姿",
+  "components": [
+   "次",
+   "女"
+  ]
+ },
+ {
+  "char": "豪",
+  "components": [
+   "亠",
+   "口",
+   "冖",
+   "豕"
+  ]
+ },
+ {
+  "char": "廊",
+  "components": [
+   "广",
+   "郎"
+  ]
+ },
+ {
+  "char": "揍",
+  "components": [
+   "扌",
+   "奏"
+  ]
+ },
+ {
+  "char": "賃",
+  "components": [
+   "任",
+   "貝"
+  ]
+ },
+ {
+  "char": "撓",
+  "components": [
+   "扌",
+   "堯"
+  ]
+ },
+ {
+  "char": "脣",
+  "components": [
+   "辰",
+   "月"
+  ]
+ },
+ {
+  "char": "銘",
+  "components": [
+   "金",
+   "名"
+  ]
+ }
+]
