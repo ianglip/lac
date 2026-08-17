@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import type { Pack } from "../../shared/schemas";
-import { api, clearToken, getToken, setToken } from "./api";
+import { api, ApiError, clearToken, getToken, setToken } from "./api";
 import { CourseView } from "./CourseView";
 import { HanziView } from "./HanziView";
 import { Home } from "./Home";
@@ -23,14 +23,13 @@ export function App() {
   const [view, setView] = useState<View>({ name: "home" });
 
   useEffect(() => {
-    if (!getToken()) {
-      setPhase("login");
-      return;
-    }
+    // A stored token or the session cookie (PIN login) can both authenticate.
     api("/api/health")
       .then(() => {
-        // refresh the cookie session so <audio> requests authenticate
-        void api("/api/session", { method: "POST", body: "{}" }).catch(() => {});
+        if (getToken()) {
+          // refresh the cookie session so <audio> requests authenticate
+          void api("/api/session", { method: "POST", body: "{}" }).catch(() => {});
+        }
         setPhase("ready");
       })
       .catch(() => {
@@ -108,26 +107,63 @@ export function App() {
   );
 }
 
+// Auto-submit the PIN once this many digits are entered.
+// (Ian: change this if you change the PIN length; the PIN value itself is a
+// Worker secret — update it with `npx wrangler secret put PIN`.)
+const PIN_LENGTH = 1;
+
+const isMobile = () =>
+  window.matchMedia("(pointer: coarse)").matches || window.innerWidth < 640;
+
 function Login({ onDone }: { onDone: () => void }) {
+  const [mode, setMode] = useState<"pin" | "token">(() => (isMobile() ? "pin" : "token"));
   const [value, setValue] = useState("");
-  const [error, setError] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
 
-  async function submit() {
-    if (!value.trim() || busy) return;
+  async function submitToken(raw: string) {
+    if (!raw.trim() || busy) return;
     setBusy(true);
-    setError(false);
-    setToken(value.trim());
+    setError(null);
+    setToken(raw.trim());
     try {
       await api("/api/health");
       await api("/api/session", { method: "POST", body: "{}" }).catch(() => {});
       onDone();
     } catch {
       clearToken();
-      setError(true);
+      setError("That token wasn't accepted.");
     } finally {
       setBusy(false);
     }
+  }
+
+  async function submitPin(pin: string) {
+    if (busy) return;
+    setBusy(true);
+    setError(null);
+    try {
+      await api("/api/session/pin", { method: "POST", body: JSON.stringify({ pin }) });
+      onDone();
+    } catch (err) {
+      setValue("");
+      const status = err instanceof ApiError ? err.status : 0;
+      setError(
+        status === 429
+          ? "Too many tries — locked for a few minutes."
+          : status === 404
+            ? "PIN login isn't set up."
+            : "Wrong PIN.",
+      );
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  function onPinChange(v: string) {
+    const digits = v.replace(/\D/g, "").slice(0, PIN_LENGTH);
+    setValue(digits);
+    if (digits.length >= PIN_LENGTH) void submitPin(digits);
   }
 
   return (
@@ -137,22 +173,52 @@ function Login({ onDone }: { onDone: () => void }) {
           lac
         </h1>
         <p className="mb-8 text-center text-sm text-muted">臺灣華語 · private access</p>
-        <input
-          type="password"
-          value={value}
-          onChange={(e) => setValue(e.target.value)}
-          onKeyDown={(e) => e.key === "Enter" && void submit()}
-          placeholder="Access token"
-          autoFocus
-          className="mb-3 w-full rounded-2xl border-2 border-line bg-panel px-4 py-3 text-ink outline-none placeholder:text-muted focus:border-green"
-        />
-        {error && <p className="mb-3 text-sm text-red">That token wasn't accepted.</p>}
+
+        {mode === "pin" ? (
+          <input
+            type="password"
+            inputMode="numeric"
+            autoComplete="one-time-code"
+            pattern="[0-9]*"
+            value={value}
+            onChange={(e) => onPinChange(e.target.value)}
+            placeholder="PIN"
+            autoFocus
+            disabled={busy}
+            className="mb-3 w-full rounded-2xl border-2 border-line bg-panel px-4 py-4 text-center text-3xl tracking-[0.5em] text-ink outline-none placeholder:text-lg placeholder:tracking-normal placeholder:text-muted focus:border-green"
+          />
+        ) : (
+          <>
+            <input
+              type="password"
+              value={value}
+              onChange={(e) => setValue(e.target.value)}
+              onKeyDown={(e) => e.key === "Enter" && void submitToken(value)}
+              placeholder="Access token"
+              autoFocus
+              className="mb-3 w-full rounded-2xl border-2 border-line bg-panel px-4 py-3 text-ink outline-none placeholder:text-muted focus:border-green"
+            />
+            <button
+              onClick={() => void submitToken(value)}
+              disabled={busy}
+              className="btn3d w-full rounded-2xl border-greenedge bg-green px-4 py-3 font-extrabold uppercase tracking-wide text-bg disabled:opacity-50"
+            >
+              Enter
+            </button>
+          </>
+        )}
+
+        {error && <p className="mb-3 text-center text-sm text-red">{error}</p>}
+
         <button
-          onClick={() => void submit()}
-          disabled={busy}
-          className="btn3d w-full rounded-2xl border-greenedge bg-green px-4 py-3 font-extrabold uppercase tracking-wide text-bg disabled:opacity-50"
+          onClick={() => {
+            setMode(mode === "pin" ? "token" : "pin");
+            setValue("");
+            setError(null);
+          }}
+          className="mx-auto mt-2 block text-sm text-muted underline"
         >
-          Enter
+          {mode === "pin" ? "Use access token instead" : "Use PIN instead"}
         </button>
       </div>
     </div>

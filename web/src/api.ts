@@ -13,11 +13,13 @@ export function clearToken(): void {
 }
 
 export async function api<T>(path: string, init?: RequestInit): Promise<T> {
+  const token = getToken();
   const res = await fetch(path, {
     ...init,
     headers: {
       ...(init?.headers ?? {}),
-      Authorization: `Bearer ${getToken() ?? ""}`,
+      // Cookie-only sessions (PIN login) send no Authorization header.
+      ...(token ? { Authorization: `Bearer ${token}` } : {}),
       ...(init?.body ? { "Content-Type": "application/json" } : {}),
     },
   });

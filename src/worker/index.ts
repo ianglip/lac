@@ -14,6 +14,7 @@ export type Env = {
   AUDIO: R2Bucket;
   ASSETS: Fetcher;
   ACCESS_TOKEN: string;
+  PIN?: string; // short mobile login PIN (worker secret); exchanges for the session cookie
   // Provider keys (worker secrets; optional until their phase lands)
   ANTHROPIC_API_KEY?: string;
   OPENAI_API_KEY?: string;
@@ -38,7 +39,10 @@ function cookieToken(c: { req: { header: (n: string) => string | undefined } }):
 
 // Every /api route requires the private access token (single-user app),
 // via Authorization: Bearer …  or the session cookie (for <audio> etc.).
+// /api/session/pin is the one unauthenticated route: it exchanges the PIN
+// for the session cookie.
 app.use("/api/*", async (c, next) => {
+  if (c.req.path === "/api/session/pin") return next();
   const header = c.req.header("authorization") ?? "";
   const bearer = header.replace(/^Bearer\s+/i, "");
   const token = bearer || cookieToken(c);
@@ -46,6 +50,37 @@ app.use("/api/*", async (c, next) => {
     return c.json({ error: "unauthorized" }, 401);
   }
   await next();
+});
+
+// PIN login (mobile): correct PIN sets the session cookie. Throttled — 5
+// misses locks the route for 10 minutes.
+app.post("/api/session/pin", async (c) => {
+  if (!c.env.PIN) return c.json({ error: "pin login not configured" }, 404);
+  const guardRow = await c.env.DB.prepare("SELECT value FROM settings WHERE key='pin.guard'")
+    .first<{ value: string }>();
+  const guard = guardRow ? (JSON.parse(guardRow.value) as { fails: number; until: number }) : { fails: 0, until: 0 };
+  const now = Math.floor(Date.now() / 1000);
+  if (guard.until > now) {
+    return c.json({ error: "locked", retryIn: guard.until - now }, 429);
+  }
+  const body = (await c.req.json().catch(() => null)) as { pin?: string } | null;
+  if (!body?.pin || !(await safeEqual(body.pin, c.env.PIN))) {
+    const fails = guard.fails + 1;
+    const next = fails >= 5 ? { fails: 0, until: now + 600 } : { fails, until: 0 };
+    await c.env.DB.prepare(
+      "INSERT INTO settings (key, value) VALUES ('pin.guard', ?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",
+    )
+      .bind(JSON.stringify(next))
+      .run();
+    return c.json({ error: "wrong pin" }, 401);
+  }
+  await c.env.DB.prepare("DELETE FROM settings WHERE key='pin.guard'").run();
+  const secure = new URL(c.req.url).protocol === "https:" ? "; Secure" : "";
+  c.header(
+    "Set-Cookie",
+    `${COOKIE}=${encodeURIComponent(c.env.ACCESS_TOKEN)}; HttpOnly${secure}; SameSite=Lax; Path=/; Max-Age=31536000`,
+  );
+  return c.json({ ok: true });
 });
 
 app.get("/api/health", (c) =>

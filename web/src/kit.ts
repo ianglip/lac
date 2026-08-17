@@ -26,8 +26,9 @@ export async function loadKit(id: number, rev: string): Promise<Pack> {
   }
 
   if (!buf) {
+    const token = getToken();
     const res = await fetch(url, {
-      headers: { Authorization: `Bearer ${getToken() ?? ""}` },
+      headers: token ? { Authorization: `Bearer ${token}` } : {},
     });
     if (!res.ok) throw new Error(`kit ${res.status}`);
     buf = await res.arrayBuffer();
