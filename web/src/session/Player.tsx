@@ -4,6 +4,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import type { Exercise, Pack } from "../../../shared/schemas";
 import { api } from "../api";
 import { CheckBar } from "../components/CheckBar";
+import { DeleteWordsModal, type DeletableWord } from "../components/DeleteWordsModal";
 import { ExerciseView, isCard, replayExercise, type Grade, type Wire } from "../components/exercises";
 import { playSfx, preloadSfx } from "../sfx";
 import { useSettings } from "../store";
@@ -27,6 +28,7 @@ export function Player({
   const [grade, setGrade] = useState<Grade | null>(null);
   const [nonce, setNonce] = useState(0); // remounts exercise on requeue repeats
   const [results, setResults] = useState<{ total: number; correct: number } | null>(null);
+  const [deleting, setDeleting] = useState(false);
   const wire = useRef<Wire>({ ready: false, grade: () => ({ correct: false }) });
   const [ready, setReady] = useState(false);
   const requeued = useRef<Set<number>>(new Set());
@@ -69,6 +71,20 @@ export function Player({
     }).catch(() => {});
   }
 
+  function advance(nextQueue: number[]) {
+    if (pos + 1 >= nextQueue.length) {
+      playSfx("complete");
+      setResults({ total: stats.current.answered, correct: stats.current.correct });
+      onComplete?.();
+      return;
+    }
+    setPos(pos + 1);
+    setStatus("active");
+    setGrade(null);
+    setReady(false);
+    setNonce((n) => n + 1);
+  }
+
   function cont() {
     if (!exercise) return;
     let nextQueue = queue;
@@ -91,22 +107,35 @@ export function Player({
         }),
       }).catch(() => {});
     }
-    if (pos + 1 >= nextQueue.length) {
-      playSfx("complete");
-      setResults({ total: stats.current.answered, correct: stats.current.correct });
-      onComplete?.();
-      return;
-    }
-    setPos(pos + 1);
-    setStatus("active");
-    setGrade(null);
-    setReady(false);
-    setNonce((n) => n + 1);
+    advance(nextQueue);
+  }
+
+  // "Idk": reveal the answer, counted as a miss (requeues + trains FSRS as a lapse).
+  function giveUp() {
+    if (!exercise || status !== "active" || card) return;
+    const g = wire.current.grade();
+    const forced = { ...g, correct: false, detail: { ...(g.detail ?? {}), idk: true } };
+    setGrade(forced);
+    setStatus("wrong");
+    playSfx("wrong");
+    stats.current.answered++;
+    void api("/api/attempts", {
+      method: "POST",
+      body: JSON.stringify({
+        packId,
+        exerciseId: exercise.id,
+        exerciseType: exercise.type,
+        itemIds: exercise.itemIds,
+        correct: false,
+        detail: forced.detail,
+      }),
+    }).catch(() => {});
   }
 
   // Keyboard: Enter check/continue, 1-9 tiles, R replay.
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
+      if (deleting) return;
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
       const submit = e.key === "Enter" || e.key === " ";
       if (results) {
@@ -186,7 +215,37 @@ export function Player({
         correctAnswer={grade?.correctAnswer}
         onCheck={check}
         onContinue={cont}
+        onIdk={giveUp}
+        onDelete={() => setDeleting(true)}
       />
+      {deleting && exercise && (
+        <DeleteWordsModal
+          words={exerciseWords(exercise)}
+          onCancel={() => setDeleting(false)}
+          onDone={(deletedAny) => {
+            setDeleting(false);
+            if (deletedAny) advance(queue);
+          }}
+        />
+      )}
     </div>
   );
+}
+
+const HAN_RE = /[㐀-鿿]/;
+
+/** The exercise's deletable words (unique Han tokens with glosses). */
+function exerciseWords(e: Exercise): DeletableWord[] {
+  const out = new Map<string, string | undefined>();
+  const addTok = (t?: { t?: string; g?: string }) => {
+    if (t?.t && HAN_RE.test(t.t) && !out.has(t.t)) out.set(t.t, t.g);
+  };
+  if ("sentence" in e) e.sentence.tokens.forEach(addTok);
+  if (e.type === "pattern_card") e.examples.forEach((s) => s.tokens.forEach(addTok));
+  if (e.type === "match_pairs") e.pairs.forEach((p) => addTok(p.zh));
+  if (e.type === "choice_gloss") addTok(e.word);
+  if (e.type === "choice_word") addTok(e.options.find((o) => o.t === e.answer) ?? { t: e.answer });
+  if (e.type === "write_char") out.set(e.char, e.gloss);
+  if (e.type === "etym_card") out.set(e.char, e.meaning);
+  return [...out.entries()].map(([t, g]) => ({ t, g }));
 }

@@ -450,7 +450,7 @@ app.post("/api/debug/gen", async (c) => {
 app.post("/api/topic/generate", async (c) => {
   const body = (await c.req.json().catch(() => null)) as { topic?: string } | null;
   const topic = body?.topic?.trim();
-  if (!topic || topic.length > 200) return c.json({ error: "topic required (≤200 chars)" }, 400);
+  if (!topic || topic.length > 500) return c.json({ error: "topic required (≤500 chars)" }, 400);
   if (!c.env.ANTHROPIC_API_KEY) return c.json({ error: "ANTHROPIC_API_KEY not configured" }, 500);
   try {
     return c.json(await generateTopicPack(c.env, topic));
