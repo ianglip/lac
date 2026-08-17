@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import type { Sentence, Token } from "../../../shared/schemas";
 import { api } from "../api";
 import { playClip, preloadClip } from "../audio";
+import { usePopoverSlot } from "../overlays";
 import { Reading } from "../reading";
 import { useSettings } from "../store";
 import { ConfirmModal } from "./Modal";
@@ -57,40 +58,33 @@ export function SentenceLine({
   size?: string;
 }) {
   const phonetics = useSettings((s) => s.phonetics);
-  const [open, setOpen] = useState<number | null>(null);
 
   return (
     <div className="flex flex-wrap items-end gap-x-2 gap-y-3">
       {showAudio && <SpeakerButton sentence={sentence} autoplay={autoplay} />}
       {sentence.tokens.map((tok, i) => (
-        <TokenHint
-          key={i}
-          token={tok}
-          open={open === i}
-          onToggle={() => setOpen(open === i ? null : i)}
-          size={size}
-          showRuby={phonetics !== "off"}
-        />
+        <TokenHint key={i} token={tok} size={size} showRuby={phonetics !== "off"} />
       ))}
     </div>
   );
 }
 
-/** A tappable Chinese token: ruby reading above, hint popover with skip-word. */
+/**
+ * A tappable Chinese token: ruby reading above, hint popover with skip-word.
+ * Only one hint is open anywhere in the app — tapping another word (or
+ * anything else, or Escape) closes this one.
+ */
 export function TokenHint({
   token,
-  open,
-  onToggle,
   size = "text-3xl",
   showRuby = true,
 }: {
   token: Token;
-  open: boolean;
-  onToggle: () => void;
   size?: string;
   showRuby?: boolean;
 }) {
   const phonetics = useSettings((s) => s.phonetics);
+  const { open, toggle } = usePopoverSlot();
   const [confirming, setConfirming] = useState(false);
   const [busy, setBusy] = useState(false);
   const [skipState, setSkipState] = useState<"none" | "done" | "untracked">("none");
@@ -114,12 +108,12 @@ export function TokenHint({
   }
 
   return (
-    <span className="relative inline-flex flex-col items-center">
+    <span data-popover className="relative inline-flex flex-col items-center">
       {showRuby && isHan && (
         <Reading token={token} mode={phonetics} className="text-xs leading-tight" />
       )}
       <button
-        onClick={hasHint ? onToggle : undefined}
+        onClick={hasHint ? toggle : undefined}
         className={`${size} font-semibold ${
           hasHint
             ? "cursor-pointer rounded-md underline decoration-line decoration-dotted underline-offset-6 hover:decoration-ink"

@@ -3,9 +3,11 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Exercise, Pack } from "../../../shared/schemas";
 import { api } from "../api";
+import { stopClip } from "../audio";
 import { CheckBar } from "../components/CheckBar";
 import { DeleteWordsModal, type DeletableWord } from "../components/DeleteWordsModal";
 import { ExerciseView, isCard, replayExercise, type Grade, type Wire } from "../components/exercises";
+import { useModalOpen } from "../overlays";
 import { playSfx, preloadSfx } from "../sfx";
 import { useSettings } from "../store";
 
@@ -36,8 +38,11 @@ export function Player({
   const startedAt = useRef(Date.now());
   const phonetics = useSettings((s) => s.phonetics);
   const cyclePhonetics = useSettings((s) => s.cyclePhonetics);
+  const modalOpen = useModalOpen();
 
   useEffect(() => preloadSfx(), []);
+  // Leaving a lesson mid-clip shouldn't leave audio playing over the next screen.
+  useEffect(() => stopClip, []);
 
   const exIdx = queue[pos];
   const exercise: Exercise | undefined = exIdx === undefined ? undefined : pack.exercises[exIdx];
@@ -133,7 +138,7 @@ export function Player({
   // Keyboard: Enter check/continue, 1-9 tiles, R replay.
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
-      if (deleting) return;
+      if (modalOpen) return; // a dialog is up — it owns the keyboard
       if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
       const submit = e.key === "Enter" || e.key === " ";
       if (results) {

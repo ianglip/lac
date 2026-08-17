@@ -4,6 +4,7 @@ import { api, ApiError, clearToken, getToken, setToken } from "./api";
 import { CourseView } from "./CourseView";
 import { HanziView } from "./HanziView";
 import { Home } from "./Home";
+import { useOverlayDismiss } from "./overlays";
 import { Player } from "./session/Player";
 import { TopicView } from "./TopicView";
 import { WordBankView } from "./WordBankView";
@@ -21,6 +22,7 @@ type View =
 export function App() {
   const [phase, setPhase] = useState<Phase>("checking");
   const [view, setView] = useState<View>({ name: "home" });
+  useOverlayDismiss(); // click-away / Escape closes the one open word hint
 
   useEffect(() => {
     // A stored token or the session cookie (PIN login) can both authenticate.

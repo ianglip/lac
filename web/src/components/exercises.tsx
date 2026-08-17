@@ -2,7 +2,7 @@
 // onWire({ready, grade}) whenever its answer state changes.
 import { useEffect, useRef, useState } from "react";
 import type { Exercise, Sentence, Token } from "../../../shared/schemas";
-import { playClip } from "../audio";
+import { playClip, stopClip } from "../audio";
 import { Reading } from "../reading";
 import { playSfx } from "../sfx";
 import { useSettings } from "../store";
@@ -252,6 +252,16 @@ export function Speak({ exercise, status, onWire }: Props<"speak">) {
   const [url, setUrl] = useState<string | null>(null);
   const [self, setSelf] = useState<null | boolean>(null);
   const chunks = useRef<Blob[]>([]);
+  const own = useRef<HTMLAudioElement | null>(null);
+  const live = useRef<MediaRecorder | null>(null);
+  // Moving on mid-recording must release the mic and stop your own playback.
+  useEffect(
+    () => () => {
+      live.current?.stream.getTracks().forEach((t) => t.stop());
+      own.current?.pause();
+    },
+    [],
+  );
   useEffect(() => {
     onWire({
       ready: self !== null,
@@ -276,11 +286,14 @@ export function Speak({ exercise, status, onWire }: Props<"speak">) {
       r.ondataavailable = (e) => chunks.current.push(e.data);
       r.onstop = () => {
         stream.getTracks().forEach((t) => t.stop());
+        live.current = null;
         setUrl(URL.createObjectURL(new Blob(chunks.current, { type: r.mimeType })));
         setRec(null);
         playSfx("record-stop");
       };
+      stopClip(); // don't record over the model audio
       r.start();
+      live.current = r;
       setRec(r);
       playSfx("record-start");
     } catch {
@@ -307,7 +320,12 @@ export function Speak({ exercise, status, onWire }: Props<"speak">) {
         {url && (
           <>
             <button
-              onClick={() => void new Audio(url).play()}
+              onClick={() => {
+                stopClip();
+                own.current?.pause();
+                own.current = new Audio(url);
+                void own.current.play().catch(() => {});
+              }}
               className="btn3d rounded-2xl border-b-4 border-line bg-panel px-4 py-3"
             >
               ▶ Yours
@@ -343,7 +361,6 @@ export function Speak({ exercise, status, onWire }: Props<"speak">) {
 // ---------- choice_gloss ----------
 export function ChoiceGloss({ exercise, status, onWire }: Props<"choice_gloss">) {
   const [choice, setChoice] = useState<number | null>(null);
-  const [hintOpen, setHintOpen] = useState(false);
   useEffect(() => {
     if (exercise.audio) playClip(exercise.audio);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -372,12 +389,7 @@ export function ChoiceGloss({ exercise, status, onWire }: Props<"choice_gloss">)
             🔊
           </button>
         )}
-        <TokenHint
-          token={{ ...exercise.word, g: undefined }}
-          open={hintOpen}
-          onToggle={() => setHintOpen(!hintOpen)}
-          size="text-5xl"
-        />
+        <TokenHint token={{ ...exercise.word, g: undefined }} size="text-5xl" />
       </div>
       <div className="flex flex-col gap-2.5">
         {exercise.options.map((opt, i) => (

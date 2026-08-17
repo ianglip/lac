@@ -2,6 +2,7 @@
 // the course entirely (same mechanism as skip; undoable in the Word bank).
 import { useState } from "react";
 import { api } from "../api";
+import { useModalShell } from "../overlays";
 
 export type DeletableWord = { t: string; g?: string };
 
@@ -18,6 +19,7 @@ export function DeleteWordsModal({
     () => new Set(words.length === 1 ? [words[0]!.t] : []),
   );
   const [busy, setBusy] = useState(false);
+  useModalShell(onCancel);
 
   function toggle(t: string) {
     const next = new Set(selected);

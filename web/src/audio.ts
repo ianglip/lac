@@ -25,6 +25,12 @@ export function playClip(key: string | undefined): void {
   void a.play().catch(() => {});
 }
 
+/** Silence whatever clip is playing (leaving a lesson, playing your own take). */
+export function stopClip(): void {
+  current?.pause();
+  current = null;
+}
+
 export function preloadClip(key: string | undefined): void {
   if (key) elementFor(key);
 }
