@@ -5,8 +5,10 @@ import { useSettings } from "./store";
 
 export function Home({
   onStartPack,
+  onOpenTopic,
 }: {
   onStartPack: (packId: number, pack: Pack) => void;
+  onOpenTopic: () => void;
 }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -106,10 +108,13 @@ export function Home({
           <div className="text-sm text-muted">Placement test + adaptive course path — coming next</div>
         </div>
 
-        <div className="rounded-2xl border-2 border-line bg-panel px-6 py-5 opacity-60">
+        <button
+          onClick={onOpenTopic}
+          className="btn3d rounded-2xl border-2 border-b-4 border-line bg-panel px-6 py-5 text-left"
+        >
           <div className="text-xl font-extrabold">Topic of the day</div>
-          <div className="text-sm text-muted">Type any scenario, get a lesson — coming soon</div>
-        </div>
+          <div className="text-sm text-muted">Type any scenario, get a custom lesson with audio</div>
+        </button>
       </div>
 
       {error && <p className="mt-4 text-red">{error}</p>}

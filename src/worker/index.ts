@@ -2,6 +2,7 @@ import { Hono } from "hono";
 import { safeEqual } from "../../shared/auth";
 import { Pack } from "../../shared/schemas";
 import { applyReview, initSeen } from "../../shared/srs";
+import { generateTopicPack, voiceBatch } from "./generate";
 import { buildReviewPack, reviewSummary } from "./review";
 import { getOrSynthesize } from "./tts-cache";
 
@@ -19,6 +20,7 @@ export type Env = {
   // Config knobs
   TTS_PROVIDER?: string;
   TTS_VOICE?: string;
+  GEN_MODEL?: string;
 };
 
 const app = new Hono<{ Bindings: Env }>();
@@ -211,6 +213,30 @@ app.get("/api/items/resolve", async (c) => {
 });
 
 app.get("/api/review/summary", async (c) => c.json(await reviewSummary(c.env)));
+
+// ---------- topic-of-the-day generation ----------
+
+app.post("/api/topic/generate", async (c) => {
+  const body = (await c.req.json().catch(() => null)) as { topic?: string } | null;
+  const topic = body?.topic?.trim();
+  if (!topic || topic.length > 200) return c.json({ error: "topic required (≤200 chars)" }, 400);
+  if (!c.env.ANTHROPIC_API_KEY) return c.json({ error: "ANTHROPIC_API_KEY not configured" }, 500);
+  try {
+    return c.json(await generateTopicPack(c.env, topic));
+  } catch (err) {
+    return c.json({ error: `generation failed: ${String(err).slice(0, 400)}` }, 502);
+  }
+});
+
+app.post("/api/pack/:id/voice", async (c) => {
+  const id = Number(c.req.param("id"));
+  if (!Number.isInteger(id)) return c.json({ error: "bad id" }, 400);
+  try {
+    return c.json(await voiceBatch(c.env, id));
+  } catch (err) {
+    return c.json({ error: String(err).slice(0, 400) }, 502);
+  }
+});
 
 app.post("/api/review/start", async (c) => {
   const built = await buildReviewPack(c.env);

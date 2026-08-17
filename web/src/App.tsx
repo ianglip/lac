@@ -3,9 +3,13 @@ import type { Pack } from "../../shared/schemas";
 import { api, clearToken, getToken, setToken } from "./api";
 import { Home } from "./Home";
 import { Player } from "./session/Player";
+import { TopicView } from "./TopicView";
 
 type Phase = "checking" | "login" | "ready";
-type View = { name: "home" } | { name: "lesson"; packId: number; pack: Pack };
+type View =
+  | { name: "home" }
+  | { name: "topic" }
+  | { name: "lesson"; packId: number; pack: Pack };
 
 export function App() {
   const [phase, setPhase] = useState<Phase>("checking");
@@ -43,7 +47,20 @@ export function App() {
       />
     );
   }
-  return <Home onStartPack={(packId, pack) => setView({ name: "lesson", packId, pack })} />;
+  if (view.name === "topic") {
+    return (
+      <TopicView
+        onStart={(packId, pack) => setView({ name: "lesson", packId, pack })}
+        onExit={() => setView({ name: "home" })}
+      />
+    );
+  }
+  return (
+    <Home
+      onStartPack={(packId, pack) => setView({ name: "lesson", packId, pack })}
+      onOpenTopic={() => setView({ name: "topic" })}
+    />
+  );
 }
 
 function Login({ onDone }: { onDone: () => void }) {

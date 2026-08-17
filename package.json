@@ -17,6 +17,7 @@
     "secrets:push": "bash scripts/secrets.sh push"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^0.117.1",
     "hono": "^4",
     "react": "^19",
     "react-dom": "^19",
