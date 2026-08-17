@@ -6,3 +6,4 @@ dist/
 data/raw/
 *.log
 data/tts-samples/
+data/seed/seed.sql
