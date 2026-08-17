@@ -1,15 +1,18 @@
 import { useEffect, useState } from "react";
 import type { Pack } from "../../shared/schemas";
 import { api, clearToken, getToken, setToken } from "./api";
+import { CourseView } from "./CourseView";
 import { Home } from "./Home";
 import { Player } from "./session/Player";
 import { TopicView } from "./TopicView";
 
 type Phase = "checking" | "login" | "ready";
+type CourseRef = { unit: number; lesson: number };
 type View =
   | { name: "home" }
   | { name: "topic" }
-  | { name: "lesson"; packId: number; pack: Pack };
+  | { name: "course" }
+  | { name: "lesson"; packId: number; pack: Pack; courseRef?: CourseRef };
 
 export function App() {
   const [phase, setPhase] = useState<Phase>("checking");
@@ -39,11 +42,21 @@ export function App() {
   }
   if (phase === "login") return <Login onDone={() => setPhase("ready")} />;
   if (view.name === "lesson") {
+    const ref = view.courseRef;
     return (
       <Player
         packId={view.packId}
         pack={view.pack}
-        onExit={() => setView({ name: "home" })}
+        onExit={() => setView(ref ? { name: "course" } : { name: "home" })}
+        onComplete={
+          ref
+            ? () =>
+                void api("/api/course/advance", {
+                  method: "POST",
+                  body: JSON.stringify(ref),
+                }).catch(() => {})
+            : undefined
+        }
       />
     );
   }
@@ -55,10 +68,19 @@ export function App() {
       />
     );
   }
+  if (view.name === "course") {
+    return (
+      <CourseView
+        onStart={(packId, pack, courseRef) => setView({ name: "lesson", packId, pack, courseRef })}
+        onExit={() => setView({ name: "home" })}
+      />
+    );
+  }
   return (
     <Home
       onStartPack={(packId, pack) => setView({ name: "lesson", packId, pack })}
       onOpenTopic={() => setView({ name: "topic" })}
+      onOpenCourse={() => setView({ name: "course" })}
     />
   );
 }

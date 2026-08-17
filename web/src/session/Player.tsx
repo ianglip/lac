@@ -14,10 +14,12 @@ export function Player({
   packId,
   pack,
   onExit,
+  onComplete,
 }: {
   packId: number;
   pack: Pack;
   onExit: () => void;
+  onComplete?: () => void;
 }) {
   const [queue, setQueue] = useState<number[]>(() => [...pack.exercises.keys()]);
   const [pos, setPos] = useState(0);
@@ -92,6 +94,7 @@ export function Player({
     if (pos + 1 >= nextQueue.length) {
       playSfx("complete");
       setResults({ total: stats.current.answered, correct: stats.current.correct });
+      onComplete?.();
       return;
     }
     setPos(pos + 1);

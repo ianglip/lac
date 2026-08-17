@@ -9,9 +9,11 @@ type PackMeta = { id: number; kind: string; title: string; topic: string | null;
 export function Home({
   onStartPack,
   onOpenTopic,
+  onOpenCourse,
 }: {
   onStartPack: (packId: number, pack: Pack) => void;
   onOpenTopic: () => void;
+  onOpenCourse: () => void;
 }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -105,10 +107,15 @@ export function Home({
           </div>
         </button>
 
-        <div className="rounded-2xl border-2 border-line bg-panel px-6 py-5 opacity-60">
+        <button
+          onClick={onOpenCourse}
+          className="btn3d rounded-2xl border-b-4 border-greenedge bg-green px-6 py-5 text-left text-bg"
+        >
           <div className="text-xl font-extrabold">Course</div>
-          <div className="text-sm text-muted">Placement test + adaptive course path — coming next</div>
-        </div>
+          <div className="text-sm font-semibold opacity-80">
+            Your Elementary → TOCFL 3 path, lesson by lesson
+          </div>
+        </button>
 
         <button
           onClick={onOpenTopic}

@@ -50,11 +50,13 @@ OUTPUT: exactly one JSON object, no prose, no markdown fences:
 "vocab" lists every content word used in the lesson with exactly those field names.`;
 }
 
-async function callClaude(env: Env, system: string, user: string): Promise<string> {
+export async function callClaude(env: Env, system: string, user: string): Promise<string> {
   const client = new Anthropic({ apiKey: env.ANTHROPIC_API_KEY });
   const model = env.GEN_MODEL ?? "claude-opus-5";
   const started = Date.now();
-  const res = await client.beta.messages.create({
+  // Streaming keeps bytes flowing so long generations never hit idle timeouts
+  // (non-streaming calls were killed with an edge 403 at ~120s).
+  const stream = client.beta.messages.stream({
     model,
     max_tokens: 16000,
     system,
@@ -62,6 +64,7 @@ async function callClaude(env: Env, system: string, user: string): Promise<strin
     // Server-side refusal fallback, recommended default for claude-opus-5.
     ...({ betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" } as object),
   });
+  const res = await stream.finalMessage();
   if (res.stop_reason === "refusal") throw new Error("model declined the request");
   const text = res.content
     .filter((b) => b.type === "text")
@@ -86,7 +89,10 @@ function extractJson(text: string): unknown {
 }
 
 /** Fill zhuyin, repair banks, drop unverifiable etym components order, dedupe ids. */
-function normalizeGenerated(gen: Generated): { pack: Pack; sentences: number } {
+function normalizeGenerated(
+  gen: Generated,
+  kind: "topic" | "lesson" = "topic",
+): { pack: Pack; sentences: number } {
   const seenIds = new Set<string>();
   let sentences = 0;
 
@@ -137,7 +143,7 @@ function normalizeGenerated(gen: Generated): { pack: Pack; sentences: number } {
 
   const pack = Pack.parse({
     version: 1,
-    kind: "topic",
+    kind,
     title: gen.title,
     topic: gen.topic,
     exercises: gen.exercises,
@@ -203,6 +209,7 @@ async function attributeItems(env: Env, gen: Generated, pack: Pack, topic: strin
 export async function generateTopicPack(
   env: Env,
   topic: string,
+  opts?: { kind?: "topic" | "lesson"; extra?: string },
 ): Promise<{ id: number; sentences: number; title: string }> {
   // Learner context: recently reviewed items.
   const recent = (
@@ -216,29 +223,30 @@ export async function generateTopicPack(
       ?.value ?? "2";
 
   const system = systemPrompt(band, recent, 8);
+  const userMsg = `Topic: ${topic}${opts?.extra ? `\n\n${opts.extra}` : ""}`;
   let gen: Generated;
   let normalized: { pack: Pack; sentences: number };
-  const first = await callClaude(env, system, `Topic: ${topic}`);
+  const first = await callClaude(env, system, userMsg);
   try {
     gen = extractJson(first) as Generated;
-    normalized = normalizeGenerated(gen);
+    normalized = normalizeGenerated(gen, opts?.kind ?? "topic");
   } catch (err) {
     // One repair round: show the model its output and the failure.
     const repaired = await callClaude(
       env,
       system,
-      `Topic: ${topic}\n\nYour previous output failed validation:\n${String(err).slice(0, 1500)}\n\nPrevious output:\n${first.slice(0, 12000)}\n\nReturn the corrected complete JSON object only.`,
+      `${userMsg}\n\nYour previous output failed validation:\n${String(err).slice(0, 1500)}\n\nPrevious output:\n${first.slice(0, 12000)}\n\nReturn the corrected complete JSON object only.`,
     );
     gen = extractJson(repaired) as Generated;
-    normalized = normalizeGenerated(gen);
+    normalized = normalizeGenerated(gen, opts?.kind ?? "topic");
   }
 
   await attributeItems(env, gen, normalized.pack, topic);
 
   const res = await env.DB.prepare(
-    "INSERT INTO packs (kind, title, topic, status, data) VALUES ('topic', ?, ?, 'voicing', ?)",
+    "INSERT INTO packs (kind, title, topic, status, data) VALUES (?, ?, ?, 'voicing', ?)",
   )
-    .bind(normalized.pack.title, topic, JSON.stringify(normalized.pack))
+    .bind(opts?.kind ?? "topic", normalized.pack.title, topic, JSON.stringify(normalized.pack))
     .run();
   return {
     id: res.meta.last_row_id as number,

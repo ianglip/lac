@@ -3,6 +3,7 @@ import { safeEqual } from "../../shared/auth";
 import { buildKitBytes, collectAudioKeys, type KitHeader } from "../../shared/kit";
 import { Pack } from "../../shared/schemas";
 import { applyReview, initSeen } from "../../shared/srs";
+import { advanceCourse, generateCourseLesson, getCourse, initCourse } from "./course";
 import { generateTopicPack, voiceBatch } from "./generate";
 import { buildReviewPack, reviewSummary } from "./review";
 import { getOrSynthesize } from "./tts-cache";
@@ -278,6 +279,63 @@ app.get("/api/items/resolve", async (c) => {
 });
 
 app.get("/api/review/summary", async (c) => c.json(await reviewSummary(c.env)));
+
+// ---------- course ----------
+
+app.get("/api/course", async (c) => c.json(await getCourse(c.env)));
+
+app.post("/api/course/init", async (c) => {
+  if (!c.env.ANTHROPIC_API_KEY) return c.json({ error: "ANTHROPIC_API_KEY not configured" }, 500);
+  try {
+    return c.json(await initCourse(c.env));
+  } catch (err) {
+    return c.json({ error: `course init failed: ${String(err).slice(0, 400)}` }, 502);
+  }
+});
+
+app.post("/api/course/lesson", async (c) => {
+  const body = (await c.req.json().catch(() => null)) as { unit?: number; lesson?: number } | null;
+  if (!Number.isInteger(body?.unit) || !Number.isInteger(body?.lesson)) {
+    return c.json({ error: "unit and lesson required" }, 400);
+  }
+  try {
+    return c.json(await generateCourseLesson(c.env, body!.unit!, body!.lesson!));
+  } catch (err) {
+    return c.json({ error: `lesson generation failed: ${String(err).slice(0, 400)}` }, 502);
+  }
+});
+
+app.post("/api/course/advance", async (c) => {
+  const body = (await c.req.json().catch(() => null)) as { unit?: number; lesson?: number } | null;
+  if (!Number.isInteger(body?.unit) || !Number.isInteger(body?.lesson)) {
+    return c.json({ error: "unit and lesson required" }, 400);
+  }
+  return c.json(await advanceCourse(c.env, body!.unit!, body!.lesson!));
+});
+
+// Temporary diagnostics for generation-path failures.
+app.post("/api/debug/gen", async (c) => {
+  const body = (await c.req.json().catch(() => null)) as {
+    system?: string;
+    user?: string;
+  } | null;
+  const started = Date.now();
+  try {
+    const { callClaude } = await import("./generate");
+    const text = await callClaude(c.env, body?.system ?? "Reply tersely.", body?.user ?? "Say OK");
+    return c.json({ ok: true, ms: Date.now() - started, head: text.slice(0, 120) });
+  } catch (err) {
+    const e = err as { status?: number; message?: string; headers?: Record<string, string>; requestID?: string };
+    return c.json({
+      ok: false,
+      ms: Date.now() - started,
+      status: e.status,
+      requestID: e.requestID,
+      message: String(e.message).slice(0, 300),
+      headers: e.headers ? JSON.stringify(e.headers).slice(0, 400) : undefined,
+    });
+  }
+});
 
 // ---------- topic-of-the-day generation ----------
 
