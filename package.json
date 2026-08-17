@@ -18,6 +18,7 @@
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.117.1",
+    "hanzi-writer": "^3.7.3",
     "hono": "^4",
     "react": "^19",
     "react-dom": "^19",

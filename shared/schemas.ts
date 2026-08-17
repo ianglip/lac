@@ -85,6 +85,15 @@ export const Exercise = z.discriminatedUnion("type", [
     options: z.array(Token).min(2).max(5),
     answer: z.string(), // trad of correct option
   }),
+  // Draw the character with correct strokes (hanzi-writer quiz).
+  z.object({
+    ...base,
+    type: z.literal("write_char"),
+    char: z.string().min(1),
+    p: z.string().optional(),
+    z: z.string().optional(),
+    gloss: z.string().optional(),
+  }),
   // Teaching card: character etymology / component breakdown.
   z.object({
     ...base,

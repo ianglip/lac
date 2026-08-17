@@ -4,6 +4,7 @@
 // Apply: npx wrangler d1 execute lac --file data/seed/seed.sql --local|--remote
 import fs from "node:fs";
 import path from "node:path";
+import { plainPinyin } from "../shared/pinyin";
 
 const SEED = path.join(import.meta.dirname, "..", "data", "seed");
 type Row = {
@@ -39,11 +40,11 @@ function insertItems(kind: string, rows: Row[]) {
         ({ id, r }) =>
           `(${id},${q(kind)},${q(r.trad)},${q(r.pinyin || null)},${q(r.zhuyin)},${q(
             r.gloss || null,
-          )},${q(JSON.stringify(r.data ?? {}))})`,
+          )},${q(JSON.stringify(r.data ?? {}))},${q(r.pinyin ? plainPinyin(r.pinyin) : null)})`,
       )
       .join(",\n");
     out.push(
-      `INSERT OR IGNORE INTO items (id,kind,trad,pinyin,zhuyin,gloss,data) VALUES\n${values};`,
+      `INSERT OR IGNORE INTO items (id,kind,trad,pinyin,zhuyin,gloss,data,plain) VALUES\n${values};`,
     );
   }
 }

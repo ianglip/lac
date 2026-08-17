@@ -206,6 +206,28 @@ function applyCase(s: string, capital: boolean): string {
   return capital && s.length > 0 ? s[0]!.toUpperCase() + s.slice(1) : s;
 }
 
+/** Toneless, unspaced search key ("xué xiào" → "xuexiao"). Null if unparseable. */
+export function plainPinyin(pinyin: string): string | null {
+  const parts = splitParts(pinyin);
+  if (parts.length === 0) return null;
+  const out: string[] = [];
+  for (const part of parts) {
+    const syl = parseSyllable(part);
+    if (syl) {
+      out.push(syl.base.replace(/ü/g, "u"));
+      continue;
+    }
+    const seg = segmentMarkedPinyin(part);
+    if (!seg) return null;
+    for (const s of seg) {
+      const inner = parseSyllable(s);
+      if (!inner) return null;
+      out.push(inner.base.replace(/ü/g, "u"));
+    }
+  }
+  return out.join("");
+}
+
 // ---------- Segmentation of unspaced tone-marked pinyin ("zhāojí" → ["zhāo","jí"]) ----------
 
 let LEGAL_SYLLABLES: Set<string> | null = null;

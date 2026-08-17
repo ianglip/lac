@@ -50,6 +50,7 @@ export async function buildReviewPack(env: Env): Promise<{ id: number; data: Pac
        FROM error_bank e JOIN items i ON i.id = e.item_id
        WHERE i.kind = 'word' AND i.gloss IS NOT NULL
          ${dueIds.length ? `AND i.id NOT IN (${dueIds.join(",")})` : ""}
+         AND NOT EXISTS (SELECT 1 FROM mastery ms WHERE ms.item_id = i.id AND ms.source = 'skipped')
        ORDER BY e.count DESC, e.last_at DESC LIMIT 3`,
     ).all<ItemRow>()
   ).results;

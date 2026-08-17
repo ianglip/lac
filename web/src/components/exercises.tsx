@@ -6,8 +6,9 @@ import { playClip } from "../audio";
 import { Reading } from "../reading";
 import { playSfx } from "../sfx";
 import { useSettings } from "../store";
-import { SentenceLine, SpeakerButton } from "./SentenceLine";
+import { SentenceLine, SpeakerButton, TokenHint } from "./SentenceLine";
 import { TileRow, useTiles } from "./Tiles";
+import { WriteChar } from "./WriteChar";
 
 export type Grade = { correct: boolean; correctAnswer?: string; detail?: Record<string, unknown> };
 export type Wire = { ready: boolean; grade: () => Grade };
@@ -343,7 +344,7 @@ export function Speak({ exercise, status, onWire }: Props<"speak">) {
 // ---------- choice_gloss ----------
 export function ChoiceGloss({ exercise, status, onWire }: Props<"choice_gloss">) {
   const [choice, setChoice] = useState<number | null>(null);
-  const phonetics = useSettings((s) => s.phonetics);
+  const [hintOpen, setHintOpen] = useState(false);
   useEffect(() => {
     if (exercise.audio) playClip(exercise.audio);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -372,12 +373,12 @@ export function ChoiceGloss({ exercise, status, onWire }: Props<"choice_gloss">)
             🔊
           </button>
         )}
-        <span className="inline-flex flex-col items-center">
-          {phonetics !== "off" && (
-            <Reading token={exercise.word} mode={phonetics} className="text-sm" />
-          )}
-          <span className="text-5xl font-bold">{exercise.word.t}</span>
-        </span>
+        <TokenHint
+          token={{ ...exercise.word, g: undefined }}
+          open={hintOpen}
+          onToggle={() => setHintOpen(!hintOpen)}
+          size="text-5xl"
+        />
       </div>
       <div className="flex flex-col gap-2.5">
         {exercise.options.map((opt, i) => (
@@ -531,6 +532,8 @@ export function ExerciseView({
       return <ChoiceGloss exercise={exercise} status={status} onWire={onWire} />;
     case "choice_word":
       return <ChoiceWord exercise={exercise} status={status} onWire={onWire} />;
+    case "write_char":
+      return <WriteChar exercise={exercise} status={status} onWire={onWire} />;
     case "speak":
       return <Speak exercise={exercise} status={status} onWire={onWire} />;
     case "etym_card":

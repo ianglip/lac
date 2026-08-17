@@ -2,9 +2,11 @@ import { useEffect, useState } from "react";
 import type { Pack } from "../../shared/schemas";
 import { api, clearToken, getToken, setToken } from "./api";
 import { CourseView } from "./CourseView";
+import { HanziView } from "./HanziView";
 import { Home } from "./Home";
 import { Player } from "./session/Player";
 import { TopicView } from "./TopicView";
+import { WordBankView } from "./WordBankView";
 
 type Phase = "checking" | "login" | "ready";
 type CourseRef = { unit: number; lesson: number };
@@ -12,6 +14,8 @@ type View =
   | { name: "home" }
   | { name: "topic" }
   | { name: "course" }
+  | { name: "words" }
+  | { name: "hanzi"; chars?: string }
   | { name: "lesson"; packId: number; pack: Pack; courseRef?: CourseRef };
 
 export function App() {
@@ -76,11 +80,30 @@ export function App() {
       />
     );
   }
+  if (view.name === "words") {
+    return (
+      <WordBankView
+        onOpenHanzi={(chars) => setView({ name: "hanzi", chars })}
+        onExit={() => setView({ name: "home" })}
+      />
+    );
+  }
+  if (view.name === "hanzi") {
+    return (
+      <HanziView
+        initial={view.chars}
+        onDrill={(packId, pack) => setView({ name: "lesson", packId, pack })}
+        onExit={() => setView({ name: "home" })}
+      />
+    );
+  }
   return (
     <Home
       onStartPack={(packId, pack) => setView({ name: "lesson", packId, pack })}
       onOpenTopic={() => setView({ name: "topic" })}
       onOpenCourse={() => setView({ name: "course" })}
+      onOpenWords={() => setView({ name: "words" })}
+      onOpenHanzi={() => setView({ name: "hanzi" })}
     />
   );
 }

@@ -10,10 +10,14 @@ export function Home({
   onStartPack,
   onOpenTopic,
   onOpenCourse,
+  onOpenWords,
+  onOpenHanzi,
 }: {
   onStartPack: (packId: number, pack: Pack) => void;
   onOpenTopic: () => void;
   onOpenCourse: () => void;
+  onOpenWords: () => void;
+  onOpenHanzi: () => void;
 }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -124,6 +128,23 @@ export function Home({
           <div className="text-xl font-extrabold">Topic of the day</div>
           <div className="text-sm text-muted">Type any scenario, get a custom lesson with audio</div>
         </button>
+
+        <div className="flex gap-4">
+          <button
+            onClick={onOpenWords}
+            className="btn3d flex-1 rounded-2xl border-2 border-b-4 border-line bg-panel px-5 py-4 text-left"
+          >
+            <div className="font-extrabold">📚 Word bank</div>
+            <div className="text-xs text-muted">Search · skip · review state</div>
+          </button>
+          <button
+            onClick={onOpenHanzi}
+            className="btn3d flex-1 rounded-2xl border-2 border-b-4 border-line bg-panel px-5 py-4 text-left"
+          >
+            <div className="font-extrabold">✍️ Hanzi</div>
+            <div className="text-xs text-muted">Stroke guide · writing drills</div>
+          </button>
+        </div>
       </div>
 
       {error && <p className="mt-4 text-red">{error}</p>}

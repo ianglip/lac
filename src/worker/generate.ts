@@ -3,7 +3,7 @@
 //   1. POST /api/topic/generate  — Claude writes + validates the pack (status 'voicing')
 //   2. POST /api/pack/:id/voice  — synthesize audio in small batches until 'ready'
 import Anthropic from "@anthropic-ai/sdk";
-import { anyPinyinToZhuyin, normalizePinyin } from "../../shared/pinyin";
+import { anyPinyinToZhuyin, normalizePinyin, plainPinyin } from "../../shared/pinyin";
 import { Pack, type Exercise, type Sentence, type Token } from "../../shared/schemas";
 import type { Env } from "./index";
 import { getOrSynthesize } from "./tts-cache";
@@ -27,13 +27,15 @@ Exercise object shapes ("id": short unique string; every Chinese token: {"t","p"
 Sentence = {"tokens":[Token…],"en":"natural English"}
 Tile-exercise sentences (types 2,3): 3-8 tokens, NO punctuation tokens.`;
 
-function systemPrompt(band: string, recent: string[], maxNew: number): string {
+function systemPrompt(band: string, recent: string[], maxNew: number, skipped: string[]): string {
   return `You are the lesson generator for lac, a private Duolingo-style app teaching Traditional Chinese exactly as used in Taiwan.
 
 LEARNER
 - Level: Elementary, ≈TOCFL band ${band} (simple daily sentences, a few hundred characters).
 - Recently practiced words — reuse these wherever natural: ${recent.join("、") || "(none yet)"}
-- New-word budget: at most ${maxNew} genuinely new content words. List EVERY content word you use in "vocab", flagging the new ones with "new": true.
+- New-word budget: at most ${maxNew} genuinely new content words. List EVERY content word you use in "vocab", flagging the new ones with "new": true.${
+    skipped.length ? `\n- The learner has opted out of these words — NEVER use them: ${skipped.join("、")}` : ""
+  }
 
 TASK
 Write one focused lesson pack (12-15 exercises) for the topic the user gives you: the words, chunks, and patterns they are decently likely to need in that scenario in Taiwan.
@@ -161,8 +163,8 @@ async function attributeItems(env: Env, gen: Generated, pack: Pack, topic: strin
       // Dedupe by traditional form: a word already in the lexicon (any reading)
       // must not be re-created just because the generator's pinyin differs.
       return env.DB.prepare(
-        `INSERT INTO items (kind, trad, pinyin, zhuyin, gloss, data)
-         SELECT 'word', ?1, ?2, ?3, ?4, ?5
+        `INSERT INTO items (kind, trad, pinyin, zhuyin, gloss, data, plain)
+         SELECT 'word', ?1, ?2, ?3, ?4, ?5, ?6
          WHERE NOT EXISTS (SELECT 1 FROM items WHERE kind='word' AND trad = ?1)`,
       ).bind(
         v.trad,
@@ -170,6 +172,7 @@ async function attributeItems(env: Env, gen: Generated, pack: Pack, topic: strin
         anyPinyinToZhuyin(v.pinyin),
         v.gloss,
         JSON.stringify({ source: "topic", topic, note: v.note }),
+        plainPinyin(v.pinyin),
       );
     });
   if (upserts.length) await env.DB.batch(upserts);
@@ -215,14 +218,21 @@ export async function generateTopicPack(
   const recent = (
     await env.DB.prepare(
       `SELECT i.trad FROM mastery m JOIN items i ON i.id = m.item_id
-       WHERE i.kind='word' ORDER BY m.last_review_at DESC LIMIT 40`,
+       WHERE i.kind='word' AND COALESCE(m.source,'') != 'skipped'
+       ORDER BY m.last_review_at DESC LIMIT 40`,
+    ).all<{ trad: string }>()
+  ).results.map((r) => r.trad);
+  const skipped = (
+    await env.DB.prepare(
+      `SELECT i.trad FROM mastery m JOIN items i ON i.id = m.item_id
+       WHERE m.source='skipped' LIMIT 60`,
     ).all<{ trad: string }>()
   ).results.map((r) => r.trad);
   const band =
     (await env.DB.prepare("SELECT value FROM settings WHERE key='band'").first<{ value: string }>())
       ?.value ?? "2";
 
-  const system = systemPrompt(band, recent, 8);
+  const system = systemPrompt(band, recent, 8, skipped);
   const userMsg = `Topic: ${topic}${opts?.extra ? `\n\n${opts.extra}` : ""}`;
   let gen: Generated;
   let normalized: { pack: Pack; sentences: number };

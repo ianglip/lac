@@ -5,7 +5,8 @@ import { Pack } from "../../shared/schemas";
 import { applyReview, initSeen } from "../../shared/srs";
 import { advanceCourse, generateCourseLesson, getCourse, initCourse } from "./course";
 import { generateTopicPack, voiceBatch } from "./generate";
-import { buildReviewPack, reviewSummary } from "./review";
+import { buildHanziPack, strokeData } from "./hanzi";
+import { buildReviewPack, cleanGloss, reviewSummary } from "./review";
 import { getOrSynthesize } from "./tts-cache";
 
 export type Env = {
@@ -279,6 +280,113 @@ app.get("/api/items/resolve", async (c) => {
 });
 
 app.get("/api/review/summary", async (c) => c.json(await reviewSummary(c.env)));
+
+// ---------- word bank ----------
+
+app.get("/api/words", async (c) => {
+  const q = (c.req.query("q") ?? "").trim().toLowerCase();
+  const scope = c.req.query("scope") ?? "known";
+  const where: string[] = ["i.kind = 'word'"];
+  const binds: unknown[] = [];
+  if (scope === "known") where.push("m.item_id IS NOT NULL AND COALESCE(m.source,'') != 'skipped'");
+  else if (scope === "skipped") where.push("m.source = 'skipped'");
+  if (q) {
+    where.push("(i.trad LIKE ?1 OR lower(i.gloss) LIKE ?1 OR i.pinyin LIKE ?1 OR i.zhuyin LIKE ?1 OR i.plain LIKE ?1)");
+    binds.push(`%${q}%`);
+  }
+  const rows = await c.env.DB.prepare(
+    `SELECT i.id, i.trad, i.pinyin, i.zhuyin, i.gloss, m.due_at dueAt, m.source, m.last_review_at lastReviewAt
+     FROM items i LEFT JOIN mastery m ON m.item_id = i.id
+     WHERE ${where.join(" AND ")}
+     ORDER BY (m.last_review_at IS NULL), m.last_review_at DESC, i.id LIMIT 60`,
+  )
+    .bind(...binds)
+    .all<{ id: number; trad: string; pinyin: string | null; zhuyin: string | null; gloss: string | null; dueAt: number | null; source: string | null; lastReviewAt: number | null }>();
+  return c.json({
+    words: rows.results.map((r) => ({ ...r, gloss: r.gloss ? cleanGloss(r.gloss) : null })),
+  });
+});
+
+// Skip a word entirely: never taught, never reviewed (undo in the word bank).
+app.post("/api/words/skip", async (c) => {
+  const body = (await c.req.json().catch(() => null)) as { trad?: string; itemId?: number } | null;
+  let itemId = body?.itemId ?? null;
+  if (!itemId && body?.trad) {
+    const row = await c.env.DB.prepare(
+      "SELECT id, kind FROM items WHERE trad = ? AND kind IN ('word','char') ORDER BY CASE kind WHEN 'word' THEN 0 ELSE 1 END LIMIT 1",
+    )
+      .bind(body.trad)
+      .first<{ id: number }>();
+    itemId = row?.id ?? null;
+  }
+  if (!itemId) return c.json({ ok: false, reason: "untracked" });
+  await c.env.DB.prepare(
+    "INSERT INTO mastery (item_id, state, due_at, source) VALUES (?, '{}', NULL, 'skipped') " +
+      "ON CONFLICT(item_id) DO UPDATE SET source='skipped', due_at=NULL",
+  )
+    .bind(itemId)
+    .run();
+  return c.json({ ok: true, itemId });
+});
+
+app.post("/api/words/unskip", async (c) => {
+  const body = (await c.req.json().catch(() => null)) as { itemId?: number } | null;
+  if (!Number.isInteger(body?.itemId)) return c.json({ error: "itemId required" }, 400);
+  await c.env.DB.prepare("DELETE FROM mastery WHERE item_id = ? AND source = 'skipped'")
+    .bind(body!.itemId)
+    .run();
+  return c.json({ ok: true });
+});
+
+// ---------- hanzi practice ----------
+
+app.get("/api/hanzi/:char", async (c) => strokeData(c.env, c.req.param("char")));
+
+// Character info: readings, gloss, components, example words.
+app.get("/api/char/:char", async (c) => {
+  const ch = c.req.param("char");
+  const row = await c.env.DB.prepare(
+    "SELECT id, trad, pinyin, zhuyin, gloss FROM items WHERE trad = ? AND kind IN ('char','component') ORDER BY CASE kind WHEN 'char' THEN 0 ELSE 1 END LIMIT 1",
+  )
+    .bind(ch)
+    .first<{ id: number; trad: string; pinyin: string | null; zhuyin: string | null; gloss: string | null }>();
+  const components = row
+    ? (
+        await c.env.DB.prepare(
+          `SELECT k.trad, k.gloss, ic.role FROM item_components ic
+           JOIN items k ON k.id = ic.component_item_id
+           WHERE ic.char_item_id = ? ORDER BY ic.position`,
+        )
+          .bind(row.id)
+          .all<{ trad: string; gloss: string | null; role: string | null }>()
+      ).results
+    : [];
+  const words = (
+    await c.env.DB.prepare(
+      `SELECT i.trad, i.pinyin, i.gloss, (m.item_id IS NOT NULL AND COALESCE(m.source,'') != 'skipped') known
+       FROM items i LEFT JOIN mastery m ON m.item_id = i.id
+       WHERE i.kind='word' AND i.trad LIKE ? AND i.gloss IS NOT NULL
+       ORDER BY known DESC, length(i.trad) LIMIT 6`,
+    )
+      .bind(`%${ch}%`)
+      .all<{ trad: string; pinyin: string | null; gloss: string | null; known: number }>()
+  ).results.map((w) => ({ ...w, gloss: w.gloss ? cleanGloss(w.gloss) : null }));
+  return c.json({
+    char: ch,
+    pinyin: row?.pinyin ?? null,
+    zhuyin: row?.zhuyin ?? null,
+    gloss: row?.gloss ? cleanGloss(row.gloss) : null,
+    components: components.map((k) => ({ ...k, gloss: k.gloss ? cleanGloss(k.gloss) : null })),
+    words,
+  });
+});
+
+app.post("/api/hanzi/practice", async (c) => {
+  const body = (await c.req.json().catch(() => null)) as { chars?: string } | null;
+  const built = await buildHanziPack(c.env, body?.chars);
+  if (!built) return c.json({ empty: true });
+  return c.json(built);
+});
 
 // ---------- course ----------
 
