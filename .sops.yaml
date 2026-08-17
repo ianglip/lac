@@ -1,0 +1,6 @@
+# Encrypts secrets/*.env to the same age identity as 4oR
+# (key at ~/.config/sops/age/keys.txt).
+creation_rules:
+  - path_regex: secrets/.*\.env$
+    age: >-
+      age1dk3wshg6z9wewf9klavt0ajcds2k0lwmmd8j732u5w5q67dvpgcsjh94z7

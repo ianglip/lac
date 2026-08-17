@@ -1,0 +1,39 @@
+{
+  "name": "lac",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "dev:web": "vite",
+    "build": "vite build",
+    "deploy": "npm run build && wrangler deploy",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p web/tsconfig.json --noEmit",
+    "test": "vitest run",
+    "verify": "npm run typecheck && npm test && npm run build",
+    "db:migrate:local": "wrangler d1 migrations apply lac --local",
+    "db:migrate:remote": "wrangler d1 migrations apply lac --remote",
+    "secrets:pull": "bash scripts/secrets.sh pull",
+    "secrets:push": "bash scripts/secrets.sh push"
+  },
+  "dependencies": {
+    "hono": "^4",
+    "react": "^19",
+    "react-dom": "^19",
+    "zod": "^4",
+    "zustand": "^5"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5",
+    "@tailwindcss/vite": "^4",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^5",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vite": "^7",
+    "vitest": "^3",
+    "wrangler": "^4"
+  }
+}
