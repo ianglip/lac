@@ -1,7 +1,10 @@
 import { useEffect, useState } from "react";
 import type { Pack } from "../../shared/schemas";
 import { api } from "./api";
+import { loadKit, prefetchKit } from "./kit";
 import { useSettings } from "./store";
+
+type PackMeta = { id: number; kind: string; title: string; topic: string | null; rev: string };
 
 export function Home({
   onStartPack,
@@ -13,13 +16,34 @@ export function Home({
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [summary, setSummary] = useState<{ due: number; errors: number } | null>(null);
+  const [recent, setRecent] = useState<PackMeta[] | null>(null);
   const { phonetics, cyclePhonetics, sound, toggleSound } = useSettings();
 
   useEffect(() => {
     api<{ due: number; errors: number }>("/api/review/summary")
       .then(setSummary)
       .catch(() => {});
+    api<{ packs: PackMeta[] }>("/api/packs/recent")
+      .then((r) => {
+        setRecent(r.packs);
+        // fast-loading: warm the kits for the lessons most likely to be opened
+        for (const p of r.packs.slice(0, 3)) prefetchKit(p.id, p.rev);
+      })
+      .catch(() => setRecent([]));
   }, []);
+
+  async function startPack(meta: PackMeta) {
+    setBusy(true);
+    setError(null);
+    try {
+      const pack = await loadKit(meta.id, meta.rev);
+      onStartPack(meta.id, pack);
+    } catch {
+      setError("Couldn't load that lesson.");
+    } finally {
+      setBusy(false);
+    }
+  }
 
   async function startReview() {
     setBusy(true);
@@ -36,19 +60,6 @@ export function Home({
       onStartPack(res.id, res.data);
     } catch {
       setError("Couldn't build a review session.");
-    } finally {
-      setBusy(false);
-    }
-  }
-
-  async function startPack(id: number) {
-    setBusy(true);
-    setError(null);
-    try {
-      const row = await api<{ id: number; data: Pack }>(`/api/pack/${id}`);
-      onStartPack(row.id, row.data);
-    } catch {
-      setError("Couldn't load that lesson.");
     } finally {
       setBusy(false);
     }
@@ -94,15 +105,6 @@ export function Home({
           </div>
         </button>
 
-        <button
-          onClick={() => void startPack(1)}
-          disabled={busy}
-          className="btn3d rounded-2xl border-b-4 border-greenedge bg-green px-6 py-5 text-left text-bg"
-        >
-          <div className="text-xl font-extrabold">Demo lesson</div>
-          <div className="text-sm font-semibold opacity-80">點餐 · Ordering food — every exercise type</div>
-        </button>
-
         <div className="rounded-2xl border-2 border-line bg-panel px-6 py-5 opacity-60">
           <div className="text-xl font-extrabold">Course</div>
           <div className="text-sm text-muted">Placement test + adaptive course path — coming next</div>
@@ -118,6 +120,31 @@ export function Home({
       </div>
 
       {error && <p className="mt-4 text-red">{error}</p>}
+
+      <section className="mt-10">
+        <h2 className="mb-3 text-sm font-bold uppercase tracking-wide text-muted">Lessons</h2>
+        {recent === null ? (
+          <p className="text-muted">…</p>
+        ) : recent.length === 0 ? (
+          <p className="text-muted">No lessons yet — build one from a topic.</p>
+        ) : (
+          <div className="flex flex-col gap-2">
+            {recent.map((p) => (
+              <button
+                key={p.id}
+                disabled={busy}
+                onClick={() => void startPack(p)}
+                className="btn3d flex items-center justify-between rounded-xl border-2 border-b-4 border-line bg-panel px-4 py-3 text-left"
+              >
+                <span className="font-semibold">{p.title}</span>
+                <span className="ml-3 shrink-0 rounded-full bg-panel2 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wide text-muted">
+                  {p.kind === "topic" ? "topic" : "lesson"}
+                </span>
+              </button>
+            ))}
+          </div>
+        )}
+      </section>
     </div>
   );
 }

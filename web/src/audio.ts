@@ -1,25 +1,30 @@
-// TTS clip playback. Clips are R2 keys served by /api/audio/<key>; the
-// session cookie authenticates the request.
+// TTS clip playback. Clips come from a loaded lesson kit's blob URLs when
+// available (zero network), else from /api/audio/<key> (cookie-authenticated).
+import { kitAudioUrl } from "./kit";
+
 const cache = new Map<string, HTMLAudioElement>();
 let current: HTMLAudioElement | null = null;
+
+function elementFor(key: string): HTMLAudioElement {
+  let a = cache.get(key);
+  const src = kitAudioUrl(key) ?? `/api/audio/${key}`;
+  if (!a || (a.src !== src && !a.src.endsWith(src))) {
+    a = new Audio(src);
+    a.preload = "auto";
+    cache.set(key, a);
+  }
+  return a;
+}
 
 export function playClip(key: string | undefined): void {
   if (!key) return;
   current?.pause();
-  let a = cache.get(key);
-  if (!a) {
-    a = new Audio(`/api/audio/${key}`);
-    a.preload = "auto";
-    cache.set(key, a);
-  }
+  const a = elementFor(key);
   current = a;
   a.currentTime = 0;
   void a.play().catch(() => {});
 }
 
 export function preloadClip(key: string | undefined): void {
-  if (!key || cache.has(key)) return;
-  const a = new Audio(`/api/audio/${key}`);
-  a.preload = "auto";
-  cache.set(key, a);
+  if (key) elementFor(key);
 }

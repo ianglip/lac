@@ -3,6 +3,7 @@
 import { useState } from "react";
 import type { Pack } from "../../shared/schemas";
 import { api } from "./api";
+import { loadKit } from "./kit";
 
 type Stage =
   | { name: "input" }
@@ -48,8 +49,9 @@ export function TopicView({
         setStage({ name: "voicing", total: gen.sentences, remaining, title: gen.title });
         if (v.status === "ready") break;
       }
-      const row = await api<{ id: number; data: Pack }>(`/api/pack/${gen.id}`);
-      onStart(row.id, row.data);
+      const meta = await api<{ id: number; rev: string }>(`/api/pack/${gen.id}`);
+      const pack = await loadKit(gen.id, meta.rev);
+      onStart(gen.id, pack);
     } catch (err) {
       setStage({ name: "error", message: err instanceof Error ? err.message : "failed" });
     }

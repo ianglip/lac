@@ -1,5 +1,6 @@
 import { Hono } from "hono";
 import { safeEqual } from "../../shared/auth";
+import { buildKitBytes, collectAudioKeys, type KitHeader } from "../../shared/kit";
 import { Pack } from "../../shared/schemas";
 import { applyReview, initSeen } from "../../shared/srs";
 import { generateTopicPack, voiceBatch } from "./generate";
@@ -95,6 +96,11 @@ app.post("/api/tts", async (c) => {
 
 // ---------- packs ----------
 
+async function rev8(data: string): Promise<string> {
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(data));
+  return [...new Uint8Array(digest).slice(0, 4)].map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
 app.get("/api/pack/:id", async (c) => {
   const id = Number(c.req.param("id"));
   if (!Number.isInteger(id)) return c.json({ error: "bad id" }, 400);
@@ -104,7 +110,66 @@ app.get("/api/pack/:id", async (c) => {
     .bind(id)
     .first<{ id: number; kind: string; title: string; topic: string | null; status: string; data: string; created_at: number }>();
   if (!row) return c.json({ error: "not found" }, 404);
-  return c.json({ ...row, data: JSON.parse(row.data) });
+  return c.json({ ...row, rev: await rev8(row.data), data: JSON.parse(row.data) });
+});
+
+// Recent playable lessons (for the Home list + kit prefetch).
+app.get("/api/packs/recent", async (c) => {
+  const rows = await c.env.DB.prepare(
+    `SELECT id, kind, title, topic, status, data, created_at FROM packs
+     WHERE kind IN ('lesson','topic') AND status = 'ready'
+     ORDER BY id DESC LIMIT 10`,
+  ).all<{ id: number; kind: string; title: string; topic: string | null; status: string; data: string; created_at: number }>();
+  const out = [];
+  for (const r of rows.results) {
+    out.push({
+      id: r.id,
+      kind: r.kind,
+      title: r.title,
+      topic: r.topic,
+      created_at: r.created_at,
+      rev: await rev8(r.data),
+    });
+  }
+  return c.json({ packs: out });
+});
+
+// Full lesson kit: pack JSON + all audio in one immutable, cacheable file.
+app.get("/api/pack/:id/kit", async (c) => {
+  const id = Number(c.req.param("id"));
+  if (!Number.isInteger(id)) return c.json({ error: "bad id" }, 400);
+  const row = await c.env.DB.prepare("SELECT data FROM packs WHERE id = ?")
+    .bind(id)
+    .first<{ data: string }>();
+  if (!row) return c.json({ error: "not found" }, 404);
+  const pack = JSON.parse(row.data) as { exercises: Array<Record<string, unknown>> };
+  const rev = await rev8(row.data);
+
+  const keys = collectAudioKeys(pack);
+  const entries: KitHeader["audio"] = [];
+  const blobs: Uint8Array[] = [];
+  let off = 0;
+  for (const key of keys) {
+    const obj = await c.env.AUDIO.get(key);
+    if (!obj) continue; // client falls back to /api/audio for missing clips
+    const bytes = new Uint8Array(await obj.arrayBuffer());
+    entries.push({
+      key,
+      off,
+      len: bytes.byteLength,
+      mime: obj.httpMetadata?.contentType ?? "audio/mpeg",
+    });
+    blobs.push(bytes);
+    off += bytes.byteLength;
+  }
+  const bytes = buildKitBytes({ v: 1, packId: id, rev, pack, audio: entries }, blobs);
+  return new Response(bytes.buffer as ArrayBuffer, {
+    headers: {
+      "Content-Type": "application/octet-stream",
+      "Cache-Control": "private, max-age=31536000, immutable",
+      ETag: `"${rev}"`,
+    },
+  });
 });
 
 // Upsert a pack (used by authoring scripts now, the generator later).
