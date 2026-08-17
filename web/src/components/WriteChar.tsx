@@ -3,9 +3,14 @@
 import { useEffect, useRef, useState } from "react";
 import type { Exercise } from "../../../shared/schemas";
 import { Reading } from "../reading";
-import { playSfx } from "../sfx";
 import { useSettings } from "../store";
 import type { Wire } from "./exercises";
+
+/** Writer size that fills the wrapper width up to a sensible cap. */
+function fitSize(wrapper: HTMLElement | null, max: number, min = 180): number {
+  const available = wrapper?.clientWidth ?? max;
+  return Math.max(min, Math.min(max, Math.floor(available)));
+}
 
 type HanziWriterInstance = {
   quiz: (opts: {
@@ -94,10 +99,7 @@ export function WriteChar({
       onMistake: () => {
         mistakes.current++;
       },
-      onComplete: () => {
-        setFinished(true);
-        playSfx("correct");
-      },
+      onComplete: () => setFinished(true),
     });
   }
 
@@ -105,7 +107,8 @@ export function WriteChar({
     let alive = true;
     void (async () => {
       if (!box.current) return;
-      const w = await createWriter(box.current, exercise.char, 250, () => setNoData(true));
+      const size = fitSize(box.current.parentElement, 340);
+      const w = await createWriter(box.current, exercise.char, size, () => setNoData(true));
       if (!alive) return;
       writer.current = w;
       startQuiz();
@@ -129,7 +132,7 @@ export function WriteChar({
           No stroke data for {exercise.char} — continuing.
         </p>
       ) : (
-        <>
+        <div className="w-full">
           <div ref={box} className="inline-block rounded-2xl border-2 border-line bg-panel" />
           <div className="mt-3 flex gap-2">
             <button
@@ -155,14 +158,14 @@ export function WriteChar({
             </button>
             {finished && <span className="self-center text-sm font-bold text-green">Done ✓</span>}
           </div>
-        </>
+        </div>
       )}
     </div>
   );
 }
 
 /** Guide card used by the Hanzi screen: animation + on-demand practice. */
-export function CharGuide({ char, size = 200 }: { char: string; size?: number }) {
+export function CharGuide({ char, size = 240 }: { char: string; size?: number }) {
   const box = useRef<HTMLDivElement>(null);
   const writer = useRef<HanziWriterInstance | null>(null);
   const [noData, setNoData] = useState(false);
@@ -171,7 +174,12 @@ export function CharGuide({ char, size = 200 }: { char: string; size?: number })
     let alive = true;
     void (async () => {
       if (!box.current) return;
-      const w = await createWriter(box.current, char, size, () => setNoData(true));
+      const w = await createWriter(
+        box.current,
+        char,
+        fitSize(box.current.parentElement?.parentElement ?? null, size),
+        () => setNoData(true),
+      );
       if (!alive) return;
       writer.current = w;
       w.animateCharacter();

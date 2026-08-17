@@ -182,12 +182,11 @@ export function MatchPairs({ exercise, onWire }: Props<"match_pairs">) {
       next.add(pairIdx);
       setDone(next);
       setLeftPick(null);
-      playSfx(next.size === exercise.pairs.length ? "correct" : "tap");
+      playSfx("tap");
     } else {
       setMisses((m) => m + 1);
       setShakeIdx(pairIdx);
       setTimeout(() => setShakeIdx(null), 500);
-      playSfx("wrong");
     }
   }
 

@@ -53,7 +53,6 @@ export function Player({
     const g = wire.current.grade();
     setGrade(g);
     setStatus(g.correct ? "correct" : "wrong");
-    playSfx(g.correct ? "correct" : "wrong");
     if (!card) {
       stats.current.answered++;
       if (g.correct) stats.current.correct++;
@@ -117,7 +116,6 @@ export function Player({
     const forced = { ...g, correct: false, detail: { ...(g.detail ?? {}), idk: true } };
     setGrade(forced);
     setStatus("wrong");
-    playSfx("wrong");
     stats.current.answered++;
     void api("/api/attempts", {
       method: "POST",
