@@ -107,11 +107,13 @@ export function Player({
   // Keyboard: Enter check/continue, 1-9 tiles, R replay.
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLTextAreaElement) return;
+      const submit = e.key === "Enter" || e.key === " ";
       if (results) {
-        if (e.key === "Enter") onExit();
+        if (submit) onExit();
         return;
       }
-      if (e.key === "Enter") {
+      if (submit) {
         e.preventDefault();
         if (status !== "active" || card) cont();
         else if (ready) check();
