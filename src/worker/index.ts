@@ -1,5 +1,6 @@
 import { Hono } from "hono";
 import { safeEqual } from "../../shared/auth";
+import { Pack } from "../../shared/schemas";
 import { getOrSynthesize } from "./tts-cache";
 
 export type Env = {
@@ -86,6 +87,81 @@ app.post("/api/tts", async (c) => {
   const pace = body?.pace === "slow" ? "slow" : "normal";
   const key = await getOrSynthesize(c.env, text, pace);
   return c.json({ key, url: `/api/audio/${key}` });
+});
+
+// ---------- packs ----------
+
+app.get("/api/pack/:id", async (c) => {
+  const id = Number(c.req.param("id"));
+  if (!Number.isInteger(id)) return c.json({ error: "bad id" }, 400);
+  const row = await c.env.DB.prepare(
+    "SELECT id, kind, title, topic, status, data, created_at FROM packs WHERE id = ?",
+  )
+    .bind(id)
+    .first<{ id: number; kind: string; title: string; topic: string | null; status: string; data: string; created_at: number }>();
+  if (!row) return c.json({ error: "not found" }, 404);
+  return c.json({ ...row, data: JSON.parse(row.data) });
+});
+
+// Upsert a pack (used by authoring scripts now, the generator later).
+app.post("/api/pack", async (c) => {
+  const body = (await c.req.json().catch(() => null)) as { id?: number; pack?: unknown } | null;
+  const parsed = Pack.safeParse(body?.pack);
+  if (!parsed.success) {
+    return c.json({ error: "invalid pack", issues: parsed.error.issues.slice(0, 5) }, 400);
+  }
+  const pack = parsed.data;
+  const json = JSON.stringify(pack);
+  if (body?.id) {
+    await c.env.DB.prepare(
+      "INSERT INTO packs (id, kind, title, topic, status, data) VALUES (?,?,?,?, 'ready', ?) " +
+        "ON CONFLICT(id) DO UPDATE SET kind=excluded.kind, title=excluded.title, topic=excluded.topic, status='ready', data=excluded.data",
+    )
+      .bind(body.id, pack.kind, pack.title, pack.topic ?? null, json)
+      .run();
+    return c.json({ id: body.id });
+  }
+  const res = await c.env.DB.prepare(
+    "INSERT INTO packs (kind, title, topic, status, data) VALUES (?,?,?, 'ready', ?)",
+  )
+    .bind(pack.kind, pack.title, pack.topic ?? null, json)
+    .run();
+  return c.json({ id: res.meta.last_row_id });
+});
+
+// ---------- attempts ----------
+
+app.post("/api/attempts", async (c) => {
+  const body = (await c.req.json().catch(() => null)) as {
+    packId?: number;
+    exerciseId?: string;
+    exerciseType?: string;
+    itemIds?: number[];
+    correct?: boolean;
+    detail?: unknown;
+  } | null;
+  if (!body?.exerciseType || typeof body.correct !== "boolean") {
+    return c.json({ error: "exerciseType and correct required" }, 400);
+  }
+  const itemIds = (body.itemIds ?? []).filter((n) => Number.isInteger(n));
+  const detail = JSON.stringify({ exerciseId: body.exerciseId, ...(body.detail as object | undefined) });
+  const stmts = [
+    c.env.DB.prepare(
+      "INSERT INTO attempts (pack_id, item_id, exercise_type, correct, detail) VALUES (?,?,?,?,?)",
+    ).bind(body.packId ?? null, itemIds[0] ?? null, body.exerciseType, body.correct ? 1 : 0, detail),
+  ];
+  if (!body.correct) {
+    for (const itemId of itemIds) {
+      stmts.push(
+        c.env.DB.prepare(
+          "INSERT INTO error_bank (item_id, exercise_type, count, last_at) VALUES (?,?,1,unixepoch()) " +
+            "ON CONFLICT(item_id, exercise_type) DO UPDATE SET count = count + 1, last_at = unixepoch()",
+        ).bind(itemId, body.exerciseType),
+      );
+    }
+  }
+  await c.env.DB.batch(stmts);
+  return c.json({ ok: true });
 });
 
 app.notFound((c) => c.json({ error: "not found" }, 404));

@@ -2,19 +2,99 @@
 
 :root {
   color-scheme: dark;
+
+  /* lac palette — dark slate-teal ground, jade action green, temple-gold accents */
+  --bg: #131f24;
+  --panel: #1b2a32;
+  --panel-2: #22343e;
+  --line: #33464f;
+  --text: #f2f7f5;
+  --muted: #93a6ad;
+  --green: #71c518;
+  --green-edge: #4f920e;
+  --green-soft: #1f3a22;
+  --red: #f45b5b;
+  --red-edge: #b93a3a;
+  --red-soft: #3d2226;
+  --gold: #f5b52e;
+  --blue: #2ec4e6;
+  --blue-soft: #143845;
+
+  /* tone colors (Pleco convention, tuned for dark bg) */
+  --tone-1: #ef6c6c;
+  --tone-2: #7ed321;
+  --tone-3: #4aa8ff;
+  --tone-4: #c08bf0;
+  --tone-5: #93a6ad;
+}
+
+@theme {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel2: var(--panel-2);
+  --color-line: var(--line);
+  --color-ink: var(--text);
+  --color-muted: var(--muted);
+  --color-green: var(--green);
+  --color-greenedge: var(--green-edge);
+  --color-greensoft: var(--green-soft);
+  --color-red: var(--red);
+  --color-rededge: var(--red-edge);
+  --color-redsoft: var(--red-soft);
+  --color-gold: var(--gold);
+  --color-blue: var(--blue);
+  --color-bluesoft: var(--blue-soft);
 }
 
 body {
   margin: 0;
-  background: #131f24;
-  color: #f5f5f4;
+  background: var(--bg);
+  color: var(--text);
   font-family:
     ui-rounded,
     "Nunito",
     system-ui,
     -apple-system,
+    "jf-openhuninn",
     "Noto Sans TC",
     "Microsoft JhengHei",
     sans-serif;
   -webkit-font-smoothing: antialiased;
+}
+
+/* chunky pressable button, Duolingo-style edge */
+.btn3d {
+  border-bottom-width: 4px;
+  transition: transform 60ms ease, border-bottom-width 60ms ease, filter 120ms ease;
+}
+.btn3d:active:not(:disabled) {
+  transform: translateY(2px);
+  border-bottom-width: 2px;
+}
+.btn3d:disabled {
+  opacity: 0.45;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+.shake {
+  animation: shake 220ms ease-in-out 2;
+}
+
+@keyframes rise {
+  from { transform: translateY(10px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.rise {
+  animation: rise 180ms ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn3d, .shake, .rise {
+    animation: none;
+    transition: none;
+  }
 }

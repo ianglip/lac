@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "kind": "lesson",
+  "title": "點餐 · Ordering food",
+  "exercises": [
+    {
+      "id": "pc1",
+      "type": "pattern_card",
+      "itemIds": [],
+      "title": "我要⋯ — ordering anything",
+      "explanation": "要 yào means 'to want', and 我要 + a thing is the all-purpose way to order in Taiwan — no need for 'please may I have'. Tack on 內用 (dine in) or 外帶 (take out) and you can survive any counter in Taipei.",
+      "examples": [
+        {
+          "tokens": [
+            { "t": "我", "p": "wǒ", "g": "I" },
+            { "t": "要", "p": "yào", "g": "want; will have" },
+            { "t": "一個", "p": "yí ge", "g": "one (+ counter 個)" },
+            { "t": "漢堡", "p": "hàn bǎo", "g": "hamburger" },
+            { "t": "。" }
+          ],
+          "en": "I'll have a hamburger."
+        },
+        {
+          "tokens": [
+            { "t": "我", "p": "wǒ", "g": "I" },
+            { "t": "要", "p": "yào", "g": "want; will have" },
+            { "t": "外帶", "p": "wài dài", "g": "take out; to go" },
+            { "t": "。" }
+          ],
+          "en": "I'll take it to go."
+        }
+      ]
+    },
+    {
+      "id": "t1",
+      "type": "translate_to_zh",
+      "itemIds": [],
+      "sentence": {
+        "tokens": [
+          { "t": "我", "p": "wǒ", "g": "I" },
+          { "t": "要", "p": "yào", "g": "want; will have" },
+          { "t": "一個", "p": "yí ge", "g": "one (+ counter 個)" },
+          { "t": "漢堡", "p": "hàn bǎo", "g": "hamburger" }
+        ],
+        "en": "I'll have a hamburger."
+      },
+      "bank": [
+        { "t": "漢堡", "p": "hàn bǎo", "g": "hamburger" },
+        { "t": "我", "p": "wǒ", "g": "I" },
+        { "t": "喝", "p": "hē", "g": "to drink" },
+        { "t": "要", "p": "yào", "g": "want" },
+        { "t": "一個", "p": "yí ge", "g": "one" },
+        { "t": "薯條", "p": "shǔ tiáo", "g": "french fries" }
+      ]
+    },
+    {
+      "id": "l1",
+      "type": "listen_tiles",
+      "itemIds": [],
+      "sentence": {
+        "tokens": [
+          { "t": "你", "p": "nǐ", "g": "you" },
+          { "t": "要", "p": "yào", "g": "want" },
+          { "t": "喝", "p": "hē", "g": "to drink" },
+          { "t": "什麼", "p": "shén me", "g": "what" }
+        ],
+        "en": "What do you want to drink?"
+      },
+      "bank": [
+        { "t": "什麼", "p": "shén me", "g": "what" },
+        { "t": "喝", "p": "hē", "g": "to drink" },
+        { "t": "你", "p": "nǐ", "g": "you" },
+        { "t": "吃", "p": "chī", "g": "to eat" },
+        { "t": "要", "p": "yào", "g": "want" },
+        { "t": "誰", "p": "shéi", "g": "who" }
+      ]
+    },
+    {
+      "id": "c1",
+      "type": "cloze",
+      "itemIds": [],
+      "sentence": {
+        "tokens": [
+          { "t": "我", "p": "wǒ", "g": "I" },
+          { "t": "要", "p": "yào", "g": "want" },
+          { "t": "一", "p": "yì", "g": "one" },
+          { "t": "個", "p": "ge", "g": "counter for things" },
+          { "t": "漢堡", "p": "hàn bǎo", "g": "hamburger" }
+        ],
+        "en": "I'll have a hamburger. (pick the right counter word)"
+      },
+      "blankIndex": 3,
+      "options": [
+        { "t": "個", "p": "ge", "g": "general counter" },
+        { "t": "杯", "p": "bēi", "g": "counter for cups" },
+        { "t": "張", "p": "zhāng", "g": "counter for flat things" }
+      ],
+      "answer": "個"
+    },
+    {
+      "id": "e1",
+      "type": "translate_to_en",
+      "itemIds": [],
+      "sentence": {
+        "tokens": [
+          { "t": "我", "p": "wǒ", "g": "I" },
+          { "t": "內用", "p": "nèi yòng", "g": "dine in; for here (Taiwan)" }
+        ],
+        "en": "I'm eating here."
+      },
+      "bank": ["here", "I'm", "to", "eating", "go", "drinking"],
+      "answer": ["I'm", "eating", "here"]
+    },
+    {
+      "id": "m1",
+      "type": "match_pairs",
+      "itemIds": [],
+      "pairs": [
+        { "zh": { "t": "漢堡", "p": "hàn bǎo" }, "en": "hamburger" },
+        { "zh": { "t": "薯條", "p": "shǔ tiáo" }, "en": "fries" },
+        { "zh": { "t": "可樂", "p": "kě lè" }, "en": "cola" },
+        { "zh": { "t": "外帶", "p": "wài dài" }, "en": "to go" },
+        { "zh": { "t": "內用", "p": "nèi yòng" }, "en": "for here" }
+      ]
+    },
+    {
+      "id": "et1",
+      "type": "etym_card",
+      "itemIds": [],
+      "char": "想",
+      "meaning": "to think; to want to",
+      "components": [
+        { "c": "相", "role": "phonetic", "gloss": "xiāng — lends the sound" },
+        { "c": "心", "role": "semantic", "gloss": "heart-mind — where thinking happens" }
+      ],
+      "story": "想 stacks 相 xiāng on top purely for its sound over 心 'heart' — in the classical view, thinking and wanting happen in the heart, not the head. Sound part + meaning part is the pattern behind most characters you'll ever meet: spot the 心 at the bottom of a character and it's probably about feeling or thought.",
+      "storyKind": "attested"
+    },
+    {
+      "id": "s1",
+      "type": "speak",
+      "itemIds": [],
+      "sentence": {
+        "tokens": [
+          { "t": "我", "p": "wǒ", "g": "I" },
+          { "t": "要", "p": "yào", "g": "want" },
+          { "t": "一個", "p": "yí ge", "g": "one" },
+          { "t": "漢堡", "p": "hàn bǎo", "g": "hamburger" },
+          { "t": "，" },
+          { "t": "外帶", "p": "wài dài", "g": "to go" },
+          { "t": "。" }
+        ],
+        "en": "I'll have a hamburger, to go."
+      }
+    },
+    {
+      "id": "t2",
+      "type": "translate_to_zh",
+      "itemIds": [],
+      "sentence": {
+        "tokens": [
+          { "t": "你", "p": "nǐ", "g": "you" },
+          { "t": "要", "p": "yào", "g": "want" },
+          { "t": "薯條", "p": "shǔ tiáo", "g": "french fries" },
+          { "t": "嗎", "p": "ma", "g": "question particle" }
+        ],
+        "en": "Do you want fries?"
+      },
+      "bank": [
+        { "t": "嗎", "p": "ma", "g": "question particle" },
+        { "t": "你", "p": "nǐ", "g": "you" },
+        { "t": "薯條", "p": "shǔ tiáo", "g": "french fries" },
+        { "t": "漢堡", "p": "hàn bǎo", "g": "hamburger" },
+        { "t": "要", "p": "yào", "g": "want" },
+        { "t": "喝", "p": "hē", "g": "to drink" }
+      ]
+    },
+    {
+      "id": "l2",
+      "type": "listen_tiles",
+      "itemIds": [],
+      "sentence": {
+        "tokens": [
+          { "t": "謝謝", "p": "xiè xie", "g": "thanks" },
+          { "t": "我", "p": "wǒ", "g": "I" },
+          { "t": "要", "p": "yào", "g": "want" },
+          { "t": "外帶", "p": "wài dài", "g": "take out; to go" }
+        ],
+        "en": "Thanks, I'll take it to go."
+      },
+      "bank": [
+        { "t": "外帶", "p": "wài dài", "g": "to go" },
+        { "t": "我", "p": "wǒ", "g": "I" },
+        { "t": "謝謝", "p": "xiè xie", "g": "thanks" },
+        { "t": "內用", "p": "nèi yòng", "g": "for here" },
+        { "t": "要", "p": "yào", "g": "want" }
+      ]
+    }
+  ]
+}
