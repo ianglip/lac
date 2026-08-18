@@ -7,6 +7,7 @@ import { advanceCourse, generateCourseLesson, getCourse, initCourse } from "./co
 import { generateTopicPack, voiceBatch } from "./generate";
 import { buildHanziPack, strokeData } from "./hanzi";
 import { buildReviewPack, cleanGloss, reviewSummary } from "./review";
+import { withSoundCards } from "./teach";
 import { getOrSynthesize } from "./tts-cache";
 
 export type Env = {
@@ -147,8 +148,19 @@ app.get("/api/pack/:id", async (c) => {
     .bind(id)
     .first<{ id: number; kind: string; title: string; topic: string | null; status: string; data: string; created_at: number }>();
   if (!row) return c.json({ error: "not found" }, 404);
-  return c.json({ ...row, rev: await rev8(row.data), data: JSON.parse(row.data) });
+  return c.json({ ...row, rev: await rev8(row.data), data: await taught(c.env, row.data) });
 });
+
+/** Parse a stored pack and add sound cards for words not yet drilled.
+ *  Older lessons were written before sound cards existed, so this is where
+ *  they pick them up. Falls back to the raw JSON if anything is off. */
+async function taught(env: Env, data: string): Promise<unknown> {
+  try {
+    return await withSoundCards(env, Pack.parse(JSON.parse(data)));
+  } catch {
+    return JSON.parse(data);
+  }
+}
 
 // Recent playable lessons (for the Home list + kit prefetch).
 app.get("/api/packs/recent", async (c) => {
@@ -179,7 +191,7 @@ app.get("/api/pack/:id/kit", async (c) => {
     .bind(id)
     .first<{ data: string }>();
   if (!row) return c.json({ error: "not found" }, 404);
-  const pack = JSON.parse(row.data) as { exercises: Array<Record<string, unknown>> };
+  const pack = (await taught(c.env, row.data)) as { exercises: Array<Record<string, unknown>> };
   const rev = await rev8(row.data);
 
   const keys = collectAudioKeys(pack);
@@ -342,6 +354,15 @@ app.get("/api/words", async (c) => {
   });
 });
 
+// The hand-authored pronunciation primer, so Home can always link to it.
+app.get("/api/sounds", async (c) => {
+  const row = await c.env.DB.prepare(
+    "SELECT id, title, data FROM packs WHERE topic = 'sounds-primer' ORDER BY id DESC LIMIT 1",
+  ).first<{ id: number; title: string; data: string }>();
+  if (!row) return c.json({ empty: true });
+  return c.json({ id: row.id, title: row.title, rev: await rev8(row.data) });
+});
+
 // Skip a word entirely: never taught, never reviewed (undo in the word bank).
 app.post("/api/words/skip", async (c) => {
   const body = (await c.req.json().catch(() => null)) as { trad?: string; itemId?: number } | null;
@@ -420,7 +441,7 @@ app.post("/api/hanzi/practice", async (c) => {
   const body = (await c.req.json().catch(() => null)) as { chars?: string } | null;
   const built = await buildHanziPack(c.env, body?.chars);
   if (!built) return c.json({ empty: true });
-  return c.json(built);
+  return c.json({ ...built, data: await withSoundCards(c.env, built.data, { max: 8 }) });
 });
 
 // ---------- course ----------
@@ -507,7 +528,8 @@ app.post("/api/pack/:id/voice", async (c) => {
 app.post("/api/review/start", async (c) => {
   const built = await buildReviewPack(c.env);
   if (!built) return c.json({ empty: true });
-  return c.json(built);
+  // Re-teach the sound of anything he hasn't cleanly answered twice yet.
+  return c.json({ ...built, data: await withSoundCards(c.env, built.data, { max: 4 }) });
 });
 
 app.notFound((c) => c.json({ error: "not found" }, 404));

@@ -23,6 +23,7 @@ export function Home({
   const [error, setError] = useState<string | null>(null);
   const [summary, setSummary] = useState<{ due: number; errors: number } | null>(null);
   const [recent, setRecent] = useState<PackMeta[] | null>(null);
+  const [sounds, setSounds] = useState<{ id: number; title: string; rev: string } | null>(null);
   const { phonetics, cyclePhonetics, sound, toggleSound } = useSettings();
 
   useEffect(() => {
@@ -36,6 +37,13 @@ export function Home({
         for (const p of r.packs.slice(0, 3)) prefetchKit(p.id, p.rev);
       })
       .catch(() => setRecent([]));
+    api<{ empty?: true; id: number; title: string; rev: string }>("/api/sounds")
+      .then((r) => {
+        if (r.empty) return;
+        setSounds(r);
+        prefetchKit(r.id, r.rev);
+      })
+      .catch(() => {});
   }, []);
 
   async function startPack(meta: PackMeta) {
@@ -79,9 +87,9 @@ export function Home({
           <button
             onClick={cyclePhonetics}
             className="rounded-xl border-2 border-line bg-panel px-3 py-1.5 text-sm font-bold"
-            title="Reading display"
+            title="Readings: pinyin, or zhuyin with pinyin underneath"
           >
-            {phonetics === "pinyin" ? "pīn" : phonetics === "zhuyin" ? "ㄅㄆ" : "—"}
+            {phonetics === "zhuyin" ? "ㄅㄆ+pīn" : "pīn"}
           </button>
           <button
             onClick={toggleSound}
@@ -94,6 +102,19 @@ export function Home({
       </header>
 
       <div className="flex flex-col gap-4">
+        {sounds && (
+          <button
+            onClick={() => void startPack({ ...sounds, kind: "lesson", topic: "sounds-primer" })}
+            disabled={busy}
+            className="btn3d rounded-2xl border-2 border-b-4 border-blue bg-bluesoft px-6 py-5 text-left"
+          >
+            <div className="text-xl font-extrabold">🔊 Sounds &amp; tones</div>
+            <div className="text-sm text-muted">
+              The four tones, the pinyin traps, zhuyin — start here
+            </div>
+          </button>
+        )}
+
         <button
           onClick={() => void startReview()}
           disabled={busy || !summary || summary.due + summary.errors === 0}

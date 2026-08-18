@@ -203,9 +203,9 @@ export function Player({
         <button
           onClick={cyclePhonetics}
           className="rounded-xl border-2 border-line bg-panel px-2.5 py-1 text-sm font-bold"
-          title="Reading display: pinyin / zhuyin / off"
+          title="Readings: pinyin, or zhuyin with pinyin underneath"
         >
-          {phonetics === "pinyin" ? "pīn" : phonetics === "zhuyin" ? "ㄅㄆ" : "—"}
+          {phonetics === "zhuyin" ? "ㄅㄆ+pīn" : "pīn"}
         </button>
       </header>
       <main className="mx-auto w-full max-w-2xl flex-1 px-5 py-6">
@@ -247,6 +247,7 @@ function exerciseWords(e: Exercise): DeletableWord[] {
   if (e.type === "pattern_card") e.examples.forEach((s) => s.tokens.forEach(addTok));
   if (e.type === "match_pairs") e.pairs.forEach((p) => addTok(p.zh));
   if (e.type === "choice_gloss") addTok(e.word);
+  if (e.type === "sound_card") addTok(e.word);
   if (e.type === "choice_word") addTok(e.options.find((o) => o.t === e.answer) ?? { t: e.answer });
   if (e.type === "write_char") out.set(e.char, e.gloss);
   if (e.type === "etym_card") out.set(e.char, e.meaning);

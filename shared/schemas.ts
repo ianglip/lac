@@ -94,6 +94,28 @@ export const Exercise = z.discriminatedUnion("type", [
     z: z.string().optional(),
     gloss: z.string().optional(),
   }),
+  // Teaching card: how a word sounds, before anything drills it.
+  z.object({
+    ...base,
+    type: z.literal("sound_card"),
+    word: Token, // t + tone-marked pinyin + zhuyin + gloss
+    chars: z.array(Token).default([]), // per-character readings for multi-char words
+    note: z.string().optional(), // tone sandhi, Taiwan reading, look-alike warning
+    audio: z.string().optional(),
+    audioSlow: z.string().optional(),
+  }),
+  // Audio-first drill: hear it, pick what it was (tone, syllable, or word).
+  z.object({
+    ...base,
+    type: z.literal("listen_choice"),
+    prompt: z.string(), // "Which tone did you hear?"
+    text: z.string(), // what gets spoken (hidden until answered)
+    reveal: z.string().optional(), // shown with the answer: "馬 mǎ — horse"
+    options: z.array(z.string()).min(2).max(5),
+    answer: z.string(),
+    audio: z.string().optional(),
+    audioSlow: z.string().optional(),
+  }),
   // Teaching card: character etymology / component breakdown.
   z.object({
     ...base,

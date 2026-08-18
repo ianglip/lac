@@ -51,10 +51,32 @@ async function fillSentence(s: Sentence): Promise<void> {
   console.log(`  ♪ ${text}`);
 }
 
+/** Word-level clips (sound cards, listening drills) are spoken bare, so the
+ *  cache key matches what the player asks /api/tts for. */
+async function fillClip(target: { audio?: string; audioSlow?: string }, text: string) {
+  if (!target.audio) {
+    target.audio = (await apiPost<{ key: string }>("/api/tts", { text, pace: "normal" })).key;
+    synthCount++;
+  }
+  if (!target.audioSlow) {
+    target.audioSlow = (await apiPost<{ key: string }>("/api/tts", { text, pace: "slow" })).key;
+    synthCount++;
+  }
+  console.log(`  ♪ ${text}`);
+}
+
 // Walk every exercise shape.
 for (const ex of raw.exercises as Array<Record<string, unknown>>) {
   if (ex.sentence) await fillSentence(ex.sentence as Sentence);
   if (Array.isArray(ex.examples)) for (const s of ex.examples as Sentence[]) await fillSentence(s);
+  if (ex.type === "sound_card") {
+    const word = fillToken(ex.word as Token);
+    if (Array.isArray(ex.chars)) (ex.chars as Token[]).forEach(fillToken);
+    await fillClip(ex as { audio?: string; audioSlow?: string }, word.t);
+  }
+  if (ex.type === "listen_choice") {
+    await fillClip(ex as { audio?: string; audioSlow?: string }, ex.text as string);
+  }
   if (Array.isArray(ex.bank)) {
     for (const t of ex.bank as Array<Token | string>) {
       if (typeof t === "object") fillToken(t);
@@ -80,6 +102,10 @@ for (const ex of raw.exercises as Array<Record<string, unknown>>) {
   if (Array.isArray(ex.pairs)) for (const p of ex.pairs as Array<{ zh: Token }>) addTok(p.zh);
   if (ex.type === "choice_word" && typeof ex.answer === "string") trads.add(ex.answer);
   if (ex.type === "choice_gloss") addTok(ex.word as Token);
+  // sound_card is exposure, not recall — deliberately unattributed.
+  if (ex.type === "listen_choice" && typeof ex.text === "string" && HAN.test(ex.text)) {
+    trads.add(ex.text);
+  }
   if (ex.type === "etym_card" && typeof ex.char === "string") trads.add(ex.char);
   perExercise.push({ ex, trads: [...trads] });
   for (const t of trads) all.add(t);

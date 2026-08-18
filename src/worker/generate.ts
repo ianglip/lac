@@ -6,6 +6,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { anyPinyinToZhuyin, normalizePinyin, plainPinyin } from "../../shared/pinyin";
 import { Pack, type Exercise, type Sentence, type Token } from "../../shared/schemas";
 import type { Env } from "./index";
+import { withSoundCards } from "./teach";
 import { getOrSynthesize } from "./tts-cache";
 
 const HAN = /[㐀-鿿]/;
@@ -32,6 +33,7 @@ function systemPrompt(band: string, recent: string[], maxNew: number, skipped: s
 
 LEARNER
 - Level: Elementary, ≈TOCFL band ${band} (simple daily sentences, a few hundred characters).
+- Reading is far behind comprehension: he cannot yet sound out an unfamiliar character, and tones are still being learned. Assume every character needs its reading given, keep new syllables few, and prefer words whose sound he has already met.
 - Recently practiced words — reuse these wherever natural: ${recent.join("、") || "(none yet)"}
 - New-word budget: at most ${maxNew} genuinely new content words. List EVERY content word you use in "vocab", flagging the new ones with "new": true.${
     skipped.length ? `\n- The learner has opted out of these words — NEVER use them: ${skipped.join("、")}` : ""
@@ -252,6 +254,8 @@ export async function generateTopicPack(
   }
 
   await attributeItems(env, gen, normalized.pack, topic);
+  // Teach the sounds before anything drills them.
+  normalized.pack = await withSoundCards(env, normalized.pack);
 
   const res = await env.DB.prepare(
     "INSERT INTO packs (kind, title, topic, status, data) VALUES (?, ?, ?, 'voicing', ?)",
@@ -277,21 +281,28 @@ export async function voiceBatch(
   if (!row) throw new Error("pack not found");
   const pack = Pack.parse(JSON.parse(row.data));
 
-  const pending: Sentence[] = [];
-  const collect = (s: Sentence) => {
-    if (!s.audio || !s.audioSlow) pending.push(s);
+  // Anything with its own clip: sentences (spoken as a sentence) and the
+  // word-level cards, which are spoken bare so they match the /api/tts key.
+  type Voiceable = { spoken: string; target: { audio?: string; audioSlow?: string } };
+  const pending: Voiceable[] = [];
+  const collect = (spoken: string, target: Voiceable["target"]) => {
+    if (!target.audio || !target.audioSlow) pending.push({ spoken, target });
+  };
+  const asSentence = (s: Sentence) => {
+    const text = s.tokens.map((t) => t.t).join("");
+    collect(/[。？！，]$/.test(text) ? text : text + "。", s);
   };
   for (const ex of pack.exercises) {
-    if ("sentence" in ex) collect(ex.sentence);
-    if (ex.type === "pattern_card") ex.examples.forEach(collect);
+    if ("sentence" in ex) asSentence(ex.sentence);
+    if (ex.type === "pattern_card") ex.examples.forEach(asSentence);
+    if (ex.type === "sound_card") collect(ex.word.t, ex);
+    if (ex.type === "listen_choice") collect(ex.text, ex);
   }
 
   const batch = pending.slice(0, limit);
-  for (const s of batch) {
-    const text = s.tokens.map((t) => t.t).join("");
-    const spoken = /[。？！，]$/.test(text) ? text : text + "。";
-    if (!s.audio) s.audio = await getOrSynthesize(env, spoken, "normal");
-    if (!s.audioSlow) s.audioSlow = await getOrSynthesize(env, spoken, "slow");
+  for (const { spoken, target } of batch) {
+    if (!target.audio) target.audio = await getOrSynthesize(env, spoken, "normal");
+    if (!target.audioSlow) target.audioSlow = await getOrSynthesize(env, spoken, "slow");
   }
   const remaining = pending.length - batch.length;
   const status = remaining === 0 ? "ready" : "voicing";

@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "kind": "lesson",
+  "title": "發音 · Sounds & tones (start here)",
+  "topic": "sounds-primer",
+  "exercises": [
+    {
+      "id": "p-tones",
+      "type": "pattern_card",
+      "title": "四聲 · Four tones, one syllable",
+      "explanation": "Mandarin uses pitch the way English uses vowels: same syllable, different pitch, different word. The syllable ma is four different words depending on how your voice moves. In lac every reading is coloured by tone — 1st red, 2nd green, 3rd blue, 4th purple, neutral grey — so you can see the melody before you hear it. Play each one and copy it out loud. Exaggerate at first: it is much easier to shrink an oversized tone than to grow a flat one.",
+      "examples": [
+        { "tokens": [{ "t": "媽", "p": "mā", "g": "mum" }], "en": "mā — 1st: start high and hold it flat, like singing one note" },
+        { "tokens": [{ "t": "麻", "p": "má", "g": "hemp" }], "en": "má — 2nd: rises, like the English \"huh?\"" },
+        { "tokens": [{ "t": "馬", "p": "mǎ", "g": "horse" }], "en": "mǎ — 3rd: dips down low, then lifts at the end" },
+        { "tokens": [{ "t": "罵", "p": "mà", "g": "to scold" }], "en": "mà — 4th: falls sharply, like a firm \"no!\"" }
+      ]
+    },
+    { "id": "s-ma1", "type": "sound_card", "word": { "t": "媽", "p": "mā", "g": "mum" }, "note": "1st tone: pick a comfortable high note and stay on it. No wobble, no drop at the end." },
+    { "id": "s-ma2", "type": "sound_card", "word": { "t": "麻", "p": "má", "g": "hemp; numb" }, "note": "2nd tone: start mid, push up. Same shape as a surprised \"huh?\"" },
+    { "id": "s-ma3", "type": "sound_card", "word": { "t": "馬", "p": "mǎ", "g": "horse" }, "note": "3rd tone: the voice dips into your lowest range. Said alone it comes back up; inside a sentence it usually just stays low." },
+    { "id": "s-ma4", "type": "sound_card", "word": { "t": "罵", "p": "mà", "g": "to scold" }, "note": "4th tone: short and heavy, falling from high to low. Think of stamping a foot." },
+    {
+      "id": "l-tone-1",
+      "type": "listen_choice",
+      "prompt": "Which tone did you hear?",
+      "text": "媽",
+      "reveal": "媽 mā — mum",
+      "options": ["1st — high and flat", "2nd — rising", "3rd — dipping", "4th — falling"],
+      "answer": "1st — high and flat"
+    },
+    {
+      "id": "l-tone-3",
+      "type": "listen_choice",
+      "prompt": "Which tone did you hear?",
+      "text": "馬",
+      "reveal": "馬 mǎ — horse",
+      "options": ["1st — high and flat", "2nd — rising", "3rd — dipping", "4th — falling"],
+      "answer": "3rd — dipping"
+    },
+    {
+      "id": "l-tone-4",
+      "type": "listen_choice",
+      "prompt": "Which tone did you hear?",
+      "text": "罵",
+      "reveal": "罵 mà — to scold",
+      "options": ["1st — high and flat", "2nd — rising", "3rd — dipping", "4th — falling"],
+      "answer": "4th — falling"
+    },
+    {
+      "id": "l-tone-2",
+      "type": "listen_choice",
+      "prompt": "Which tone did you hear?",
+      "text": "麻",
+      "reveal": "麻 má — hemp; numb",
+      "options": ["1st — high and flat", "2nd — rising", "3rd — dipping", "4th — falling"],
+      "answer": "2nd — rising"
+    },
+    {
+      "id": "p-sandhi",
+      "type": "pattern_card",
+      "title": "三聲變調 · When two 3rd tones collide",
+      "explanation": "Two 3rd tones in a row are physically awkward, so the first one turns into a 2nd tone. 你好 is written nǐ hǎo and said ní hǎo. Nobody marks this in writing — every learner just does it, and it is one of the fastest ways to stop sounding wooden. The written pinyin never changes, so trust your ears over the marks here.",
+      "examples": [
+        { "tokens": [{ "t": "你", "p": "nǐ", "g": "you" }, { "t": "好", "p": "hǎo", "g": "good" }], "en": "hello — written nǐ hǎo, said ní hǎo" },
+        { "tokens": [{ "t": "很", "p": "hěn", "g": "very" }, { "t": "好", "p": "hǎo", "g": "good" }], "en": "very good — said hén hǎo" },
+        { "tokens": [{ "t": "可", "p": "kě", "g": "can" }, { "t": "以", "p": "yǐ", "g": "may" }], "en": "may; can — said ké yǐ" }
+      ]
+    },
+    {
+      "id": "s-nihao",
+      "type": "sound_card",
+      "word": { "t": "你好", "p": "nǐ hǎo", "g": "hello" },
+      "chars": [{ "t": "你", "p": "nǐ", "g": "you" }, { "t": "好", "p": "hǎo", "g": "good" }],
+      "note": "Listen for it: the first syllable comes out rising (ní), not dipping. That is the 3rd-tone rule in the wild."
+    },
+    {
+      "id": "p-pinyin",
+      "type": "pattern_card",
+      "title": "拼音 · The letters that lie",
+      "explanation": "Pinyin borrows Latin letters but not their English values. Four groups cause almost every beginner mistake. zh ch sh r: tongue curled back, so 十 shí sounds like \"shr\", never \"she\". j q x: tongue flat and forward, lips smiling, so 七 qī is \"chee\" said through a grin. z c s: flat and buzzy, and c is \"ts\" as in cats, so 四 sì is closer to \"sz\" than \"see\". And ü (spelled u after j q x y): say \"ee\", then round your lips without moving your tongue — that is 女 nǚ. The letter i after zh ch sh r z c s is not \"ee\" at all; it is just the buzz of the consonant held out.",
+      "examples": [
+        { "tokens": [{ "t": "十", "p": "shí", "g": "ten" }], "en": "shí — \"shr\", tongue curled back" },
+        { "tokens": [{ "t": "七", "p": "qī", "g": "seven" }], "en": "qī — \"chee\" with a smile, tongue forward" },
+        { "tokens": [{ "t": "四", "p": "sì", "g": "four" }], "en": "sì — \"sz\", no \"ee\" in it" },
+        { "tokens": [{ "t": "女", "p": "nǚ", "g": "woman" }], "en": "nǚ — say \"nee\", then round your lips" }
+      ]
+    },
+    { "id": "s-shi", "type": "sound_card", "word": { "t": "十", "p": "shí", "g": "ten" }, "note": "The i is silent-ish: hold the sh and add voice. Taiwanese speakers often soften the curl, so it can sound close to \"sr\"." },
+    { "id": "s-si", "type": "sound_card", "word": { "t": "四", "p": "sì", "g": "four" }, "note": "Flat tongue, falling tone. 四 sì and 十 shí are the pair that ruins prices and phone numbers — drill them until they feel different in your mouth." },
+    {
+      "id": "l-si",
+      "type": "listen_choice",
+      "prompt": "Which did you hear?",
+      "text": "四",
+      "reveal": "四 sì — four",
+      "options": ["四 sì — four", "十 shí — ten", "是 shì — to be", "西 xī — west"],
+      "answer": "四 sì — four"
+    },
+    {
+      "id": "l-shi",
+      "type": "listen_choice",
+      "prompt": "Which did you hear?",
+      "text": "十",
+      "reveal": "十 shí — ten",
+      "options": ["十 shí — ten", "四 sì — four", "是 shì — to be", "西 xī — west"],
+      "answer": "十 shí — ten"
+    },
+    { "id": "s-qi", "type": "sound_card", "word": { "t": "七", "p": "qī", "g": "seven" }, "note": "q is never a k sound. Smile, tongue behind your lower teeth, and let the air hiss through." },
+    { "id": "s-nu", "type": "sound_card", "word": { "t": "女", "p": "nǚ", "g": "woman" }, "note": "ü is a real vowel, not a typo. After j q x y it is written plain u — 去 qù is qü." },
+    {
+      "id": "p-zhuyin",
+      "type": "pattern_card",
+      "title": "ㄅㄆㄇㄈ · Taiwan's own alphabet",
+      "explanation": "Taiwan does not teach reading with pinyin. Children learn zhuyin (bopomofo): 37 symbols, one per sound, printed beside characters in kids' books and used on every Taiwanese phone keyboard. It has no English baggage, so it never tempts you into an English vowel. lac can stack zhuyin above the pinyin — the pīn button in the corner switches it on. You do not need it to speak, but you will want it the day you type Chinese on a Taiwanese phone.",
+      "examples": [
+        { "tokens": [{ "t": "你", "p": "nǐ", "z": "ㄋㄧˇ", "g": "you" }], "en": "ㄋ + ㄧ + ˇ (3rd tone mark)" },
+        { "tokens": [{ "t": "好", "p": "hǎo", "z": "ㄏㄠˇ", "g": "good" }], "en": "ㄏ + ㄠ + ˇ" },
+        { "tokens": [{ "t": "我", "p": "wǒ", "z": "ㄨㄛˇ", "g": "I; me" }], "en": "ㄨㄛ + ˇ — no separate letter for w" },
+        { "tokens": [{ "t": "是", "p": "shì", "z": "ㄕˋ", "g": "to be" }], "en": "ㄕ + ˋ — one symbol for the whole sh sound" }
+      ]
+    },
+    { "id": "s-ling", "type": "sound_card", "word": { "t": "零", "p": "líng", "g": "zero" }, "note": "Rising tone, and the ng is held in the back of the mouth — nothing like English \"ling\" clipped short." },
+    { "id": "s-liang", "type": "sound_card", "word": { "t": "兩", "p": "liǎng", "g": "two (of something)" }, "note": "This is the 2 you use before 百, 千, 萬 and before measure words: 兩百 liǎng bǎi, not 二百." },
+    { "id": "s-bai", "type": "sound_card", "word": { "t": "百", "p": "bǎi", "g": "hundred" }, "note": "b in pinyin is unaspirated — no puff of air. It lands between English b and p." },
+    { "id": "s-qian", "type": "sound_card", "word": { "t": "千", "p": "qiān", "g": "thousand" }, "note": "Same q as 七: \"chyen\" with a smile, flat high tone." },
+    { "id": "s-wan", "type": "sound_card", "word": { "t": "萬", "p": "wàn", "g": "ten thousand" }, "note": "The unit Chinese actually counts in: 一萬 is 10,000, and 十萬 is 100,000." },
+    { "id": "s-kuai", "type": "sound_card", "word": { "t": "塊", "p": "kuài", "g": "dollar (spoken)" }, "note": "What people actually say for money: 三百塊 sān bǎi kuài, 350 dollars." },
+    {
+      "id": "l-qian",
+      "type": "listen_choice",
+      "prompt": "Same syllable, four tones — which one?",
+      "text": "千",
+      "reveal": "千 qiān — thousand (1st tone)",
+      "options": ["千 qiān — thousand", "錢 qián — money", "淺 qiǎn — shallow", "欠 qiàn — to owe"],
+      "answer": "千 qiān — thousand"
+    },
+    {
+      "id": "l-wan",
+      "type": "listen_choice",
+      "prompt": "Same syllable, four tones — which one?",
+      "text": "萬",
+      "reveal": "萬 wàn — ten thousand (4th tone)",
+      "options": ["萬 wàn — ten thousand", "彎 wān — to bend", "完 wán — finished", "晚 wǎn — late"],
+      "answer": "萬 wàn — ten thousand"
+    }
+  ]
+}
