@@ -134,8 +134,12 @@ app.post("/api/tts", async (c) => {
 
 // ---------- packs ----------
 
+// Bump when the teaching layer (withSoundCards) changes what a pack contains:
+// kits are cached by rev, so this is what invalidates already-downloaded ones.
+const TEACH_REV = "sound1";
+
 async function rev8(data: string): Promise<string> {
-  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(data));
+  const digest = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(data + TEACH_REV));
   return [...new Uint8Array(digest).slice(0, 4)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
