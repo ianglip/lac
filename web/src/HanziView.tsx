@@ -2,8 +2,9 @@
 // tracing, readings, components, and example words. Drill button builds a
 // writing-practice pack.
 import { useEffect, useState } from "react";
-import type { Pack } from "../../shared/schemas";
+import type { Forms, Pack } from "../../shared/schemas";
 import { api } from "./api";
+import { EvolutionStrip } from "./components/Evolution";
 import { CharGuide } from "./components/WriteChar";
 import { Reading } from "./reading";
 import { isRole, ROLE_NAME } from "./roles";
@@ -16,6 +17,8 @@ type CharInfo = {
   gloss: string | null;
   components: Array<{ trad: string; gloss: string | null; role: string | null }>;
   words: Array<{ trad: string; pinyin: string | null; gloss: string | null; known: number }>;
+  simp?: string | null;
+  etym?: { type?: string; hint?: string; forms?: Forms } | null;
 };
 
 const HAN = /[㐀-鿿]/;
@@ -173,6 +176,19 @@ function CharCard({ char }: { char: string }) {
           )}
         </div>
       </div>
+      {info?.etym && (info.etym.forms || info.etym.hint) && (
+        <div className="mt-5 border-t-2 border-line pt-4">
+          <EvolutionStrip c={char} forms={info.etym.forms} simp={info.simp ?? undefined} size={72} note />
+          {info.etym.hint && (
+            <>
+              <p className="mt-3 max-w-prose leading-relaxed">{info.etym.hint}</p>
+              <p className="mt-1 text-xs uppercase tracking-wide text-muted">
+                historical etymology · Dong Chinese (CC BY-SA 4.0) · forms: Academia Sinica 小學堂 (CC0)
+              </p>
+            </>
+          )}
+        </div>
+      )}
     </div>
   );
 }
