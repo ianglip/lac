@@ -23,7 +23,8 @@ export function CheckBar({
   const bg =
     status === "correct" ? "bg-greensoft" : status === "wrong" ? "bg-redsoft" : "bg-panel";
   return (
-    <div className={`shrink-0 border-t-2 border-line ${checked ? bg : "bg-bg"}`}>
+    // Sticky: on a phone a tall exercise (the zhuyin keyboard) must not push Check / Continue below the fold.
+    <div className={`sticky bottom-0 z-10 shrink-0 border-t-2 border-line ${checked ? bg : "bg-bg"}`}>
       <div className="mx-auto flex w-full max-w-2xl flex-col gap-4 px-5 py-4">
         {checked && (
           <div className="rise">
