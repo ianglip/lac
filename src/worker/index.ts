@@ -2,7 +2,8 @@ import { Hono } from "hono";
 import { safeEqual } from "../../shared/auth";
 import { buildKitBytes, collectAudioKeys, type KitHeader } from "../../shared/kit";
 import { Pack, type ItemData } from "../../shared/schemas";
-import { applyRating, GRADES, initSeen, type Grade } from "../../shared/srs";
+import type { Grade } from "../../shared/srs";
+import { recordAttempts } from "./attempts";
 import type { Env } from "./env";
 import { listGlyphs, serveGlyph } from "./glyph";
 import { buildHanziPack, strokeData } from "./hanzi";
@@ -14,7 +15,7 @@ import { lessons } from "./modes/lessons";
 import { origins } from "./modes/origins";
 import { radicals } from "./modes/radicals";
 import { zhuyin } from "./modes/zhuyin";
-import { checkMilestones, getProgress, recordActivity } from "./progress";
+import { getProgress } from "./progress";
 import { buildReviewPack, reviewSummary } from "./review";
 import { withSoundCards } from "./teach";
 
@@ -244,67 +245,24 @@ app.post("/api/attempts", async (c) => {
     correct?: boolean;
     /** Optional finer grade (timed modes); defaults to good / again from `correct`. */
     grade?: Grade;
-    detail?: unknown;
+    detail?: Record<string, unknown>;
   } | null;
   if (!body?.exerciseType || typeof body.correct !== "boolean") {
     return c.json({ error: "exerciseType and correct required" }, 400);
   }
-  const itemIds = (body.itemIds ?? []).filter((n) => Number.isInteger(n));
-  const detail = JSON.stringify({ exerciseId: body.exerciseId, ...(body.detail as object | undefined) });
-  const stmts = [
-    c.env.DB.prepare(
-      "INSERT INTO attempts (pack_id, item_id, exercise_type, correct, detail) VALUES (?,?,?,?,?)",
-    ).bind(body.packId ?? null, itemIds[0] ?? null, body.exerciseType, body.correct ? 1 : 0, detail),
-  ];
-  if (!body.correct) {
-    for (const itemId of itemIds) {
-      stmts.push(
-        c.env.DB.prepare(
-          "INSERT INTO error_bank (item_id, exercise_type, count, last_at) VALUES (?,?,1,unixepoch()) " +
-            "ON CONFLICT(item_id, exercise_type) DO UPDATE SET count = count + 1, last_at = unixepoch()",
-        ).bind(itemId, body.exerciseType),
-      );
-    }
-  }
-
-  // FSRS mastery update per item. Teaching cards only initialize (first sight);
-  // graded exercises always review.
-  if (itemIds.length > 0) {
-    const isCard = (body.detail as { card?: boolean } | undefined)?.card === true;
-    const now = new Date();
-    const placeholders = itemIds.map(() => "?").join(",");
-    const existing = await c.env.DB.prepare(
-      `SELECT item_id, state FROM mastery WHERE item_id IN (${placeholders})`,
-    )
-      .bind(...itemIds)
-      .all<{ item_id: number; state: string }>();
-    const prevById = new Map(existing.results.map((r) => [r.item_id, r.state]));
-    for (const itemId of itemIds) {
-      const prev = prevById.get(itemId) ?? null;
-      if (isCard && prev) continue; // re-reading a card doesn't reschedule
-      const grade: Grade = !body.correct
-        ? "again"
-        : body.grade && GRADES.includes(body.grade) && body.grade !== "again"
-          ? body.grade
-          : "good";
-      const next = isCard ? initSeen(now) : applyRating(prev, grade, now);
-      stmts.push(
-        c.env.DB.prepare(
-          "INSERT INTO mastery (item_id, state, due_at, last_review_at, source) VALUES (?,?,?,unixepoch(),'session') " +
-            "ON CONFLICT(item_id) DO UPDATE SET state=excluded.state, due_at=excluded.due_at, last_review_at=unixepoch()",
-        ).bind(itemId, next.card, next.dueAt),
-      );
-    }
-  }
-  await c.env.DB.batch(stmts);
-
-  // Streak, XP and splits. Teaching cards are exposure, not work.
-  const isCard = (body.detail as { card?: boolean } | undefined)?.card === true;
-  let milestones: string[] = [];
-  if (!isCard) {
-    await recordActivity(c.env, { xp: body.correct ? 10 : 2, cards: 1, correct: body.correct ? 1 : 0 });
-    if (body.correct && itemIds.length > 0) milestones = await checkMilestones(c.env);
-  }
+  const { card, ...detail } = (body.detail ?? {}) as { card?: boolean };
+  const { milestones } = await recordAttempts(c.env, [
+    {
+      packId: body.packId,
+      exerciseId: body.exerciseId,
+      exerciseType: body.exerciseType,
+      itemIds: body.itemIds ?? [],
+      correct: body.correct,
+      grade: body.grade,
+      card: card === true,
+      detail,
+    },
+  ]);
   return c.json({ ok: true, milestones });
 });
 
