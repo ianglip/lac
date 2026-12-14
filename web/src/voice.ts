@@ -9,10 +9,18 @@ const synth: SpeechSynthesis | null =
 let voices: SpeechSynthesisVoice[] = [];
 const listeners = new Set<() => void>();
 
-// Android reports "zh_TW", desktop "zh-TW"; some engines use "cmn-Hant-TW".
-const norm = (lang: string) => lang.replace(/_/g, "-").toLowerCase();
-const isTaiwan = (v: SpeechSynthesisVoice) => /(^|-)tw$|hant/.test(norm(v.lang));
-const isMandarin = (v: SpeechSynthesisVoice) => /^(zh|cmn)(-|$)/.test(norm(v.lang)) && !/-hk$|yue/.test(norm(v.lang));
+// Lang tags vary by engine: desktop "zh-TW", Android "zh_TW_#Hant", some "cmn-Hant-TW".
+// Compare by parts, never by suffix or script: on Android every Traditional-script
+// voice carries "Hant", including the Hong Kong and Macao ones.
+const parts = (lang: string): string[] => lang.toLowerCase().split(/[-_#]+/).filter(Boolean);
+export const isTaiwanLang = (lang: string): boolean => parts(lang).includes("tw");
+export const isMandarinLang = (lang: string): boolean => {
+  const p = parts(lang);
+  // Hong Kong and Macao "Chinese" voices speak Cantonese.
+  return (p[0] === "zh" || p[0] === "cmn") && !p.some((x) => x === "hk" || x === "mo" || x === "yue");
+};
+const isTaiwan = (v: SpeechSynthesisVoice) => isTaiwanLang(v.lang);
+const isMandarin = (v: SpeechSynthesisVoice) => isMandarinLang(v.lang);
 
 function refresh(): void {
   if (!synth) return;
