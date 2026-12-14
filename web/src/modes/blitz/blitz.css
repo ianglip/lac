@@ -1,0 +1,94 @@
+/* Blitz: motion for the round. Colors come from the theme tokens in styles.css. */
+
+.blitz-game {
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* a new card slides in */
+@keyframes blitz-in {
+  from { transform: translateY(8px) scale(0.985); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+.blitz-in {
+  animation: blitz-in 110ms ease-out;
+}
+
+/* "+240" lifting off the score */
+@keyframes blitz-pop {
+  0% { transform: translateY(6px) scale(0.8); opacity: 0; }
+  20% { transform: translateY(0) scale(1.15); opacity: 1; }
+  100% { transform: translateY(-22px) scale(1); opacity: 0; }
+}
+.blitz-pop {
+  animation: blitz-pop 650ms ease-out forwards;
+  pointer-events: none;
+}
+
+/* the multiplier steps up */
+@keyframes blitz-bump {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.45) rotate(-4deg); }
+  100% { transform: scale(1); }
+}
+.blitz-bump {
+  animation: blitz-bump 320ms ease-out;
+}
+
+/* the right option, picked */
+@keyframes blitz-hit {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+.blitz-hit {
+  animation: blitz-hit 180ms ease-out;
+}
+
+/* teach-card countdown */
+@keyframes blitz-drain {
+  from { transform: scaleX(1); }
+  to { transform: scaleX(0); }
+}
+.blitz-drain {
+  transform-origin: left;
+  animation: blitz-drain linear forwards;
+}
+
+/* last seconds of the round */
+@keyframes blitz-urgent {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.55; }
+}
+.blitz-urgent {
+  animation: blitz-urgent 500ms ease-in-out infinite;
+}
+
+/* results: numbers land one after another */
+@keyframes blitz-land {
+  from { transform: translateY(14px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+.blitz-land {
+  animation: blitz-land 260ms ease-out both;
+}
+
+@keyframes blitz-best {
+  0% { transform: scale(0.6) rotate(-8deg); opacity: 0; }
+  60% { transform: scale(1.15) rotate(-3deg); opacity: 1; }
+  100% { transform: scale(1) rotate(-3deg); opacity: 1; }
+}
+.blitz-best {
+  animation: blitz-best 420ms ease-out 250ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .blitz-in, .blitz-bump, .blitz-hit, .blitz-urgent, .blitz-land, .blitz-best {
+    animation: none;
+  }
+  .blitz-pop {
+    animation-duration: 1ms;
+  }
+}
