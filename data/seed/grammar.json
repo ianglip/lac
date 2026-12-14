@@ -1,0 +1,2714 @@
+[
+ {
+  "key": "tbcl-001",
+  "n": 1,
+  "title": "繫動詞",
+  "level": 1,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我是學生。"
+  ]
+ },
+ {
+  "key": "tbcl-002",
+  "n": 2,
+  "title": "表所有「的」",
+  "level": 1,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "這是爸爸的鞋子。"
+  ]
+ },
+ {
+  "key": "tbcl-003",
+  "n": 3,
+  "title": "「的」省略用法",
+  "level": 1,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我_媽媽。"
+  ]
+ },
+ {
+  "key": "tbcl-004",
+  "n": 4,
+  "title": "不",
+  "level": 1,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "A：你是學生嗎？B：我不是（學生）。"
+  ]
+ },
+ {
+  "key": "tbcl-005",
+  "n": 5,
+  "title": "這/那/哪",
+  "level": 1,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "這是什麼？",
+   "那是誰？",
+   "你是哪國人？"
+  ]
+ },
+ {
+  "key": "tbcl-006",
+  "n": 6,
+  "title": "什麼",
+  "level": 1,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你愛吃什麼？",
+   "這是什麼？"
+  ]
+ },
+ {
+  "key": "tbcl-007",
+  "n": 7,
+  "title": "嗎",
+  "level": 1,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你喜歡喝咖啡嗎？"
+  ]
+ },
+ {
+  "key": "tbcl-008",
+  "n": 8,
+  "title": "在1",
+  "level": 1,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他在學校。"
+  ]
+ },
+ {
+  "key": "tbcl-009",
+  "n": 9,
+  "title": "地點表達",
+  "level": 1,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "臺灣臺中中山北路123號"
+  ]
+ },
+ {
+  "key": "tbcl-010",
+  "n": 10,
+  "title": "時間表達",
+  "level": 1,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他的生日是一九九五年六月十三日。",
+   "現在是下午兩點三十分。"
+  ]
+ },
+ {
+  "key": "tbcl-011",
+  "n": 11,
+  "title": "稱數法",
+  "level": 1,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "2   二39  三十九108 一百零八110 一百一（十）1,000 一千1,018 一千零一十八10,000 一萬10,890 一萬零八百九十"
+  ]
+ },
+ {
+  "key": "tbcl-012",
+  "n": 12,
+  "title": "數+量",
+  "level": 1,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "一本書一個人"
+  ]
+ },
+ {
+  "key": "tbcl-013",
+  "n": 13,
+  "title": "誰",
+  "level": 1,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "你喜歡誰？",
+   "誰在教室？"
+  ]
+ },
+ {
+  "key": "tbcl-014",
+  "n": 14,
+  "title": "哪（裡/兒）",
+  "level": 1,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "郵局在哪（裡/兒）？"
+  ]
+ },
+ {
+  "key": "tbcl-015",
+  "n": 15,
+  "title": "A-not-A",
+  "level": 1,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "你喜歡不喜歡喝咖啡？"
+  ]
+ },
+ {
+  "key": "tbcl-016",
+  "n": 16,
+  "title": "Vs（的）N",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "這是一部很好看的電影。"
+  ]
+ },
+ {
+  "key": "tbcl-017",
+  "n": 17,
+  "title": "V了1",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我昨天買了很多書。"
+  ]
+ },
+ {
+  "key": "tbcl-018",
+  "n": 18,
+  "title": "和1",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "這間餐廳的點心很棒，大人和小孩都喜歡。"
+  ]
+ },
+ {
+  "key": "tbcl-019",
+  "n": 19,
+  "title": "沒（有）1",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "圖書館附近沒有公園。",
+   "我沒錢。"
+  ]
+ },
+ {
+  "key": "tbcl-020",
+  "n": 20,
+  "title": "會1",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你今年會出國嗎？"
+  ]
+ },
+ {
+  "key": "tbcl-021",
+  "n": 21,
+  "title": "V著1",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他戴著帽子。"
+  ]
+ },
+ {
+  "key": "tbcl-022",
+  "n": 22,
+  "title": "序數",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "這是我第一次來臺灣。"
+  ]
+ },
+ {
+  "key": "tbcl-023",
+  "n": 23,
+  "title": "如果",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "如果下雨，我就不出門。"
+  ]
+ },
+ {
+  "key": "tbcl-024",
+  "n": 24,
+  "title": "可以1",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "上課不可以吃東西。"
+  ]
+ },
+ {
+  "key": "tbcl-025",
+  "n": 25,
+  "title": "要2",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你要記得打電話給王老師。"
+  ]
+ },
+ {
+  "key": "tbcl-026",
+  "n": 26,
+  "title": "要3",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你今天要一起吃飯嗎？"
+  ]
+ },
+ {
+  "key": "tbcl-027",
+  "n": 27,
+  "title": "時量補語",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他已經來臺灣一個月了。"
+  ]
+ },
+ {
+  "key": "tbcl-028",
+  "n": 28,
+  "title": "但是",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "這個箱子很大，但是裡面的東西很輕。"
+  ]
+ },
+ {
+  "key": "tbcl-029",
+  "n": 29,
+  "title": "能1",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他的車能坐七個人。"
+  ]
+ },
+ {
+  "key": "tbcl-030",
+  "n": 30,
+  "title": "V過1",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我看過這部電影。"
+  ]
+ },
+ {
+  "key": "tbcl-031",
+  "n": 31,
+  "title": "就1",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你回到家就給我打電話。"
+  ]
+ },
+ {
+  "key": "tbcl-032",
+  "n": 32,
+  "title": "「的」後接成分省略",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "A：你喜歡藍色外套還是黑色外套？B：我喜歡藍的。"
+  ]
+ },
+ {
+  "key": "tbcl-033",
+  "n": 33,
+  "title": "會2",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你會不會開車？"
+  ]
+ },
+ {
+  "key": "tbcl-034",
+  "n": 34,
+  "title": "能2",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他感冒了，今天不能運動。"
+  ]
+ },
+ {
+  "key": "tbcl-035",
+  "n": 35,
+  "title": "要1",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我要出去了，你有什麼話快一點說吧。"
+  ]
+ },
+ {
+  "key": "tbcl-036",
+  "n": 36,
+  "title": "賓+被+V",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "盒子被打開了。"
+  ]
+ },
+ {
+  "key": "tbcl-037",
+  "n": 37,
+  "title": "V+Vs",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你吃飽了嗎？"
+  ]
+ },
+ {
+  "key": "tbcl-038",
+  "n": 38,
+  "title": "跟2",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他跟我說了一個很有意思的故事。"
+  ]
+ },
+ {
+  "key": "tbcl-039",
+  "n": 39,
+  "title": "想",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "妹妹想吃冰淇淋。"
+  ]
+ },
+ {
+  "key": "tbcl-040",
+  "n": 40,
+  "title": "和2",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "妹妹很喜歡和爸爸聊天。"
+  ]
+ },
+ {
+  "key": "tbcl-041",
+  "n": 41,
+  "title": "從1",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我從法國來。"
+  ]
+ },
+ {
+  "key": "tbcl-042",
+  "n": 42,
+  "title": "用",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他會用筷子吃飯。"
+  ]
+ },
+ {
+  "key": "tbcl-043",
+  "n": 43,
+  "title": "在2/正在V",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "學生在踢足球。",
+   "媽媽正在包餃子。"
+  ]
+ },
+ {
+  "key": "tbcl-044",
+  "n": 44,
+  "title": "呢1",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他是德國人，你呢？"
+  ]
+ },
+ {
+  "key": "tbcl-045",
+  "n": 45,
+  "title": "（雖然），可是",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "雖然他不是很有錢，可是他很快樂。",
+   "我想出國玩，可是錢不夠。"
+  ]
+ },
+ {
+  "key": "tbcl-046",
+  "n": 46,
+  "title": "N+們",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "孩子們都在外面玩。"
+  ]
+ },
+ {
+  "key": "tbcl-047",
+  "n": 47,
+  "title": "開始V",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我們十點開始上課。"
+  ]
+ },
+ {
+  "key": "tbcl-048",
+  "n": 48,
+  "title": "怎麼",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "從這裡到車站怎麼走？"
+  ]
+ },
+ {
+  "key": "tbcl-049",
+  "n": 49,
+  "title": "可以2",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你可以看懂中文菜單嗎？"
+  ]
+ },
+ {
+  "key": "tbcl-050",
+  "n": 50,
+  "title": "為什麼",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你為什麼吃不下飯？"
+  ]
+ },
+ {
+  "key": "tbcl-051",
+  "n": 51,
+  "title": "給",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他給我一本書。"
+  ]
+ },
+ {
+  "key": "tbcl-052",
+  "n": 52,
+  "title": "V見",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我看見李明華的腳踏車在樓下。"
+  ]
+ },
+ {
+  "key": "tbcl-053",
+  "n": 53,
+  "title": "V了2",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "天氣變了。",
+   "天氣冷了。"
+  ]
+ },
+ {
+  "key": "tbcl-054",
+  "n": 54,
+  "title": "（請）不要",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "請不要說話！"
+  ]
+ },
+ {
+  "key": "tbcl-055",
+  "n": 55,
+  "title": "數字+幾",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "這條路上有十幾間餐廳。"
+  ]
+ },
+ {
+  "key": "tbcl-056",
+  "n": 56,
+  "title": "請",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "請你走過來。"
+  ]
+ },
+ {
+  "key": "tbcl-057",
+  "n": 57,
+  "title": "V得+補語",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "王美美的中文字寫得很漂亮。",
+   "衣服洗得很乾淨。"
+  ]
+ },
+ {
+  "key": "tbcl-058",
+  "n": 58,
+  "title": "幫",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你可以幫我去郵局寄信嗎？"
+  ]
+ },
+ {
+  "key": "tbcl-059",
+  "n": 59,
+  "title": "以前",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我以前在醫院工作過。",
+   "他常常睡覺以前看書。"
+  ]
+ },
+ {
+  "key": "tbcl-060",
+  "n": 60,
+  "title": "V出1",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "王美美一走出餐廳就看見室友。"
+  ]
+ },
+ {
+  "key": "tbcl-061",
+  "n": 61,
+  "title": "多/少",
+  "level": 2,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你可以多吃一點水果。",
+   "哥哥應該少喝點啤酒。"
+  ]
+ },
+ {
+  "key": "tbcl-062",
+  "n": 62,
+  "title": "也",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他會說中文，也會說日文。"
+  ]
+ },
+ {
+  "key": "tbcl-063",
+  "n": 63,
+  "title": "在3",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他在聖誕節的時候去美國。"
+  ]
+ },
+ {
+  "key": "tbcl-064",
+  "n": 64,
+  "title": "以後",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "吃完早餐以後，他就去上學了。",
+   "兩個月以後我要去日本。"
+  ]
+ },
+ {
+  "key": "tbcl-065",
+  "n": 65,
+  "title": "怎麼樣",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "今天天氣怎麼樣？"
+  ]
+ },
+ {
+  "key": "tbcl-066",
+  "n": 66,
+  "title": "幾/多少1",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "從臺北到臺中，坐火車要幾個小時？",
+   "啤酒一罐多少錢？"
+  ]
+ },
+ {
+  "key": "tbcl-067",
+  "n": 67,
+  "title": "怎麼辦",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "我今天忘了帶錢，怎麼辦？"
+  ]
+ },
+ {
+  "key": "tbcl-068",
+  "n": 68,
+  "title": "跟1",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "我跟姐姐一起到圖書館借書。"
+  ]
+ },
+ {
+  "key": "tbcl-069",
+  "n": 69,
+  "title": "請問",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "請問你叫什麼名字？"
+  ]
+ },
+ {
+  "key": "tbcl-070",
+  "n": 70,
+  "title": "好嗎",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "請你再說一次，好嗎？"
+  ]
+ },
+ {
+  "key": "tbcl-071",
+  "n": 71,
+  "title": "怎麼了",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "李明華今天沒來上班，他怎麼了？"
+  ]
+ },
+ {
+  "key": "tbcl-072",
+  "n": 72,
+  "title": "V到2/在",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "阿姨走到對面的超市去買菜。",
+   "叔叔一直住在臺北。"
+  ]
+ },
+ {
+  "key": "tbcl-073",
+  "n": 73,
+  "title": "從......到......1",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這間公司的上班時間是從早上八點到下午五點。"
+  ]
+ },
+ {
+  "key": "tbcl-074",
+  "n": 74,
+  "title": "從......到......2",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "從臺北到南投開車要三個半小時。"
+  ]
+ },
+ {
+  "key": "tbcl-075",
+  "n": 75,
+  "title": "都1",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "我們都喜歡慢跑。"
+  ]
+ },
+ {
+  "key": "tbcl-076",
+  "n": 76,
+  "title": "V來/去1",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "你的東西我拿來了。",
+   "他跑去學校了。"
+  ]
+ },
+ {
+  "key": "tbcl-077",
+  "n": 77,
+  "title": "因為......所以......",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "因為他們沒有錢，所以不能出國旅行。"
+  ]
+ },
+ {
+  "key": "tbcl-078",
+  "n": 78,
+  "title": "有的......有的......",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "班上的同學有的會說英文，有的會說法文。"
+  ]
+ },
+ {
+  "key": "tbcl-079",
+  "n": 79,
+  "title": "到......（去/來）+VP",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "你要到哪裡去旅行？",
+   "他們到臺灣學中文。"
+  ]
+ },
+ {
+  "key": "tbcl-080",
+  "n": 80,
+  "title": "太Vs了",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這家飯店太貴了，我不要住。"
+  ]
+ },
+ {
+  "key": "tbcl-081",
+  "n": 81,
+  "title": "......還是......",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "爸爸今天晚上想吃飯還是吃麵？"
+  ]
+ },
+ {
+  "key": "tbcl-082",
+  "n": 82,
+  "title": "又......又......",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這家餐廳又便宜又有名。"
+  ]
+ },
+ {
+  "key": "tbcl-083",
+  "n": 83,
+  "title": "有（一）點Vs",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "我有一點累。",
+   "今天有一點冷。"
+  ]
+ },
+ {
+  "key": "tbcl-084",
+  "n": 84,
+  "title": "（在） PW 的 N",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "在桌上的電腦是我弟弟的。"
+  ]
+ },
+ {
+  "key": "tbcl-085",
+  "n": 85,
+  "title": "從2",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "從早上開始，郵局排隊的人就很多。"
+  ]
+ },
+ {
+  "key": "tbcl-086",
+  "n": 86,
+  "title": "V起來1",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他站起來走出房間。"
+  ]
+ },
+ {
+  "key": "tbcl-087",
+  "n": 87,
+  "title": "Vs一點",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "搬家的時候要小心一點。"
+  ]
+ },
+ {
+  "key": "tbcl-088",
+  "n": 88,
+  "title": "數詞+多（量詞）",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他們聊天聊了一個多小時。"
+  ]
+ },
+ {
+  "key": "tbcl-089",
+  "n": 89,
+  "title": "V到1",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "王美美今天上課上到下午五點。"
+  ]
+ },
+ {
+  "key": "tbcl-090",
+  "n": 90,
+  "title": "又1",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他又忘了寫功課。"
+  ]
+ },
+ {
+  "key": "tbcl-091",
+  "n": 91,
+  "title": "又2",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他去了臺中，又去了高雄。",
+   "他買了一件衣服，又買了一條褲子。"
+  ]
+ },
+ {
+  "key": "tbcl-092",
+  "n": 92,
+  "title": "V過來1/過去",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "小孩笑著向我跑過來。",
+   "我在這邊停車，你可以先走過去找朋友。"
+  ]
+ },
+ {
+  "key": "tbcl-093",
+  "n": 93,
+  "title": "V下來/下去1",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "大家到了可以找地方坐下來休息。",
+   "你可以從10樓走下去嗎？"
+  ]
+ },
+ {
+  "key": "tbcl-094",
+  "n": 94,
+  "title": "A比B ......",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "弟弟比哥哥高。"
+  ]
+ },
+ {
+  "key": "tbcl-095",
+  "n": 95,
+  "title": "A跟B一樣......",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這本書跟那本書一樣貴。"
+  ]
+ },
+ {
+  "key": "tbcl-096",
+  "n": 96,
+  "title": "一......就......",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他們一下課就回家。"
+  ]
+ },
+ {
+  "key": "tbcl-097",
+  "n": 97,
+  "title": "（是）......的",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "我是從美國來的。"
+  ]
+ },
+ {
+  "key": "tbcl-098",
+  "n": 98,
+  "title": "好/難+V",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這個字很難寫。",
+   "三明治很好做。"
+  ]
+ },
+ {
+  "key": "tbcl-099",
+  "n": 99,
+  "title": "了......就......",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "我吃了早飯就去上課。"
+  ]
+ },
+ {
+  "key": "tbcl-100",
+  "n": 100,
+  "title": "從......往......",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "從學校往圖書館走就到了。"
+  ]
+ },
+ {
+  "key": "tbcl-101",
+  "n": 101,
+  "title": "A離B......",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "我家離學校走路只要十分鐘。"
+  ]
+ },
+ {
+  "key": "tbcl-102",
+  "n": 102,
+  "title": "VP 的 N",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "我認識一位會說德文的英文老師。"
+  ]
+ },
+ {
+  "key": "tbcl-103",
+  "n": 103,
+  "title": "多+Vs？",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "你哥哥多高？"
+  ]
+ },
+ {
+  "key": "tbcl-104",
+  "n": 104,
+  "title": "V進/出/上/回+（......）來/去",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "電梯等太久了，我從二樓走上來。",
+   "你可以從這條路走上去就到了。",
+   "你說的書我買回來了。",
+   "照片洗好了，你可以拿回去了。",
+   "衣服拿進來吧，外面好像快下雨了。",
+   "我帶回了一個禮物（來）。",
+   "他走進去書店，買了三本書。",
+   "李明華走進郵局寄信（去）。",
+   "弟弟從教室跑出來。",
+   "老師說先休息十分鐘，大家就跑出去玩了。"
+  ]
+ },
+ {
+  "key": "tbcl-105",
+  "n": 105,
+  "title": "零代詞",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他看了菜單後，決定點一份三明治。"
+  ]
+ },
+ {
+  "key": "tbcl-106",
+  "n": 106,
+  "title": "概數",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "A：你吃了幾個餃子？B：十幾個。"
+  ]
+ },
+ {
+  "key": "tbcl-107",
+  "n": 107,
+  "title": "話題優先",
+  "level": 2,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "筆，幾塊錢一枝呢？"
+  ]
+ },
+ {
+  "key": "tbcl-108",
+  "n": 108,
+  "title": "V過2",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我今天早上已經看過電視新聞了。"
+  ]
+ },
+ {
+  "key": "tbcl-109",
+  "n": 109,
+  "title": "V著2",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他們吃著餅乾看電視。"
+  ]
+ },
+ {
+  "key": "tbcl-110",
+  "n": 110,
+  "title": "V到3",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他找到那家超市了。"
+  ]
+ },
+ {
+  "key": "tbcl-111",
+  "n": 111,
+  "title": "才1",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他看了報告後才同意醫生的說法。"
+  ]
+ },
+ {
+  "key": "tbcl-112",
+  "n": 112,
+  "title": "才4",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我上次見到你的時候，你才十一歲。"
+  ]
+ },
+ {
+  "key": "tbcl-113",
+  "n": 113,
+  "title": "讓1",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "睡前喝杯熱牛奶，可以讓我睡得更好。"
+  ]
+ },
+ {
+  "key": "tbcl-114",
+  "n": 114,
+  "title": "讓2",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "能不能讓我在這兒坐著休息一下？"
+  ]
+ },
+ {
+  "key": "tbcl-115",
+  "n": 115,
+  "title": "叫1",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "老闆叫我下午跟他一起去開會。"
+  ]
+ },
+ {
+  "key": "tbcl-116",
+  "n": 116,
+  "title": "叫2",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我叫人去買便當回來。"
+  ]
+ },
+ {
+  "key": "tbcl-117",
+  "n": 117,
+  "title": "呢2",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你什麼時候可以開始工作呢？"
+  ]
+ },
+ {
+  "key": "tbcl-118",
+  "n": 118,
+  "title": "沒（有）2",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你們參觀過校園沒有？"
+  ]
+ },
+ {
+  "key": "tbcl-119",
+  "n": 119,
+  "title": "必須",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "這場會議很重要，你必須準時參加。"
+  ]
+ },
+ {
+  "key": "tbcl-120",
+  "n": 120,
+  "title": "到",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "三年級到六年級的同學，下課後都要留下來練習跳舞。"
+  ]
+ },
+ {
+  "key": "tbcl-121",
+  "n": 121,
+  "title": "要是......就......",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你要是發燒，今天就在家休息吧。"
+  ]
+ },
+ {
+  "key": "tbcl-122",
+  "n": 122,
+  "title": "......的話",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "下雨的話，我就不去了。"
+  ]
+ },
+ {
+  "key": "tbcl-123",
+  "n": 123,
+  "title": "A沒有B（這/那麼）......",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "事情沒有你想的那麼嚴重。",
+   "這盤豆腐吃起來沒有炒麵這麼辣。"
+  ]
+ },
+ {
+  "key": "tbcl-124",
+  "n": 124,
+  "title": "不但......而且......",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "這個故事不但容易了解， 而且很有意思。"
+  ]
+ },
+ {
+  "key": "tbcl-125",
+  "n": 125,
+  "title": "不但......還/也......",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "在超商不但可以買東西還可以寄東西。",
+   "林先生不但是個好老師，也是一位好父親。"
+  ]
+ },
+ {
+  "key": "tbcl-126",
+  "n": 126,
+  "title": "而且",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "臺灣夏天很熱，而且很濕。"
+  ]
+ },
+ {
+  "key": "tbcl-127",
+  "n": 127,
+  "title": "真Vs",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "那個房子真不錯，而且就在學校附近。"
+  ]
+ },
+ {
+  "key": "tbcl-128",
+  "n": 128,
+  "title": "越......越......",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "颱風來了，雨越下越大。"
+  ]
+ },
+ {
+  "key": "tbcl-129",
+  "n": 129,
+  "title": "越來越......",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他的中文越來越好了。"
+  ]
+ },
+ {
+  "key": "tbcl-130",
+  "n": 130,
+  "title": "本來",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我們本來不認識，後來聊了一下就熟了。"
+  ]
+ },
+ {
+  "key": "tbcl-131",
+  "n": 131,
+  "title": "然後",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我喜歡先吃菜再吃肉，然後才吃飯。"
+  ]
+ },
+ {
+  "key": "tbcl-132",
+  "n": 132,
+  "title": "一邊......一邊......",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他一邊吃飯一邊看手機。"
+  ]
+ },
+ {
+  "key": "tbcl-133",
+  "n": 133,
+  "title": "先......再......",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "大家先找位子再點菜。"
+  ]
+ },
+ {
+  "key": "tbcl-134",
+  "n": 134,
+  "title": "就要......了",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "下個星期就要開學了。"
+  ]
+ },
+ {
+  "key": "tbcl-135",
+  "n": 135,
+  "title": "快要......了",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "暑假快要結束了。"
+  ]
+ },
+ {
+  "key": "tbcl-136",
+  "n": 136,
+  "title": "V一下",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我帶你去附近的圖書館參觀一下。"
+  ]
+ },
+ {
+  "key": "tbcl-137",
+  "n": 137,
+  "title": "（當）......的時候",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他生氣的時候，最好不要跟他開玩笑。"
+  ]
+ },
+ {
+  "key": "tbcl-138",
+  "n": 138,
+  "title": "V上",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他剛剛又走上樓，不知去拿什麼東西。"
+  ]
+ },
+ {
+  "key": "tbcl-139",
+  "n": 139,
+  "title": "V下",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他們選了一個離門口最近的位子坐下。"
+  ]
+ },
+ {
+  "key": "tbcl-140",
+  "n": 140,
+  "title": "V起",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他拿起筆寫下電話和地址。"
+  ]
+ },
+ {
+  "key": "tbcl-141",
+  "n": 141,
+  "title": "V滿",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "公車上站滿了人。"
+  ]
+ },
+ {
+  "key": "tbcl-142",
+  "n": 142,
+  "title": "（也）......也......",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "草莓可以做果汁也可以做蛋糕。",
+   "這個地點可以做生意也可以租人。"
+  ]
+ },
+ {
+  "key": "tbcl-143",
+  "n": 143,
+  "title": "有時候......有時候......",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "百貨公司的活動有時候是打折，有時候是送禮物。"
+  ]
+ },
+ {
+  "key": "tbcl-144",
+  "n": 144,
+  "title": "對",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "李小姐聽到消息後，開心地對我笑了笑。"
+  ]
+ },
+ {
+  "key": "tbcl-145",
+  "n": 145,
+  "title": "對......有興趣",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他對畫畫很有興趣，以後想當畫家。"
+  ]
+ },
+ {
+  "key": "tbcl-146",
+  "n": 146,
+  "title": "替",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你可以替我把禮物包起來嗎？"
+  ]
+ },
+ {
+  "key": "tbcl-147",
+  "n": 147,
+  "title": "為了",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他為了學中文到臺灣來。",
+   "為了賺更多錢，他打了好幾份工。"
+  ]
+ },
+ {
+  "key": "tbcl-148",
+  "n": 148,
+  "title": "動詞重疊（ABAB）",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "寒假要去哪裡玩，我們可以一起討論討論。"
+  ]
+ },
+ {
+  "key": "tbcl-149",
+  "n": 149,
+  "title": "狀態動詞重疊做謂語AA/AABB",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我的室友眼睛大大的，頭髮長長的。",
+   "他每天都穿得漂漂亮亮的。"
+  ]
+ },
+ {
+  "key": "tbcl-150",
+  "n": 150,
+  "title": "狀態動詞重疊做定語",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "這間店的蛋糕很有名，總在短短的時間內就賣完了。"
+  ]
+ },
+ {
+  "key": "tbcl-151",
+  "n": 151,
+  "title": "狀態動詞重疊做狀語",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "安安靜靜地坐著。",
+   "好好地休息。"
+  ]
+ },
+ {
+  "key": "tbcl-152",
+  "n": 152,
+  "title": "VV看",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "這個麵包很好吃，你吃吃看。"
+  ]
+ },
+ {
+  "key": "tbcl-153",
+  "n": 153,
+  "title": "還沒（有）",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我還沒給你剛剛買火車票的錢。",
+   "我才剛回國，現在還沒有時間跟妹妹見面。"
+  ]
+ },
+ {
+  "key": "tbcl-154",
+  "n": 154,
+  "title": "不太/不很",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你住的地方不太好找，我花了一點時間才找到。",
+   "我的位子離老師太遠了，所以聽得不很清楚。"
+  ]
+ },
+ {
+  "key": "tbcl-155",
+  "n": 155,
+  "title": "不用/不必",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他在外面租了房子，這學期不用再住在學校了。",
+   "我有一個背包，所以不必帶行李箱。"
+  ]
+ },
+ {
+  "key": "tbcl-156",
+  "n": 156,
+  "title": "是不是+VP",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "你臉色不太好，是不是生病了？"
+  ]
+ },
+ {
+  "key": "tbcl-157",
+  "n": 157,
+  "title": "好不好",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "我們選個地點，開店做生意好不好？"
+  ]
+ },
+ {
+  "key": "tbcl-158",
+  "n": 158,
+  "title": "好+幾/多/些+量詞",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他很喜歡吃餃子，每次都吃好幾盤。",
+   "我認識他已經有好多年了。",
+   "爸爸已經出國好些天了，應該快回來了。"
+  ]
+ },
+ {
+  "key": "tbcl-159",
+  "n": 159,
+  "title": "結構助詞「地」",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "他慢慢地走。"
+  ]
+ },
+ {
+  "key": "tbcl-160",
+  "n": 160,
+  "title": "不知道......",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "不知道明天早上六點能不能起得來。"
+  ]
+ },
+ {
+  "key": "tbcl-161",
+  "n": 161,
+  "title": "那麼",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "如果你不同意，那麼你建議我們該怎麼做呢？"
+  ]
+ },
+ {
+  "key": "tbcl-162",
+  "n": 162,
+  "title": "那",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "A：冰箱裡的東西都可以自己拿來吃。B：謝謝，那我就不客氣了。"
+  ]
+ },
+ {
+  "key": "tbcl-163",
+  "n": 163,
+  "title": "（請）別",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "下了飛機以後，別忘了打個電話。"
+  ]
+ },
+ {
+  "key": "tbcl-164",
+  "n": 164,
+  "title": "（請）+VP",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "去洗手！",
+   "來這裡排隊！",
+   "請小心開車！",
+   "保持安靜！"
+  ]
+ },
+ {
+  "key": "tbcl-165",
+  "n": 165,
+  "title": "還是......吧",
+  "level": 3,
+  "star": false,
+  "stage": "基礎",
+  "examples": [
+   "現在排隊的人太多了，我們還是等一下再來吧！"
+  ]
+ },
+ {
+  "key": "tbcl-166",
+  "n": 166,
+  "title": "應該1",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "運動後應該把汗擦乾。"
+  ]
+ },
+ {
+  "key": "tbcl-167",
+  "n": 167,
+  "title": "應該2",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "作業應該準時交給老師。"
+  ]
+ },
+ {
+  "key": "tbcl-168",
+  "n": 168,
+  "title": "可以3",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "游泳可以讓身體更健康。"
+  ]
+ },
+ {
+  "key": "tbcl-169",
+  "n": 169,
+  "title": "V起來2",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他一聽到消息就開心地笑起來。"
+  ]
+ },
+ {
+  "key": "tbcl-170",
+  "n": 170,
+  "title": "V起來3",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "夏天到了，冬天的衣服可以收起來了。"
+  ]
+ },
+ {
+  "key": "tbcl-171",
+  "n": 171,
+  "title": "V下去2",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "時間到了，我不能再說下去了。"
+  ]
+ },
+ {
+  "key": "tbcl-172",
+  "n": 172,
+  "title": "才2",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "學語言要多練習，才能學得好。"
+  ]
+ },
+ {
+  "key": "tbcl-173",
+  "n": 173,
+  "title": "才3",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他才出門，就開始下雨了。"
+  ]
+ },
+ {
+  "key": "tbcl-174",
+  "n": 174,
+  "title": "就2",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這條街有很多銀行，光這個路口就有四家。"
+  ]
+ },
+ {
+  "key": "tbcl-175",
+  "n": 175,
+  "title": "還1",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這家餐廳的水比飲料還貴。"
+  ]
+ },
+ {
+  "key": "tbcl-176",
+  "n": 176,
+  "title": "願意",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "如果有適合的工作，你願意接受嗎？"
+  ]
+ },
+ {
+  "key": "tbcl-177",
+  "n": 177,
+  "title": "只要......就......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他只要有空，就會去參加這次的派對。"
+  ]
+ },
+ {
+  "key": "tbcl-178",
+  "n": 178,
+  "title": "只有......才......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "你只有在學中文的環境才學得好。"
+  ]
+ },
+ {
+  "key": "tbcl-179",
+  "n": 179,
+  "title": "只好",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "外面下起了大雨，我們只好留在飯店裡。"
+  ]
+ },
+ {
+  "key": "tbcl-180",
+  "n": 180,
+  "title": "不管......都......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "如果你有問題 ，不管什麼時候都可以打電話給我。"
+  ]
+ },
+ {
+  "key": "tbcl-181",
+  "n": 181,
+  "title": "一M比一M......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "秋天到了，天氣開始一天比一天冷。"
+  ]
+ },
+ {
+  "key": "tbcl-182",
+  "n": 182,
+  "title": "Vs得多",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他哥哥的年紀比他大得多。"
+  ]
+ },
+ {
+  "key": "tbcl-183",
+  "n": 183,
+  "title": "尤其（是）",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "百貨公司常常有很多人，尤其是週末和假日。"
+  ]
+ },
+ {
+  "key": "tbcl-184",
+  "n": 184,
+  "title": "V 得/不 了",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這麼多東西你拿得了嗎？",
+   "我一個人吃不了40個餃子。"
+  ]
+ },
+ {
+  "key": "tbcl-185",
+  "n": 185,
+  "title": "V得/不......（表可能）",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他看得懂中文菜單。",
+   "我今天看不完這本書。"
+  ]
+ },
+ {
+  "key": "tbcl-186",
+  "n": 186,
+  "title": "V 得/不 下",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這個房間放得下沙發嗎？",
+   "我的書包放不下這麼多書。"
+  ]
+ },
+ {
+  "key": "tbcl-187",
+  "n": 187,
+  "title": "疑問代詞",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這裡有很多位子，你想坐在哪裡都可以。"
+  ]
+ },
+ {
+  "key": "tbcl-188",
+  "n": 188,
+  "title": "差不多",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "我們派對可以開始了，客人差不多都到了。"
+  ]
+ },
+ {
+  "key": "tbcl-189",
+  "n": 189,
+  "title": "Vs極了/得不得了/得很",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他終於買到演唱會的門票，心裡高興極了。",
+   "這間店的空間雖然不大，但是每天生意都好得不得了。",
+   "這個香蕉蛋糕的作法簡單得很。"
+  ]
+ },
+ {
+  "key": "tbcl-190",
+  "n": 190,
+  "title": "Vs死了",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "學校裡的功課忙死了，下課還要去打工。"
+  ]
+ },
+ {
+  "key": "tbcl-191",
+  "n": 191,
+  "title": "Vs壞了",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他忙了一整天都沒吃東西，肚子餓壞了。"
+  ]
+ },
+ {
+  "key": "tbcl-192",
+  "n": 192,
+  "title": "Vs了一點",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "雖然排隊的人多了一點，但這間店的牛肉麵非常有名。"
+  ]
+ },
+ {
+  "key": "tbcl-193",
+  "n": 193,
+  "title": "把O V（一）V",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "今天天氣不錯，記得出門前把衣服洗一洗。"
+  ]
+ },
+ {
+  "key": "tbcl-194",
+  "n": 194,
+  "title": "把 O V到......（來/去）",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "請你把車開到停車場。",
+   "媽媽把傘送到學校來。",
+   "弟弟把大衣拿到洗衣店去。"
+  ]
+ },
+ {
+  "key": "tbcl-195",
+  "n": 195,
+  "title": "把 O V 了",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這件衣服穿不下，我打算把它賣了。"
+  ]
+ },
+ {
+  "key": "tbcl-196",
+  "n": 196,
+  "title": "把......V+結果補語",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他把菜洗好了。"
+  ]
+ },
+ {
+  "key": "tbcl-197",
+  "n": 197,
+  "title": "把 O V-在 PW",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "我把書放在桌子上。"
+  ]
+ },
+ {
+  "key": "tbcl-198",
+  "n": 198,
+  "title": "把+N1+V給+N2",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "回家後再麻煩你把郵件寄給我。"
+  ]
+ },
+ {
+  "key": "tbcl-199",
+  "n": 199,
+  "title": "被+（N）+V得",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "鄰居的聲音太大了，妹妹被吵得睡不著。"
+  ]
+ },
+ {
+  "key": "tbcl-200",
+  "n": 200,
+  "title": "其實",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "一個禮拜運動兩次，其實不難。"
+  ]
+ },
+ {
+  "key": "tbcl-201",
+  "n": 201,
+  "title": "什麼都......就是......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他什麼都吃，就是不敢吃臭豆腐。"
+  ]
+ },
+ {
+  "key": "tbcl-202",
+  "n": 202,
+  "title": "V好",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "颱風快來了，媽媽把食物跟水都先買好了。"
+  ]
+ },
+ {
+  "key": "tbcl-203",
+  "n": 203,
+  "title": "V完",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他剛去市場買完菜。"
+  ]
+ },
+ {
+  "key": "tbcl-204",
+  "n": 204,
+  "title": "VP+VP(連動)",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "我要回家吃飯了。"
+  ]
+ },
+ {
+  "key": "tbcl-205",
+  "n": 205,
+  "title": "才......就......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "我跟他才談沒多久，他就有事先離開了。"
+  ]
+ },
+ {
+  "key": "tbcl-206",
+  "n": 206,
+  "title": "時段+否定",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他兩天沒睡覺了，讓他多睡一點。"
+  ]
+ },
+ {
+  "key": "tbcl-207",
+  "n": 207,
+  "title": "從......起",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "從現在起，你應該多吃菜少吃肉。"
+  ]
+ },
+ {
+  "key": "tbcl-208",
+  "n": 208,
+  "title": "V  得/不 起",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這支手錶現在在打折，一般學生也買得起。"
+  ]
+ },
+ {
+  "key": "tbcl-209",
+  "n": 209,
+  "title": "V （得/不）出來",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "從他說話的樣子來看，感覺不出來他很緊張。"
+  ]
+ },
+ {
+  "key": "tbcl-210",
+  "n": 210,
+  "title": "V住",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "姐姐學一遍，就記住所有作法了。"
+  ]
+ },
+ {
+  "key": "tbcl-211",
+  "n": 211,
+  "title": "V著（ㄓㄠˊ）",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他喝完牛奶很快就睡著了。"
+  ]
+ },
+ {
+  "key": "tbcl-212",
+  "n": 212,
+  "title": "V 得/不 動",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "你拿得動這些書架嗎？"
+  ]
+ },
+ {
+  "key": "tbcl-213",
+  "n": 213,
+  "title": "V慣",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他已經過慣了城市的生活，去鄉下常覺得不習慣。"
+  ]
+ },
+ {
+  "key": "tbcl-214",
+  "n": 214,
+  "title": "V掉",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "今天生意很好，一下子就賣掉了四雙皮鞋。"
+  ]
+ },
+ {
+  "key": "tbcl-215",
+  "n": 215,
+  "title": "V個不停/沒完",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他很喜歡跳舞，每次聽到音樂就跳個不停。",
+   "他對旅遊很有興趣，每次一講都講個沒完。"
+  ]
+ },
+ {
+  "key": "tbcl-216",
+  "n": 216,
+  "title": "V個夠",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這次演唱會一共有三十首歌，你可以一次聽個夠。"
+  ]
+ },
+ {
+  "key": "tbcl-217",
+  "n": 217,
+  "title": "PW+V（存現）",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "餐桌上放著很多新鮮的水果。"
+  ]
+ },
+ {
+  "key": "tbcl-218",
+  "n": 218,
+  "title": "會......的",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "長大後，人的想法是會改變的。"
+  ]
+ },
+ {
+  "key": "tbcl-219",
+  "n": 219,
+  "title": "（連）....../一......都/也+不/沒......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "我連家旁邊開了一間健身房都不知道。",
+   "畢業後，我們一次也沒見過。"
+  ]
+ },
+ {
+  "key": "tbcl-220",
+  "n": 220,
+  "title": "不是......就是......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他週末不是打籃球，就是去慢跑。"
+  ]
+ },
+ {
+  "key": "tbcl-221",
+  "n": 221,
+  "title": "V（了）（一）V",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "王小姐高興地笑了笑。"
+  ]
+ },
+ {
+  "key": "tbcl-222",
+  "n": 222,
+  "title": "一M一M ......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他們一步一步爬上去。"
+  ]
+ },
+ {
+  "key": "tbcl-223",
+  "n": 223,
+  "title": "不再......了",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "找到工作後，他現在不再擔心錢的問題了。"
+  ]
+ },
+ {
+  "key": "tbcl-224",
+  "n": 224,
+  "title": "一點也/都+不/沒",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "年輕時，整晚不睡一點都不累。",
+   "我昨晚一點酒也沒喝。"
+  ]
+ },
+ {
+  "key": "tbcl-225",
+  "n": 225,
+  "title": "從來+不/沒......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "李明華從來沒搭過飛機。"
+  ]
+ },
+ {
+  "key": "tbcl-226",
+  "n": 226,
+  "title": "不/沒+嗎",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "你今天怎麼那麼早就回家了，你不舒服嗎？",
+   "你怎麼站在外面，你沒帶鑰匙嗎？"
+  ]
+ },
+ {
+  "key": "tbcl-227",
+  "n": 227,
+  "title": "不是/沒......嗎",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "如果參加活動可以認識更多人，這樣不是很好嗎？",
+   "你怎麼還在家裡，王美美沒跟你說改時間了嗎？"
+  ]
+ },
+ {
+  "key": "tbcl-228",
+  "n": 228,
+  "title": "......QW......就......QW......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這次作文沒有題目，你想寫什麼就寫什麼。"
+  ]
+ },
+ {
+  "key": "tbcl-229",
+  "n": 229,
+  "title": "其中",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他們兩兄弟，其中一個適合做生意，一個適合教書。"
+  ]
+ },
+ {
+  "key": "tbcl-230",
+  "n": 230,
+  "title": "等/等等",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他很喜歡吃甜食，像是巧克力、蛋糕、冰淇淋等。"
+  ]
+ },
+ {
+  "key": "tbcl-231",
+  "n": 231,
+  "title": "以+上/下/內/外",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他每天通車要花費兩個小時以上。",
+   "在臺灣，十八歲以下不能買酒。",
+   "妳可以選一個一千元以內的禮物。",
+   "他摔到五公尺以外的草地。"
+  ]
+ },
+ {
+  "key": "tbcl-232",
+  "n": 232,
+  "title": "除了......（以外），......都......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "除了牛肉以外，其他的肉我都可以吃。"
+  ]
+ },
+ {
+  "key": "tbcl-233",
+  "n": 233,
+  "title": "除了......以外， 還/也......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這次的活動除了杯子以外，還送毛巾。",
+   "除了我以外，還有十幾位同學也收到了一樣的郵件。"
+  ]
+ },
+ {
+  "key": "tbcl-234",
+  "n": 234,
+  "title": "數+（量詞）+左右",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "他每天搭車上班的時間需要一個小時左右。"
+  ]
+ },
+ {
+  "key": "tbcl-235",
+  "n": 235,
+  "title": "百分數",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這裡只有百分之五的人沒出過國。"
+  ]
+ },
+ {
+  "key": "tbcl-236",
+  "n": 236,
+  "title": "倍數",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "姐姐的行李是我的兩倍重。"
+  ]
+ },
+ {
+  "key": "tbcl-237",
+  "n": 237,
+  "title": "分數",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這條腳踏車步道他大概只騎了三分之一。"
+  ]
+ },
+ {
+  "key": "tbcl-238",
+  "n": 238,
+  "title": "四則運算",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "1+2=3 一加二等於三3-2=1 三減二等於一3×2=6 三乘以二等於六8÷4=2 八除以四等於二"
+  ]
+ },
+ {
+  "key": "tbcl-239",
+  "n": 239,
+  "title": "小數點",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "3.254 三點二五四"
+  ]
+ },
+ {
+  "key": "tbcl-240",
+  "n": 240,
+  "title": "VP/S+的......",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "這本書討論的是美洲的歷史。"
+  ]
+ },
+ {
+  "key": "tbcl-241",
+  "n": 241,
+  "title": "別（再）......了",
+  "level": 3,
+  "star": true,
+  "stage": "基礎",
+  "examples": [
+   "別再說話了，比賽要開始囉！"
+  ]
+ }
+]

@@ -11,6 +11,7 @@ export default defineConfig({
   },
   server: {
     // Frontend HMR against a running `npm run dev` (wrangler) API
-    proxy: { "/api": "http://127.0.0.1:8787" },
+    // (API_PORT is set by scripts/dev-mode.sh when several copies run side by side.)
+    proxy: { "/api": `http://127.0.0.1:${process.env.API_PORT ?? 8787}` },
   },
 });

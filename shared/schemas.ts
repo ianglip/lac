@@ -26,16 +26,18 @@ export const Forms = z.object({
   oracle: z.number().int().min(0).default(0), // 甲骨文
   bronze: z.number().int().min(0).default(0), // 金文
   seal: z.number().int().min(0).default(0), // 篆書
+  clerical: z.number().int().min(0).default(0), // 隸書
 });
 export type Forms = z.infer<typeof Forms>;
-export const ANCIENT_FORMS = ["oracle", "bronze", "seal"] as const;
+/** Oldest first — the order of the evolution strip. */
+export const ANCIENT_FORMS = ["oracle", "bronze", "seal", "clerical"] as const;
 export type AncientForm = (typeof ANCIENT_FORMS)[number];
 
 /** A glyph shown large: a modern character / radical / zhuyin symbol, or one
  *  attested ancient form of a character. */
 export const Glyph = z.object({
   c: z.string().min(1), // the modern character this is (also the lookup key for ancient forms)
-  form: z.enum(["modern", "oracle", "bronze", "seal"]).default("modern"),
+  form: z.enum(["modern", "oracle", "bronze", "seal", "clerical"]).default("modern"),
   n: z.number().int().min(0).default(0), // which attested variant, for ancient forms
 });
 export type Glyph = z.infer<typeof Glyph>;
@@ -276,6 +278,21 @@ export const ItemData = z
         forms: Forms.optional(),
       })
       .optional(),
+    // chars: the parts the character was built from, by origin (may differ from the visible shape: 明 = 囧 + 月)
+    parts: z.array(z.object({ c: z.string(), role: ComponentRole, note: z.string().optional() })).optional(),
+    variantOf: z.string().optional(), // components: the radical this is a positional form of (氵 → 水)
+    tbcl: z.number().int().min(1).max(7).optional(), // words: level in Taiwan's official TBCL list
+    rank: z.number().int().optional(), // words: frequency rank in the NAER corpus (1 = commonest)
+    // radicals
+    n: z.number().int().optional(), // Kangxi number (radicals), TBCL number (patterns)
+    variants: z.array(z.string()).optional(), // 水 → 氵 氺
+    term: z.string().nullable().optional(), // everyday name of the component, e.g. 三點水
+    count: z.number().int().optional(), // characters in the app filed under this radical
+    examples: z.array(z.string()).optional(), // radicals: characters; patterns: example sentences
+    // patterns (grammar points)
+    level: z.number().int().optional(), // TBCL level 1–3
+    star: z.boolean().optional(), // the level's second half (第1*級)
+    stage: z.string().optional(),
   })
   .passthrough();
 export type ItemData = z.infer<typeof ItemData>;

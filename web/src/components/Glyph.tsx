@@ -7,6 +7,7 @@ export const FORM_NAME: Record<Glyph["form"], { zh: string; en: string; era: str
   oracle: { zh: "甲骨文", en: "Oracle bone", era: "c. 1250–1000 BC" },
   bronze: { zh: "金文", en: "Bronze", era: "c. 1000–250 BC" },
   seal: { zh: "篆書", en: "Seal", era: "c. 220 BC" },
+  clerical: { zh: "隸書", en: "Clerical", era: "c. 200 BC–200 AD" },
   modern: { zh: "楷書", en: "Modern", era: "today" },
 };
 

@@ -1,0 +1,1415 @@
+[
+ {
+  "simp": "爱",
+  "trad": "愛",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "罢",
+  "trad": "罷",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "擺"
+  ]
+ },
+ {
+  "simp": "备",
+  "trad": "備",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "憊"
+  ]
+ },
+ {
+  "simp": "贝",
+  "trad": "貝",
+  "kind": "char",
+  "uses": 63,
+  "examples": [
+   "買",
+   "貴",
+   "賣",
+   "讀",
+   "賽",
+   "贏",
+   "慣",
+   "員"
+  ]
+ },
+ {
+  "simp": "笔",
+  "trad": "筆",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "毕",
+  "trad": "畢",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "边",
+  "trad": "邊",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "宾",
+  "trad": "賓",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "参",
+  "trad": "參",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "慘",
+   "滲"
+  ]
+ },
+ {
+  "simp": "仓",
+  "trad": "倉",
+  "kind": "char",
+  "uses": 5,
+  "examples": [
+   "創",
+   "搶",
+   "槍",
+   "蒼"
+  ]
+ },
+ {
+  "simp": "产",
+  "trad": "產",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "长",
+  "trad": "長",
+  "kind": "char",
+  "uses": 5,
+  "examples": [
+   "張",
+   "帳",
+   "脹",
+   "漲"
+  ]
+ },
+ {
+  "simp": "尝",
+  "trad": "嘗",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "嚐"
+  ]
+ },
+ {
+  "simp": "车",
+  "trad": "車",
+  "kind": "char",
+  "uses": 28,
+  "examples": [
+   "運",
+   "褲",
+   "輕",
+   "輸",
+   "輛",
+   "轉",
+   "較",
+   "輩"
+  ]
+ },
+ {
+  "simp": "齿",
+  "trad": "齒",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "齡"
+  ]
+ },
+ {
+  "simp": "虫",
+  "trad": "蟲",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "刍",
+  "trad": "芻",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "趨",
+   "皺"
+  ]
+ },
+ {
+  "simp": "从",
+  "trad": "從",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "縱",
+   "蹤",
+   "慫"
+  ]
+ },
+ {
+  "simp": "窜",
+  "trad": "竄",
+  "kind": "char",
+  "uses": 0,
+  "examples": []
+ },
+ {
+  "simp": "达",
+  "trad": "達",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "带",
+  "trad": "帶",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "滯"
+  ]
+ },
+ {
+  "simp": "单",
+  "trad": "單",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "戰",
+   "彈",
+   "蟬"
+  ]
+ },
+ {
+  "simp": "当",
+  "trad": "當",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "擋",
+   "檔"
+  ]
+ },
+ {
+  "simp": "党",
+  "trad": "黨",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "东",
+  "trad": "東",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "陳",
+   "凍",
+   "棟"
+  ]
+ },
+ {
+  "simp": "动",
+  "trad": "動",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "断",
+  "trad": "斷",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "对",
+  "trad": "對",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "队",
+  "trad": "隊",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "尔",
+  "trad": "爾",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "彌"
+  ]
+ },
+ {
+  "simp": "发",
+  "trad": "發",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "撥",
+   "廢",
+   "潑"
+  ]
+ },
+ {
+  "simp": "丰",
+  "trad": "豐",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "风",
+  "trad": "風",
+  "kind": "char",
+  "uses": 5,
+  "examples": [
+   "颱",
+   "瘋",
+   "諷",
+   "飄"
+  ]
+ },
+ {
+  "simp": "冈",
+  "trad": "岡",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "剛",
+   "鋼",
+   "綱",
+   "崗"
+  ]
+ },
+ {
+  "simp": "广",
+  "trad": "廣",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "擴",
+   "曠",
+   "礦"
+  ]
+ },
+ {
+  "simp": "归",
+  "trad": "歸",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "龟",
+  "trad": "龜",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "国",
+  "trad": "國",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "过",
+  "trad": "過",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "华",
+  "trad": "華",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "画",
+  "trad": "畫",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "劃"
+  ]
+ },
+ {
+  "simp": "汇",
+  "trad": "匯",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "会",
+  "trad": "會",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "繪"
+  ]
+ },
+ {
+  "simp": "几",
+  "trad": "幾",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "機"
+  ]
+ },
+ {
+  "simp": "夹",
+  "trad": "夾",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "峽",
+   "狹"
+  ]
+ },
+ {
+  "simp": "戋",
+  "trad": "戔",
+  "kind": "char",
+  "uses": 7,
+  "examples": [
+   "錢",
+   "淺",
+   "殘",
+   "賤",
+   "濺",
+   "踐",
+   "盞"
+  ]
+ },
+ {
+  "simp": "监",
+  "trad": "監",
+  "kind": "char",
+  "uses": 6,
+  "examples": [
+   "籃",
+   "藍",
+   "濫",
+   "尷",
+   "艦"
+  ]
+ },
+ {
+  "simp": "见",
+  "trad": "見",
+  "kind": "char",
+  "uses": 10,
+  "examples": [
+   "現",
+   "覺",
+   "視",
+   "觀",
+   "親",
+   "襯",
+   "規",
+   "覽"
+  ]
+ },
+ {
+  "simp": "荐",
+  "trad": "薦",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "将",
+  "trad": "將",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "漿",
+   "獎",
+   "醬"
+  ]
+ },
+ {
+  "simp": "节",
+  "trad": "節",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "尽",
+  "trad": "盡",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "儘"
+  ]
+ },
+ {
+  "simp": "进",
+  "trad": "進",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "举",
+  "trad": "舉",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "壳",
+  "trad": "殼",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "来",
+  "trad": "來",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "麵",
+   "麥"
+  ]
+ },
+ {
+  "simp": "乐",
+  "trad": "樂",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "藥",
+   "爍"
+  ]
+ },
+ {
+  "simp": "离",
+  "trad": "離",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "籬"
+  ]
+ },
+ {
+  "simp": "历",
+  "trad": "歷",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "丽",
+  "trad": "麗",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "曬",
+   "灑"
+  ]
+ },
+ {
+  "simp": "两",
+  "trad": "兩",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "輛",
+   "倆"
+  ]
+ },
+ {
+  "simp": "灵",
+  "trad": "靈",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "刘",
+  "trad": "劉",
+  "kind": "char",
+  "uses": 0,
+  "examples": []
+ },
+ {
+  "simp": "龙",
+  "trad": "龍",
+  "kind": "char",
+  "uses": 7,
+  "examples": [
+   "嚨",
+   "襲",
+   "寵",
+   "籠",
+   "龐",
+   "壟"
+  ]
+ },
+ {
+  "simp": "娄",
+  "trad": "婁",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "數",
+   "樓",
+   "嘍",
+   "摟"
+  ]
+ },
+ {
+  "simp": "卢",
+  "trad": "盧",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "爐",
+   "驢"
+  ]
+ },
+ {
+  "simp": "虏",
+  "trad": "虜",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "卤",
+  "trad": "鹵",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "鹹",
+   "鹽"
+  ]
+ },
+ {
+  "simp": "录",
+  "trad": "錄",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "虑",
+  "trad": "慮",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "濾"
+  ]
+ },
+ {
+  "simp": "仑",
+  "trad": "侖",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "論",
+   "輪",
+   "倫",
+   "淪"
+  ]
+ },
+ {
+  "simp": "罗",
+  "trad": "羅",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "囉",
+   "鑼",
+   "邏"
+  ]
+ },
+ {
+  "simp": "马",
+  "trad": "馬",
+  "kind": "char",
+  "uses": 22,
+  "examples": [
+   "媽",
+   "嗎",
+   "碼",
+   "騎",
+   "驗",
+   "驕",
+   "驚",
+   "螞"
+  ]
+ },
+ {
+  "simp": "买",
+  "trad": "買",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "賣",
+   "讀",
+   "續"
+  ]
+ },
+ {
+  "simp": "卖",
+  "trad": "賣",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "讀",
+   "續"
+  ]
+ },
+ {
+  "simp": "麦",
+  "trad": "麥",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "麵"
+  ]
+ },
+ {
+  "simp": "门",
+  "trad": "門",
+  "kind": "char",
+  "uses": 21,
+  "examples": [
+   "們",
+   "問",
+   "開",
+   "關",
+   "間",
+   "闆",
+   "聞",
+   "簡"
+  ]
+ },
+ {
+  "simp": "黾",
+  "trad": "黽",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "繩",
+   "蠅"
+  ]
+ },
+ {
+  "simp": "难",
+  "trad": "難",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "攤",
+   "灘"
+  ]
+ },
+ {
+  "simp": "鸟",
+  "trad": "鳥",
+  "kind": "char",
+  "uses": 7,
+  "examples": [
+   "鴨",
+   "鵝",
+   "鴿",
+   "鳴",
+   "鴉",
+   "鷹"
+  ]
+ },
+ {
+  "simp": "聂",
+  "trad": "聶",
+  "kind": "char",
+  "uses": 1,
+  "examples": [
+   "攝"
+  ]
+ },
+ {
+  "simp": "宁",
+  "trad": "寧",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "农",
+  "trad": "農",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "濃"
+  ]
+ },
+ {
+  "simp": "齐",
+  "trad": "齊",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "擠",
+   "濟",
+   "劑"
+  ]
+ },
+ {
+  "simp": "岂",
+  "trad": "豈",
+  "kind": "char",
+  "uses": 0,
+  "examples": []
+ },
+ {
+  "simp": "气",
+  "trad": "氣",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "迁",
+  "trad": "遷",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "佥",
+  "trad": "僉",
+  "kind": "char",
+  "uses": 7,
+  "examples": [
+   "驗",
+   "險",
+   "檢",
+   "臉",
+   "簽",
+   "撿",
+   "儉"
+  ]
+ },
+ {
+  "simp": "乔",
+  "trad": "喬",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "橋",
+   "驕",
+   "僑",
+   "轎"
+  ]
+ },
+ {
+  "simp": "亲",
+  "trad": "親",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "襯"
+  ]
+ },
+ {
+  "simp": "穷",
+  "trad": "窮",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "区",
+  "trad": "區",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "歐",
+   "驅"
+  ]
+ },
+ {
+  "simp": "啬",
+  "trad": "嗇",
+  "kind": "char",
+  "uses": 1,
+  "examples": [
+   "牆"
+  ]
+ },
+ {
+  "simp": "杀",
+  "trad": "殺",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "审",
+  "trad": "審",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "圣",
+  "trad": "聖",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "师",
+  "trad": "師",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "獅"
+  ]
+ },
+ {
+  "simp": "时",
+  "trad": "時",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "寿",
+  "trad": "壽",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "属",
+  "trad": "屬",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "囑",
+   "矚"
+  ]
+ },
+ {
+  "simp": "双",
+  "trad": "雙",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "肃",
+  "trad": "肅",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "嘯",
+   "繡"
+  ]
+ },
+ {
+  "simp": "岁",
+  "trad": "歲",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "孙",
+  "trad": "孫",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "遜"
+  ]
+ },
+ {
+  "simp": "条",
+  "trad": "條",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "万",
+  "trad": "萬",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "厲",
+   "勵",
+   "邁"
+  ]
+ },
+ {
+  "simp": "为",
+  "trad": "為",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "韦",
+  "trad": "韋",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "圍",
+   "偉",
+   "衛",
+   "違"
+  ]
+ },
+ {
+  "simp": "乌",
+  "trad": "烏",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "无",
+  "trad": "無",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "撫"
+  ]
+ },
+ {
+  "simp": "献",
+  "trad": "獻",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "乡",
+  "trad": "鄉",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "響",
+   "嚮"
+  ]
+ },
+ {
+  "simp": "写",
+  "trad": "寫",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "寻",
+  "trad": "尋",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "亚",
+  "trad": "亞",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "惡",
+   "啞"
+  ]
+ },
+ {
+  "simp": "严",
+  "trad": "嚴",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "厌",
+  "trad": "厭",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "壓"
+  ]
+ },
+ {
+  "simp": "尧",
+  "trad": "堯",
+  "kind": "char",
+  "uses": 7,
+  "examples": [
+   "燒",
+   "澆",
+   "繞",
+   "曉",
+   "翹",
+   "饒",
+   "撓"
+  ]
+ },
+ {
+  "simp": "业",
+  "trad": "業",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "页",
+  "trad": "頁",
+  "kind": "char",
+  "uses": 27,
+  "examples": [
+   "題",
+   "頭",
+   "顏",
+   "願",
+   "顧",
+   "煩",
+   "須",
+   "領"
+  ]
+ },
+ {
+  "simp": "义",
+  "trad": "義",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "議",
+   "蟻",
+   "儀"
+  ]
+ },
+ {
+  "simp": "艺",
+  "trad": "藝",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "阴",
+  "trad": "陰",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "隐",
+  "trad": "隱",
+  "kind": "char",
+  "uses": 2,
+  "examples": [
+   "癮"
+  ]
+ },
+ {
+  "simp": "犹",
+  "trad": "猶",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "鱼",
+  "trad": "魚",
+  "kind": "char",
+  "uses": 5,
+  "examples": [
+   "鮮",
+   "魯",
+   "鯨",
+   "漁"
+  ]
+ },
+ {
+  "simp": "与",
+  "trad": "與",
+  "kind": "char",
+  "uses": 4,
+  "examples": [
+   "舉",
+   "嶼",
+   "譽"
+  ]
+ },
+ {
+  "simp": "云",
+  "trad": "雲",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "郑",
+  "trad": "鄭",
+  "kind": "char",
+  "uses": 1,
+  "examples": [
+   "擲"
+  ]
+ },
+ {
+  "simp": "执",
+  "trad": "執",
+  "kind": "char",
+  "uses": 3,
+  "examples": [
+   "墊",
+   "摯"
+  ]
+ },
+ {
+  "simp": "质",
+  "trad": "質",
+  "kind": "char",
+  "uses": 1,
+  "examples": []
+ },
+ {
+  "simp": "专",
+  "trad": "專",
+  "kind": "char",
+  "uses": 5,
+  "examples": [
+   "傳",
+   "轉",
+   "團",
+   "磚"
+  ]
+ },
+ {
+  "simp": "讠",
+  "trad": "訁",
+  "kind": "component",
+  "uses": 64,
+  "examples": [
+   "誰",
+   "話",
+   "說",
+   "課",
+   "謝",
+   "請",
+   "讀",
+   "試"
+  ]
+ },
+ {
+  "simp": "饣",
+  "trad": "飠",
+  "kind": "component",
+  "uses": 15,
+  "examples": [
+   "飯",
+   "館",
+   "餓",
+   "餃",
+   "飲",
+   "飽",
+   "餅",
+   "饅"
+  ]
+ },
+ {
+  "simp": "𠃓",
+  "trad": "昜",
+  "kind": "component",
+  "simpNote": "杨右旁",
+  "uses": 8,
+  "examples": [
+   "場",
+   "陽",
+   "湯",
+   "揚",
+   "燙",
+   "腸",
+   "暢",
+   "蕩"
+  ]
+ },
+ {
+  "simp": "纟",
+  "trad": "糹",
+  "kind": "component",
+  "uses": 53,
+  "examples": [
+   "練",
+   "給",
+   "級",
+   "紙",
+   "紹",
+   "結",
+   "網",
+   "紀"
+  ]
+ },
+ {
+  "simp": "𰀡",
+  "trad": "臤",
+  "kind": "component",
+  "simpNote": "坚上旁",
+  "uses": 3,
+  "examples": [
+   "緊",
+   "堅",
+   "賢"
+  ]
+ },
+ {
+  "simp": "𫇦",
+  "trad": "𤇾",
+  "kind": "component",
+  "simpNote": "劳上旁",
+  "tradNote": "勞上旁",
+  "uses": 5,
+  "examples": [
+   "營",
+   "榮",
+   "撈",
+   "勞",
+   "嘮"
+  ]
+ },
+ {
+  "simp": "𰀢",
+  "trad": "𰯲",
+  "kind": "component",
+  "simpNote": "览上旁",
+  "tradNote": "覽上旁",
+  "uses": 0,
+  "examples": []
+ },
+ {
+  "simp": "只",
+  "trad": "戠",
+  "kind": "component",
+  "uses": 4,
+  "examples": [
+   "識",
+   "職",
+   "織",
+   "幟"
+  ]
+ },
+ {
+  "simp": "钅",
+  "trad": "釒",
+  "kind": "component",
+  "uses": 38,
+  "examples": [
+   "錢",
+   "鐵",
+   "鐘",
+   "錯",
+   "銀",
+   "鏡",
+   "鉛",
+   "鋼"
+  ]
+ },
+ {
+  "simp": "𰃮",
+  "trad": "𦥯",
+  "kind": "component",
+  "simpNote": "学上旁",
+  "tradNote": "學上旁",
+  "uses": 3,
+  "examples": [
+   "覺",
+   "學",
+   "攪"
+  ]
+ },
+ {
+  "simp": "𠬤",
+  "trad": "睪",
+  "kind": "component",
+  "simpNote": "绎右旁",
+  "uses": 4,
+  "examples": [
+   "釋",
+   "譯",
+   "擇",
+   "澤"
+  ]
+ },
+ {
+  "simp": "𢀖",
+  "trad": "巠",
+  "kind": "component",
+  "simpNote": "轻右旁",
+  "uses": 4,
+  "examples": [
+   "輕",
+   "經",
+   "徑",
+   "勁"
+  ]
+ },
+ {
+  "simp": "𰁜",
+  "trad": "龻",
+  "kind": "component",
+  "simpNote": "变上旁",
+  "tradNote": "變上旁",
+  "uses": 0,
+  "examples": []
+ },
+ {
+  "simp": "呙",
+  "trad": "咼",
+  "kind": "component",
+  "uses": 5,
+  "examples": [
+   "過",
+   "禍",
+   "鍋",
+   "蝸",
+   "窩"
+  ]
+ }
+]

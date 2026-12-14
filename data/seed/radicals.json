@@ -1,0 +1,3982 @@
+[
+ {
+  "n": 1,
+  "radical": "一",
+  "variants": [],
+  "strokes": 1,
+  "meaning": "one",
+  "term": "一字旁",
+  "pinyin": "yī",
+  "zhuyin": "ㄧ",
+  "count": 15,
+  "examples": [
+   "上",
+   "下",
+   "三",
+   "七",
+   "不",
+   "世",
+   "丟",
+   "且",
+   "丙",
+   "並",
+   "丁",
+   "丈"
+  ]
+ },
+ {
+  "n": 2,
+  "radical": "丨",
+  "variants": [],
+  "strokes": 1,
+  "meaning": "line",
+  "term": null,
+  "pinyin": "gǔn",
+  "zhuyin": "ㄍㄨㄣˇ",
+  "count": 2,
+  "examples": [
+   "中",
+   "串"
+  ]
+ },
+ {
+  "n": 3,
+  "radical": "丶",
+  "variants": [],
+  "strokes": 1,
+  "meaning": "dot",
+  "term": "丶字旁",
+  "pinyin": "zhǔ",
+  "zhuyin": "ㄓㄨˇ",
+  "count": 3,
+  "examples": [
+   "主",
+   "丸",
+   "丹"
+  ]
+ },
+ {
+  "n": 4,
+  "radical": "丿",
+  "variants": [
+   "乀"
+  ],
+  "strokes": 1,
+  "meaning": "slash",
+  "term": null,
+  "pinyin": "piě",
+  "zhuyin": "ㄆㄧㄝˇ",
+  "count": 9,
+  "examples": [
+   "久",
+   "乖",
+   "乎",
+   "之",
+   "乘",
+   "乏",
+   "乃",
+   "乒",
+   "乓"
+  ]
+ },
+ {
+  "n": 5,
+  "radical": "乙",
+  "variants": [
+   "乚",
+   "乛",
+   "⺄"
+  ],
+  "strokes": 1,
+  "meaning": "second",
+  "term": null,
+  "pinyin": "yǐ",
+  "zhuyin": "ㄧˇ",
+  "count": 7,
+  "examples": [
+   "九",
+   "也",
+   "乾",
+   "亂",
+   "乳",
+   "乞"
+  ]
+ },
+ {
+  "n": 6,
+  "radical": "亅",
+  "variants": [],
+  "strokes": 1,
+  "meaning": "hook",
+  "term": null,
+  "pinyin": "jué",
+  "zhuyin": "ㄐㄩㄝˊ",
+  "count": 3,
+  "examples": [
+   "了",
+   "事",
+   "予"
+  ]
+ },
+ {
+  "n": 7,
+  "radical": "二",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "two",
+  "term": null,
+  "pinyin": "èr",
+  "zhuyin": "ㄦˋ",
+  "count": 7,
+  "examples": [
+   "五",
+   "些",
+   "互",
+   "井",
+   "亞",
+   "于"
+  ]
+ },
+ {
+  "n": 8,
+  "radical": "亠",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "lid",
+  "term": "六字頭",
+  "pinyin": "tóu",
+  "zhuyin": "ㄊㄡˊ",
+  "count": 6,
+  "examples": [
+   "亮",
+   "交",
+   "京",
+   "亡",
+   "享",
+   "亦"
+  ]
+ },
+ {
+  "n": 9,
+  "radical": "人",
+  "variants": [
+   "亻",
+   "𠆢"
+  ],
+  "strokes": 2,
+  "meaning": "man",
+  "term": "單立人 單人旁",
+  "pinyin": "rén",
+  "zhuyin": "ㄖㄣˊ",
+  "count": 114,
+  "examples": [
+   "你",
+   "他",
+   "們",
+   "今",
+   "候",
+   "個",
+   "住",
+   "來",
+   "以",
+   "什",
+   "做",
+   "便"
+  ]
+ },
+ {
+  "n": 10,
+  "radical": "儿",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "son, legs",
+  "term": null,
+  "pinyin": "ér",
+  "zhuyin": "ㄦˊ",
+  "count": 14,
+  "examples": [
+   "先",
+   "兒",
+   "元",
+   "克",
+   "光",
+   "免",
+   "充",
+   "兔",
+   "兇",
+   "兄",
+   "允",
+   "兌"
+  ]
+ },
+ {
+  "n": 11,
+  "radical": "入",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "enter",
+  "term": "入字旁",
+  "pinyin": "rù",
+  "zhuyin": "ㄖㄨˋ",
+  "count": 4,
+  "examples": [
+   "兩",
+   "全",
+   "內"
+  ]
+ },
+ {
+  "n": 12,
+  "radical": "八",
+  "variants": [
+   "丷"
+  ],
+  "strokes": 2,
+  "meaning": "eight",
+  "term": null,
+  "pinyin": "bā",
+  "zhuyin": "ㄅㄚ",
+  "count": 9,
+  "examples": [
+   "六",
+   "公",
+   "共",
+   "具",
+   "典",
+   "其",
+   "兼",
+   "兵"
+  ]
+ },
+ {
+  "n": 13,
+  "radical": "冂",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "wide",
+  "term": "同字匡",
+  "pinyin": "jiōng",
+  "zhuyin": "ㄐㄩㄥ",
+  "count": 4,
+  "examples": [
+   "再",
+   "冒",
+   "最",
+   "冊"
+  ]
+ },
+ {
+  "n": 14,
+  "radical": "冖",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "cloth cover",
+  "term": "禿寶蓋",
+  "pinyin": "mì",
+  "zhuyin": "ㄇㄧˋ",
+  "count": 3,
+  "examples": [
+   "冠",
+   "冤",
+   "冥"
+  ]
+ },
+ {
+  "n": 15,
+  "radical": "冫",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "ice",
+  "term": "兩點水",
+  "pinyin": "bīng",
+  "zhuyin": "ㄅㄧㄥ",
+  "count": 8,
+  "examples": [
+   "冷",
+   "冬",
+   "冰",
+   "凍",
+   "凌",
+   "准",
+   "凋",
+   "凝"
+  ]
+ },
+ {
+  "n": 16,
+  "radical": "几",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "table",
+  "term": "幾字旁",
+  "pinyin": "jī",
+  "zhuyin": "ㄐㄧ",
+  "count": 2,
+  "examples": [
+   "凳",
+   "凡"
+  ]
+ },
+ {
+  "n": 17,
+  "radical": "凵",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "receptacle",
+  "term": "兇字框",
+  "pinyin": "kǎn",
+  "zhuyin": "ㄎㄢˇ",
+  "count": 1,
+  "examples": [
+   "出"
+  ]
+ },
+ {
+  "n": 18,
+  "radical": "刀",
+  "variants": [
+   "刂",
+   "⺈"
+  ],
+  "strokes": 2,
+  "meaning": "knife",
+  "term": "刀字旁 立刀旁",
+  "pinyin": "dāo",
+  "zhuyin": "ㄉㄠ",
+  "count": 35,
+  "examples": [
+   "分",
+   "前",
+   "到",
+   "剛",
+   "別",
+   "刷",
+   "剪",
+   "初",
+   "創",
+   "刺",
+   "則",
+   "利"
+  ]
+ },
+ {
+  "n": 19,
+  "radical": "力",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "power",
+  "term": null,
+  "pinyin": "lì",
+  "zhuyin": "ㄌㄧˋ",
+  "count": 20,
+  "examples": [
+   "加",
+   "動",
+   "功",
+   "勇",
+   "務",
+   "努",
+   "助",
+   "劣",
+   "勵",
+   "勞",
+   "勉",
+   "勤"
+  ]
+ },
+ {
+  "n": 20,
+  "radical": "勹",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "wrap",
+  "term": "包字頭",
+  "pinyin": "bāo",
+  "zhuyin": "ㄅㄠ",
+  "count": 5,
+  "examples": [
+   "包",
+   "勿",
+   "匆",
+   "勾",
+   "勻"
+  ]
+ },
+ {
+  "n": 21,
+  "radical": "匕",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "spoon",
+  "term": null,
+  "pinyin": "bǐ",
+  "zhuyin": "ㄅㄧˇ",
+  "count": 3,
+  "examples": [
+   "化",
+   "北",
+   "匙"
+  ]
+ },
+ {
+  "n": 22,
+  "radical": "匚",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "box",
+  "term": "醫字框",
+  "pinyin": "fāng",
+  "zhuyin": "ㄈㄤ",
+  "count": 1,
+  "examples": [
+   "匯"
+  ]
+ },
+ {
+  "n": 23,
+  "radical": "匸",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "hiding enclosure",
+  "term": null,
+  "pinyin": "xǐ",
+  "zhuyin": "ㄒㄧˇ",
+  "count": 3,
+  "examples": [
+   "區",
+   "匹",
+   "匾"
+  ]
+ },
+ {
+  "n": 24,
+  "radical": "十",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "ten",
+  "term": null,
+  "pinyin": "shí",
+  "zhuyin": "ㄕˊ",
+  "count": 10,
+  "examples": [
+   "午",
+   "半",
+   "千",
+   "博",
+   "南",
+   "升",
+   "協",
+   "卉",
+   "卓"
+  ]
+ },
+ {
+  "n": 25,
+  "radical": "卜",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "divination",
+  "term": null,
+  "pinyin": "bǔ",
+  "zhuyin": "ㄅㄨˇ",
+  "count": 3,
+  "examples": [
+   "卡",
+   "占",
+   "卦"
+  ]
+ },
+ {
+  "n": 26,
+  "radical": "卩",
+  "variants": [
+   "㔾"
+  ],
+  "strokes": 2,
+  "meaning": "seal",
+  "term": "單耳刀",
+  "pinyin": "jié",
+  "zhuyin": "ㄐㄧㄝˊ",
+  "count": 6,
+  "examples": [
+   "危",
+   "卻",
+   "即",
+   "卷",
+   "印",
+   "卵"
+  ]
+ },
+ {
+  "n": 27,
+  "radical": "厂",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "cliff",
+  "term": null,
+  "pinyin": "hǎn",
+  "zhuyin": "ㄏㄢˇ",
+  "count": 4,
+  "examples": [
+   "原",
+   "厚",
+   "厲",
+   "厭"
+  ]
+ },
+ {
+  "n": 28,
+  "radical": "厶",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "private",
+  "term": "私字旁",
+  "pinyin": "sī",
+  "zhuyin": "ㄙ",
+  "count": 2,
+  "examples": [
+   "去",
+   "參"
+  ]
+ },
+ {
+  "n": 29,
+  "radical": "又",
+  "variants": [],
+  "strokes": 2,
+  "meaning": "again",
+  "term": null,
+  "pinyin": "yòu",
+  "zhuyin": "ㄧㄡˋ",
+  "count": 10,
+  "examples": [
+   "友",
+   "受",
+   "叉",
+   "反",
+   "及",
+   "取",
+   "叔",
+   "叛",
+   "叢"
+  ]
+ },
+ {
+  "n": 30,
+  "radical": "口",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "mouth",
+  "term": null,
+  "pinyin": "kǒu",
+  "zhuyin": "ㄎㄡˇ",
+  "count": 132,
+  "examples": [
+   "台",
+   "名",
+   "哥",
+   "喜",
+   "問",
+   "可",
+   "吧",
+   "呢",
+   "嗎",
+   "叫",
+   "吃",
+   "只"
+  ]
+ },
+ {
+  "n": 31,
+  "radical": "囗",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "enclosure",
+  "term": "國字框",
+  "pinyin": "wéi",
+  "zhuyin": "ㄨㄟˊ",
+  "count": 12,
+  "examples": [
+   "國",
+   "四",
+   "回",
+   "圖",
+   "因",
+   "園",
+   "圓",
+   "圍",
+   "困",
+   "團",
+   "固",
+   "圈"
+  ]
+ },
+ {
+  "n": 32,
+  "radical": "土",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "earth",
+  "term": "提土旁",
+  "pinyin": "tǔ",
+  "zhuyin": "ㄊㄨˇ",
+  "count": 51,
+  "examples": [
+   "在",
+   "坐",
+   "塊",
+   "地",
+   "場",
+   "城",
+   "報",
+   "壞",
+   "址",
+   "堂",
+   "境",
+   "堡"
+  ]
+ },
+ {
+  "n": 33,
+  "radical": "士",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "scholar",
+  "term": null,
+  "pinyin": "shì",
+  "zhuyin": "ㄕˋ",
+  "count": 4,
+  "examples": [
+   "壽",
+   "壯",
+   "壺"
+  ]
+ },
+ {
+  "n": 34,
+  "radical": "夂",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "go",
+  "term": null,
+  "pinyin": "zhǐ",
+  "zhuyin": "ㄓˇ",
+  "count": 0,
+  "examples": []
+ },
+ {
+  "n": 35,
+  "radical": "夊",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "go slowly",
+  "term": null,
+  "pinyin": "suī",
+  "zhuyin": "ㄙㄨㄟ",
+  "count": 1,
+  "examples": [
+   "夏"
+  ]
+ },
+ {
+  "n": 36,
+  "radical": "夕",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "evening",
+  "term": null,
+  "pinyin": "xī",
+  "zhuyin": "ㄒㄧ",
+  "count": 7,
+  "examples": [
+   "多",
+   "外",
+   "夜",
+   "夠",
+   "夢",
+   "夥"
+  ]
+ },
+ {
+  "n": 37,
+  "radical": "大",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "big",
+  "term": null,
+  "pinyin": "dà",
+  "zhuyin": "ㄉㄚˋ",
+  "count": 19,
+  "examples": [
+   "天",
+   "太",
+   "套",
+   "奇",
+   "夫",
+   "失",
+   "奮",
+   "奔",
+   "奪",
+   "夾",
+   "奈",
+   "奏"
+  ]
+ },
+ {
+  "n": 38,
+  "radical": "女",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "woman",
+  "term": null,
+  "pinyin": "nǚ",
+  "zhuyin": "ㄋㄩˇ",
+  "count": 44,
+  "examples": [
+   "媽",
+   "姊",
+   "妹",
+   "姓",
+   "好",
+   "她",
+   "妳",
+   "姐",
+   "始",
+   "婚",
+   "奶",
+   "如"
+  ]
+ },
+ {
+  "n": 39,
+  "radical": "子",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "child",
+  "term": "子字旁",
+  "pinyin": "zǐ",
+  "zhuyin": "ㄗˇ",
+  "count": 11,
+  "examples": [
+   "字",
+   "學",
+   "孩",
+   "存",
+   "季",
+   "孝",
+   "孤",
+   "孕",
+   "孫",
+   "孔"
+  ]
+ },
+ {
+  "n": 40,
+  "radical": "宀",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "roof",
+  "term": "寶蓋頭",
+  "pinyin": "mián",
+  "zhuyin": "ㄇㄧㄢˊ",
+  "count": 40,
+  "examples": [
+   "家",
+   "寫",
+   "宜",
+   "容",
+   "客",
+   "室",
+   "定",
+   "安",
+   "寄",
+   "察",
+   "害",
+   "寒"
+  ]
+ },
+ {
+  "n": 41,
+  "radical": "寸",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "inch",
+  "term": null,
+  "pinyin": "cùn",
+  "zhuyin": "ㄘㄨㄣˋ",
+  "count": 10,
+  "examples": [
+   "對",
+   "封",
+   "導",
+   "將",
+   "寺",
+   "尋",
+   "專",
+   "尊",
+   "射"
+  ]
+ },
+ {
+  "n": 42,
+  "radical": "小",
+  "variants": [
+   "⺌",
+   "⺍"
+  ],
+  "strokes": 3,
+  "meaning": "small",
+  "term": "當字頭",
+  "pinyin": "xiǎo",
+  "zhuyin": "ㄒㄧㄠˇ",
+  "count": 4,
+  "examples": [
+   "少",
+   "尖",
+   "尚"
+  ]
+ },
+ {
+  "n": 43,
+  "radical": "尢",
+  "variants": [
+   "尣"
+  ],
+  "strokes": 3,
+  "meaning": "lame",
+  "term": null,
+  "pinyin": "wāng",
+  "zhuyin": "ㄨㄤ",
+  "count": 4,
+  "examples": [
+   "就",
+   "尤",
+   "尷",
+   "尬"
+  ]
+ },
+ {
+  "n": 44,
+  "radical": "尸",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "corpse",
+  "term": null,
+  "pinyin": "shī",
+  "zhuyin": "ㄕ",
+  "count": 16,
+  "examples": [
+   "局",
+   "尺",
+   "居",
+   "層",
+   "屋",
+   "屜",
+   "展",
+   "屆",
+   "屬",
+   "尿",
+   "屁",
+   "尾"
+  ]
+ },
+ {
+  "n": 45,
+  "radical": "屮",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "sprout",
+  "term": null,
+  "pinyin": "chè",
+  "zhuyin": "ㄔㄜˋ",
+  "count": 0,
+  "examples": []
+ },
+ {
+  "n": 46,
+  "radical": "山",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "mountain",
+  "term": null,
+  "pinyin": "shān",
+  "zhuyin": "ㄕㄢ",
+  "count": 15,
+  "examples": [
+   "島",
+   "岳",
+   "崇",
+   "岸",
+   "峰",
+   "峽",
+   "崩",
+   "嶼",
+   "峙",
+   "崗",
+   "峭",
+   "崖"
+  ]
+ },
+ {
+  "n": 47,
+  "radical": "巛",
+  "variants": [
+   "川"
+  ],
+  "strokes": 3,
+  "meaning": "river",
+  "term": null,
+  "pinyin": "chuān",
+  "zhuyin": "ㄔㄨㄢ",
+  "count": 1,
+  "examples": [
+   "州"
+  ]
+ },
+ {
+  "n": 48,
+  "radical": "工",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "work",
+  "term": null,
+  "pinyin": "gōng",
+  "zhuyin": "ㄍㄨㄥ",
+  "count": 5,
+  "examples": [
+   "左",
+   "巧",
+   "差",
+   "巨"
+  ]
+ },
+ {
+  "n": 49,
+  "radical": "己",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "oneself",
+  "term": null,
+  "pinyin": "jǐ",
+  "zhuyin": "ㄐㄧˇ",
+  "count": 4,
+  "examples": [
+   "已",
+   "巴",
+   "巷"
+  ]
+ },
+ {
+  "n": 50,
+  "radical": "巾",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "turban",
+  "term": "巾字兒",
+  "pinyin": "jīn",
+  "zhuyin": "ㄐㄧㄣ",
+  "count": 19,
+  "examples": [
+   "師",
+   "常",
+   "帶",
+   "市",
+   "幫",
+   "希",
+   "帽",
+   "帖",
+   "布",
+   "帝",
+   "帥",
+   "席"
+  ]
+ },
+ {
+  "n": 51,
+  "radical": "干",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "dry",
+  "term": null,
+  "pinyin": "gān",
+  "zhuyin": "ㄍㄢ",
+  "count": 5,
+  "examples": [
+   "年",
+   "幸",
+   "平",
+   "幹"
+  ]
+ },
+ {
+  "n": 52,
+  "radical": "幺",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "short thread",
+  "term": null,
+  "pinyin": "yāo",
+  "zhuyin": "ㄧㄠ",
+  "count": 4,
+  "examples": [
+   "幾",
+   "幽",
+   "幻",
+   "幼"
+  ]
+ },
+ {
+  "n": 53,
+  "radical": "广",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "dotted cliff",
+  "term": "廣字旁",
+  "pinyin": "yǎn",
+  "zhuyin": "ㄧㄢˇ",
+  "count": 23,
+  "examples": [
+   "廳",
+   "床",
+   "廠",
+   "廚",
+   "店",
+   "康",
+   "廁",
+   "庭",
+   "度",
+   "座",
+   "底",
+   "廣"
+  ]
+ },
+ {
+  "n": 54,
+  "radical": "廴",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "long stride",
+  "term": "建之旁",
+  "pinyin": "yǐn",
+  "zhuyin": "ㄧㄣˇ",
+  "count": 2,
+  "examples": [
+   "建",
+   "延"
+  ]
+ },
+ {
+  "n": 55,
+  "radical": "廾",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "arch",
+  "term": "弄字底",
+  "pinyin": "gǒng",
+  "zhuyin": "ㄍㄨㄥˇ",
+  "count": 2,
+  "examples": [
+   "弄",
+   "弊"
+  ]
+ },
+ {
+  "n": 56,
+  "radical": "弋",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "shoot",
+  "term": null,
+  "pinyin": "yì",
+  "zhuyin": "ㄧˋ",
+  "count": 1,
+  "examples": [
+   "式"
+  ]
+ },
+ {
+  "n": 57,
+  "radical": "弓",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "bow",
+  "term": "弓字旁",
+  "pinyin": "gōng",
+  "zhuyin": "ㄍㄨㄥ",
+  "count": 9,
+  "examples": [
+   "弟",
+   "張",
+   "強",
+   "弱",
+   "引",
+   "彈",
+   "彎",
+   "彌"
+  ]
+ },
+ {
+  "n": 58,
+  "radical": "彐",
+  "variants": [
+   "彑"
+  ],
+  "strokes": 3,
+  "meaning": "snout",
+  "term": null,
+  "pinyin": "jì",
+  "zhuyin": "ㄐㄧˋ",
+  "count": 2,
+  "examples": [
+   "彙",
+   "彗"
+  ]
+ },
+ {
+  "n": 59,
+  "radical": "彡",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "bristle",
+  "term": "三撇兒",
+  "pinyin": "shān",
+  "zhuyin": "ㄕㄢ",
+  "count": 3,
+  "examples": [
+   "影",
+   "形",
+   "彩"
+  ]
+ },
+ {
+  "n": 60,
+  "radical": "彳",
+  "variants": [],
+  "strokes": 3,
+  "meaning": "step",
+  "term": "雙立人",
+  "pinyin": "chì",
+  "zhuyin": "ㄔˋ",
+  "count": 16,
+  "examples": [
+   "得",
+   "很",
+   "後",
+   "從",
+   "往",
+   "復",
+   "德",
+   "待",
+   "律",
+   "微",
+   "彼",
+   "徑"
+  ]
+ },
+ {
+  "n": 61,
+  "radical": "心",
+  "variants": [
+   "忄",
+   "㣺"
+  ],
+  "strokes": 4,
+  "meaning": "heart",
+  "term": "豎心旁",
+  "pinyin": "xīn",
+  "zhuyin": "ㄒㄧㄣ",
+  "count": 101,
+  "examples": [
+   "您",
+   "忙",
+   "怎",
+   "想",
+   "愛",
+   "快",
+   "意",
+   "思",
+   "懂",
+   "慢",
+   "息",
+   "感"
+  ]
+ },
+ {
+  "n": 62,
+  "radical": "戈",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "halberd",
+  "term": null,
+  "pinyin": "gē",
+  "zhuyin": "ㄍㄜ",
+  "count": 9,
+  "examples": [
+   "我",
+   "成",
+   "戴",
+   "或",
+   "戰",
+   "戲",
+   "截",
+   "戒",
+   "戚"
+  ]
+ },
+ {
+  "n": 63,
+  "radical": "戶",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "door",
+  "term": null,
+  "pinyin": "hù",
+  "zhuyin": "ㄏㄨˋ",
+  "count": 5,
+  "examples": [
+   "房",
+   "所",
+   "扁",
+   "扇"
+  ]
+ },
+ {
+  "n": 64,
+  "radical": "手",
+  "variants": [
+   "扌",
+   "龵"
+  ],
+  "strokes": 4,
+  "meaning": "hand",
+  "term": "提手旁 看字頭",
+  "pinyin": "shǒu",
+  "zhuyin": "ㄕㄡˇ",
+  "count": 153,
+  "examples": [
+   "打",
+   "找",
+   "換",
+   "拿",
+   "接",
+   "指",
+   "拜",
+   "才",
+   "擔",
+   "操",
+   "掃",
+   "搬"
+  ]
+ },
+ {
+  "n": 65,
+  "radical": "支",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "branch",
+  "term": null,
+  "pinyin": "zhī",
+  "zhuyin": "ㄓ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 66,
+  "radical": "攴",
+  "variants": [
+   "攵"
+  ],
+  "strokes": 4,
+  "meaning": "rap, tap",
+  "term": null,
+  "pinyin": "pū",
+  "zhuyin": "ㄆㄨ",
+  "count": 22,
+  "examples": [
+   "數",
+   "放",
+   "教",
+   "敢",
+   "散",
+   "政",
+   "故",
+   "收",
+   "救",
+   "敵",
+   "敗",
+   "改"
+  ]
+ },
+ {
+  "n": 67,
+  "radical": "文",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "script",
+  "term": null,
+  "pinyin": "wén",
+  "zhuyin": "ㄨㄣˊ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 68,
+  "radical": "斗",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "dipper",
+  "term": null,
+  "pinyin": "dǒu",
+  "zhuyin": "ㄉㄡˇ",
+  "count": 2,
+  "examples": [
+   "料",
+   "斜"
+  ]
+ },
+ {
+  "n": 69,
+  "radical": "斤",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "axe",
+  "term": null,
+  "pinyin": "jīn",
+  "zhuyin": "ㄐㄧㄣ",
+  "count": 6,
+  "examples": [
+   "新",
+   "斷",
+   "斥",
+   "斧",
+   "斯"
+  ]
+ },
+ {
+  "n": 70,
+  "radical": "方",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "square",
+  "term": null,
+  "pinyin": "fāng",
+  "zhuyin": "ㄈㄤ",
+  "count": 8,
+  "examples": [
+   "旁",
+   "旅",
+   "族",
+   "於",
+   "施",
+   "旗",
+   "旋"
+  ]
+ },
+ {
+  "n": 71,
+  "radical": "无",
+  "variants": [
+   "旡"
+  ],
+  "strokes": 4,
+  "meaning": "not",
+  "term": null,
+  "pinyin": "wú",
+  "zhuyin": "ㄨˊ",
+  "count": 1,
+  "examples": [
+   "既"
+  ]
+ },
+ {
+  "n": 72,
+  "radical": "日",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "sun",
+  "term": null,
+  "pinyin": "rì",
+  "zhuyin": "ㄖˋ",
+  "count": 43,
+  "examples": [
+   "明",
+   "昨",
+   "早",
+   "晚",
+   "時",
+   "是",
+   "易",
+   "星",
+   "春",
+   "景",
+   "暑",
+   "晴"
+  ]
+ },
+ {
+  "n": 73,
+  "radical": "曰",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "say",
+  "term": null,
+  "pinyin": "yuē",
+  "zhuyin": "ㄩㄝ",
+  "count": 6,
+  "examples": [
+   "書",
+   "會",
+   "更",
+   "曾",
+   "替",
+   "曲"
+  ]
+ },
+ {
+  "n": 74,
+  "radical": "月",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "moon",
+  "term": null,
+  "pinyin": "yuè",
+  "zhuyin": "ㄩㄝˋ",
+  "count": 8,
+  "examples": [
+   "朋",
+   "有",
+   "期",
+   "服",
+   "望",
+   "朗",
+   "朝"
+  ]
+ },
+ {
+  "n": 75,
+  "radical": "木",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "tree",
+  "term": "木字旁",
+  "pinyin": "mù",
+  "zhuyin": "ㄇㄨˋ",
+  "count": 91,
+  "examples": [
+   "本",
+   "校",
+   "東",
+   "樣",
+   "機",
+   "末",
+   "樂",
+   "樹",
+   "杯",
+   "果",
+   "業",
+   "板"
+  ]
+ },
+ {
+  "n": 76,
+  "radical": "欠",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "lack",
+  "term": "欠字旁",
+  "pinyin": "qiàn",
+  "zhuyin": "ㄑㄧㄢˋ",
+  "count": 12,
+  "examples": [
+   "歡",
+   "次",
+   "歌",
+   "歉",
+   "欺",
+   "欣",
+   "款",
+   "歇",
+   "欸",
+   "歐",
+   "欽"
+  ]
+ },
+ {
+  "n": 77,
+  "radical": "止",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "stop",
+  "term": null,
+  "pinyin": "zhǐ",
+  "zhuyin": "ㄓˇ",
+  "count": 10,
+  "examples": [
+   "歲",
+   "歷",
+   "步",
+   "正",
+   "此",
+   "歧",
+   "歪",
+   "武",
+   "歸"
+  ]
+ },
+ {
+  "n": 78,
+  "radical": "歹",
+  "variants": [
+   "歺"
+  ],
+  "strokes": 4,
+  "meaning": "death",
+  "term": null,
+  "pinyin": "dǎi",
+  "zhuyin": "ㄉㄞˇ",
+  "count": 5,
+  "examples": [
+   "死",
+   "殊",
+   "殖",
+   "殘"
+  ]
+ },
+ {
+  "n": 79,
+  "radical": "殳",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "weapon",
+  "term": null,
+  "pinyin": "shū",
+  "zhuyin": "ㄕㄨ",
+  "count": 6,
+  "examples": [
+   "段",
+   "殺",
+   "殼",
+   "毀",
+   "殿",
+   "毅"
+  ]
+ },
+ {
+  "n": 80,
+  "radical": "毋",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "do not",
+  "term": null,
+  "pinyin": "wú",
+  "zhuyin": "ㄨˊ",
+  "count": 3,
+  "examples": [
+   "每",
+   "母",
+   "毒"
+  ]
+ },
+ {
+  "n": 81,
+  "radical": "比",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "compare",
+  "term": null,
+  "pinyin": "bǐ",
+  "zhuyin": "ㄅㄧˇ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 82,
+  "radical": "毛",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "fur",
+  "term": null,
+  "pinyin": "máo",
+  "zhuyin": "ㄇㄠˊ",
+  "count": 3,
+  "examples": [
+   "毯",
+   "毫"
+  ]
+ },
+ {
+  "n": 83,
+  "radical": "氏",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "clan",
+  "term": null,
+  "pinyin": "shì",
+  "zhuyin": "ㄕˋ",
+  "count": 3,
+  "examples": [
+   "民",
+   "氓"
+  ]
+ },
+ {
+  "n": 84,
+  "radical": "气",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "steam",
+  "term": null,
+  "pinyin": "qì",
+  "zhuyin": "ㄑㄧˋ",
+  "count": 3,
+  "examples": [
+   "氣",
+   "氛",
+   "氧"
+  ]
+ },
+ {
+  "n": 85,
+  "radical": "水",
+  "variants": [
+   "氵",
+   "氺"
+  ],
+  "strokes": 4,
+  "meaning": "water",
+  "term": "三點水",
+  "pinyin": "shuǐ",
+  "zhuyin": "ㄕㄨㄟˇ",
+  "count": 141,
+  "examples": [
+   "灣",
+   "漂",
+   "汽",
+   "沒",
+   "準",
+   "河",
+   "海",
+   "洗",
+   "澡",
+   "活",
+   "注",
+   "決"
+  ]
+ },
+ {
+  "n": 86,
+  "radical": "火",
+  "variants": [
+   "灬"
+  ],
+  "strokes": 4,
+  "meaning": "fire",
+  "term": "四點底 火字旁",
+  "pinyin": "huǒ",
+  "zhuyin": "ㄏㄨㄛˇ",
+  "count": 43,
+  "examples": [
+   "為",
+   "熱",
+   "照",
+   "然",
+   "無",
+   "燈",
+   "煩",
+   "燒",
+   "煮",
+   "烤",
+   "炮",
+   "炒"
+  ]
+ },
+ {
+  "n": 87,
+  "radical": "爪",
+  "variants": [
+   "爫"
+  ],
+  "strokes": 4,
+  "meaning": "claw",
+  "term": "受字頭",
+  "pinyin": "zhǎo",
+  "zhuyin": "ㄓㄠˇ",
+  "count": 2,
+  "examples": [
+   "爬",
+   "爭"
+  ]
+ },
+ {
+  "n": 88,
+  "radical": "父",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "father",
+  "term": null,
+  "pinyin": "fù",
+  "zhuyin": "ㄈㄨˋ",
+  "count": 3,
+  "examples": [
+   "爸",
+   "爺"
+  ]
+ },
+ {
+  "n": 89,
+  "radical": "爻",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "trigrams",
+  "term": null,
+  "pinyin": "yáo",
+  "zhuyin": "ㄧㄠˊ",
+  "count": 2,
+  "examples": [
+   "爾",
+   "爽"
+  ]
+ },
+ {
+  "n": 90,
+  "radical": "爿",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "split wood",
+  "term": "將字旁",
+  "pinyin": "qiáng",
+  "zhuyin": "ㄑㄧㄤˊ",
+  "count": 1,
+  "examples": [
+   "牆"
+  ]
+ },
+ {
+  "n": 91,
+  "radical": "片",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "slice",
+  "term": null,
+  "pinyin": "piàn",
+  "zhuyin": "ㄆㄧㄢˋ",
+  "count": 3,
+  "examples": [
+   "版",
+   "牌"
+  ]
+ },
+ {
+  "n": 92,
+  "radical": "牙",
+  "variants": [],
+  "strokes": 4,
+  "meaning": "fang",
+  "term": null,
+  "pinyin": "yá",
+  "zhuyin": "ㄧㄚˊ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 93,
+  "radical": "牛",
+  "variants": [
+   "牜",
+   "⺧"
+  ],
+  "strokes": 4,
+  "meaning": "cow",
+  "term": "牛字旁",
+  "pinyin": "niú",
+  "zhuyin": "ㄋㄧㄡˊ",
+  "count": 9,
+  "examples": [
+   "物",
+   "特",
+   "犧",
+   "牲",
+   "牢",
+   "牽",
+   "牧",
+   "牠"
+  ]
+ },
+ {
+  "n": 94,
+  "radical": "犬",
+  "variants": [
+   "犭"
+  ],
+  "strokes": 4,
+  "meaning": "dog",
+  "term": "反犬旁",
+  "pinyin": "quǎn",
+  "zhuyin": "ㄑㄩㄢˇ",
+  "count": 23,
+  "examples": [
+   "狗",
+   "猜",
+   "獨",
+   "犯",
+   "獻",
+   "獎",
+   "獅",
+   "狀",
+   "狂",
+   "猴",
+   "獲",
+   "獄"
+  ]
+ },
+ {
+  "n": 95,
+  "radical": "玄",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "profound",
+  "term": null,
+  "pinyin": "xuán",
+  "zhuyin": "ㄒㄩㄢˊ",
+  "count": 1,
+  "examples": [
+   "率"
+  ]
+ },
+ {
+  "n": 96,
+  "radical": "玉",
+  "variants": [
+   "王",
+   "玊"
+  ],
+  "strokes": 5,
+  "meaning": "jade",
+  "term": null,
+  "pinyin": "yù",
+  "zhuyin": "ㄩˋ",
+  "count": 17,
+  "examples": [
+   "現",
+   "玩",
+   "班",
+   "球",
+   "理",
+   "環",
+   "琴",
+   "玫",
+   "瑰",
+   "珍",
+   "玻",
+   "璃"
+  ]
+ },
+ {
+  "n": 97,
+  "radical": "瓜",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "melon",
+  "term": null,
+  "pinyin": "guā",
+  "zhuyin": "ㄍㄨㄚ",
+  "count": 2,
+  "examples": [
+   "瓣"
+  ]
+ },
+ {
+  "n": 98,
+  "radical": "瓦",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "tile",
+  "term": null,
+  "pinyin": "wǎ",
+  "zhuyin": "ㄨㄚˇ",
+  "count": 3,
+  "examples": [
+   "瓶",
+   "瓷"
+  ]
+ },
+ {
+  "n": 99,
+  "radical": "甘",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "sweet",
+  "term": null,
+  "pinyin": "gān",
+  "zhuyin": "ㄍㄢ",
+  "count": 2,
+  "examples": [
+   "甜",
+   "甚"
+  ]
+ },
+ {
+  "n": 100,
+  "radical": "生",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "life",
+  "term": null,
+  "pinyin": "shēng",
+  "zhuyin": "ㄕㄥ",
+  "count": 3,
+  "examples": [
+   "產",
+   "甦"
+  ]
+ },
+ {
+  "n": 101,
+  "radical": "用",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "use",
+  "term": null,
+  "pinyin": "yòng",
+  "zhuyin": "ㄩㄥˋ",
+  "count": 3,
+  "examples": [
+   "甩",
+   "甭"
+  ]
+ },
+ {
+  "n": 102,
+  "radical": "田",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "field",
+  "term": null,
+  "pinyin": "tián",
+  "zhuyin": "ㄊㄧㄢˊ",
+  "count": 16,
+  "examples": [
+   "男",
+   "畫",
+   "留",
+   "當",
+   "畢",
+   "界",
+   "異",
+   "由",
+   "略",
+   "番",
+   "甲",
+   "申"
+  ]
+ },
+ {
+  "n": 103,
+  "radical": "疋",
+  "variants": [
+   "⺪"
+  ],
+  "strokes": 5,
+  "meaning": "bolt of cloth",
+  "term": "疋字底",
+  "pinyin": "pǐ",
+  "zhuyin": "ㄆㄧˇ",
+  "count": 2,
+  "examples": [
+   "疏",
+   "疑"
+  ]
+ },
+ {
+  "n": 104,
+  "radical": "疒",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "sickness",
+  "term": "病字旁",
+  "pinyin": "nè",
+  "zhuyin": "ㄋㄜˋ",
+  "count": 20,
+  "examples": [
+   "瘦",
+   "病",
+   "痛",
+   "疼",
+   "痴",
+   "瘋",
+   "痕",
+   "疾",
+   "疲",
+   "癌",
+   "症",
+   "癢"
+  ]
+ },
+ {
+  "n": 105,
+  "radical": "癶",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "footsteps",
+  "term": "登字頭",
+  "pinyin": "bō",
+  "zhuyin": "ㄅㄛ",
+  "count": 2,
+  "examples": [
+   "發",
+   "登"
+  ]
+ },
+ {
+  "n": 106,
+  "radical": "白",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "white",
+  "term": null,
+  "pinyin": "bái",
+  "zhuyin": "ㄅㄞˊ",
+  "count": 6,
+  "examples": [
+   "百",
+   "的",
+   "皂",
+   "皇",
+   "皆"
+  ]
+ },
+ {
+  "n": 107,
+  "radical": "皮",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "skin",
+  "term": null,
+  "pinyin": "pí",
+  "zhuyin": "ㄆㄧˊ",
+  "count": 2,
+  "examples": [
+   "皺"
+  ]
+ },
+ {
+  "n": 108,
+  "radical": "皿",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "dish",
+  "term": null,
+  "pinyin": "mǐn",
+  "zhuyin": "ㄇㄧㄣˇ",
+  "count": 10,
+  "examples": [
+   "盤",
+   "盒",
+   "盡",
+   "益",
+   "盜",
+   "盆",
+   "監",
+   "盛",
+   "盟",
+   "盞"
+  ]
+ },
+ {
+  "n": 109,
+  "radical": "目",
+  "variants": [
+   "⺫"
+  ],
+  "strokes": 5,
+  "meaning": "eye",
+  "term": "目字旁",
+  "pinyin": "mù",
+  "zhuyin": "ㄇㄨˋ",
+  "count": 27,
+  "examples": [
+   "真",
+   "看",
+   "睡",
+   "眼",
+   "睛",
+   "相",
+   "直",
+   "眾",
+   "督",
+   "盼",
+   "省",
+   "瞌"
+  ]
+ },
+ {
+  "n": 110,
+  "radical": "矛",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "spear",
+  "term": null,
+  "pinyin": "máo",
+  "zhuyin": "ㄇㄠˊ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 111,
+  "radical": "矢",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "arrow",
+  "term": null,
+  "pinyin": "shǐ",
+  "zhuyin": "ㄕˇ",
+  "count": 4,
+  "examples": [
+   "知",
+   "矮",
+   "短",
+   "矩"
+  ]
+ },
+ {
+  "n": 112,
+  "radical": "石",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "stone",
+  "term": null,
+  "pinyin": "shí",
+  "zhuyin": "ㄕˊ",
+  "count": 24,
+  "examples": [
+   "碼",
+   "碗",
+   "碟",
+   "礎",
+   "碰",
+   "破",
+   "確",
+   "研",
+   "礙",
+   "磅",
+   "磁",
+   "砍"
+  ]
+ },
+ {
+  "n": 113,
+  "radical": "示",
+  "variants": [
+   "礻"
+  ],
+  "strokes": 5,
+  "meaning": "spirit",
+  "term": "示字旁",
+  "pinyin": "shì",
+  "zhuyin": "ㄕˋ",
+  "count": 15,
+  "examples": [
+   "視",
+   "票",
+   "禮",
+   "福",
+   "祝",
+   "禍",
+   "神",
+   "祖",
+   "社",
+   "禁",
+   "禦",
+   "祥"
+  ]
+ },
+ {
+  "n": 114,
+  "radical": "禸",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "track",
+  "term": null,
+  "pinyin": "róu",
+  "zhuyin": "ㄖㄡˊ",
+  "count": 1,
+  "examples": [
+   "萬"
+  ]
+ },
+ {
+  "n": 115,
+  "radical": "禾",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "grain",
+  "term": "禾木旁",
+  "pinyin": "hé",
+  "zhuyin": "ㄏㄜˊ",
+  "count": 22,
+  "examples": [
+   "秋",
+   "科",
+   "程",
+   "租",
+   "種",
+   "積",
+   "秘",
+   "秒",
+   "穫",
+   "穩",
+   "秀",
+   "稱"
+  ]
+ },
+ {
+  "n": 116,
+  "radical": "穴",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "cave",
+  "term": null,
+  "pinyin": "xué",
+  "zhuyin": "ㄒㄩㄝˊ",
+  "count": 11,
+  "examples": [
+   "穿",
+   "窗",
+   "空",
+   "究",
+   "窮",
+   "突",
+   "窄",
+   "竊",
+   "窩",
+   "窯"
+  ]
+ },
+ {
+  "n": 117,
+  "radical": "立",
+  "variants": [],
+  "strokes": 5,
+  "meaning": "stand",
+  "term": null,
+  "pinyin": "lì",
+  "zhuyin": "ㄌㄧˋ",
+  "count": 6,
+  "examples": [
+   "站",
+   "童",
+   "端",
+   "競",
+   "竭"
+  ]
+ },
+ {
+  "n": 118,
+  "radical": "竹",
+  "variants": [
+   "𥫗"
+  ],
+  "strokes": 6,
+  "meaning": "bamboo",
+  "term": "竹字頭",
+  "pinyin": "zhú",
+  "zhuyin": "ㄓㄨˊ",
+  "count": 30,
+  "examples": [
+   "第",
+   "筆",
+   "等",
+   "笑",
+   "答",
+   "籃",
+   "算",
+   "管",
+   "箱",
+   "節",
+   "簡",
+   "筷"
+  ]
+ },
+ {
+  "n": 119,
+  "radical": "米",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "rice",
+  "term": "米字旁",
+  "pinyin": "mǐ",
+  "zhuyin": "ㄇㄧˇ",
+  "count": 14,
+  "examples": [
+   "糕",
+   "糖",
+   "粽",
+   "糊",
+   "精",
+   "粉",
+   "粗",
+   "粒",
+   "糧",
+   "糟",
+   "粥",
+   "糙"
+  ]
+ },
+ {
+  "n": 120,
+  "radical": "糸",
+  "variants": [
+   "糹"
+  ],
+  "strokes": 6,
+  "meaning": "silk",
+  "term": "絞絲旁",
+  "pinyin": "mì",
+  "zhuyin": "ㄇㄧˋ",
+  "count": 63,
+  "examples": [
+   "練",
+   "給",
+   "級",
+   "紙",
+   "紹",
+   "累",
+   "結",
+   "緊",
+   "網",
+   "紀",
+   "經",
+   "績"
+  ]
+ },
+ {
+  "n": 121,
+  "radical": "缶",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "jar",
+  "term": null,
+  "pinyin": "fǒu",
+  "zhuyin": "ㄈㄡˇ",
+  "count": 2,
+  "examples": [
+   "罐",
+   "缺"
+  ]
+ },
+ {
+  "n": 122,
+  "radical": "网",
+  "variants": [
+   "罒",
+   "罓"
+  ],
+  "strokes": 6,
+  "meaning": "net",
+  "term": null,
+  "pinyin": "wǎng",
+  "zhuyin": "ㄨㄤˇ",
+  "count": 9,
+  "examples": [
+   "罵",
+   "置",
+   "罕",
+   "罷",
+   "罰",
+   "罪",
+   "署",
+   "罹",
+   "罩"
+  ]
+ },
+ {
+  "n": 123,
+  "radical": "羊",
+  "variants": [
+   "⺶",
+   "⺷"
+  ],
+  "strokes": 6,
+  "meaning": "sheep",
+  "term": null,
+  "pinyin": "yáng",
+  "zhuyin": "ㄧㄤˊ",
+  "count": 6,
+  "examples": [
+   "美",
+   "羞",
+   "義",
+   "群",
+   "羨"
+  ]
+ },
+ {
+  "n": 124,
+  "radical": "羽",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "feather",
+  "term": null,
+  "pinyin": "yǔ",
+  "zhuyin": "ㄩˇ",
+  "count": 9,
+  "examples": [
+   "習",
+   "翻",
+   "翅",
+   "翔",
+   "耀",
+   "翹",
+   "翠",
+   "翌",
+   "翁"
+  ]
+ },
+ {
+  "n": 125,
+  "radical": "老",
+  "variants": [
+   "耂"
+  ],
+  "strokes": 6,
+  "meaning": "old",
+  "term": "老字頭",
+  "pinyin": "lǎo",
+  "zhuyin": "ㄌㄠˇ",
+  "count": 3,
+  "examples": [
+   "考",
+   "者"
+  ]
+ },
+ {
+  "n": 126,
+  "radical": "而",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "and",
+  "term": null,
+  "pinyin": "ér",
+  "zhuyin": "ㄦˊ",
+  "count": 3,
+  "examples": [
+   "耐",
+   "耍"
+  ]
+ },
+ {
+  "n": 127,
+  "radical": "耒",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "plough",
+  "term": null,
+  "pinyin": "lěi",
+  "zhuyin": "ㄌㄟˇ",
+  "count": 2,
+  "examples": [
+   "耗",
+   "耕"
+  ]
+ },
+ {
+  "n": 128,
+  "radical": "耳",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "ear",
+  "term": null,
+  "pinyin": "ěr",
+  "zhuyin": "ㄦˇ",
+  "count": 12,
+  "examples": [
+   "聽",
+   "聰",
+   "職",
+   "聊",
+   "聞",
+   "聲",
+   "聚",
+   "耽",
+   "聯",
+   "聘",
+   "聖"
+  ]
+ },
+ {
+  "n": 129,
+  "radical": "聿",
+  "variants": [
+   "⺺",
+   "⺻"
+  ],
+  "strokes": 6,
+  "meaning": "brush",
+  "term": null,
+  "pinyin": "yù",
+  "zhuyin": "ㄩˋ",
+  "count": 1,
+  "examples": [
+   "肅"
+  ]
+ },
+ {
+  "n": 130,
+  "radical": "肉",
+  "variants": [
+   "月"
+  ],
+  "strokes": 6,
+  "meaning": "meat",
+  "term": null,
+  "pinyin": "ròu",
+  "zhuyin": "ㄖㄡˋ",
+  "count": 55,
+  "examples": [
+   "腦",
+   "能",
+   "胖",
+   "腳",
+   "肚",
+   "育",
+   "臉",
+   "腿",
+   "背",
+   "脖",
+   "腐",
+   "脾"
+  ]
+ },
+ {
+  "n": 131,
+  "radical": "臣",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "minister",
+  "term": null,
+  "pinyin": "chén",
+  "zhuyin": "ㄔㄣˊ",
+  "count": 2,
+  "examples": [
+   "臥",
+   "臨"
+  ]
+ },
+ {
+  "n": 132,
+  "radical": "自",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "self",
+  "term": null,
+  "pinyin": "zì",
+  "zhuyin": "ㄗˋ",
+  "count": 2,
+  "examples": [
+   "臭"
+  ]
+ },
+ {
+  "n": 133,
+  "radical": "至",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "arrive",
+  "term": null,
+  "pinyin": "zhì",
+  "zhuyin": "ㄓˋ",
+  "count": 3,
+  "examples": [
+   "致",
+   "臺"
+  ]
+ },
+ {
+  "n": 134,
+  "radical": "臼",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "mortar",
+  "term": null,
+  "pinyin": "jiù",
+  "zhuyin": "ㄐㄧㄡˋ",
+  "count": 5,
+  "examples": [
+   "興",
+   "舊",
+   "舅",
+   "舉",
+   "與"
+  ]
+ },
+ {
+  "n": 135,
+  "radical": "舌",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "tongue",
+  "term": null,
+  "pinyin": "shé",
+  "zhuyin": "ㄕㄜˊ",
+  "count": 3,
+  "examples": [
+   "舒",
+   "舍"
+  ]
+ },
+ {
+  "n": 136,
+  "radical": "舛",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "oppose",
+  "term": null,
+  "pinyin": "chuǎn",
+  "zhuyin": "ㄔㄨㄢˇ",
+  "count": 1,
+  "examples": [
+   "舞"
+  ]
+ },
+ {
+  "n": 137,
+  "radical": "舟",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "boat",
+  "term": null,
+  "pinyin": "zhōu",
+  "zhuyin": "ㄓㄡ",
+  "count": 5,
+  "examples": [
+   "船",
+   "般",
+   "航",
+   "艘",
+   "艦"
+  ]
+ },
+ {
+  "n": 138,
+  "radical": "艮",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "stopping",
+  "term": null,
+  "pinyin": "gèn",
+  "zhuyin": "ㄍㄣˋ",
+  "count": 2,
+  "examples": [
+   "良",
+   "艱"
+  ]
+ },
+ {
+  "n": 139,
+  "radical": "色",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "color",
+  "term": null,
+  "pinyin": "sè",
+  "zhuyin": "ㄙㄜˋ",
+  "count": 2,
+  "examples": [
+   "艶"
+  ]
+ },
+ {
+  "n": 140,
+  "radical": "艸",
+  "variants": [
+   "艹"
+  ],
+  "strokes": 6,
+  "meaning": "grass",
+  "term": "草字頭",
+  "pinyin": "cǎo",
+  "zhuyin": "ㄘㄠˇ",
+  "count": 57,
+  "examples": [
+   "英",
+   "花",
+   "茶",
+   "藥",
+   "菜",
+   "蘋",
+   "著",
+   "華",
+   "蕉",
+   "茄",
+   "莓",
+   "蔥"
+  ]
+ },
+ {
+  "n": 141,
+  "radical": "虍",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "tiger",
+  "term": null,
+  "pinyin": "hū",
+  "zhuyin": "ㄏㄨ",
+  "count": 8,
+  "examples": [
+   "號",
+   "虎",
+   "處",
+   "虛",
+   "虧",
+   "虜",
+   "虐",
+   "虔"
+  ]
+ },
+ {
+  "n": 142,
+  "radical": "虫",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "insect",
+  "term": null,
+  "pinyin": "chóng",
+  "zhuyin": "ㄔㄨㄥˊ",
+  "count": 22,
+  "examples": [
+   "蛋",
+   "蟲",
+   "螞",
+   "蟻",
+   "蛇",
+   "螢",
+   "蠶",
+   "蜂",
+   "蜜",
+   "蝴",
+   "蝶",
+   "融"
+  ]
+ },
+ {
+  "n": 143,
+  "radical": "血",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "blood",
+  "term": null,
+  "pinyin": "xuè",
+  "zhuyin": "ㄒㄩㄝˋ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 144,
+  "radical": "行",
+  "variants": [],
+  "strokes": 6,
+  "meaning": "walk enclosure",
+  "term": null,
+  "pinyin": "xíng",
+  "zhuyin": "ㄒㄧㄥˊ",
+  "count": 7,
+  "examples": [
+   "街",
+   "術",
+   "衛",
+   "衡",
+   "衝",
+   "衍"
+  ]
+ },
+ {
+  "n": 145,
+  "radical": "衣",
+  "variants": [
+   "衤"
+  ],
+  "strokes": 6,
+  "meaning": "clothes",
+  "term": "衣字旁",
+  "pinyin": "yī",
+  "zhuyin": "ㄧ",
+  "count": 27,
+  "examples": [
+   "裡",
+   "褲",
+   "表",
+   "襪",
+   "裙",
+   "袋",
+   "襯",
+   "衫",
+   "裝",
+   "被",
+   "複",
+   "裏"
+  ]
+ },
+ {
+  "n": 146,
+  "radical": "襾",
+  "variants": [
+   "覀"
+  ],
+  "strokes": 6,
+  "meaning": "cover",
+  "term": null,
+  "pinyin": "yà",
+  "zhuyin": "ㄧㄚˋ",
+  "count": 3,
+  "examples": [
+   "西",
+   "要",
+   "覆"
+  ]
+ },
+ {
+  "n": 147,
+  "radical": "見",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "see",
+  "term": null,
+  "pinyin": "jiàn",
+  "zhuyin": "ㄐㄧㄢˋ",
+  "count": 6,
+  "examples": [
+   "覺",
+   "觀",
+   "親",
+   "規",
+   "覽"
+  ]
+ },
+ {
+  "n": 148,
+  "radical": "角",
+  "variants": [
+   "⻇"
+  ],
+  "strokes": 7,
+  "meaning": "horn",
+  "term": null,
+  "pinyin": "jiǎo",
+  "zhuyin": "ㄐㄧㄠˇ",
+  "count": 3,
+  "examples": [
+   "解",
+   "觸"
+  ]
+ },
+ {
+  "n": 149,
+  "radical": "言",
+  "variants": [
+   "訁"
+  ],
+  "strokes": 7,
+  "meaning": "speech",
+  "term": "言字旁",
+  "pinyin": "yán",
+  "zhuyin": "ㄧㄢˊ",
+  "count": 70,
+  "examples": [
+   "誰",
+   "話",
+   "說",
+   "課",
+   "謝",
+   "請",
+   "讀",
+   "試",
+   "認",
+   "識",
+   "護",
+   "語"
+  ]
+ },
+ {
+  "n": 150,
+  "radical": "谷",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "valley",
+  "term": null,
+  "pinyin": "gǔ",
+  "zhuyin": "ㄍㄨˇ",
+  "count": 2,
+  "examples": [
+   "豁"
+  ]
+ },
+ {
+  "n": 151,
+  "radical": "豆",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "bean",
+  "term": null,
+  "pinyin": "dòu",
+  "zhuyin": "ㄉㄡˋ",
+  "count": 2,
+  "examples": [
+   "豐"
+  ]
+ },
+ {
+  "n": 152,
+  "radical": "豕",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "pig",
+  "term": null,
+  "pinyin": "shǐ",
+  "zhuyin": "ㄕˇ",
+  "count": 4,
+  "examples": [
+   "豬",
+   "象",
+   "豫",
+   "豪"
+  ]
+ },
+ {
+  "n": 153,
+  "radical": "豸",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "badger",
+  "term": null,
+  "pinyin": "zhì",
+  "zhuyin": "ㄓˋ",
+  "count": 2,
+  "examples": [
+   "貓",
+   "貌"
+  ]
+ },
+ {
+  "n": 154,
+  "radical": "貝",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "shell",
+  "term": null,
+  "pinyin": "bèi",
+  "zhuyin": "ㄅㄟˋ",
+  "count": 41,
+  "examples": [
+   "買",
+   "貴",
+   "賣",
+   "賽",
+   "贏",
+   "費",
+   "貨",
+   "財",
+   "負",
+   "責",
+   "貢",
+   "購"
+  ]
+ },
+ {
+  "n": 155,
+  "radical": "赤",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "red",
+  "term": null,
+  "pinyin": "chì",
+  "zhuyin": "ㄔˋ",
+  "count": 0,
+  "examples": []
+ },
+ {
+  "n": 156,
+  "radical": "走",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "run",
+  "term": null,
+  "pinyin": "zǒu",
+  "zhuyin": "ㄗㄡˇ",
+  "count": 10,
+  "examples": [
+   "起",
+   "趣",
+   "超",
+   "趁",
+   "趕",
+   "越",
+   "赴",
+   "趟",
+   "趨"
+  ]
+ },
+ {
+  "n": 157,
+  "radical": "足",
+  "variants": [
+   "𧾷"
+  ],
+  "strokes": 7,
+  "meaning": "foot",
+  "term": "足字旁",
+  "pinyin": "zú",
+  "zhuyin": "ㄗㄨˊ",
+  "count": 23,
+  "examples": [
+   "路",
+   "跑",
+   "跟",
+   "踢",
+   "踏",
+   "跳",
+   "蹟",
+   "距",
+   "跤",
+   "躁",
+   "踩",
+   "跌"
+  ]
+ },
+ {
+  "n": 158,
+  "radical": "身",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "body",
+  "term": null,
+  "pinyin": "shēn",
+  "zhuyin": "ㄕㄣ",
+  "count": 4,
+  "examples": [
+   "躺",
+   "躲",
+   "躬"
+  ]
+ },
+ {
+  "n": 159,
+  "radical": "車",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "cart",
+  "term": "車字旁",
+  "pinyin": "chē",
+  "zhuyin": "ㄔㄜ",
+  "count": 20,
+  "examples": [
+   "輕",
+   "輸",
+   "輛",
+   "轉",
+   "較",
+   "輩",
+   "軍",
+   "輪",
+   "輔",
+   "載",
+   "軟",
+   "輯"
+  ]
+ },
+ {
+  "n": 160,
+  "radical": "辛",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "bitter",
+  "term": null,
+  "pinyin": "xīn",
+  "zhuyin": "ㄒㄧㄣ",
+  "count": 7,
+  "examples": [
+   "辦",
+   "辣",
+   "辭",
+   "辨",
+   "辯",
+   "辜"
+  ]
+ },
+ {
+  "n": 161,
+  "radical": "辰",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "morning",
+  "term": null,
+  "pinyin": "chén",
+  "zhuyin": "ㄔㄣˊ",
+  "count": 3,
+  "examples": [
+   "農",
+   "辱"
+  ]
+ },
+ {
+  "n": 162,
+  "radical": "辵",
+  "variants": [
+   "辶"
+  ],
+  "strokes": 7,
+  "meaning": "walk",
+  "term": "走之底",
+  "pinyin": "chuò",
+  "zhuyin": "ㄔㄨㄛˋ",
+  "count": 59,
+  "examples": [
+   "道",
+   "這",
+   "還",
+   "過",
+   "週",
+   "運",
+   "邊",
+   "近",
+   "送",
+   "進",
+   "遠",
+   "迎"
+  ]
+ },
+ {
+  "n": 163,
+  "radical": "邑",
+  "variants": [
+   "阝"
+  ],
+  "strokes": 7,
+  "meaning": "city",
+  "term": "右耳朵",
+  "pinyin": "yì",
+  "zhuyin": "ㄧˋ",
+  "count": 8,
+  "examples": [
+   "那",
+   "都",
+   "郵",
+   "鄰",
+   "鄉",
+   "部",
+   "郊",
+   "郎"
+  ]
+ },
+ {
+  "n": 164,
+  "radical": "酉",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "wine",
+  "term": null,
+  "pinyin": "yǒu",
+  "zhuyin": "ㄧㄡˇ",
+  "count": 16,
+  "examples": [
+   "醫",
+   "酒",
+   "酸",
+   "醜",
+   "醋",
+   "醬",
+   "配",
+   "醒",
+   "醉",
+   "酬",
+   "酷",
+   "醇"
+  ]
+ },
+ {
+  "n": 165,
+  "radical": "釆",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "distinguish",
+  "term": null,
+  "pinyin": "biàn",
+  "zhuyin": "ㄅㄧㄢˋ",
+  "count": 1,
+  "examples": [
+   "釋"
+  ]
+ },
+ {
+  "n": 166,
+  "radical": "里",
+  "variants": [],
+  "strokes": 7,
+  "meaning": "village",
+  "term": null,
+  "pinyin": "lǐ",
+  "zhuyin": "ㄌㄧˇ",
+  "count": 4,
+  "examples": [
+   "重",
+   "量",
+   "野"
+  ]
+ },
+ {
+  "n": 167,
+  "radical": "金",
+  "variants": [
+   "釒"
+  ],
+  "strokes": 8,
+  "meaning": "gold",
+  "term": "金字旁",
+  "pinyin": "jīn",
+  "zhuyin": "ㄐㄧㄣ",
+  "count": 40,
+  "examples": [
+   "錢",
+   "鐵",
+   "錶",
+   "鐘",
+   "錯",
+   "銀",
+   "鏡",
+   "鉛",
+   "鋼",
+   "鑰",
+   "錄",
+   "銷"
+  ]
+ },
+ {
+  "n": 168,
+  "radical": "長",
+  "variants": [
+   "镸"
+  ],
+  "strokes": 8,
+  "meaning": "long",
+  "term": null,
+  "pinyin": "cháng",
+  "zhuyin": "ㄔㄤˊ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 169,
+  "radical": "門",
+  "variants": [],
+  "strokes": 8,
+  "meaning": "gate",
+  "term": "門字框",
+  "pinyin": "mén",
+  "zhuyin": "ㄇㄣˊ",
+  "count": 15,
+  "examples": [
+   "開",
+   "關",
+   "間",
+   "闆",
+   "閱",
+   "閉",
+   "闖",
+   "闊",
+   "閃",
+   "閒",
+   "閡",
+   "閥"
+  ]
+ },
+ {
+  "n": 170,
+  "radical": "阜",
+  "variants": [
+   "阝"
+  ],
+  "strokes": 8,
+  "meaning": "mound",
+  "term": null,
+  "pinyin": "fù",
+  "zhuyin": "ㄈㄨˋ",
+  "count": 30,
+  "examples": [
+   "院",
+   "附",
+   "陽",
+   "險",
+   "隊",
+   "阿",
+   "除",
+   "陸",
+   "隔",
+   "降",
+   "陌",
+   "陪"
+  ]
+ },
+ {
+  "n": 171,
+  "radical": "隶",
+  "variants": [],
+  "strokes": 8,
+  "meaning": "slave",
+  "term": null,
+  "pinyin": "lì",
+  "zhuyin": "ㄌㄧˋ",
+  "count": 1,
+  "examples": [
+   "隸"
+  ]
+ },
+ {
+  "n": 172,
+  "radical": "隹",
+  "variants": [],
+  "strokes": 8,
+  "meaning": "short-tailed bird",
+  "term": null,
+  "pinyin": "zhuī",
+  "zhuyin": "ㄓㄨㄟ",
+  "count": 13,
+  "examples": [
+   "難",
+   "離",
+   "雙",
+   "雞",
+   "隻",
+   "雜",
+   "雖",
+   "雕",
+   "集",
+   "雀",
+   "雄",
+   "雅"
+  ]
+ },
+ {
+  "n": 173,
+  "radical": "雨",
+  "variants": [],
+  "strokes": 8,
+  "meaning": "rain",
+  "term": null,
+  "pinyin": "yǔ",
+  "zhuyin": "ㄩˇ",
+  "count": 12,
+  "examples": [
+   "電",
+   "零",
+   "雪",
+   "雲",
+   "需",
+   "靈",
+   "露",
+   "震",
+   "霧",
+   "雷",
+   "霜"
+  ]
+ },
+ {
+  "n": 174,
+  "radical": "青",
+  "variants": [],
+  "strokes": 8,
+  "meaning": "blue",
+  "term": null,
+  "pinyin": "qīng",
+  "zhuyin": "ㄑㄧㄥ",
+  "count": 2,
+  "examples": [
+   "靜"
+  ]
+ },
+ {
+  "n": 175,
+  "radical": "非",
+  "variants": [],
+  "strokes": 8,
+  "meaning": "wrong",
+  "term": null,
+  "pinyin": "fēi",
+  "zhuyin": "ㄈㄟ",
+  "count": 2,
+  "examples": [
+   "靠"
+  ]
+ },
+ {
+  "n": 176,
+  "radical": "面",
+  "variants": [],
+  "strokes": 9,
+  "meaning": "face",
+  "term": null,
+  "pinyin": "miàn",
+  "zhuyin": "ㄇㄧㄢˋ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 177,
+  "radical": "革",
+  "variants": [],
+  "strokes": 9,
+  "meaning": "leather",
+  "term": null,
+  "pinyin": "gé",
+  "zhuyin": "ㄍㄜˊ",
+  "count": 6,
+  "examples": [
+   "鞋",
+   "鞭",
+   "鞠",
+   "靴",
+   "鞏"
+  ]
+ },
+ {
+  "n": 178,
+  "radical": "韋",
+  "variants": [],
+  "strokes": 9,
+  "meaning": "tanned leather",
+  "term": null,
+  "pinyin": "wéi",
+  "zhuyin": "ㄨㄟˊ",
+  "count": 0,
+  "examples": []
+ },
+ {
+  "n": 179,
+  "radical": "韭",
+  "variants": [],
+  "strokes": 9,
+  "meaning": "leek",
+  "term": null,
+  "pinyin": "jiǔ",
+  "zhuyin": "ㄐㄧㄡˇ",
+  "count": 0,
+  "examples": []
+ },
+ {
+  "n": 180,
+  "radical": "音",
+  "variants": [],
+  "strokes": 9,
+  "meaning": "sound",
+  "term": null,
+  "pinyin": "yīn",
+  "zhuyin": "ㄧㄣ",
+  "count": 4,
+  "examples": [
+   "章",
+   "響",
+   "竟"
+  ]
+ },
+ {
+  "n": 181,
+  "radical": "頁",
+  "variants": [],
+  "strokes": 9,
+  "meaning": "leaf",
+  "term": null,
+  "pinyin": "yè",
+  "zhuyin": "ㄧㄝˋ",
+  "count": 25,
+  "examples": [
+   "題",
+   "頭",
+   "顏",
+   "願",
+   "顧",
+   "須",
+   "領",
+   "頓",
+   "類",
+   "顯",
+   "順",
+   "項"
+  ]
+ },
+ {
+  "n": 182,
+  "radical": "風",
+  "variants": [],
+  "strokes": 9,
+  "meaning": "wind",
+  "term": null,
+  "pinyin": "fēng",
+  "zhuyin": "ㄈㄥ",
+  "count": 4,
+  "examples": [
+   "颳",
+   "颱",
+   "飄"
+  ]
+ },
+ {
+  "n": 183,
+  "radical": "飛",
+  "variants": [],
+  "strokes": 9,
+  "meaning": "fly",
+  "term": null,
+  "pinyin": "fēi",
+  "zhuyin": "ㄈㄟ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 184,
+  "radical": "食",
+  "variants": [
+   "飠"
+  ],
+  "strokes": 9,
+  "meaning": "eat",
+  "term": "食字旁",
+  "pinyin": "shí",
+  "zhuyin": "ㄕˊ",
+  "count": 18,
+  "examples": [
+   "飯",
+   "館",
+   "餐",
+   "餓",
+   "餃",
+   "飲",
+   "飽",
+   "餅",
+   "餵",
+   "養",
+   "饅",
+   "餘"
+  ]
+ },
+ {
+  "n": 185,
+  "radical": "首",
+  "variants": [],
+  "strokes": 9,
+  "meaning": "head",
+  "term": null,
+  "pinyin": "shǒu",
+  "zhuyin": "ㄕㄡˇ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 186,
+  "radical": "香",
+  "variants": [],
+  "strokes": 9,
+  "meaning": "fragrant",
+  "term": null,
+  "pinyin": "xiāng",
+  "zhuyin": "ㄒㄧㄤ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 187,
+  "radical": "馬",
+  "variants": [],
+  "strokes": 10,
+  "meaning": "horse",
+  "term": null,
+  "pinyin": "mǎ",
+  "zhuyin": "ㄇㄚˇ",
+  "count": 18,
+  "examples": [
+   "騎",
+   "驗",
+   "驕",
+   "驚",
+   "騙",
+   "駁",
+   "駕",
+   "駛",
+   "騷",
+   "騰",
+   "驟",
+   "駱"
+  ]
+ },
+ {
+  "n": 188,
+  "radical": "骨",
+  "variants": [],
+  "strokes": 10,
+  "meaning": "bone",
+  "term": null,
+  "pinyin": "gǔ",
+  "zhuyin": "ㄍㄨˇ",
+  "count": 5,
+  "examples": [
+   "體",
+   "髒",
+   "骯",
+   "髓"
+  ]
+ },
+ {
+  "n": 189,
+  "radical": "高",
+  "variants": [],
+  "strokes": 10,
+  "meaning": "tall",
+  "term": null,
+  "pinyin": "gāo",
+  "zhuyin": "ㄍㄠ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 190,
+  "radical": "髟",
+  "variants": [],
+  "strokes": 10,
+  "meaning": "hair",
+  "term": null,
+  "pinyin": "biāo",
+  "zhuyin": "ㄅㄧㄠ",
+  "count": 4,
+  "examples": [
+   "髮",
+   "鬆",
+   "鬍",
+   "髦"
+  ]
+ },
+ {
+  "n": 191,
+  "radical": "鬥",
+  "variants": [],
+  "strokes": 10,
+  "meaning": "fight",
+  "term": null,
+  "pinyin": "dòu",
+  "zhuyin": "ㄉㄡˋ",
+  "count": 2,
+  "examples": [
+   "鬧"
+  ]
+ },
+ {
+  "n": 192,
+  "radical": "鬯",
+  "variants": [],
+  "strokes": 10,
+  "meaning": "sacrificial wine",
+  "term": null,
+  "pinyin": "chàng",
+  "zhuyin": "ㄔㄤˋ",
+  "count": 1,
+  "examples": [
+   "鬱"
+  ]
+ },
+ {
+  "n": 193,
+  "radical": "鬲",
+  "variants": [],
+  "strokes": 10,
+  "meaning": "cauldron",
+  "term": null,
+  "pinyin": "lì",
+  "zhuyin": "ㄌㄧˋ",
+  "count": 0,
+  "examples": []
+ },
+ {
+  "n": 194,
+  "radical": "鬼",
+  "variants": [],
+  "strokes": 10,
+  "meaning": "ghost",
+  "term": null,
+  "pinyin": "guǐ",
+  "zhuyin": "ㄍㄨㄟˇ",
+  "count": 6,
+  "examples": [
+   "魂",
+   "魅",
+   "魁",
+   "魄",
+   "魔"
+  ]
+ },
+ {
+  "n": 195,
+  "radical": "魚",
+  "variants": [],
+  "strokes": 11,
+  "meaning": "fish",
+  "term": null,
+  "pinyin": "yú",
+  "zhuyin": "ㄩˊ",
+  "count": 4,
+  "examples": [
+   "鮮",
+   "魯",
+   "鯨"
+  ]
+ },
+ {
+  "n": 196,
+  "radical": "鳥",
+  "variants": [],
+  "strokes": 11,
+  "meaning": "bird",
+  "term": null,
+  "pinyin": "niǎo",
+  "zhuyin": "ㄋㄧㄠˇ",
+  "count": 7,
+  "examples": [
+   "鴨",
+   "鵝",
+   "鴿",
+   "鳴",
+   "鴉",
+   "鷹"
+  ]
+ },
+ {
+  "n": 197,
+  "radical": "鹵",
+  "variants": [],
+  "strokes": 11,
+  "meaning": "salt",
+  "term": null,
+  "pinyin": "lǔ",
+  "zhuyin": "ㄌㄨˇ",
+  "count": 2,
+  "examples": [
+   "鹹",
+   "鹽"
+  ]
+ },
+ {
+  "n": 198,
+  "radical": "鹿",
+  "variants": [],
+  "strokes": 11,
+  "meaning": "deer",
+  "term": null,
+  "pinyin": "lù",
+  "zhuyin": "ㄌㄨˋ",
+  "count": 1,
+  "examples": [
+   "麗"
+  ]
+ },
+ {
+  "n": 199,
+  "radical": "麥",
+  "variants": [],
+  "strokes": 11,
+  "meaning": "wheat",
+  "term": null,
+  "pinyin": "mài",
+  "zhuyin": "ㄇㄞˋ",
+  "count": 2,
+  "examples": [
+   "麵"
+  ]
+ },
+ {
+  "n": 200,
+  "radical": "麻",
+  "variants": [],
+  "strokes": 11,
+  "meaning": "hemp",
+  "term": null,
+  "pinyin": "má",
+  "zhuyin": "ㄇㄚˊ",
+  "count": 2,
+  "examples": [
+   "麼"
+  ]
+ },
+ {
+  "n": 201,
+  "radical": "黃",
+  "variants": [],
+  "strokes": 12,
+  "meaning": "yellow",
+  "term": null,
+  "pinyin": "huáng",
+  "zhuyin": "ㄏㄨㄤˊ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 202,
+  "radical": "黍",
+  "variants": [],
+  "strokes": 12,
+  "meaning": "millet",
+  "term": null,
+  "pinyin": "shǔ",
+  "zhuyin": "ㄕㄨˇ",
+  "count": 2,
+  "examples": [
+   "黏",
+   "黎"
+  ]
+ },
+ {
+  "n": 203,
+  "radical": "黑",
+  "variants": [],
+  "strokes": 12,
+  "meaning": "black",
+  "term": null,
+  "pinyin": "hēi",
+  "zhuyin": "ㄏㄟ",
+  "count": 5,
+  "examples": [
+   "點",
+   "默",
+   "黨",
+   "墨"
+  ]
+ },
+ {
+  "n": 204,
+  "radical": "黹",
+  "variants": [],
+  "strokes": 12,
+  "meaning": "embroidery",
+  "term": null,
+  "pinyin": "zhǐ",
+  "zhuyin": "ㄓˇ",
+  "count": 0,
+  "examples": []
+ },
+ {
+  "n": 205,
+  "radical": "黽",
+  "variants": [],
+  "strokes": 13,
+  "meaning": "frog",
+  "term": null,
+  "pinyin": "mǐn",
+  "zhuyin": "ㄇㄧㄣˇ",
+  "count": 0,
+  "examples": []
+ },
+ {
+  "n": 206,
+  "radical": "鼎",
+  "variants": [],
+  "strokes": 13,
+  "meaning": "tripod",
+  "term": null,
+  "pinyin": "dǐng",
+  "zhuyin": "ㄉㄧㄥˇ",
+  "count": 0,
+  "examples": []
+ },
+ {
+  "n": 207,
+  "radical": "鼓",
+  "variants": [],
+  "strokes": 13,
+  "meaning": "drum",
+  "term": null,
+  "pinyin": "gǔ",
+  "zhuyin": "ㄍㄨˇ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 208,
+  "radical": "鼠",
+  "variants": [],
+  "strokes": 13,
+  "meaning": "rat",
+  "term": null,
+  "pinyin": "shǔ",
+  "zhuyin": "ㄕㄨˇ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 209,
+  "radical": "鼻",
+  "variants": [],
+  "strokes": 14,
+  "meaning": "nose",
+  "term": null,
+  "pinyin": "bí",
+  "zhuyin": "ㄅㄧˊ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 210,
+  "radical": "齊",
+  "variants": [],
+  "strokes": 14,
+  "meaning": "even",
+  "term": null,
+  "pinyin": "qí",
+  "zhuyin": "ㄑㄧˊ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 211,
+  "radical": "齒",
+  "variants": [],
+  "strokes": 15,
+  "meaning": "tooth",
+  "term": null,
+  "pinyin": "chǐ",
+  "zhuyin": "ㄔˇ",
+  "count": 2,
+  "examples": [
+   "齡"
+  ]
+ },
+ {
+  "n": 212,
+  "radical": "龍",
+  "variants": [],
+  "strokes": 16,
+  "meaning": "dragon",
+  "term": null,
+  "pinyin": "lóng",
+  "zhuyin": "ㄌㄨㄥˊ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 213,
+  "radical": "龜",
+  "variants": [],
+  "strokes": 16,
+  "meaning": "turtle",
+  "term": null,
+  "pinyin": "guī",
+  "zhuyin": "ㄍㄨㄟ",
+  "count": 1,
+  "examples": []
+ },
+ {
+  "n": 214,
+  "radical": "龠",
+  "variants": [],
+  "strokes": 17,
+  "meaning": "flute",
+  "term": null,
+  "pinyin": "yuè",
+  "zhuyin": "ㄩㄝˋ",
+  "count": 0,
+  "examples": []
+ }
+]

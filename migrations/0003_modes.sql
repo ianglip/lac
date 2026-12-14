@@ -1,13 +1,21 @@
 -- lac v2: zhuyin, radicals, origins, blitz, grammar, authored lessons.
 
 -- 1. Rebuild `items` without the kind CHECK so new kinds (radical, zhuyin) can
---    live next to word / char / component / pattern. Ids are preserved. Child
---    tables (mastery, attempts, error_bank, item_components) reference "items"
---    by name, so they point at the rebuilt table once it takes that name;
---    foreign keys are deferred to the end of this migration's transaction.
+--    live next to word / char / component / pattern. Ids are preserved.
+--
+--    Order matters. Child tables (mastery, attempts, error_bank,
+--    item_components) reference "items" by name. Dropping the table counts one
+--    deferred foreign-key violation per child row, and SQLite only takes a
+--    violation back off the count when the parent row is INSERTed again into a
+--    table of that name. So: copy the rows aside, drop, recreate `items`, insert
+--    back. (Filling a new table first and renaming it over the old one leaves
+--    the count above zero and the commit fails — caught on a copy of prod.)
 PRAGMA defer_foreign_keys = on;
 
-CREATE TABLE items_new (
+CREATE TABLE items_copy AS
+  SELECT id, kind, trad, pinyin, zhuyin, gloss, data, created_at, plain FROM items;
+DROP TABLE items;
+CREATE TABLE items (
   id INTEGER PRIMARY KEY,
   kind TEXT NOT NULL,               -- word | char | component | pattern | radical | zhuyin
   trad TEXT NOT NULL,               -- traditional form (pattern: its key; zhuyin: the symbol)
@@ -19,19 +27,18 @@ CREATE TABLE items_new (
   plain TEXT,                       -- toneless pinyin search key
   UNIQUE (kind, trad, pinyin)
 );
-INSERT INTO items_new (id, kind, trad, pinyin, zhuyin, gloss, data, created_at, plain)
-  SELECT id, kind, trad, pinyin, zhuyin, gloss, data, created_at, plain FROM items;
-DROP TABLE items;
-ALTER TABLE items_new RENAME TO items;
+INSERT INTO items (id, kind, trad, pinyin, zhuyin, gloss, data, created_at, plain)
+  SELECT id, kind, trad, pinyin, zhuyin, gloss, data, created_at, plain FROM items_copy;
+DROP TABLE items_copy;
 CREATE INDEX idx_items_kind ON items(kind);
 CREATE INDEX idx_items_trad ON items(trad);
 CREATE INDEX idx_items_plain ON items(plain);
 
--- 2. Attested ancient forms of a character (oracle bone / bronze / seal).
+-- 2. Attested ancient forms of a character (oracle bone / bronze / seal / clerical).
 --    The worker fetches `url` once and keeps the image in R2 (/api/glyph).
 CREATE TABLE glyphs (
   char TEXT NOT NULL,
-  form TEXT NOT NULL,               -- oracle | bronze | seal
+  form TEXT NOT NULL,               -- oracle | bronze | seal | clerical
   n INTEGER NOT NULL,               -- variant index, 0 = the one shown by default
   url TEXT NOT NULL,
   src TEXT NOT NULL,                -- sinica | commons

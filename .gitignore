@@ -1,9 +1,10 @@
-node_modules/
-dist/
-.wrangler/
+.claude/
+data/raw/
+data/seed/seed.sql
+data/tts-samples/
 .dev.vars
 .dev.vars.*
-data/raw/
+dist/
 *.log
-data/tts-samples/
-data/seed/seed.sql
+node_modules/
+.wrangler/

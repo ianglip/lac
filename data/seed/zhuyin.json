@@ -1,0 +1,610 @@
+[
+ {
+  "trad": "ㄅ",
+  "pinyin": "b",
+  "zhuyin": "ㄅ",
+  "gloss": "initial: b",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 1,
+   "key": "1",
+   "example": {
+    "t": "爸",
+    "p": "bà",
+    "g": "dad"
+   }
+  }
+ },
+ {
+  "trad": "ㄆ",
+  "pinyin": "p",
+  "zhuyin": "ㄆ",
+  "gloss": "initial: p",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 1,
+   "key": "q",
+   "example": {
+    "t": "怕",
+    "p": "pà",
+    "g": "to fear"
+   }
+  }
+ },
+ {
+  "trad": "ㄇ",
+  "pinyin": "m",
+  "zhuyin": "ㄇ",
+  "gloss": "initial: m",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 1,
+   "key": "a",
+   "example": {
+    "t": "媽",
+    "p": "mā",
+    "g": "mum"
+   }
+  }
+ },
+ {
+  "trad": "ㄈ",
+  "pinyin": "f",
+  "zhuyin": "ㄈ",
+  "gloss": "initial: f",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 1,
+   "key": "z",
+   "example": {
+    "t": "飯",
+    "p": "fàn",
+    "g": "rice, meal"
+   }
+  }
+ },
+ {
+  "trad": "ㄉ",
+  "pinyin": "d",
+  "zhuyin": "ㄉ",
+  "gloss": "initial: d",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 2,
+   "key": "2",
+   "example": {
+    "t": "大",
+    "p": "dà",
+    "g": "big"
+   }
+  }
+ },
+ {
+  "trad": "ㄊ",
+  "pinyin": "t",
+  "zhuyin": "ㄊ",
+  "gloss": "initial: t",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 2,
+   "key": "w",
+   "example": {
+    "t": "他",
+    "p": "tā",
+    "g": "he"
+   }
+  }
+ },
+ {
+  "trad": "ㄋ",
+  "pinyin": "n",
+  "zhuyin": "ㄋ",
+  "gloss": "initial: n",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 2,
+   "key": "s",
+   "example": {
+    "t": "你",
+    "p": "nǐ",
+    "g": "you"
+   }
+  }
+ },
+ {
+  "trad": "ㄌ",
+  "pinyin": "l",
+  "zhuyin": "ㄌ",
+  "gloss": "initial: l",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 2,
+   "key": "x",
+   "example": {
+    "t": "來",
+    "p": "lái",
+    "g": "to come"
+   }
+  }
+ },
+ {
+  "trad": "ㄍ",
+  "pinyin": "g",
+  "zhuyin": "ㄍ",
+  "gloss": "initial: g",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 3,
+   "key": "e",
+   "example": {
+    "t": "哥",
+    "p": "gē",
+    "g": "older brother"
+   }
+  }
+ },
+ {
+  "trad": "ㄎ",
+  "pinyin": "k",
+  "zhuyin": "ㄎ",
+  "gloss": "initial: k",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 3,
+   "key": "d",
+   "example": {
+    "t": "看",
+    "p": "kàn",
+    "g": "to look"
+   }
+  }
+ },
+ {
+  "trad": "ㄏ",
+  "pinyin": "h",
+  "zhuyin": "ㄏ",
+  "gloss": "initial: h",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 3,
+   "key": "c",
+   "example": {
+    "t": "好",
+    "p": "hǎo",
+    "g": "good"
+   }
+  }
+ },
+ {
+  "trad": "ㄐ",
+  "pinyin": "j",
+  "zhuyin": "ㄐ",
+  "gloss": "initial: j",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 4,
+   "key": "r",
+   "example": {
+    "t": "家",
+    "p": "jiā",
+    "g": "home"
+   }
+  }
+ },
+ {
+  "trad": "ㄑ",
+  "pinyin": "q",
+  "zhuyin": "ㄑ",
+  "gloss": "initial: q",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 4,
+   "key": "f",
+   "example": {
+    "t": "七",
+    "p": "qī",
+    "g": "seven"
+   }
+  }
+ },
+ {
+  "trad": "ㄒ",
+  "pinyin": "x",
+  "zhuyin": "ㄒ",
+  "gloss": "initial: x",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 4,
+   "key": "v",
+   "example": {
+    "t": "小",
+    "p": "xiǎo",
+    "g": "small"
+   }
+  }
+ },
+ {
+  "trad": "ㄓ",
+  "pinyin": "zh",
+  "zhuyin": "ㄓ",
+  "gloss": "initial: zh",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 5,
+   "key": "5",
+   "example": {
+    "t": "中",
+    "p": "zhōng",
+    "g": "middle"
+   },
+   "note": "Alone it is the whole syllable zhi (知 ㄓ)."
+  }
+ },
+ {
+  "trad": "ㄔ",
+  "pinyin": "ch",
+  "zhuyin": "ㄔ",
+  "gloss": "initial: ch",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 5,
+   "key": "t",
+   "example": {
+    "t": "吃",
+    "p": "chī",
+    "g": "to eat"
+   },
+   "note": "Alone it is the whole syllable chi (吃 ㄔ)."
+  }
+ },
+ {
+  "trad": "ㄕ",
+  "pinyin": "sh",
+  "zhuyin": "ㄕ",
+  "gloss": "initial: sh",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 5,
+   "key": "g",
+   "example": {
+    "t": "是",
+    "p": "shì",
+    "g": "to be"
+   },
+   "note": "Alone it is the whole syllable shi (是 ㄕˋ)."
+  }
+ },
+ {
+  "trad": "ㄖ",
+  "pinyin": "r",
+  "zhuyin": "ㄖ",
+  "gloss": "initial: r",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 5,
+   "key": "b",
+   "example": {
+    "t": "人",
+    "p": "rén",
+    "g": "person"
+   },
+   "note": "Alone it is the whole syllable ri (日 ㄖˋ)."
+  }
+ },
+ {
+  "trad": "ㄗ",
+  "pinyin": "z",
+  "zhuyin": "ㄗ",
+  "gloss": "initial: z",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 6,
+   "key": "y",
+   "example": {
+    "t": "在",
+    "p": "zài",
+    "g": "at"
+   },
+   "note": "Alone it is the whole syllable zi (字 ㄗˋ)."
+  }
+ },
+ {
+  "trad": "ㄘ",
+  "pinyin": "c",
+  "zhuyin": "ㄘ",
+  "gloss": "initial: c",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 6,
+   "key": "h",
+   "example": {
+    "t": "菜",
+    "p": "cài",
+    "g": "dish, vegetable"
+   },
+   "note": "Alone it is the whole syllable ci (次 ㄘˋ)."
+  }
+ },
+ {
+  "trad": "ㄙ",
+  "pinyin": "s",
+  "zhuyin": "ㄙ",
+  "gloss": "initial: s",
+  "data": {
+   "zhuyinKind": "initial",
+   "group": 6,
+   "key": "n",
+   "example": {
+    "t": "三",
+    "p": "sān",
+    "g": "three"
+   },
+   "note": "Alone it is the whole syllable si (四 ㄙˋ)."
+  }
+ },
+ {
+  "trad": "ㄧ",
+  "pinyin": "i",
+  "zhuyin": "ㄧ",
+  "gloss": "medial: i",
+  "data": {
+   "zhuyinKind": "medial",
+   "group": 7,
+   "key": "u",
+   "example": {
+    "t": "一",
+    "p": "yī",
+    "g": "one"
+   },
+   "note": "Written yi / y- in pinyin when it starts a syllable."
+  }
+ },
+ {
+  "trad": "ㄨ",
+  "pinyin": "u",
+  "zhuyin": "ㄨ",
+  "gloss": "medial: u",
+  "data": {
+   "zhuyinKind": "medial",
+   "group": 7,
+   "key": "j",
+   "example": {
+    "t": "五",
+    "p": "wǔ",
+    "g": "five"
+   },
+   "note": "Written wu / w- in pinyin when it starts a syllable."
+  }
+ },
+ {
+  "trad": "ㄩ",
+  "pinyin": "ü",
+  "zhuyin": "ㄩ",
+  "gloss": "medial: ü",
+  "data": {
+   "zhuyinKind": "medial",
+   "group": 7,
+   "key": "m",
+   "example": {
+    "t": "魚",
+    "p": "yú",
+    "g": "fish"
+   },
+   "note": "Pinyin hides the dots: yu, and u after j q x (去 ㄑㄩˋ qù)."
+  }
+ },
+ {
+  "trad": "ㄚ",
+  "pinyin": "a",
+  "zhuyin": "ㄚ",
+  "gloss": "final: a",
+  "data": {
+   "zhuyinKind": "final",
+   "group": 8,
+   "key": "8",
+   "example": {
+    "t": "八",
+    "p": "bā",
+    "g": "eight"
+   }
+  }
+ },
+ {
+  "trad": "ㄛ",
+  "pinyin": "o",
+  "zhuyin": "ㄛ",
+  "gloss": "final: o",
+  "data": {
+   "zhuyinKind": "final",
+   "group": 8,
+   "key": "i",
+   "example": {
+    "t": "我",
+    "p": "wǒ",
+    "g": "I"
+   },
+   "note": "ㄨㄛ is pinyin uo — or just o after b p m f (波 ㄅㄛ)."
+  }
+ },
+ {
+  "trad": "ㄜ",
+  "pinyin": "e",
+  "zhuyin": "ㄜ",
+  "gloss": "final: e",
+  "data": {
+   "zhuyinKind": "final",
+   "group": 8,
+   "key": "k",
+   "example": {
+    "t": "喝",
+    "p": "hē",
+    "g": "to drink"
+   }
+  }
+ },
+ {
+  "trad": "ㄝ",
+  "pinyin": "ê",
+  "zhuyin": "ㄝ",
+  "gloss": "final: ê",
+  "data": {
+   "zhuyinKind": "final",
+   "group": 8,
+   "key": ",",
+   "example": {
+    "t": "謝",
+    "p": "xiè",
+    "g": "to thank"
+   },
+   "note": "The e of ie and üe (謝 ㄒㄧㄝˋ, 學 ㄒㄩㄝˊ)."
+  }
+ },
+ {
+  "trad": "ㄞ",
+  "pinyin": "ai",
+  "zhuyin": "ㄞ",
+  "gloss": "final: ai",
+  "data": {
+   "zhuyinKind": "final",
+   "group": 9,
+   "key": "9",
+   "example": {
+    "t": "愛",
+    "p": "ài",
+    "g": "to love"
+   }
+  }
+ },
+ {
+  "trad": "ㄟ",
+  "pinyin": "ei",
+  "zhuyin": "ㄟ",
+  "gloss": "final: ei",
+  "data": {
+   "zhuyinKind": "final",
+   "group": 9,
+   "key": "o",
+   "example": {
+    "t": "黑",
+    "p": "hēi",
+    "g": "black"
+   },
+   "note": "ㄨㄟ is pinyin ui (對 ㄉㄨㄟˋ duì)."
+  }
+ },
+ {
+  "trad": "ㄠ",
+  "pinyin": "ao",
+  "zhuyin": "ㄠ",
+  "gloss": "final: ao",
+  "data": {
+   "zhuyinKind": "final",
+   "group": 9,
+   "key": "l",
+   "example": {
+    "t": "貓",
+    "p": "māo",
+    "g": "cat"
+   }
+  }
+ },
+ {
+  "trad": "ㄡ",
+  "pinyin": "ou",
+  "zhuyin": "ㄡ",
+  "gloss": "final: ou",
+  "data": {
+   "zhuyinKind": "final",
+   "group": 9,
+   "key": ".",
+   "example": {
+    "t": "狗",
+    "p": "gǒu",
+    "g": "dog"
+   },
+   "note": "ㄧㄡ is pinyin iu (六 ㄌㄧㄡˋ liù)."
+  }
+ },
+ {
+  "trad": "ㄢ",
+  "pinyin": "an",
+  "zhuyin": "ㄢ",
+  "gloss": "final: an",
+  "data": {
+   "zhuyinKind": "final",
+   "group": 10,
+   "key": "0",
+   "example": {
+    "t": "山",
+    "p": "shān",
+    "g": "mountain"
+   }
+  }
+ },
+ {
+  "trad": "ㄣ",
+  "pinyin": "en",
+  "zhuyin": "ㄣ",
+  "gloss": "final: en",
+  "data": {
+   "zhuyinKind": "final",
+   "group": 10,
+   "key": "p",
+   "example": {
+    "t": "很",
+    "p": "hěn",
+    "g": "very"
+   },
+   "note": "ㄧㄣ is in, ㄨㄣ is un, ㄩㄣ is ün."
+  }
+ },
+ {
+  "trad": "ㄤ",
+  "pinyin": "ang",
+  "zhuyin": "ㄤ",
+  "gloss": "final: ang",
+  "data": {
+   "zhuyinKind": "final",
+   "group": 10,
+   "key": ";",
+   "example": {
+    "t": "忙",
+    "p": "máng",
+    "g": "busy"
+   }
+  }
+ },
+ {
+  "trad": "ㄥ",
+  "pinyin": "eng",
+  "zhuyin": "ㄥ",
+  "gloss": "final: eng",
+  "data": {
+   "zhuyinKind": "final",
+   "group": 10,
+   "key": "/",
+   "example": {
+    "t": "冷",
+    "p": "lěng",
+    "g": "cold"
+   },
+   "note": "ㄧㄥ is ing, ㄨㄥ is ong, ㄩㄥ is iong."
+  }
+ },
+ {
+  "trad": "ㄦ",
+  "pinyin": "er",
+  "zhuyin": "ㄦ",
+  "gloss": "final: er",
+  "data": {
+   "zhuyinKind": "final",
+   "group": 10,
+   "key": "-",
+   "example": {
+    "t": "二",
+    "p": "èr",
+    "g": "two"
+   }
+  }
+ }
+]

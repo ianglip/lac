@@ -1,0 +1,692 @@
+[
+ {
+  "trad": "她",
+  "pinyin": "tā",
+  "zhuyin": "ㄊㄚ",
+  "gloss": "she",
+  "data": {
+   "tocflBand": 1,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "妳",
+  "pinyin": "nǐ",
+  "zhuyin": "ㄋㄧˇ",
+  "gloss": "you (Note: In Taiwan, 妳 is used to address females, but in mainland China, it is not commonly used. Instead, 你 is used to address both males and females.)",
+  "data": {
+   "tocflBand": 1,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "錶",
+  "pinyin": "biǎo",
+  "zhuyin": "ㄅㄧㄠˇ",
+  "gloss": "watch (timepiece)",
+  "data": {
+   "tocflBand": 2,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "廁",
+  "pinyin": "cè",
+  "zhuyin": "ㄘㄜˋ",
+  "gloss": "(bound form) restroom; toilet; lavatory",
+  "data": {
+   "tocflBand": 3,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "茄",
+  "pinyin": "jiā",
+  "zhuyin": "ㄐㄧㄚ",
+  "gloss": "phonetic character used in loanwords for the sound \"jia\", although 夾|夹[jia2] is more common",
+  "data": {
+   "tocflBand": 3,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "莓",
+  "pinyin": "méi",
+  "zhuyin": "ㄇㄟˊ",
+  "gloss": "(bound form) berry (e.g. strawberry, blackberry, loganberry)",
+  "data": {
+   "tocflBand": 3,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "蔥",
+  "pinyin": "cōng",
+  "zhuyin": "ㄘㄨㄥ",
+  "gloss": "scallion",
+  "data": {
+   "tocflBand": 3,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "哈",
+  "pinyin": "hā",
+  "zhuyin": "ㄏㄚ",
+  "gloss": "(interj.) ha!",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "嚏",
+  "pinyin": "tì",
+  "zhuyin": "ㄊㄧˋ",
+  "gloss": "sneeze",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "嬤",
+  "pinyin": "mó",
+  "zhuyin": "ㄇㄛˊ",
+  "gloss": "dialectal or obsolete equivalent of 媽|妈[ma1]",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "宵",
+  "pinyin": "xiāo",
+  "zhuyin": "ㄒㄧㄠ",
+  "gloss": "night",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "帖",
+  "pinyin": "tiē",
+  "zhuyin": "ㄊㄧㄝ",
+  "gloss": "fitting snugly",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "曆",
+  "pinyin": "lì",
+  "zhuyin": "ㄌㄧˋ",
+  "gloss": "calendar",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "檬",
+  "pinyin": "méng",
+  "zhuyin": "ㄇㄥˊ",
+  "gloss": "used in 檸檬|柠檬[ning2 meng2]",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "檸",
+  "pinyin": "níng",
+  "zhuyin": "ㄋㄧㄥˊ",
+  "gloss": "used in 檸檬|柠檬[ning2 meng2]",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "爾",
+  "pinyin": "ěr",
+  "zhuyin": "ㄦˇ",
+  "gloss": "thus",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "碟",
+  "pinyin": "dié",
+  "zhuyin": "ㄉㄧㄝˊ",
+  "gloss": "dish",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "粽",
+  "pinyin": "zòng",
+  "zhuyin": "ㄗㄨㄥˋ",
+  "gloss": "rice dumplings wrapped in leaves",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "絡",
+  "pinyin": "lào",
+  "zhuyin": "ㄌㄠˋ",
+  "gloss": "small net",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "蒜",
+  "pinyin": "suàn",
+  "zhuyin": "ㄙㄨㄢˋ",
+  "gloss": "garlic",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "颳",
+  "pinyin": "guā",
+  "zhuyin": "ㄍㄨㄚ",
+  "gloss": "to blow (of the wind)",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "餵",
+  "pinyin": "wèi",
+  "zhuyin": "ㄨㄟˋ",
+  "gloss": "to feed",
+  "data": {
+   "tocflBand": 4,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "丸",
+  "pinyin": "wán",
+  "zhuyin": "ㄨㄢˊ",
+  "gloss": "ball",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "仲",
+  "pinyin": "zhòng",
+  "zhuyin": "ㄓㄨㄥˋ",
+  "gloss": "second month of a season",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "傑",
+  "pinyin": "jié",
+  "zhuyin": "ㄐㄧㄝˊ",
+  "gloss": "(bound form) hero",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "劍",
+  "pinyin": "jiàn",
+  "zhuyin": "ㄐㄧㄢˋ",
+  "gloss": "double-edged sword",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "叛",
+  "pinyin": "pàn",
+  "zhuyin": "ㄆㄢˋ",
+  "gloss": "to betray",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "叮",
+  "pinyin": "dīng",
+  "zhuyin": "ㄉㄧㄥ",
+  "gloss": "to sting or bite (of mosquito, bee etc)",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "吋",
+  "pinyin": "cùn",
+  "zhuyin": "ㄘㄨㄣˋ",
+  "gloss": "inch (English)",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "后",
+  "pinyin": "hòu",
+  "zhuyin": "ㄏㄡˋ",
+  "gloss": "empress",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "吼",
+  "pinyin": "hǒu",
+  "zhuyin": "ㄏㄡˇ",
+  "gloss": "to roar",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "噓",
+  "pinyin": "xū",
+  "zhuyin": "ㄒㄩ",
+  "gloss": "to exhale slowly",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "嘲",
+  "pinyin": "cháo",
+  "zhuyin": "ㄔㄠˊ",
+  "gloss": "to ridicule",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "坡",
+  "pinyin": "pō",
+  "zhuyin": "ㄆㄛ",
+  "gloss": "slope; hillside",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "垮",
+  "pinyin": "kuǎ",
+  "zhuyin": "ㄎㄨㄚˇ",
+  "gloss": "to collapse (lit. or fig.)",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "夥",
+  "pinyin": "huǒ",
+  "zhuyin": "ㄏㄨㄛˇ",
+  "gloss": "companion",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "姪",
+  "pinyin": "zhí",
+  "zhuyin": "ㄓˊ",
+  "gloss": "brother's son; nephew",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "婿",
+  "pinyin": "xù",
+  "zhuyin": "ㄒㄩˋ",
+  "gloss": "son-in-law",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "岳",
+  "pinyin": "yuè",
+  "zhuyin": "ㄩㄝˋ",
+  "gloss": "wife's parents and paternal uncles",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "懲",
+  "pinyin": "chéng",
+  "zhuyin": "ㄔㄥˊ",
+  "gloss": "to punish",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "摺",
+  "pinyin": "zhé",
+  "zhuyin": "ㄓㄜˊ",
+  "gloss": "to fold",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "攜",
+  "pinyin": "xié",
+  "zhuyin": "ㄒㄧㄝˊ",
+  "gloss": "to carry; to take along; to bring along",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "旱",
+  "pinyin": "hàn",
+  "zhuyin": "ㄏㄢˋ",
+  "gloss": "drought",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "櫥",
+  "pinyin": "chú",
+  "zhuyin": "ㄔㄨˊ",
+  "gloss": "wardrobe",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "泣",
+  "pinyin": "qì",
+  "zhuyin": "ㄑㄧˋ",
+  "gloss": "to sob",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "滷",
+  "pinyin": "lǔ",
+  "zhuyin": "ㄌㄨˇ",
+  "gloss": "to stew in soy sauce and spices",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "炭",
+  "pinyin": "tàn",
+  "zhuyin": "ㄊㄢˋ",
+  "gloss": "wood charcoal",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "痴",
+  "pinyin": "chī",
+  "zhuyin": "ㄔ",
+  "gloss": "imbecile",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "瞌",
+  "pinyin": "kē",
+  "zhuyin": "ㄎㄜ",
+  "gloss": "used in 瞌睡[ke1 shui4]",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "縣",
+  "pinyin": "xiàn",
+  "zhuyin": "ㄒㄧㄢˋ",
+  "gloss": "county",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "罕",
+  "pinyin": "hǎn",
+  "zhuyin": "ㄏㄢˇ",
+  "gloss": "rare",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "肢",
+  "pinyin": "zhī",
+  "zhuyin": "ㄓ",
+  "gloss": "limb",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "腎",
+  "pinyin": "shèn",
+  "zhuyin": "ㄕㄣˋ",
+  "gloss": "kidney",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "腕",
+  "pinyin": "wàn",
+  "zhuyin": "ㄨㄢˋ",
+  "gloss": "wrist",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "腹",
+  "pinyin": "fù",
+  "zhuyin": "ㄈㄨˋ",
+  "gloss": "abdomen",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "膝",
+  "pinyin": "xī",
+  "zhuyin": "ㄒㄧ",
+  "gloss": "knee",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "臂",
+  "pinyin": "bì",
+  "zhuyin": "ㄅㄧˋ",
+  "gloss": "arm",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "芝",
+  "pinyin": "zhī",
+  "zhuyin": "ㄓ",
+  "gloss": "Zoysia pungens",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "葷",
+  "pinyin": "hūn",
+  "zhuyin": "ㄏㄨㄣ",
+  "gloss": "strong-smelling vegetable (garlic etc)",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "蒐",
+  "pinyin": "sōu",
+  "zhuyin": "ㄙㄡ",
+  "gloss": "(bound form) to collect; to gather",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "薑",
+  "pinyin": "jiāng",
+  "zhuyin": "ㄐㄧㄤ",
+  "gloss": "ginger",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "薩",
+  "pinyin": "sà",
+  "zhuyin": "ㄙㄚˋ",
+  "gloss": "used in 菩薩|菩萨[pu2 sa4]",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "螢",
+  "pinyin": "yíng",
+  "zhuyin": "ㄧㄥˊ",
+  "gloss": "firefly",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "詐",
+  "pinyin": "zhà",
+  "zhuyin": "ㄓㄚˋ",
+  "gloss": "to cheat",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "跤",
+  "pinyin": "jiāo",
+  "zhuyin": "ㄐㄧㄠ",
+  "gloss": "a tumble",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "阱",
+  "pinyin": "jǐng",
+  "zhuyin": "ㄐㄧㄥˇ",
+  "gloss": "pitfall",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "頰",
+  "pinyin": "jiá",
+  "zhuyin": "ㄐㄧㄚˊ",
+  "gloss": "cheeks",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "頻",
+  "pinyin": "pín",
+  "zhuyin": "ㄆㄧㄣˊ",
+  "gloss": "frequency",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "駁",
+  "pinyin": "bó",
+  "zhuyin": "ㄅㄛˊ",
+  "gloss": "variegated",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ }
+]

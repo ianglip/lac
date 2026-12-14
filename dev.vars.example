@@ -1,0 +1,5 @@
+# Local-development login only (scripts/dev-mode.sh passes this file to wrangler).
+# These values open nothing but a dev server on this machine; the real token and
+# PIN live in secrets/dev.vars.env (SOPS) and in the Worker's secrets.
+ACCESS_TOKEN=lac-local-dev
+PIN=2468

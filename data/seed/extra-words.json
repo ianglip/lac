@@ -1,0 +1,351 @@
+[
+ {
+  "id": 9873,
+  "trad": "珍珠奶茶",
+  "pinyin": "zhēn zhū nǎi chá",
+  "zhuyin": "ㄓㄣ ㄓㄨ ㄋㄞˇ ㄔㄚˊ",
+  "gloss": "bubble milk tea",
+  "data": {
+   "source": "topic",
+   "note": "Often shortened to 珍奶 in Taiwan"
+  }
+ },
+ {
+  "id": 9874,
+  "trad": "半糖",
+  "pinyin": "bàn táng",
+  "zhuyin": "ㄅㄢˋ ㄊㄤˊ",
+  "gloss": "half sugar",
+  "data": {
+   "source": "topic",
+   "note": "Sugar scale: 全糖、少糖、半糖、微糖、無糖"
+  }
+ },
+ {
+  "id": 9875,
+  "trad": "微糖",
+  "pinyin": "wēi táng",
+  "zhuyin": "ㄨㄟ ㄊㄤˊ",
+  "gloss": "a little sugar",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9876,
+  "trad": "去冰",
+  "pinyin": "qù bīng",
+  "zhuyin": "ㄑㄩˋ ㄅㄧㄥ",
+  "gloss": "no ice",
+  "data": {
+   "source": "topic",
+   "note": "Ice scale: 正常冰、少冰、微冰、去冰、常溫"
+  }
+ },
+ {
+  "id": 9877,
+  "trad": "少冰",
+  "pinyin": "shǎo bīng",
+  "zhuyin": "ㄕㄠˇ ㄅㄧㄥ",
+  "gloss": "less ice",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9878,
+  "trad": "外帶",
+  "pinyin": "wài dài",
+  "zhuyin": "ㄨㄞˋ ㄉㄞˋ",
+  "gloss": "take away",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9879,
+  "trad": "內用",
+  "pinyin": "nèi yòng",
+  "zhuyin": "ㄋㄟˋ ㄩㄥˋ",
+  "gloss": "eat/drink in",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9881,
+  "trad": "大",
+  "pinyin": "dà",
+  "zhuyin": "ㄉㄚˋ",
+  "gloss": "big, large",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9882,
+  "trad": "多",
+  "pinyin": "duō",
+  "zhuyin": "ㄉㄨㄛ",
+  "gloss": "many, much",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9886,
+  "trad": "對",
+  "pinyin": "duì",
+  "zhuyin": "ㄉㄨㄟˋ",
+  "gloss": "right, correct",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9887,
+  "trad": "鳳梨",
+  "pinyin": "fèng lí",
+  "zhuyin": "ㄈㄥˋ ㄌㄧˊ",
+  "gloss": "pineapple",
+  "data": {
+   "source": "topic",
+   "note": "Taiwan says 鳳梨, not 菠蘿"
+  }
+ },
+ {
+  "id": 9888,
+  "trad": "斤",
+  "pinyin": "jīn",
+  "zhuyin": "ㄐㄧㄣ",
+  "gloss": "catty (600g)",
+  "data": {
+   "source": "topic",
+   "note": "Taiwan markets sell by 台斤 = 600g"
+  }
+ },
+ {
+  "id": 9889,
+  "trad": "怎麼賣",
+  "pinyin": "zěn me mài",
+  "zhuyin": "ㄗㄣˇ ˙ㄇㄜ ㄇㄞˋ",
+  "gloss": "how much is it",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9890,
+  "trad": "這個",
+  "pinyin": "zhè ge",
+  "zhuyin": "ㄓㄜˋ ˙ㄍㄜ",
+  "gloss": "this one",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9891,
+  "trad": "悠遊卡",
+  "pinyin": "yōu yóu kǎ",
+  "zhuyin": "ㄧㄡ ㄧㄡˊ ㄎㄚˇ",
+  "gloss": "EasyCard",
+  "data": {
+   "source": "topic",
+   "note": "works on MRT, buses, convenience stores"
+  }
+ },
+ {
+  "id": 9892,
+  "trad": "加值",
+  "pinyin": "jiā zhí",
+  "zhuyin": "ㄐㄧㄚ ㄓˊ",
+  "gloss": "to top up",
+  "data": {
+   "source": "topic",
+   "note": "Taiwan word for adding money to a card"
+  }
+ },
+ {
+  "id": 9893,
+  "trad": "轉乘",
+  "pinyin": "zhuǎn chéng",
+  "zhuyin": "ㄓㄨㄢˇ ㄔㄥˊ",
+  "gloss": "to transfer (lines)",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9894,
+  "trad": "末班車",
+  "pinyin": "mò bān chē",
+  "zhuyin": "ㄇㄛˋ ㄅㄢ ㄔㄜ",
+  "gloss": "last train of day",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9895,
+  "trad": "錯",
+  "pinyin": "cuò",
+  "zhuyin": "ㄘㄨㄛˋ",
+  "gloss": "wrong",
+  "data": {
+   "source": "topic",
+   "note": "V+錯: 搭錯車 = take the wrong train"
+  }
+ },
+ {
+  "id": 9896,
+  "trad": "號",
+  "pinyin": "hào",
+  "zhuyin": "ㄏㄠˋ",
+  "gloss": "number",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9897,
+  "trad": "台北車站",
+  "pinyin": "Tái běi chē zhàn",
+  "zhuyin": "ㄊㄞˊ ㄅㄟˇ ㄔㄜ ㄓㄢˋ",
+  "gloss": "Taipei Main Station",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9898,
+  "trad": "公車",
+  "pinyin": "gōng chē",
+  "zhuyin": "ㄍㄨㄥ ㄔㄜ",
+  "gloss": "city bus",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9899,
+  "trad": "多久",
+  "pinyin": "duō jiǔ",
+  "zhuyin": "ㄉㄨㄛ ㄐㄧㄡˇ",
+  "gloss": "how long",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9900,
+  "trad": "先",
+  "pinyin": "xiān",
+  "zhuyin": "ㄒㄧㄢ",
+  "gloss": "first",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9901,
+  "trad": "車",
+  "pinyin": "chē",
+  "zhuyin": "ㄔㄜ",
+  "gloss": "train, vehicle",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9902,
+  "trad": "請",
+  "pinyin": "qǐng",
+  "zhuyin": "ㄑㄧㄥˇ",
+  "gloss": "please",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9903,
+  "trad": "你好",
+  "pinyin": "nǐ hǎo",
+  "zhuyin": "ㄋㄧˇ ㄏㄠˇ",
+  "gloss": "hello",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9904,
+  "trad": "在",
+  "pinyin": "zài",
+  "zhuyin": "ㄗㄞˋ",
+  "gloss": "at, in",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9905,
+  "trad": "二十",
+  "pinyin": "èr shí",
+  "zhuyin": "ㄦˋ ㄕˊ",
+  "gloss": "twenty",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9906,
+  "trad": "四十",
+  "pinyin": "sì shí",
+  "zhuyin": "ㄙˋ ㄕˊ",
+  "gloss": "forty",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9907,
+  "trad": "兆",
+  "pinyin": "zhào",
+  "zhuyin": "ㄓㄠˋ",
+  "gloss": "trillion",
+  "data": {
+   "source": "topic",
+   "note": "Taiwan reading zhào; 一兆 = 10,000億"
+  }
+ },
+ {
+  "id": 9908,
+  "trad": "台幣",
+  "pinyin": "tái bì",
+  "zhuyin": "ㄊㄞˊ ㄅㄧˋ",
+  "gloss": "NT dollars",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9909,
+  "trad": "不",
+  "pinyin": "bù",
+  "zhuyin": "ㄅㄨˋ",
+  "gloss": "not",
+  "data": {
+   "source": "topic"
+  }
+ },
+ {
+  "id": 9910,
+  "trad": "太",
+  "pinyin": "tài",
+  "zhuyin": "ㄊㄞˋ",
+  "gloss": "too",
+  "data": {
+   "source": "topic"
+  }
+ }
+]
