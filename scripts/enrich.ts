@@ -21,7 +21,7 @@ import fs from "node:fs";
 import path from "node:path";
 import readline from "node:readline";
 import { anyPinyinToZhuyin, normalizePinyin, numberedWordToMarked, pinyinToZhuyin } from "../shared/pinyin";
-import { ZHUYIN } from "../shared/zhuyin";
+import { splitZhuyin, ZHUYIN, zhuyinSyllableToPinyin } from "../shared/zhuyin";
 
 const ROOT = path.join(import.meta.dirname, "..");
 const RAW = path.join(ROOT, "data", "raw");
@@ -177,6 +177,27 @@ type Fix = { pinyin?: string; zhuyin?: string; gloss?: string; senses?: string[]
 const fixes: Record<string, Fix> = {};
 const GLOSS_MAX = 48;
 const shortSense = (s: string) => (s.length <= GLOSS_MAX ? s : s.split("; ").reduce((acc, part) => (acc && (acc + "; " + part).length > GLOSS_MAX ? acc : acc ? acc + "; " + part : part), ""));
+// A character that is not a TBCL word on its own takes its reading in the most frequent TBCL
+// word that contains it: 了 le (為了), 應 yīng (應該), 校 xiào (學校), 奇 qí (奇怪), 危 wéi
+// (the Taiwan reading; Unihan has wēi). Syllables come from TBCL's spaced zhuyin: its pinyin has no spaces,
+// and splitting "dàngāo" by rule gives "dàng āo".
+const inWords = new Map<string, { word: string; pinyin: string; zhuyin: string; rank: number }[]>();
+for (const t of tbcl) {
+  const cs = [...t.trad];
+  const zy = splitZhuyin(t.zhuyin || "");
+  if (cs.length < 2 || zy.length !== cs.length) continue;
+  cs.forEach((c, i) => {
+    const pinyin = zhuyinSyllableToPinyin(zy[i]!);
+    if (!pinyin) return;
+    inWords.set(c, [...(inWords.get(c) ?? []), { word: t.trad, pinyin, zhuyin: zy[i]!, rank: rank.get(t.trad) ?? 1e6 }]);
+  });
+}
+function readingInWords(c: string): { pinyin: string; zhuyin?: string } | null {
+  const all = inWords.get(c) ?? [];
+  if (!all.length) return null;
+  return [...all].sort((a, b) => a.rank - b.rank)[0]!;
+}
+
 function fixRow(kind: "word" | "char", r: SeedRow): void {
   const single = [...r.trad].length === 1;
   const fix: Fix = {};
@@ -194,10 +215,14 @@ function fixRow(kind: "word" | "char", r: SeedRow): void {
       fix.pinyin = reading;
       fix.zhuyin = t.zhuyin || anyPinyinToZhuyin(reading) || undefined;
     }
-  } else if (kind === "char" && mandarin.has(r.trad) && !sameReading(mandarin.get(r.trad)!, reading)) {
-    reading = mandarin.get(r.trad)!;
-    fix.pinyin = reading;
-    fix.zhuyin = anyPinyinToZhuyin(reading) ?? undefined;
+  } else if (kind === "char") {
+    const w = readingInWords(r.trad);
+    const target = inWords.has(r.trad) ? w?.pinyin : mandarin.get(r.trad);
+    if (target && !sameReading(target, reading)) {
+      reading = target;
+      fix.pinyin = reading;
+      fix.zhuyin = w?.zhuyin || anyPinyinToZhuyin(reading) || undefined;
+    }
   }
   if (fix.pinyin && r.data.mainlandPr && sameReading(String(r.data.mainlandPr), fix.pinyin)) fix.mainlandPr = null;
   // Single characters: the meaning of the reading shown. Longer words keep their gloss unless it is a cross-reference.
@@ -678,12 +703,52 @@ const grammar: GrammarPoint[] = [];
 
 // ---------- write ----------
 write("char-info.json", info);
+// A character whose meaning is still only a cross-reference ("used in 蘋果", "(phonetic)") or
+// the sound spelled out (媽 "ma") takes its next sense, else the meaning of its commonest word:
+// 蘋 "apple (蘋果)".
+{
+  const toneless = (p: string) => p.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const wordGloss = new Map<string, string>();
+  for (const w of [...words, ...extraWords, ...tbclWords]) {
+    const g = fixes[`word|${w.trad}`]?.gloss ?? w.gloss;
+    if (g && !JUNK_DEF.test(g)) wordGloss.set(w.trad, g);
+  }
+  const NO_MEANING = (g: string, pinyin: string) => !g || JUNK_DEF.test(g) || /^\(?phonetic/i.test(g) || toneless(g) === toneless(pinyin);
+  let fellBack = 0;
+  for (const c of chars) {
+    const key = `char|${c.trad}`;
+    const f = fixes[key] ?? {};
+    const gloss = f.gloss ?? c.gloss;
+    const pinyin = f.pinyin ?? c.pinyin;
+    if (!NO_MEANING(gloss, pinyin)) continue;
+    const senses = (f.senses ?? (c.data.senses as string[] | undefined) ?? []).filter((x) => !NO_MEANING(x, pinyin));
+    let next: string | null = senses.length ? shortSense(senses.join("; ")) : null;
+    if (!next) {
+      const glossOf = (w: { word: string }) => {
+        if (wordGloss.has(w.word)) return wordGloss.get(w.word)!;
+        const t = tbclReadings.get(w.word)?.[0];
+        const e = t ? entryFor(w.word, spacedPinyin(t.pinyin)) : null;
+        return e ? (sensesOf(e)[0] ?? null) : null;
+      };
+      const best = [...(inWords.get(c.trad) ?? [])].sort((a, b) => a.rank - b.rank).find((w) => glossOf(w));
+      if (best) next = `${shortSense(glossOf(best)!.split("; ")[0]!)} (${best.word})`;
+    }
+    if (next && next !== gloss) {
+      fixes[key] = { ...f, gloss: next };
+      fellBack++;
+    }
+  }
+  console.log(`meaning from senses or commonest word: ${fellBack} characters`);
+}
+
 // Hand-curated meanings for the commonest items win over everything above.
 const curatedPath = path.join(ROOT, "data", "curated", "glosses.json");
 const curated = fs.existsSync(curatedPath)
   ? (JSON.parse(fs.readFileSync(curatedPath, "utf8")) as Record<string, string | { gloss: string; pinyin?: string; senses?: string[] }>)
   : {};
 let curatedUsed = 0;
+const wordRow = new Map([...words, ...extraWords, ...tbclWords].map((w) => [w.trad, w]));
+const charRow = new Map(chars.map((c) => [c.trad, c]));
 for (const [key, value] of Object.entries(curated)) {
   if (key.startsWith("_")) continue; // comments
   const v = typeof value === "string" ? { gloss: value } : value;
@@ -692,7 +757,11 @@ for (const [key, value] of Object.entries(curated)) {
     const [kind, trad] = t.split("|") as ["word" | "char", string];
     const exists = kind === "word" ? haveWord.has(trad) || tbclWords.some((w) => w.trad === trad) : charSet.has(trad);
     if (!exists) continue;
-    const reading = v.pinyin ? { pinyin: spacedPinyin(v.pinyin), zhuyin: anyPinyinToZhuyin(v.pinyin) ?? undefined } : {};
+    const now = fixes[t]?.pinyin ?? (kind === "word" ? wordRow.get(trad) : charRow.get(trad))?.pinyin ?? "";
+    const reading =
+      v.pinyin && !sameReading(spacedPinyin(v.pinyin), now)
+        ? { pinyin: spacedPinyin(v.pinyin), zhuyin: anyPinyinToZhuyin(v.pinyin) ?? undefined }
+        : {};
     fixes[t] = { ...fixes[t], ...reading, gloss: v.gloss, ...(v.senses ? { senses: v.senses } : {}) };
     curatedUsed++;
   }

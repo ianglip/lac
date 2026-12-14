@@ -6,7 +6,8 @@
    "as soon as",
    "entire; whole; all; throughout",
    "\"one\" radical in Chinese characters (Kangxi radical 1)"
-  ]
+  ],
+  "gloss": "one; a; an"
  },
  "char|丁": {
   "senses": [
@@ -20,7 +21,8 @@
  "char|七": {
   "senses": [
    "7"
-  ]
+  ],
+  "gloss": "seven"
  },
  "char|丈": {
   "senses": [
@@ -32,12 +34,13 @@
  "char|三": {
   "senses": [
    "3"
-  ]
+  ],
+  "gloss": "three"
  },
  "char|上": {
   "pinyin": "shàng",
   "zhuyin": "ㄕㄤˋ",
-  "gloss": "up; upper; above; previous",
+  "gloss": "on; up; above; last (week)",
   "senses": [
    "first (of multiple parts)",
    "to climb; to get onto; to go up",
@@ -53,12 +56,14 @@
    "lower",
    "later",
    "next (week etc)"
-  ]
+  ],
+  "gloss": "down; under; below; next (week)"
  },
  "char|不": {
   "senses": [
    "not; un-"
-  ]
+  ],
+  "gloss": "not; no"
  },
  "char|丐": {
   "senses": [
@@ -111,14 +116,16 @@
    "together with",
    "(not) at all",
    "simultaneously"
-  ]
+  ],
+  "gloss": "and also; (with not) not at all"
  },
  "char|中": {
   "senses": [
    "middle; center",
    "while (doing sth); during",
    "OK; all right"
-  ]
+  ],
+  "gloss": "middle; in; among; during"
  },
  "char|串": {
   "senses": [
@@ -161,14 +168,16 @@
   ]
  },
  "char|久": {
-  "senses": []
+  "senses": [],
+  "gloss": "long (in time); a long time"
  },
  "char|之": {
   "senses": [
    "him",
    "her",
    "it"
-  ]
+  ],
+  "gloss": "(literary) 's; of"
  },
  "char|乎": {
   "senses": [
@@ -222,7 +231,8 @@
  "char|九": {
   "senses": [
    "9"
-  ]
+  ],
+  "gloss": "nine"
  },
  "char|乞": {
   "senses": []
@@ -231,7 +241,8 @@
   "senses": [
    "(used after a verbal or nominal expression X to indicate that X is an extreme or unexpected case) even (X)",
    "particle having functions similar to 啊[a5]"
-  ]
+  ],
+  "gloss": "also; too; (not) either"
  },
  "char|乳": {
   "gloss": "breast",
@@ -265,7 +276,8 @@
   "senses": [
    "(modal particle indicating change of state, situation now)",
    "(modal particle intensifying preceding clause)"
-  ]
+  ],
+  "gloss": "(particle) completed action; change"
  },
  "char|予": {
   "pinyin": "yǔ",
@@ -279,13 +291,15 @@
    "item",
    "work",
    "affair"
-  ]
+  ],
+  "gloss": "matter; thing; affair"
  },
  "char|二": {
   "senses": [
    "2",
    "(Beijing dialect) stupid"
-  ]
+  ],
+  "gloss": "two"
  },
  "char|于": {
   "senses": [
@@ -299,7 +313,8 @@
  "char|五": {
   "senses": [
    "5"
-  ]
+  ],
+  "gloss": "five"
  },
  "char|井": {
   "senses": [
@@ -308,7 +323,8 @@
   ]
  },
  "char|些": {
-  "senses": []
+  "senses": [],
+  "gloss": "some; a few"
  },
  "char|亞": {
   "pinyin": "yà",
@@ -335,7 +351,8 @@
   ]
  },
  "char|亦": {
-  "senses": []
+  "senses": [],
+  "gloss": "also (formal)"
  },
  "char|享": {
   "senses": [
@@ -355,13 +372,16 @@
    "to shine; to flash",
    "loud and clear",
    "to show (one's passport etc); to make public (one's views etc)"
-  ]
+  ],
+  "gloss": "bright; light; to shine"
  },
  "char|人": {
-  "senses": []
+  "senses": [],
+  "gloss": "person; people"
  },
  "char|什": {
-  "senses": []
+  "senses": [],
+  "gloss": "(part of 'what')"
  },
  "char|仁": {
   "senses": [
@@ -383,7 +403,8 @@
    "current",
    "contemporary",
    "this (day, year etc)"
-  ]
+  ],
+  "gloss": "now; today; this (year)"
  },
  "char|介": {
   "senses": [
@@ -391,13 +412,15 @@
    "between",
    "shell",
    "armor"
-  ]
+  ],
+  "gloss": "to introduce; between"
  },
  "char|仍": {
   "senses": [
    "to remain",
    "frequently; often"
-  ]
+  ],
+  "gloss": "still; yet"
  },
  "char|仔": {
   "pinyin": "zǐ",
@@ -414,7 +437,7 @@
   ]
  },
  "char|他": {
-  "gloss": "(third-person singular) (since the early 20th century, usu. male) he",
+  "gloss": "he; him",
   "senses": [
    "other; another; some other (as in 他日[ta1 ri4] and 他人[ta1 ren2])"
   ]
@@ -438,13 +461,13 @@
   "senses": []
  },
  "char|代": {
-  "gloss": "to be a substitute for; to act on behalf of",
+  "gloss": "generation; era; on behalf of",
   "senses": [
    "generation; dynasty; age; period; (historical) era; (geological) eon"
   ]
  },
  "char|令": {
-  "gloss": "to order",
+  "gloss": "to make (sb feel); to order",
   "senses": [
    "to command",
    "an order",
@@ -460,7 +483,8 @@
    "in order to",
    "because of",
    "at (a certain date or place)"
-  ]
+  ],
+  "gloss": "with; by means of; in order to"
  },
  "char|仰": {
   "senses": [
@@ -480,7 +504,8 @@
   "senses": [
    "component",
    "classifier for events, things, clothes etc"
-  ]
+  ],
+  "gloss": "measure word: clothes, matters"
  },
  "char|任": {
   "senses": [
@@ -492,7 +517,8 @@
   ]
  },
  "char|份": {
-  "senses": []
+  "senses": [],
+  "gloss": "portion; share; measure word: copies"
  },
  "char|仿": {
   "senses": [
@@ -500,8 +526,6 @@
   ]
  },
  "char|企": {
-  "pinyin": "qǐ",
-  "zhuyin": "ㄑㄧˇ",
   "gloss": "to stand on tiptoe and look; to anticipate",
   "senses": [
    "company; firm; enterprise; corporation (abbr. for 企業|企业[qi3 ye4])"
@@ -527,7 +551,8 @@
    "to stop doing sth for a period of time",
    "to cease",
    "(imperative) don't"
-  ]
+  ],
+  "gloss": "to rest"
  },
  "char|伙": {
   "gloss": "meals (as in 伙食[huo3 shi2])",
@@ -557,6 +582,9 @@
   "senses": [
    "to extend"
   ]
+ },
+ "char|伺": {
+  "gloss": "to serve (伺候)"
  },
  "char|似": {
   "pinyin": "sì",
@@ -589,7 +617,8 @@
    "seat",
    "classifier for people (honorific)",
    "classifier for binary bits (e.g. 十六位 16-bit or 2 bytes)"
-  ]
+  ],
+  "gloss": "measure word: people (polite)"
  },
  "char|低": {
   "senses": [
@@ -598,13 +627,15 @@
    "to let droop",
    "to hang down",
    "to incline"
-  ]
+  ],
+  "gloss": "low"
  },
  "char|住": {
   "senses": [
    "to stop; to cease",
    "(result complement indicating firmness or a stable achieved state)"
-  ]
+  ],
+  "gloss": "to live (somewhere); to stay"
  },
  "char|佑": {
   "gloss": "to bless; to protect",
@@ -618,10 +649,15 @@
    "carry"
   ]
  },
+ "char|佛": {
+  "pinyin": "fó",
+  "zhuyin": "ㄈㄛˊ",
+  "gloss": "Buddha; Buddhist"
+ },
  "char|作": {
   "pinyin": "zuò",
   "zhuyin": "ㄗㄨㄛˋ",
-  "gloss": "to do; to engage in",
+  "gloss": "to do; to make; work",
   "senses": [
    "to write; to compose",
    "to pretend; to feign",
@@ -631,7 +667,8 @@
   ]
  },
  "char|你": {
-  "senses": []
+  "senses": [],
+  "gloss": "you"
  },
  "char|佩": {
   "senses": [
@@ -656,7 +693,8 @@
    "to use",
    "to employ",
    "to send"
-  ]
+  ],
+  "gloss": "to make (sb do); to use"
  },
  "char|來": {
   "senses": [
@@ -665,7 +703,8 @@
    "ever since (as in 自古以來|自古以来[zi4 gu3 yi3 lai2])",
    "for the past (amount of time)",
    "(prefix) the coming ...; the next ... (as in 來世|来世[lai2 shi4])"
-  ]
+  ],
+  "gloss": "to come"
  },
  "char|侈": {
   "senses": [
@@ -716,7 +755,8 @@
    "convenient",
    "opportune",
    "to urinate or defecate"
-  ]
+  ],
+  "gloss": "convenient; handy; then"
  },
  "char|係": {
   "senses": [
@@ -724,7 +764,8 @@
    "to tie up",
    "to bind",
    "to be (literary)"
-  ]
+  ],
+  "gloss": "relation; to relate to"
  },
  "char|促": {
   "gloss": "of short duration; hasty; rapid",
@@ -773,7 +814,8 @@
    "to believe",
    "to profess faith in",
    "truthful"
-  ]
+  ],
+  "gloss": "letter (mail); to believe"
  },
  "char|修": {
   "senses": [
@@ -792,10 +834,8 @@
   ]
  },
  "char|倆": {
-  "senses": [
-   "both",
-   "some"
-  ]
+  "pinyin": "liǎng",
+  "zhuyin": "ㄌㄧㄤˇ"
  },
  "char|倉": {
   "senses": [
@@ -808,7 +848,7 @@
  "char|個": {
   "pinyin": "gè",
   "zhuyin": "ㄍㄜˋ",
-  "gloss": "(classifier used before a noun that has no specific classifier)",
+  "gloss": "measure word: general",
   "senses": [
    "individual"
   ]
@@ -818,10 +858,12 @@
    "times (multiplier)",
    "double",
    "to increase or multiply"
-  ]
+  ],
+  "gloss": "times (-fold); double"
  },
  "char|們": {
-  "senses": []
+  "senses": [],
+  "gloss": "(plural suffix for people)"
  },
  "char|倒": {
   "pinyin": "dào",
@@ -847,7 +889,8 @@
    "to watch",
    "season",
    "climate"
-  ]
+  ],
+  "gloss": "time; season; to wait"
  },
  "char|倚": {
   "senses": [
@@ -887,7 +930,7 @@
  "char|假": {
   "pinyin": "jiǎ",
   "zhuyin": "ㄐㄧㄚˇ",
-  "gloss": "fake",
+  "gloss": "fake; false",
   "senses": [
    "false",
    "artificial",
@@ -918,7 +961,8 @@
    "(of a person) to be (an intermediary, a good student etc); to become (husband and wife, friends etc)",
    "(of a thing) to serve as; to be used for",
    "to assume (an air or manner)"
-  ]
+  ],
+  "gloss": "to do; to make"
  },
  "char|停": {
   "senses": [
@@ -932,7 +976,8 @@
    "to strengthen",
    "to be good at",
    "to be strong in"
-  ]
+  ],
+  "gloss": "healthy; strong"
  },
  "char|偵": {
   "senses": [
@@ -962,13 +1007,8 @@
   ]
  },
  "char|傍": {
-  "pinyin": "bàng",
-  "zhuyin": "ㄅㄤˋ",
-  "senses": [
-   "approaching",
-   "to depend on",
-   "(slang) to have an intimate relationship with sb"
-  ]
+  "pinyin": "bāng",
+  "zhuyin": "ㄅㄤ"
  },
  "char|傑": {
   "gloss": "hero",
@@ -1023,7 +1063,8 @@
   "senses": [
    "injury",
    "wound"
-  ]
+  ],
+  "gloss": "wound; to hurt; to injure"
  },
  "char|傻": {
   "senses": []
@@ -1041,7 +1082,8 @@
   "senses": [
    "only",
    "merely"
-  ]
+  ],
+  "gloss": "only; merely"
  },
  "char|像": {
   "senses": [
@@ -1050,7 +1092,8 @@
    "such as",
    "appearance",
    "image"
-  ]
+  ],
+  "gloss": "like; to look like; such as"
  },
  "char|僑": {
   "senses": [
@@ -1103,8 +1146,6 @@
   ]
  },
  "char|儲": {
-  "pinyin": "chǔ",
-  "zhuyin": "ㄔㄨˇ",
   "gloss": "to store up; to keep in reserve",
   "senses": [
    "heir to the throne"
@@ -1131,7 +1172,8 @@
    "constituent; part",
    "(prefix) meta-",
    "(math.) argument; variable"
-  ]
+  ],
+  "gloss": "dollar (NT$); yuan"
  },
  "char|兄": {
   "senses": []
@@ -1153,10 +1195,11 @@
    "at first; originally",
    "for the time being; for now",
    "(prefix) my late (in referring to deceased relatives older than oneself)"
-  ]
+  ],
+  "gloss": "first; before; earlier"
  },
  "char|光": {
-  "gloss": "light; ray",
+  "gloss": "light; only; used up",
   "senses": [
    "bright; shiny",
    "only; merely",
@@ -1171,7 +1214,8 @@
    "to overcome",
    "gram",
    "Tibetan unit of land area, about 6 ares"
-  ]
+  ],
+  "gloss": "gram; to overcome"
  },
  "char|兌": {
   "senses": [
@@ -1194,7 +1238,8 @@
  "char|兒": {
   "senses": [
    "son"
-  ]
+  ],
+  "gloss": "child; son"
  },
  "char|兔": {
   "senses": []
@@ -1217,7 +1262,8 @@
    "internal",
    "within",
    "interior"
-  ]
+  ],
+  "gloss": "inside; within"
  },
  "char|全": {
   "senses": [
@@ -1225,7 +1271,8 @@
    "entire",
    "every",
    "complete"
-  ]
+  ],
+  "gloss": "whole; entire; all"
  },
  "char|兩": {
   "senses": [
@@ -1233,10 +1280,12 @@
    "some",
    "a few",
    "tael, unit of weight equal to 50 grams (modern) or 1⁄16 of a catty 斤[jin1] (old)"
-  ]
+  ],
+  "gloss": "two (before measure words)"
  },
  "char|八": {
-  "senses": []
+  "senses": [],
+  "gloss": "eight"
  },
  "char|公": {
   "senses": [
@@ -1245,12 +1294,14 @@
    "international (e.g. high seas, metric system, calendar)",
    "make public",
    "fair"
-  ]
+  ],
+  "gloss": "public; male (animal)"
  },
  "char|六": {
   "senses": [
    "6"
-  ]
+  ],
+  "gloss": "six"
  },
  "char|共": {
   "senses": [
@@ -1259,7 +1310,8 @@
    "together",
    "total",
    "altogether"
-  ]
+  ],
+  "gloss": "together; in all; common"
  },
  "char|兵": {
   "senses": [
@@ -1286,7 +1338,8 @@
    "equipment",
    "instrument",
    "talent"
-  ]
+  ],
+  "gloss": "tool; utensil"
  },
  "char|典": {
   "senses": [
@@ -1317,7 +1370,8 @@
    "then (after sth, and not until then)",
    "no matter how ... (followed by an adjective or verb, and then (usually) 也[ye3] or 都[dou1] for emphasis)",
    "(used to introduce additional information, as in 再則|再则[zai4 ze2], 再就是[zai4 jiu4 shi4] etc)"
-  ]
+  ],
+  "gloss": "again; once more; then"
  },
  "char|冒": {
   "senses": [
@@ -1325,10 +1379,11 @@
    "reckless",
    "to falsely adopt (sb's identity etc); to feign",
    "to cover"
-  ]
+  ],
+  "gloss": "to give off; to risk"
  },
  "char|最": {
-  "gloss": "(before an adjective or verb) to the highest degree",
+  "gloss": "most; -est",
   "senses": [
    "(after 之[zhi1]) best or most extreme example (e.g. 世界之最[shi4 jie4 zhi1 zui4] \"the greatest in the world\")"
   ]
@@ -1354,7 +1409,8 @@
   ]
  },
  "char|冬": {
-  "senses": []
+  "senses": [],
+  "gloss": "winter"
  },
  "char|冰": {
   "senses": [
@@ -1366,7 +1422,8 @@
   ]
  },
  "char|冷": {
-  "senses": []
+  "senses": [],
+  "gloss": "cold"
  },
  "char|准": {
   "senses": [
@@ -1418,7 +1475,8 @@
    "to go beyond; to exceed",
    "(used after a verb to indicate an outward direction or a positive result)",
    "classifier for dramas, plays, operas etc"
-  ]
+  ],
+  "gloss": "to go out; to come out"
  },
  "char|刀": {
   "gloss": "knife; blade; single-edged sword; cutlass",
@@ -1437,7 +1495,8 @@
    "branch of (an organization); sub- (as in 分局[fen1 ju2])",
    "fraction",
    "one tenth (of certain units)"
-  ]
+  ],
+  "gloss": "minute; point; cent; to divide"
  },
  "char|切": {
   "senses": [
@@ -1479,7 +1538,7 @@
   ]
  },
  "char|初": {
-  "gloss": "at first; initially",
+  "gloss": "beginning; first; early",
   "senses": [
    "first; early",
    "(in lunar calendar dates, before numerals 1–10) days 1 to 10 of a month, as in 初三[chu1 san1] \"the third\""
@@ -1500,7 +1559,8 @@
    "other; another; different",
    "don't ...!",
    "to fasten with a pin or clip"
-  ]
+  ],
+  "gloss": "don't; other; another"
  },
  "char|利": {
   "senses": [
@@ -1525,7 +1585,8 @@
    "to (a place); until (a time); up to (a point)",
    "(verb complement indicating arriving at a place or reaching a point)",
    "considerate; thoughtful; thorough"
-  ]
+  ],
+  "gloss": "to arrive; to reach; to; until"
  },
  "char|制": {
   "senses": [
@@ -1573,7 +1634,7 @@
   ]
  },
  "char|則": {
-  "gloss": "(conjunction used to express contrast with a previous clause) but",
+  "gloss": "(formal) then; but",
   "senses": [
    "standard; norm",
    "principle",
@@ -1597,12 +1658,10 @@
    "first",
    "top (followed by a number)",
    "future"
-  ]
+  ],
+  "gloss": "front; before; ago"
  },
  "char|剎": {
-  "pinyin": "shā",
-  "zhuyin": "ㄕㄚ",
-  "gloss": "to brake",
   "senses": []
  },
  "char|剔": {
@@ -1704,7 +1763,8 @@
    "strength",
    "ability",
    "strenuously"
-  ]
+  ],
+  "gloss": "power; strength; force"
  },
  "char|功": {
   "senses": [
@@ -1713,14 +1773,16 @@
    "service",
    "accomplishment",
    "work (physics)"
-  ]
+  ],
+  "gloss": "merit; achievement; skill"
  },
  "char|加": {
   "senses": [
    "(math.) plus",
    "to increase; to augment",
    "(used before a disyllabic verb, often after an adverb like 不[bu4], 大[da4], 稍[shao1] etc, to indicate that the action applies to sth previously mentioned, as in 稍加改良[shao1 jia1 gai3 liang2] \"make some minor improvements to (it)\")"
-  ]
+  ],
+  "gloss": "to add; plus"
  },
  "char|劣": {
   "senses": []
@@ -1736,14 +1798,11 @@
   ]
  },
  "char|勁": {
-  "pinyin": "jìn",
-  "zhuyin": "ㄐㄧㄣˋ",
+  "gloss": "stalwart",
   "senses": [
-   "energy",
-   "enthusiasm",
-   "spirit",
-   "mood",
-   "expression"
+   "sturdy",
+   "strong",
+   "powerful"
   ]
  },
  "char|勃": {
@@ -1762,11 +1821,13 @@
   ]
  },
  "char|勒": {
-  "pinyin": "lēi",
-  "zhuyin": "ㄌㄟ",
-  "gloss": "to strap tightly",
+  "gloss": "bridle; halter; headstall",
   "senses": [
-   "to bind"
+   "to rein in",
+   "to compel; to force",
+   "to carve; to engrave",
+   "to command; to lead (an army etc)",
+   "(physics) lux (abbr. for 勒克斯[le4 ke4 si1])"
   ]
  },
  "char|動": {
@@ -1776,7 +1837,8 @@
    "to touch",
    "to make use of",
    "to stir (emotions)"
-  ]
+  ],
+  "gloss": "to move"
  },
  "char|務": {
   "senses": [
@@ -1870,7 +1932,8 @@
    "to include",
    "to take charge of",
    "to contract (to or for)"
-  ]
+  ],
+  "gloss": "bag; bun; to wrap"
  },
  "char|匆": {
   "senses": [
@@ -1891,7 +1954,8 @@
  "char|北": {
   "senses": [
    "(classical) to be defeated"
-  ]
+  ],
+  "gloss": "north"
  },
  "char|匙": {
   "senses": []
@@ -1931,10 +1995,12 @@
  "char|十": {
   "senses": [
    "10"
-  ]
+  ],
+  "gloss": "ten"
  },
  "char|千": {
-  "senses": []
+  "senses": [],
+  "gloss": "thousand"
  },
  "char|升": {
   "senses": [
@@ -1946,7 +2012,8 @@
  "char|午": {
   "senses": [
    "ancient Chinese compass point: 180° (south)"
-  ]
+  ],
+  "gloss": "noon; midday"
  },
  "char|卉": {
   "senses": []
@@ -1956,7 +2023,8 @@
    "semi-",
    "incomplete",
    "(after a number) and a half"
-  ]
+  ],
+  "gloss": "half; half past"
  },
  "char|卓": {
   "senses": []
@@ -2019,8 +2087,6 @@
   ]
  },
  "char|危": {
-  "pinyin": "wēi",
-  "zhuyin": "ㄨㄟ",
   "senses": [
    "to endanger"
   ]
@@ -2059,7 +2125,8 @@
    "while",
    "to go back",
    "to decline"
-  ]
+  ],
+  "gloss": "but; yet; however"
  },
  "char|厚": {
   "senses": [
@@ -2097,12 +2164,13 @@
    "just passed",
    "to send",
    "to remove"
-  ]
+  ],
+  "gloss": "to go"
  },
  "char|參": {
   "pinyin": "cān",
   "zhuyin": "ㄘㄢ",
-  "gloss": "to take part in",
+  "gloss": "to take part; to join",
   "senses": [
    "to participate",
    "to join",
@@ -2117,7 +2185,8 @@
    "both... and...",
    "and yet",
    "(used for emphasis) anyway"
-  ]
+  ],
+  "gloss": "again; also; both...and"
  },
  "char|叉": {
   "senses": [
@@ -2133,10 +2202,12 @@
    "to reach",
    "up to",
    "in time for"
-  ]
+  ],
+  "gloss": "and; to reach; in time for"
  },
  "char|友": {
-  "senses": []
+  "senses": [],
+  "gloss": "friend; friendly"
  },
  "char|反": {
   "senses": [
@@ -2145,11 +2216,10 @@
    "to reverse",
    "to return",
    "to oppose"
-  ]
+  ],
+  "gloss": "opposite; reverse; against"
  },
  "char|叔": {
-  "pinyin": "shū",
-  "zhuyin": "ㄕㄨ",
   "senses": [
    "father's younger brother",
    "husband's younger brother"
@@ -2169,7 +2239,8 @@
    "subjected to",
    "to bear",
    "to stand"
-  ]
+  ],
+  "gloss": "to receive; to suffer; to bear"
  },
  "char|叛": {
   "senses": [
@@ -2188,7 +2259,8 @@
   "senses": [
    "classifier for things with mouths (people, domestic animals, cannons, wells etc)",
    "classifier for bites or mouthfuls"
-  ]
+  ],
+  "gloss": "mouth; measure word: family members"
  },
  "char|古": {
   "senses": [
@@ -2199,7 +2271,7 @@
  "char|句": {
   "pinyin": "jù",
   "zhuyin": "ㄐㄩˋ",
-  "gloss": "sentence",
+  "gloss": "sentence; measure word: sentences",
   "senses": [
    "clause",
    "phrase",
@@ -2211,7 +2283,8 @@
    "another",
    "separate",
    "separately"
-  ]
+  ],
+  "gloss": "another; other"
  },
  "char|叨": {
   "senses": []
@@ -2219,7 +2292,7 @@
  "char|只": {
   "pinyin": "zhǐ",
   "zhuyin": "ㄓˇ",
-  "gloss": "only; merely; just",
+  "gloss": "only; just",
   "senses": []
  },
  "char|叫": {
@@ -2229,7 +2302,8 @@
    "to ask",
    "to be called",
    "by (indicates agent in the passive mood)"
-  ]
+  ],
+  "gloss": "to be called; to call; to shout"
  },
  "char|召": {
   "senses": [
@@ -2256,22 +2330,24 @@
    "to suit",
    "(particle used for emphasis) certainly; very",
    "but; however"
-  ]
+  ],
+  "gloss": "can; may; but"
  },
  "char|台": {
   "pinyin": "tái",
   "zhuyin": "ㄊㄞˊ",
-  "gloss": "(classical) you (in letters)",
+  "gloss": "Taiwan (short); stage; platform",
   "senses": []
  },
  "char|史": {
   "senses": [
    "annals",
    "title of an official historian in ancient China"
-  ]
+  ],
+  "gloss": "history"
  },
  "char|右": {
-  "gloss": "right; right-hand side",
+  "gloss": "right (side)",
   "senses": [
    "(politics) right of center",
    "(old) west",
@@ -2282,7 +2358,8 @@
   "senses": [
    "to manage",
    "department (under a ministry)"
-  ]
+  ],
+  "gloss": "to manage; department"
  },
  "char|吃": {
   "senses": [
@@ -2290,12 +2367,14 @@
    "to eradicate; to destroy",
    "to absorb",
    "to suffer (shock, injury, defeat etc)"
-  ]
+  ],
+  "gloss": "to eat"
  },
  "char|各": {
   "senses": [
    "every"
-  ]
+  ],
+  "gloss": "each; various"
  },
  "char|合": {
   "pinyin": "hé",
@@ -2330,7 +2409,8 @@
    "together",
    "alike",
    "with"
-  ]
+  ],
+  "gloss": "same; together; with"
  },
  "char|名": {
   "senses": [
@@ -2338,7 +2418,8 @@
    "place (e.g. among winners)",
    "famous",
    "classifier for people"
-  ]
+  ],
+  "gloss": "name; famous"
  },
  "char|后": {
   "senses": [
@@ -2361,7 +2442,8 @@
    "direction",
    "to support",
    "to side with"
-  ]
+  ],
+  "gloss": "towards; to; to face"
  },
  "char|君": {
   "senses": [
@@ -2384,12 +2466,15 @@
  "char|吧": {
   "pinyin": "ba",
   "zhuyin": "˙ㄅㄚ",
-  "gloss": "(modal particle indicating suggestion or surmise)",
+  "gloss": "(particle) suggestion; 'right?'",
   "senses": [
    "...right?",
    "...OK?",
    "...I presume."
   ]
+ },
+ "char|吩": {
+  "gloss": "to tell (吩咐)"
  },
  "char|含": {
   "senses": [
@@ -2441,7 +2526,7 @@
  "char|呀": {
   "pinyin": "ya",
   "zhuyin": "˙ㄧㄚ",
-  "gloss": "(particle equivalent to 啊 after a vowel, expressing surprise or doubt)",
+  "gloss": "(particle) ah; oh (surprise)",
   "senses": []
  },
  "char|呆": {
@@ -2470,7 +2555,8 @@
   "senses": [
    "(sentence-final particle) indicating that a state or situation still holds",
    "(discourse particle) used to mark a slight pause or emphasis in speech"
-  ]
+  ],
+  "gloss": "(particle) 'and…?'; ongoing"
  },
  "char|周": {
   "senses": [
@@ -2479,7 +2565,8 @@
    "circumference",
    "lap",
    "cycle"
-  ]
+  ],
+  "gloss": "all around; circle; week"
  },
  "char|味": {
   "gloss": "taste; smell",
@@ -2506,7 +2593,7 @@
  "char|和": {
   "pinyin": "hé",
   "zhuyin": "ㄏㄜˊ",
-  "gloss": "(joining two nouns) and; together with; with",
+  "gloss": "and; with; peace",
   "senses": [
    "(math.) sum",
    "to make peace",
@@ -2515,13 +2602,16 @@
    "Japan; Japanese"
   ]
  },
+ "char|咐": {
+  "gloss": "to tell (吩咐)"
+ },
  "char|咕": {
   "senses": []
  },
  "char|咖": {
   "pinyin": "kā",
   "zhuyin": "ㄎㄚ",
-  "gloss": "coffee; café (abbr. for 咖啡[ka1 fei1])",
+  "gloss": "(part of 'coffee'); café",
   "senses": [
    "(Tw) (bound form) type of person (esp. in entertainment contexts) (loanword from \"cast\") (as in 大咖[da4 ka1] and 怪咖[guai4 ka1])"
   ]
@@ -2599,7 +2689,8 @@
   ]
  },
  "char|哥": {
-  "senses": []
+  "senses": [],
+  "gloss": "older brother"
  },
  "char|哦": {
   "pinyin": "ó",
@@ -2613,7 +2704,8 @@
  "char|哪": {
   "senses": [
    "which"
-  ]
+  ],
+  "gloss": "which; where"
  },
  "char|哭": {
   "senses": []
@@ -2661,7 +2753,8 @@
   "senses": [
    "to call loudly",
    "to chant"
-  ]
+  ],
+  "gloss": "to sing"
  },
  "char|唷": {
   "senses": [
@@ -2675,16 +2768,18 @@
    "to consult",
    "2nd note in pentatonic scale",
    "quotient (as in 智商[zhi4 shang1], intelligence quotient)"
-  ]
+  ],
+  "gloss": "business; trade"
  },
  "char|啊": {
   "pinyin": "a",
   "zhuyin": "˙ㄚ",
-  "gloss": "modal particle ending sentence, showing affirmation, approval, or consent",
+  "gloss": "(particle) ah; oh; softens tone",
   "senses": []
  },
  "char|問": {
-  "senses": []
+  "senses": [],
+  "gloss": "to ask"
  },
  "char|啞": {
   "pinyin": "yǎ",
@@ -2696,7 +2791,8 @@
   ]
  },
  "char|啡": {
-  "senses": []
+  "senses": [],
+  "gloss": "(part of 'coffee')"
  },
  "char|啤": {
   "senses": []
@@ -2704,7 +2800,7 @@
  "char|啦": {
   "pinyin": "la",
   "zhuyin": "˙ㄌㄚ",
-  "gloss": "sentence-final particle, contraction of 了啊, indicating exclamation",
+  "gloss": "(particle) emphasis; softens tone",
   "senses": [
    "particle placed after each item in a list of examples"
   ]
@@ -2718,7 +2814,7 @@
  "char|喂": {
   "pinyin": "wèi",
   "zhuyin": "ㄨㄟˋ",
-  "gloss": "hey",
+  "gloss": "hello (on the phone); hey",
   "senses": [
    "to feed (an animal, baby, invalid etc)"
   ]
@@ -2734,7 +2830,7 @@
  "char|喇": {
   "pinyin": "lǎ",
   "zhuyin": "ㄌㄚˇ",
-  "gloss": "(phonetic)",
+  "gloss": "horn (automobile etc) (喇叭)",
   "senses": []
  },
  "char|喉": {
@@ -2749,7 +2845,7 @@
   ]
  },
  "char|喔": {
-  "gloss": "(interjection) oh",
+  "gloss": "(particle) oh; OK",
   "senses": []
  },
  "char|喘": {
@@ -2768,10 +2864,12 @@
    "to be happy",
    "to feel pleased",
    "happiness"
-  ]
+  ],
+  "gloss": "to like; happy; joyful"
  },
  "char|喝": {
-  "senses": []
+  "senses": [],
+  "gloss": "to drink"
  },
  "char|喪": {
   "pinyin": "sàng",
@@ -2787,7 +2885,7 @@
  "char|單": {
   "pinyin": "dān",
   "zhuyin": "ㄉㄢ",
-  "gloss": "bill",
+  "gloss": "single; list; bill",
   "senses": [
    "list",
    "form",
@@ -2811,7 +2909,7 @@
  "char|嗎": {
   "pinyin": "ma",
   "zhuyin": "˙ㄇㄚ",
-  "gloss": "(question particle for \"yes-no\" questions)",
+  "gloss": "(particle) yes/no question",
   "senses": []
  },
  "char|嗓": {
@@ -2836,7 +2934,7 @@
  "char|嗯": {
   "pinyin": "en",
   "zhuyin": "˙ㄣ",
-  "gloss": "interjection indicating approval, appreciation or agreement",
+  "gloss": "(interjection) mm; uh-huh",
   "senses": []
  },
  "char|嗽": {
@@ -2863,14 +2961,19 @@
   ]
  },
  "char|嘛": {
-  "gloss": "(Tw) (coll.) what?",
-  "senses": []
+  "gloss": "(colloquial) what; why",
+  "senses": [],
+  "pinyin": "má",
+  "zhuyin": "ㄇㄚˊ"
  },
  "char|噓": {
   "senses": [
    "to hiss",
    "hush!"
   ]
+ },
+ "char|嘮": {
+  "gloss": "to prattle (嘮叨)"
  },
  "char|嘯": {
   "senses": [
@@ -2900,7 +3003,8 @@
  },
  "char|噁": {
   "pinyin": "ě",
-  "zhuyin": "ㄜˇ"
+  "zhuyin": "ㄜˇ",
+  "gloss": "nausea (噁心)"
  },
  "char|噴": {
   "senses": [
@@ -2939,6 +3043,9 @@
  "char|嚐": {
   "senses": []
  },
+ "char|嚨": {
+  "gloss": "throat (喉嚨)"
+ },
  "char|嚮": {
   "senses": [
    "to guide"
@@ -2960,6 +3067,9 @@
    "to make a fuss about sth"
   ]
  },
+ "char|囉": {
+  "gloss": "long-winded (囉嗦)"
+ },
  "char|囊": {
   "pinyin": "náng",
   "zhuyin": "ㄋㄤˊ",
@@ -2978,10 +3088,11 @@
  "char|四": {
   "senses": [
    "4"
-  ]
+  ],
+  "gloss": "four"
  },
  "char|回": {
-  "gloss": "to go back; to return; to turn back",
+  "gloss": "to go back; to return; to reply",
   "senses": [
    "to reply; to answer",
    "classifier for literary divisions (acts of a play, sections or chapters of a classic book)",
@@ -2992,7 +3103,8 @@
   "senses": [
    "reason",
    "because"
-  ]
+  ],
+  "gloss": "cause; because"
  },
  "char|困": {
   "senses": [
@@ -3025,7 +3137,8 @@
  "char|國": {
   "senses": [
    "national"
-  ]
+  ],
+  "gloss": "country; nation"
  },
  "char|圍": {
   "senses": [
@@ -3037,7 +3150,8 @@
  "char|園": {
   "senses": [
    "site used for public recreation"
-  ]
+  ],
+  "gloss": "garden; park"
  },
  "char|圓": {
   "senses": [
@@ -3055,7 +3169,8 @@
    "chart",
    "map",
    "to plan"
-  ]
+  ],
+  "gloss": "picture; map; drawing"
  },
  "char|團": {
   "senses": [
@@ -3079,12 +3194,13 @@
   "senses": [
    "(of sb or sth) to be (located) at",
    "(used before a verb to indicate an action in progress)"
-  ]
+  ],
+  "gloss": "at; in; to be at; -ing (ongoing)"
  },
  "char|地": {
   "pinyin": "dì",
   "zhuyin": "ㄉㄧˋ",
-  "gloss": "earth",
+  "gloss": "ground; land; place",
   "senses": [
    "ground",
    "field",
@@ -3093,8 +3209,7 @@
   ]
  },
  "char|圾": {
-  "pinyin": "jī",
-  "zhuyin": "ㄐㄧ"
+  "gloss": "trash (垃圾)"
  },
  "char|址": {
   "gloss": "site; location",
@@ -3116,7 +3231,8 @@
    "to take a seat",
    "to take (a bus, airplane etc)",
    "to bear fruit"
-  ]
+  ],
+  "gloss": "to sit; to take (a bus etc.)"
  },
  "char|坡": {
   "senses": [
@@ -3145,8 +3261,7 @@
   ]
  },
  "char|垃": {
-  "pinyin": "lā",
-  "zhuyin": "ㄌㄚ"
+  "gloss": "trash (垃圾)"
  },
  "char|型": {
   "senses": [
@@ -3167,7 +3282,8 @@
   "senses": [
    "city",
    "town"
-  ]
+  ],
+  "gloss": "city; city wall"
  },
  "char|埋": {
   "senses": []
@@ -3244,12 +3360,13 @@
    "to reward; to recompense",
    "to take revenge; to retaliate",
    "newspaper"
-  ]
+  ],
+  "gloss": "newspaper; to report"
  },
  "char|場": {
   "pinyin": "chǎng",
   "zhuyin": "ㄔㄤˇ",
-  "gloss": "large place used for a specific purpose",
+  "gloss": "place; field; measure word: events",
   "senses": [
    "stage",
    "scene (of a play)",
@@ -3269,7 +3386,8 @@
   "senses": [
    "classifier for pieces of cloth, cake, soap etc",
    "classifier for money and currency units"
-  ]
+  ],
+  "gloss": "piece; lump; dollar (spoken)"
  },
  "char|塌": {
   "senses": [
@@ -3387,7 +3505,8 @@
    "broken",
    "to break down",
    "(suffix) to the utmost"
-  ]
+  ],
+  "gloss": "bad; broken"
  },
  "char|壟": {
   "senses": [
@@ -3408,7 +3527,8 @@
    "honorific",
    "soldier",
    "noncommissioned officer"
-  ]
+  ],
+  "gloss": "scholar; person (in job names)"
  },
  "char|壯": {
   "senses": [
@@ -3431,11 +3551,10 @@
   ]
  },
  "char|夏": {
-  "senses": []
+  "senses": [],
+  "gloss": "summer"
  },
  "char|夕": {
-  "pinyin": "xī",
-  "zhuyin": "ㄒㄧ",
   "gloss": "sunset; dusk",
   "senses": [
    "evening; night"
@@ -3446,7 +3565,8 @@
    "in addition",
    "foreign",
    "external"
-  ]
+  ],
+  "gloss": "outside; foreign"
  },
  "char|多": {
   "pinyin": "duō",
@@ -3456,7 +3576,8 @@
    "(after a numeral) ... odd",
    "how (to what extent)",
    "multi-; poly-"
-  ]
+  ],
+  "gloss": "many; much; more; how (old, far)"
  },
  "char|夜": {
   "senses": []
@@ -3466,7 +3587,8 @@
    "enough (too much)",
    "(before adj.) really",
    "to reach by stretching out"
-  ]
+  ],
+  "gloss": "enough"
  },
  "char|夢": {
   "gloss": "dream",
@@ -3490,13 +3612,15 @@
    "greatly; freely; fully",
    "father",
    "uncle (father's brother)"
-  ]
+  ],
+  "gloss": "big; large; great"
  },
  "char|天": {
   "senses": [
    "sky",
    "heaven"
-  ]
+  ],
+  "gloss": "day; sky"
  },
  "char|太": {
   "senses": [
@@ -3504,7 +3628,8 @@
    "too (much)",
    "very",
    "extremely"
-  ]
+  ],
+  "gloss": "too (much); very"
  },
  "char|夫": {
   "senses": [
@@ -3585,7 +3710,8 @@
    "sheath",
    "to overlap",
    "to interleave"
-  ]
+  ],
+  "gloss": "set; suit; measure word: sets"
  },
  "char|奠": {
   "senses": [
@@ -3617,7 +3743,8 @@
   "senses": [
    "woman",
    "daughter"
-  ]
+  ],
+  "gloss": "woman; female"
  },
  "char|奴": {
   "senses": []
@@ -3626,10 +3753,12 @@
   "senses": [
    "milk",
    "to breastfeed"
-  ]
+  ],
+  "gloss": "milk; breast"
  },
  "char|她": {
-  "senses": []
+  "senses": [],
+  "gloss": "she; her"
  },
  "char|好": {
   "senses": [
@@ -3638,7 +3767,8 @@
    "(before a verb) easy to",
    "(before a verb) good to",
    "(before an adjective for exclamatory effect) so"
-  ]
+  ],
+  "gloss": "good; well; OK; very"
  },
  "char|如": {
   "senses": [
@@ -3685,10 +3815,12 @@
   ]
  },
  "char|妳": {
-  "senses": []
+  "senses": [],
+  "gloss": "you (to a woman)"
  },
  "char|妹": {
-  "senses": []
+  "senses": [],
+  "gloss": "younger sister"
  },
  "char|妻": {
   "gloss": "wife",
@@ -3699,19 +3831,22 @@
   "zhuyin": "ㄇㄨˇ"
  },
  "char|姊": {
-  "pinyin": "zǐ",
-  "zhuyin": "ㄗˇ",
-  "senses": []
+  "pinyin": "jiě",
+  "zhuyin": "ㄐㄧㄝˇ",
+  "senses": [],
+  "gloss": "older sister"
  },
  "char|始": {
   "senses": [
    "to start",
    "then",
    "only then"
-  ]
+  ],
+  "gloss": "to begin; beginning"
  },
  "char|姐": {
-  "senses": []
+  "senses": [],
+  "gloss": "older sister; Miss"
  },
  "char|姑": {
   "senses": [
@@ -3724,7 +3859,8 @@
  "char|姓": {
   "senses": [
    "to be surnamed ..."
-  ]
+  ],
+  "gloss": "surname; to be surnamed"
  },
  "char|委": {
   "pinyin": "wěi",
@@ -3817,7 +3953,8 @@
   "senses": [
    "mom",
    "mother"
-  ]
+  ],
+  "gloss": "mom; mother"
  },
  "char|嫁": {
   "senses": [
@@ -3858,7 +3995,8 @@
    "egg",
    "small thing",
    "1st earthly branch: 11 p.m.–1 a.m., midnight, 11th solar month (7th December to 5th January), year of the rat"
-  ]
+  ],
+  "gloss": "child; son; (noun suffix)"
  },
  "char|孔": {
   "senses": [
@@ -3874,7 +4012,8 @@
    "character",
    "word",
    "courtesy or style name traditionally given to males aged 20 in dynastic China"
-  ]
+  ],
+  "gloss": "(written) character; word"
  },
  "char|存": {
   "senses": [
@@ -3916,10 +4055,12 @@
    "to imitate",
    "science",
    "-ology"
-  ]
+  ],
+  "gloss": "to learn; to study"
  },
  "char|它": {
-  "senses": []
+  "senses": [],
+  "gloss": "it"
  },
  "char|宅": {
   "senses": [
@@ -3942,7 +4083,7 @@
   ]
  },
  "char|安": {
-  "gloss": "calm; peaceful",
+  "gloss": "safe; calm; peaceful",
   "senses": [
    "to calm; to set at ease",
    "safe; secure; in good health",
@@ -3993,19 +4134,22 @@
    "to subscribe to (a newspaper etc); to book (tickets etc); to order (goods etc)",
    "to congeal; to coagulate",
    "definitely"
-  ]
+  ],
+  "gloss": "to fix; to decide; surely"
  },
  "char|宜": {
   "senses": [
    "should",
    "suitable",
    "appropriate"
-  ]
+  ],
+  "gloss": "suitable; proper"
  },
  "char|客": {
   "senses": [
    "classifier for servings or portions (when ordering food)"
-  ]
+  ],
+  "gloss": "guest; customer; visitor"
  },
  "char|宣": {
   "senses": [
@@ -4019,7 +4163,8 @@
    "scabbard",
    "family or clan",
    "one of the 28 constellations of Chinese astronomy"
-  ]
+  ],
+  "gloss": "room"
  },
  "char|宮": {
   "senses": [
@@ -4060,7 +4205,8 @@
    "classifier for families or businesses",
    "refers to the philosophical schools of pre-Han China",
    "noun suffix for a specialist in some activity, such as a musician or revolutionary, corresponding to English -ist, -er, -ary or -ian"
-  ]
+  ],
+  "gloss": "home; family; measure word: shops"
  },
  "char|容": {
   "senses": [
@@ -4069,7 +4215,8 @@
    "to tolerate",
    "appearance",
    "look"
-  ]
+  ],
+  "gloss": "to hold; to allow; appearance"
  },
  "char|宿": {
   "senses": [
@@ -4078,8 +4225,6 @@
   ]
  },
  "char|寂": {
-  "pinyin": "jì",
-  "zhuyin": "ㄐㄧˋ",
   "senses": [
    "solitary"
   ]
@@ -4089,7 +4234,8 @@
    "to depend on; to attach oneself to; to reside temporarily",
    "foster (as in 寄女[ji4 nu : 3] foster daughter)",
    "to send by post; to mail"
-  ]
+  ],
+  "gloss": "to mail; to send (by post)"
  },
  "char|密": {
   "senses": [
@@ -4127,7 +4273,8 @@
    "to inspect",
    "to look into",
    "obvious"
-  ]
+  ],
+  "gloss": "to examine; to inspect"
  },
  "char|寡": {
   "senses": [
@@ -4166,7 +4313,8 @@
   ]
  },
  "char|寫": {
-  "senses": []
+  "senses": [],
+  "gloss": "to write"
  },
  "char|寬": {
   "senses": [
@@ -4208,7 +4356,8 @@
    "to bestow a title",
    "to seal",
    "classifier for sealed objects, esp. letters"
-  ]
+  ],
+  "gloss": "measure word: letters; to seal"
  },
  "char|射": {
   "senses": [
@@ -4224,7 +4373,8 @@
    "to take",
    "to checkmate",
    "just a short while ago"
-  ]
+  ],
+  "gloss": "will; going to (formal)"
  },
  "char|專": {
   "senses": [
@@ -4257,7 +4407,8 @@
    "to treat (sb a certain way)",
    "to face",
    "opposite; facing; matching"
-  ]
+  ],
+  "gloss": "right; correct; to (sb); toward"
  },
  "char|導": {
   "senses": [
@@ -4272,7 +4423,8 @@
    "tiny",
    "few",
    "young"
-  ]
+  ],
+  "gloss": "small; little; young"
  },
  "char|少": {
   "senses": [
@@ -4281,7 +4433,8 @@
    "to be missing",
    "to stop (doing sth)",
    "seldom"
-  ]
+  ],
+  "gloss": "few; little; to lack"
  },
  "char|尖": {
   "senses": [
@@ -4311,7 +4464,7 @@
   "senses": []
  },
  "char|就": {
-  "gloss": "(after a suppositional clause) in that case",
+  "gloss": "then; right away; just; exactly",
   "senses": [
    "(after a clause of action) as soon as; immediately after",
    "(same as 就是[jiu4 shi4]) merely; nothing else but; simply; just; precisely; exactly",
@@ -4319,6 +4472,9 @@
    "as much as; as many as",
    "to approach; to move towards"
   ]
+ },
+ "char|尷": {
+  "gloss": "awkward (尷尬)"
  },
  "char|尺": {
   "pinyin": "chǐ",
@@ -4349,7 +4505,8 @@
   "senses": [
    "situation",
    "classifier for games: match, set, round etc"
-  ]
+  ],
+  "gloss": "office; bureau"
  },
  "char|屁": {
   "senses": [
@@ -4376,7 +4533,8 @@
    "period",
    "to become due",
    "classifier for events, meetings, elections, sporting fixtures, years (of graduation)"
-  ]
+  ],
+  "gloss": "measure word: sessions; graduating class"
  },
  "char|屈": {
   "senses": [
@@ -4416,7 +4574,8 @@
    "floor (of a building); story",
    "(math.) sheaf",
    "classifier for layers"
-  ]
+  ],
+  "gloss": "floor; layer; measure word: floors"
  },
  "char|履": {
   "senses": [
@@ -4483,8 +4642,6 @@
   ]
  },
  "char|崖": {
-  "pinyin": "yá",
-  "zhuyin": "ㄧㄚˊ",
   "gloss": "precipice; cliff",
   "senses": []
  },
@@ -4533,7 +4690,8 @@
    "profession",
    "trade",
    "craft"
-  ]
+  ],
+  "gloss": "work; worker; labor"
  },
  "char|左": {
   "senses": [
@@ -4542,7 +4700,8 @@
    "unorthodox",
    "queer",
    "wrong"
-  ]
+  ],
+  "gloss": "left (side)"
  },
  "char|巧": {
   "senses": [
@@ -4550,7 +4709,8 @@
    "as it happens",
    "skillful",
    "timely"
-  ]
+  ],
+  "gloss": "skillful; by chance"
  },
  "char|巨": {
   "senses": [
@@ -4561,7 +4721,8 @@
   "senses": [
    "(math.) difference (amount remaining after a subtraction)",
    "a little; somewhat; slightly"
-  ]
+  ],
+  "gloss": "poor; bad; short of; to differ"
  },
  "char|己": {
   "senses": [
@@ -4577,7 +4738,8 @@
    "to stop; to cease; to end",
    "thereafter; afterward",
    "too; excessively"
-  ]
+  ],
+  "gloss": "already"
  },
  "char|巴": {
   "senses": [
@@ -4605,7 +4767,8 @@
    "city",
    "municipality (administrative unit)",
    "to trade; to buy and sell goods"
-  ]
+  ],
+  "gloss": "city; market"
  },
  "char|布": {
   "senses": [
@@ -4618,7 +4781,8 @@
  "char|希": {
   "senses": [
    "to admire"
-  ]
+  ],
+  "gloss": "to hope; rare"
  },
  "char|帖": {
   "pinyin": "tiě",
@@ -4648,7 +4812,8 @@
    "model",
    "army division",
    "to dispatch troops"
-  ]
+  ],
+  "gloss": "teacher; master"
  },
  "char|席": {
   "senses": [
@@ -4669,7 +4834,8 @@
    "ribbon",
    "tire",
    "area"
-  ]
+  ],
+  "gloss": "to bring; to take along; belt"
  },
  "char|常": {
   "senses": [
@@ -4678,7 +4844,8 @@
    "frequently",
    "common",
    "general"
-  ]
+  ],
+  "gloss": "often; usual; common"
  },
  "char|帽": {
   "senses": [
@@ -4718,11 +4885,15 @@
    "for sb (i.e. as a help)",
    "hired (as worker)",
    "side (of pail, boat etc)"
-  ]
+  ],
+  "gloss": "to help"
  },
  "char|干": {
-  "pinyin": "gàn",
-  "zhuyin": "ㄍㄢˋ"
+  "gloss": "to have to do with; to concern oneself with",
+  "senses": [
+   "one of the ten heavenly stems 天干[tian1 gan1]",
+   "(archaic) shield"
+  ]
  },
  "char|平": {
   "senses": [
@@ -4734,7 +4905,8 @@
   ]
  },
  "char|年": {
-  "senses": []
+  "senses": [],
+  "gloss": "year"
  },
  "char|幸": {
   "senses": [
@@ -4768,13 +4940,13 @@
  "char|幾": {
   "pinyin": "jǐ",
   "zhuyin": "ㄐㄧˇ",
-  "gloss": "how many; how much",
+  "gloss": "how many; a few; several",
   "senses": [
    "several; a few"
   ]
  },
  "char|床": {
-  "gloss": "bed; couch (furniture that one can lie down on)",
+  "gloss": "bed",
   "senses": [
    "bed; bottom (of rivers, oceans, gardens etc)",
    "frame; chassis",
@@ -4791,7 +4963,7 @@
  "char|底": {
   "pinyin": "dǐ",
   "zhuyin": "ㄉㄧˇ",
-  "gloss": "bottom; base",
+  "gloss": "bottom; end (of a month etc.)",
   "senses": [
    "background; foundation",
    "copy (of a manuscript or receipt etc) kept as a record",
@@ -4800,7 +4972,7 @@
   ]
  },
  "char|店": {
-  "gloss": "inn; old-style hotel",
+  "gloss": "shop; store",
   "senses": [
    "shop; store"
   ]
@@ -4821,7 +4993,8 @@
    "limit",
    "extent",
    "degree of intensity"
-  ]
+  ],
+  "gloss": "degree; time (occasion)"
  },
  "char|座": {
   "senses": [
@@ -4829,7 +5002,8 @@
    "constellation",
    "(archaic) suffix used in a respectful form of address (e.g. 師座|师座[shi1 zuo4])",
    "classifier for large immovable objects such as buildings, mountains, bridges etc"
-  ]
+  ],
+  "gloss": "seat; measure word: buildings, mountains"
  },
  "char|庫": {
   "senses": [
@@ -4847,7 +5021,8 @@
   "senses": [
    "peaceful",
    "abundant"
-  ]
+  ],
+  "gloss": "healthy; well"
  },
  "char|庸": {
   "senses": [
@@ -4888,7 +5063,8 @@
   ]
  },
  "char|廚": {
-  "senses": []
+  "senses": [],
+  "gloss": "kitchen"
  },
  "char|廟": {
   "senses": [
@@ -4905,7 +5081,8 @@
    "workhouse",
    "works",
    "(industrial) plant"
-  ]
+  ],
+  "gloss": "factory"
  },
  "char|廢": {
   "senses": [
@@ -4934,7 +5111,8 @@
    "living room",
    "office",
    "provincial government department"
-  ]
+  ],
+  "gloss": "hall; living room"
  },
  "char|延": {
   "senses": [
@@ -4995,7 +5173,8 @@
   "senses": [
    "junior male",
    "I (modest word in letter)"
-  ]
+  ],
+  "gloss": "younger brother"
  },
  "char|弱": {
   "senses": [
@@ -5010,7 +5189,8 @@
    "sheet of paper",
    "classifier for flat objects, sheet",
    "classifier for votes"
-  ]
+  ],
+  "gloss": "measure word: flat things; to open"
  },
  "char|強": {
   "pinyin": "qiáng",
@@ -5080,7 +5260,8 @@
    "movie",
    "photograph",
    "reflection"
-  ]
+  ],
+  "gloss": "shadow; image; film"
  },
  "char|彼": {
   "senses": [
@@ -5095,7 +5276,8 @@
    "(of a train) bound for",
    "past",
    "previous"
-  ]
+  ],
+  "gloss": "towards; to (a place)"
  },
  "char|待": {
   "pinyin": "dài",
@@ -5112,7 +5294,8 @@
  "char|很": {
   "senses": [
    "(also, often used before an adjective without intensifying its meaning, i.e. as a meaningless syntactic element)"
-  ]
+  ],
+  "gloss": "very; quite"
  },
  "char|律": {
   "senses": []
@@ -5124,7 +5307,8 @@
    "afterwards",
    "after",
    "later"
-  ]
+  ],
+  "gloss": "after; behind; back; later"
  },
  "char|徑": {
   "senses": [
@@ -5149,7 +5333,10 @@
    "to catch (a disease)",
    "proper",
    "suitable"
-  ]
+  ],
+  "pinyin": "dé",
+  "zhuyin": "ㄉㄜˊ",
+  "gloss": "to get; to obtain"
  },
  "char|從": {
   "pinyin": "cóng",
@@ -5160,7 +5347,8 @@
    "to engage in (an activity)",
    "(used before a negative) ever",
    "retainer; attendant"
-  ]
+  ],
+  "gloss": "from; since"
  },
  "char|復": {
   "senses": [
@@ -5176,8 +5364,6 @@
   "senses": []
  },
  "char|微": {
-  "pinyin": "wēi",
-  "zhuyin": "ㄨㄟ",
   "senses": [
    "miniature",
    "slightly",
@@ -5217,7 +5403,8 @@
    "intention",
    "center",
    "core"
-  ]
+  ],
+  "gloss": "heart; mind"
  },
  "char|必": {
   "gloss": "must; necessarily; certainly",
@@ -5258,7 +5445,8 @@
    "hurriedly",
    "to hurry",
    "to rush"
-  ]
+  ],
+  "gloss": "busy"
  },
  "char|忠": {
   "senses": []
@@ -5270,7 +5458,8 @@
    "rate",
    "soon",
    "almost"
-  ]
+  ],
+  "gloss": "fast; quick; soon"
  },
  "char|念": {
   "senses": [
@@ -5289,7 +5478,8 @@
   ]
  },
  "char|怎": {
-  "senses": []
+  "senses": [],
+  "gloss": "how; why"
  },
  "char|怒": {
   "senses": [
@@ -5304,7 +5494,8 @@
    "to dread",
    "to be unable to endure",
    "perhaps"
-  ]
+  ],
+  "gloss": "to be afraid; to fear"
  },
  "char|怖": {
   "senses": [
@@ -5314,9 +5505,9 @@
   ]
  },
  "char|思": {
-  "senses": [
-   "to consider"
-  ]
+  "pinyin": "sī",
+  "zhuyin": "ㄙ",
+  "gloss": "to think; thought"
  },
  "char|怠": {
   "senses": [
@@ -5388,19 +5579,29 @@
   "senses": []
  },
  "char|息": {
-  "pinyin": "xī",
-  "zhuyin": "ㄒㄧ",
   "senses": [
    "to cease; to stop",
    "to rest",
    "news",
    "interest (on money)",
    "to grow; to multiply"
-  ]
+  ],
+  "gloss": "breath; news; to rest"
  },
  "char|恰": {
   "senses": [
    "just"
+  ]
+ },
+ "char|恿": {
+  "gloss": "to instigate (慫恿)"
+ },
+ "char|悄": {
+  "pinyin": "qiǎo",
+  "zhuyin": "ㄑㄧㄠˇ",
+  "gloss": "quiet",
+  "senses": [
+   "sad"
   ]
  },
  "char|悅": {
@@ -5441,7 +5642,8 @@
   ]
  },
  "char|您": {
-  "senses": []
+  "senses": [],
+  "gloss": "you (polite)"
  },
  "char|悲": {
   "senses": [
@@ -5469,8 +5671,6 @@
   ]
  },
  "char|惋": {
-  "pinyin": "wǎn",
-  "zhuyin": "ㄨㄢˇ",
   "senses": []
  },
  "char|惑": {
@@ -5483,9 +5683,10 @@
    "respectful"
   ]
  },
+ "char|惚": {
+  "gloss": "absent-minded (恍惚)"
+ },
  "char|惜": {
-  "pinyin": "xī",
-  "zhuyin": "ㄒㄧ",
   "senses": [
    "to begrudge",
    "to pity"
@@ -5527,7 +5728,8 @@
    "to think (that); to believe (that)",
    "to desire; to want (to)",
    "to miss (feel wistful about the absence of)"
-  ]
+  ],
+  "gloss": "to think; to want to; to miss"
  },
  "char|惶": {
   "gloss": "fear; dread; anxiety; trepidation",
@@ -5556,7 +5758,7 @@
   "senses": []
  },
  "char|意": {
-  "gloss": "idea; thought; meaning; sense",
+  "gloss": "idea; meaning; wish",
   "senses": [
    "intention; feeling; inclination; state of mind",
    "Italy (abbr. for 意大利[Yi4 da4 li4])"
@@ -5572,7 +5774,8 @@
   "senses": [
    "affection",
    "to be inclined (to do sth); to tend to (happen)"
-  ]
+  ],
+  "gloss": "to love; love"
  },
  "char|感": {
   "senses": [
@@ -5581,7 +5784,8 @@
    "to affect",
    "feeling",
    "emotion"
-  ]
+  ],
+  "gloss": "to feel; feeling"
  },
  "char|慨": {
   "gloss": "impassioned",
@@ -5636,7 +5840,8 @@
   "senses": []
  },
  "char|慢": {
-  "senses": []
+  "senses": [],
+  "gloss": "slow"
  },
  "char|慣": {
   "senses": [
@@ -5668,6 +5873,9 @@
  },
  "char|慶": {
   "senses": []
+ },
+ "char|慷": {
+  "gloss": "vehement (慷慨)"
  },
  "char|憂": {
   "senses": [
@@ -5708,6 +5916,9 @@
    "resentment"
   ]
  },
+ "char|憧": {
+  "gloss": "to long for (憧憬)"
+ },
  "char|憬": {
   "senses": []
  },
@@ -5728,7 +5939,8 @@
  "char|懂": {
   "senses": [
    "to comprehend"
-  ]
+  ],
+  "gloss": "to understand"
  },
  "char|懇": {
   "senses": []
@@ -5744,7 +5956,8 @@
    "ought to",
    "must",
    "(legal) shall"
-  ]
+  ],
+  "gloss": "should; ought to; to answer"
  },
  "char|懊": {
   "senses": []
@@ -5796,10 +6009,12 @@
    "to accomplish",
    "to become",
    "to turn into"
-  ]
+  ],
+  "gloss": "to become; to succeed"
  },
  "char|我": {
-  "senses": []
+  "senses": [],
+  "gloss": "I; me"
  },
  "char|戒": {
   "senses": [
@@ -5816,7 +6031,8 @@
    "might",
    "possibly",
    "or"
-  ]
+  ],
+  "gloss": "or; maybe"
  },
  "char|戚": {
   "gloss": "relatives; kin",
@@ -5865,7 +6081,8 @@
    "room",
    "branch of an extended family",
    "classifier for family members (or concubines)"
-  ]
+  ],
+  "gloss": "house; room"
  },
  "char|所": {
   "senses": [
@@ -5873,7 +6090,8 @@
    "classifier for houses, small buildings, institutions etc",
    "that which",
    "particle introducing a relative clause or passive"
-  ]
+  ],
+  "gloss": "place; that which (formal)"
  },
  "char|扁": {
   "senses": [
@@ -5896,7 +6114,8 @@
    "person skilled in certain types of work",
    "personal(ly)",
    "convenient"
-  ]
+  ],
+  "gloss": "hand"
  },
  "char|才": {
   "senses": [
@@ -5905,7 +6124,8 @@
    "then and only then",
    "just now",
    "(before an expression of quantity) only"
-  ]
+  ],
+  "gloss": "only then; just; only"
  },
  "char|扎": {
   "senses": [
@@ -5914,7 +6134,7 @@
   ]
  },
  "char|打": {
-  "gloss": "to hit; to strike",
+  "gloss": "to hit; to play (ball); to call",
   "senses": [
    "to fight",
    "(in many expressions) a semantically light transitive verb used with various objects to form expressions with a wide range of meanings, e.g. 打傘|打伞[da3 san3] \"to hold an umbrella\", 打電話|打电话[da3 dian4 hua4] \"to make a phone call\", 打針|打针[da3 zhen1] \"to get an injection\"",
@@ -5990,7 +6210,8 @@
    "to pass on",
    "classifier for batches, lots, military flights",
    "tier (for the ranking of universities and colleges)"
-  ]
+  ],
+  "gloss": "measure word: batches; to criticize"
  },
  "char|找": {
   "senses": [
@@ -5999,7 +6220,8 @@
    "to find",
    "to seek",
    "to return"
-  ]
+  ],
+  "gloss": "to look for; to give change"
  },
  "char|承": {
   "gloss": "to bear; to support",
@@ -6033,7 +6255,8 @@
    "classifier: handful, bundle, bunch",
    "classifier for things with handles",
    "(used to put the object before the verb: 把[ba3] + {noun} + {verb})"
-  ]
+  ],
+  "gloss": "(marks the object before the verb); to hold"
  },
  "char|抑": {
   "senses": [
@@ -6183,7 +6406,8 @@
    "to swat",
    "to take (a photo)",
    "to shoot (a film)"
-  ]
+  ],
+  "gloss": "to take (a photo); to pat"
  },
  "char|拐": {
   "senses": [
@@ -6200,7 +6424,14 @@
   ]
  },
  "char|拓": {
-  "senses": []
+  "pinyin": "tuò",
+  "zhuyin": "ㄊㄨㄛˋ",
+  "gloss": "to expand",
+  "senses": [
+   "to push sth with the hand",
+   "to develop",
+   "to open up"
+  ]
  },
  "char|拔": {
   "senses": [
@@ -6239,8 +6470,6 @@
   ]
  },
  "char|括": {
-  "pinyin": "kuò",
-  "zhuyin": "ㄎㄨㄛˋ",
   "gloss": "to tie up; to tighten up",
   "senses": [
    "to include; to comprise",
@@ -6275,7 +6504,8 @@
    "to apprehend",
    "to take",
    "(used in the same way as 把[ba3]: to mark the following noun as a direct object)"
-  ]
+  ],
+  "gloss": "to take; to hold"
  },
  "char|持": {
   "senses": [
@@ -6293,7 +6523,8 @@
    "to depend on",
    "to count on",
    "(of hair) to stand on end"
-  ]
+  ],
+  "gloss": "finger; to point; to mean"
  },
  "char|按": {
   "senses": [
@@ -6473,6 +6704,9 @@
  "char|掘": {
   "senses": []
  },
+ "char|掙": {
+  "gloss": "to struggle (掙扎)"
+ },
  "char|掛": {
   "senses": [
    "to hang up (the phone)",
@@ -6506,7 +6740,8 @@
    "to connect",
    "to catch",
    "to join"
-  ]
+  ],
+  "gloss": "to pick up (sb); to receive"
  },
  "char|控": {
   "senses": [
@@ -6603,7 +6838,8 @@
    "to substitute",
    "to switch",
    "to convert (currency)"
-  ]
+  ],
+  "gloss": "to change; to exchange"
  },
  "char|握": {
   "senses": [
@@ -6812,8 +7048,6 @@
   ]
  },
  "char|播": {
-  "pinyin": "bō",
-  "zhuyin": "ㄅㄛ",
   "gloss": "to sow (seeds); to spread (ideas, rumors etc)",
   "senses": []
  },
@@ -6846,8 +7080,6 @@
   "senses": []
  },
  "char|擁": {
-  "pinyin": "yōng",
-  "zhuyin": "ㄩㄥ",
   "senses": [
    "to surround; to gather around",
    "to throng; to swarm",
@@ -6874,8 +7106,6 @@
   ]
  },
  "char|擊": {
-  "pinyin": "jī",
-  "zhuyin": "ㄐㄧ",
   "senses": [
    "to strike",
    "to break"
@@ -6980,9 +7210,8 @@
   ]
  },
  "char|攜": {
-  "senses": [
-   "to hold or lead by the hand"
-  ]
+  "pinyin": "xī",
+  "zhuyin": "ㄒㄧ"
  },
  "char|攝": {
   "gloss": "to take in; to absorb; to assimilate",
@@ -7011,7 +7240,8 @@
    "to raise",
    "branch",
    "division"
-  ]
+  ],
+  "gloss": "measure word: pens, songs; to support"
  },
  "char|收": {
   "senses": [
@@ -7043,7 +7273,8 @@
    "to free",
    "to let go",
    "to let out"
-  ]
+  ],
+  "gloss": "to put; to place; to let go"
  },
  "char|政": {
   "senses": [
@@ -7101,7 +7332,8 @@
   ]
  },
  "char|教": {
-  "senses": []
+  "senses": [],
+  "gloss": "to teach"
  },
  "char|敝": {
   "senses": [
@@ -7116,7 +7348,8 @@
   "senses": [
    "daring",
    "(polite) may I venture"
-  ]
+  ],
+  "gloss": "to dare"
  },
  "char|散": {
   "pinyin": "sàn",
@@ -7146,7 +7379,7 @@
   ]
  },
  "char|整": {
-  "gloss": "whole; complete; entire",
+  "gloss": "whole; complete; to tidy up",
   "senses": [
    "in good order; tidy; neat",
    "to put in order; to straighten",
@@ -7174,7 +7407,8 @@
   "senses": [
    "to count as; to regard as",
    "to enumerate; to list"
-  ]
+  ],
+  "gloss": "to count"
  },
  "char|文": {
   "senses": [
@@ -7183,7 +7417,8 @@
    "formal",
    "literary",
    "gentle"
-  ]
+  ],
+  "gloss": "language; writing; culture"
  },
  "char|料": {
   "senses": [
@@ -7192,7 +7427,8 @@
    "feed",
    "to expect",
    "to anticipate"
-  ]
+  ],
+  "gloss": "material; ingredient"
  },
  "char|斜": {
   "senses": [
@@ -7206,7 +7442,8 @@
    "(PRC) weight equal to 500 g",
    "(Tw) weight equal to 600 g",
    "(HK, Malaysia, Singapore) slightly over 604 g"
-  ]
+  ],
+  "gloss": "catty (600 g in Taiwan)"
  },
  "char|斥": {
   "senses": [
@@ -7223,13 +7460,15 @@
  "char|斯": {
   "senses": [
    "this"
-  ]
+  ],
+  "gloss": "this"
  },
  "char|新": {
   "senses": [
    "newly",
    "meso- (chemistry)"
-  ]
+  ],
+  "gloss": "new"
  },
  "char|斷": {
   "senses": [
@@ -7247,7 +7486,8 @@
    "honest",
    "fair and square",
    "direction"
-  ]
+  ],
+  "gloss": "direction; side; square"
  },
  "char|於": {
   "senses": [
@@ -7255,7 +7495,8 @@
    "(indicating a source) from; out of",
    "(used in comparison) than",
    "(used in the passive voice) by"
-  ]
+  ],
+  "gloss": "(formal) in; at; to; than"
  },
  "char|施": {
   "gloss": "to put into effect (regulations etc)",
@@ -7269,14 +7510,16 @@
    "other",
    "different",
    "lateral component of a Chinese character (such as 刂[dao1], 亻[ren2] etc)"
-  ]
+  ],
+  "gloss": "side; beside"
  },
  "char|旅": {
   "senses": [
    "travel",
    "to travel",
    "brigade (army)"
-  ]
+  ],
+  "gloss": "trip; to travel"
  },
  "char|旋": {
   "senses": [
@@ -7306,7 +7549,7 @@
   ]
  },
  "char|日": {
-  "gloss": "sun",
+  "gloss": "day; sun; date",
   "senses": [
    "day",
    "day of the month",
@@ -7333,7 +7576,8 @@
    "Good morning!",
    "long ago",
    "prematurely"
-  ]
+  ],
+  "gloss": "early; good morning"
  },
  "char|旬": {
   "gloss": "ten-day period",
@@ -7373,7 +7617,8 @@
    "to understand",
    "next",
    "public or open"
-  ]
+  ],
+  "gloss": "bright; clear; next (day, year)"
  },
  "char|昏": {
   "senses": [
@@ -7388,11 +7633,10 @@
    "to change",
    "to exchange",
    "prefix corresponding to the English adjective suffix \"-able\" or \"-ible\""
-  ]
+  ],
+  "gloss": "easy; to change"
  },
  "char|昔": {
-  "pinyin": "xī",
-  "zhuyin": "ㄒㄧ",
   "senses": [
    "the past"
   ]
@@ -7402,7 +7646,8 @@
    "heavenly body",
    "satellite",
    "small amount"
-  ]
+  ],
+  "gloss": "star"
  },
  "char|映": {
   "gloss": "to become visible (esp. on a surface or in perception)",
@@ -7415,20 +7660,23 @@
    "youthful",
    "love",
    "lust"
-  ]
+  ],
+  "gloss": "spring (season)"
  },
  "char|昨": {
-  "senses": []
+  "senses": [],
+  "gloss": "yesterday"
  },
  "char|是": {
   "senses": [
    "correct; right; true",
    "(respectful acknowledgement of a command) very well",
    "(adverb for emphatic assertion)"
-  ]
+  ],
+  "gloss": "to be; yes"
  },
  "char|時": {
-  "gloss": "time; hour; period; season",
+  "gloss": "time; when; hour",
   "senses": [
    "(after a numeral) o'clock; hour(s)",
    "(after a verb phrase or clause) when; while"
@@ -7458,7 +7706,8 @@
   "senses": [
    "night",
    "late"
-  ]
+  ],
+  "gloss": "evening; night; late"
  },
  "char|晨": {
   "senses": [
@@ -7474,7 +7723,7 @@
   ]
  },
  "char|景": {
-  "gloss": "scenery",
+  "gloss": "scenery; view",
   "senses": [
    "circumstance",
    "situation",
@@ -7542,8 +7791,6 @@
   ]
  },
  "char|暫": {
-  "pinyin": "zàn",
-  "zhuyin": "ㄗㄢˋ",
   "senses": []
  },
  "char|暴": {
@@ -7596,7 +7843,7 @@
  "char|更": {
   "pinyin": "gèng",
   "zhuyin": "ㄍㄥˋ",
-  "gloss": "more",
+  "gloss": "more; even more",
   "senses": [
    "even more",
    "further",
@@ -7609,7 +7856,8 @@
    "letter",
    "document",
    "to write"
-  ]
+  ],
+  "gloss": "book"
  },
  "char|曾": {
   "senses": [
@@ -7618,7 +7866,8 @@
    "former",
    "previously",
    "(past tense marker used before verb or clause)"
-  ]
+  ],
+  "gloss": "once; ever (in the past)"
  },
  "char|替": {
   "senses": [
@@ -7638,21 +7887,25 @@
    "meeting; gathering",
    "(suffix) union; group; association",
    "a moment"
-  ]
+  ],
+  "gloss": "can (know how); will; meeting"
  },
  "char|月": {
   "senses": [
    "month",
    "monthly"
-  ]
+  ],
+  "gloss": "month; moon"
  },
  "char|有": {
   "senses": [
    "having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)"
-  ]
+  ],
+  "gloss": "to have; there is; there are"
  },
  "char|朋": {
-  "senses": []
+  "senses": [],
+  "gloss": "friend"
  },
  "char|服": {
   "senses": [
@@ -7661,7 +7914,8 @@
    "to serve (in the military, a prison sentence etc)",
    "to obey",
    "to be convinced (by an argument)"
-  ]
+  ],
+  "gloss": "clothes; to serve; to obey"
  },
  "char|朗": {
   "senses": [
@@ -7675,12 +7929,13 @@
    "to visit",
    "to gaze (into the distance)",
    "to look towards"
-  ]
+  ],
+  "gloss": "to look at; to hope"
  },
  "char|朝": {
   "pinyin": "zhāo",
   "zhuyin": "ㄓㄠ",
-  "gloss": "morning",
+  "gloss": "morning; day",
   "senses": []
  },
  "char|期": {
@@ -7690,7 +7945,8 @@
    "classifier for issues of a periodical, courses of study",
    "time",
    "term"
-  ]
+  ],
+  "gloss": "period; time; term"
  },
  "char|木": {
   "gloss": "tree",
@@ -7706,12 +7962,13 @@
    "not",
    "8th earthly branch: 1-3 p.m., 6th solar month (7th July-6th August), year of the Sheep",
    "ancient Chinese compass point: 210°"
-  ]
+  ],
+  "gloss": "not yet"
  },
  "char|末": {
   "pinyin": "mò",
   "zhuyin": "ㄇㄛˋ",
-  "gloss": "tip",
+  "gloss": "end; tip",
   "senses": [
    "end",
    "final stage",
@@ -7721,7 +7978,7 @@
   ]
  },
  "char|本": {
-  "gloss": "root; stem",
+  "gloss": "measure word: books; origin; this",
   "senses": [
    "origin; source",
    "one's own; this",
@@ -7735,7 +7992,8 @@
    "earlobe",
    "fig. item on both sides",
    "classifier for flowers, clouds etc"
-  ]
+  ],
+  "gloss": "measure word: flowers, clouds"
  },
  "char|朽": {
   "senses": []
@@ -7770,13 +8028,15 @@
   "senses": [
    "trophy cup",
    "classifier for certain containers of liquids: glass, cup"
-  ]
+  ],
+  "gloss": "cup; glass; a cup of"
  },
  "char|東": {
   "senses": [
    "host (i.e. sitting on east side of guest)",
    "landlord"
-  ]
+  ],
+  "gloss": "east"
  },
  "char|松": {
   "senses": []
@@ -7788,7 +8048,8 @@
    "shutter",
    "table tennis bat",
    "clappers (music)"
-  ]
+  ],
+  "gloss": "board; plank"
  },
  "char|枉": {
   "senses": [
@@ -7830,7 +8091,8 @@
    "resolute",
    "indeed",
    "if really"
-  ]
+  ],
+  "gloss": "fruit; result"
  },
  "char|枝": {
   "senses": [
@@ -7860,7 +8122,8 @@
    "a certain",
    "sb or sth indefinite",
    "such-and-such"
-  ]
+  ],
+  "gloss": "a certain; some"
  },
  "char|染": {
   "senses": [
@@ -7902,7 +8165,7 @@
  "char|校": {
   "pinyin": "xiào",
   "zhuyin": "ㄒㄧㄠˋ",
-  "gloss": "school; college",
+  "gloss": "school",
   "senses": [
    "(military) field officer"
   ]
@@ -7966,7 +8229,8 @@
   "senses": [
    "desk",
    "classifier for tables of guests at a banquet etc"
-  ]
+  ],
+  "gloss": "table; desk"
  },
  "char|桶": {
   "gloss": "bucket; barrel; keg",
@@ -7986,7 +8250,8 @@
    "article",
    "clause (of law or treaty)",
    "classifier for long thin things (ribbon, river, road, trousers etc)"
-  ]
+  ],
+  "gloss": "measure word: long thin things"
  },
  "char|梨": {
   "senses": []
@@ -8042,7 +8307,8 @@
    "smart",
    "capable",
    "strong"
-  ]
+  ],
+  "gloss": "great; stick; bat"
  },
  "char|棟": {
   "senses": [
@@ -8062,7 +8328,8 @@
   "senses": []
  },
  "char|椅": {
-  "senses": []
+  "senses": [],
+  "gloss": "chair"
  },
  "char|植": {
   "senses": []
@@ -8091,14 +8358,16 @@
    "job",
    "employment",
    "school studies"
-  ]
+  ],
+  "gloss": "business; industry; job"
  },
  "char|極": {
   "senses": [
    "pole (geography, physics)",
    "utmost",
    "top"
-  ]
+  ],
+  "gloss": "extremely; extreme; pole"
  },
  "char|概": {
   "gloss": "general; approximate",
@@ -8146,11 +8415,8 @@
  "char|樂": {
   "pinyin": "lè",
   "zhuyin": "ㄌㄜˋ",
-  "gloss": "happy",
-  "senses": [
-   "cheerful",
-   "to laugh"
-  ]
+  "gloss": "happy; joyful",
+  "senses": []
  },
  "char|樑": {
   "gloss": "roof beam",
@@ -8163,7 +8429,8 @@
   "senses": [
    "storied building",
    "floor"
-  ]
+  ],
+  "gloss": "floor (storey); building"
  },
  "char|標": {
   "senses": [
@@ -8188,11 +8455,10 @@
    "appearance",
    "shape",
    "classifier: kind, type"
-  ]
+  ],
+  "gloss": "way; kind; appearance"
  },
  "char|樸": {
-  "pinyin": "pǔ",
-  "zhuyin": "ㄆㄨˇ",
   "gloss": "plain; simple",
   "senses": []
  },
@@ -8200,7 +8466,8 @@
   "senses": [
    "to cultivate",
    "to set up"
-  ]
+  ],
+  "gloss": "tree"
  },
  "char|橋": {
   "senses": []
@@ -8210,7 +8477,7 @@
   "senses": []
  },
  "char|機": {
-  "gloss": "machine; mechanism",
+  "gloss": "machine; plane; chance",
   "senses": [
    "aircraft",
    "an opportunity",
@@ -8237,6 +8504,12 @@
    "to inspect",
    "to exercise restraint"
   ]
+ },
+ "char|檬": {
+  "gloss": "lemon (檸檬)"
+ },
+ "char|檸": {
+  "gloss": "lemon (檸檬)"
  },
  "char|櫃": {
   "senses": [
@@ -8284,7 +8557,8 @@
    "secondary",
    "vice-",
    "sub-"
-  ]
+  ],
+  "gloss": "measure word: times (once, twice)"
  },
  "char|欣": {
   "senses": []
@@ -8347,7 +8621,8 @@
   "senses": [
    "happy",
    "pleased"
-  ]
+  ],
+  "gloss": "joyful; happy"
  },
  "char|止": {
   "senses": [
@@ -8359,7 +8634,7 @@
  "char|正": {
   "pinyin": "zhèng",
   "zhuyin": "ㄓㄥˋ",
-  "gloss": "straight",
+  "gloss": "just (now); straight; correct",
   "senses": [
    "upright",
    "proper",
@@ -8369,7 +8644,8 @@
   ]
  },
  "char|此": {
-  "senses": []
+  "senses": [],
+  "gloss": "this; here (formal)"
  },
  "char|步": {
   "senses": [
@@ -8378,7 +8654,8 @@
    "march",
    "stages in a process",
    "situation"
-  ]
+  ],
+  "gloss": "step; pace"
  },
  "char|武": {
   "senses": [
@@ -8402,7 +8679,8 @@
   "senses": [
    "year",
    "year (of crop harvests)"
-  ]
+  ],
+  "gloss": "years old; year (of age)"
  },
  "char|歷": {
   "senses": [
@@ -8411,7 +8689,8 @@
    "all",
    "each",
    "every"
-  ]
+  ],
+  "gloss": "to go through; past"
  },
  "char|歸": {
   "senses": [
@@ -8436,7 +8715,8 @@
    "inflexible",
    "rigid",
    "extremely"
-  ]
+  ],
+  "gloss": "to die; dead; extremely"
  },
  "char|殊": {
   "gloss": "to kill; to behead; to sever; to separate",
@@ -8466,14 +8746,16 @@
    "segment",
    "stage (of a process)",
    "classifier for stories, periods of time, lengths of thread etc"
-  ]
+  ],
+  "gloss": "section; part; period (of time)"
  },
  "char|殺": {
   "senses": [
    "to weaken; to reduce",
    "to smart",
    "(used after a verb) extremely"
-  ]
+  ],
+  "gloss": "to kill"
  },
  "char|殼": {
   "gloss": "shell (of an egg, nut, crab etc)",
@@ -8505,7 +8787,8 @@
  "char|每": {
   "senses": [
    "every"
-  ]
+  ],
+  "gloss": "every; each"
  },
  "char|毒": {
   "senses": [
@@ -8519,7 +8802,7 @@
  "char|比": {
   "pinyin": "bǐ",
   "zhuyin": "ㄅㄧˇ",
-  "gloss": "to compare",
+  "gloss": "than; compared with; to compare",
   "senses": [
    "(followed by a noun and adjective) more {adj.} than {noun}",
    "ratio",
@@ -8561,6 +8844,9 @@
    "inhabitants of a country"
   ]
  },
+ "char|氓": {
+  "gloss": "rogue (流氓)"
+ },
  "char|氛": {
   "senses": [
    "vapor"
@@ -8572,7 +8858,8 @@
    "weather",
    "to make angry; to annoy; to get angry",
    "vital energy; qi"
-  ]
+  ],
+  "gloss": "air; gas; anger"
  },
  "char|氧": {
   "senses": []
@@ -8584,7 +8871,8 @@
    "lacking in substance; shoddy",
    "additional cost; extra income",
    "classifier for washings of a garment"
-  ]
+  ],
+  "gloss": "water"
  },
  "char|永": {
   "senses": [
@@ -8593,7 +8881,8 @@
   ]
  },
  "char|汁": {
-  "senses": []
+  "senses": [],
+  "gloss": "juice"
  },
  "char|求": {
   "senses": [
@@ -8646,12 +8935,14 @@
    "(of a dam etc) to breach or burst",
    "definitely",
    "certainly"
-  ]
+  ],
+  "gloss": "to decide"
  },
  "char|汽": {
   "senses": [
    "vapor"
-  ]
+  ],
+  "gloss": "steam; vapor"
  },
  "char|沉": {
   "senses": [
@@ -8670,7 +8961,8 @@
   ]
  },
  "char|沒": {
-  "senses": []
+  "senses": [],
+  "gloss": "not; did not; not have"
  },
  "char|沖": {
   "senses": [
@@ -8687,7 +8979,8 @@
    "raspy",
    "sand",
    "powder"
-  ]
+  ],
+  "gloss": "sand"
  },
  "char|沫": {
   "senses": [
@@ -8815,7 +9108,7 @@
   ]
  },
  "char|注": {
-  "gloss": "to pour into; to flow into; to inject",
+  "gloss": "to pour; to focus on; note",
   "senses": [
    "to focus (one's spirit, gaze etc) on a single point; to concentrate",
    "stake (in gambling)",
@@ -8825,7 +9118,8 @@
  "char|泳": {
   "senses": [
    "to swim"
-  ]
+  ],
+  "gloss": "swimming; to swim"
  },
  "char|洋": {
   "senses": [
@@ -8839,7 +9133,8 @@
    "to develop (photographs)",
    "to shuffle (cards etc)",
    "to erase (a recording)"
-  ]
+  ],
+  "gloss": "to wash"
  },
  "char|洞": {
   "senses": [
@@ -8875,7 +9170,8 @@
    "living",
    "work",
    "workmanship"
-  ]
+  ],
+  "gloss": "to live; alive; lively"
  },
  "char|洽": {
   "senses": [
@@ -8934,7 +9230,8 @@
    "sea",
    "great number of people or things",
    "numerous"
-  ]
+  ],
+  "gloss": "sea; ocean"
  },
  "char|浸": {
   "senses": [
@@ -8980,8 +9277,6 @@
   ]
  },
  "char|淆": {
-  "pinyin": "xiáo",
-  "zhuyin": "ㄒㄧㄠˊ",
   "senses": [
    "mixed"
   ]
@@ -9039,7 +9334,8 @@
   ]
  },
  "char|深": {
-  "senses": []
+  "senses": [],
+  "gloss": "deep; dark (color)"
  },
  "char|混": {
   "gloss": "to mix",
@@ -9113,10 +9409,12 @@
   ]
  },
  "char|渴": {
-  "senses": []
+  "senses": [],
+  "gloss": "thirsty"
  },
  "char|游": {
-  "senses": []
+  "senses": [],
+  "gloss": "to swim; to tour"
  },
  "char|渾": {
   "senses": [
@@ -9133,7 +9431,8 @@
   ]
  },
  "char|湖": {
-  "senses": []
+  "senses": [],
+  "gloss": "lake"
  },
  "char|湧": {
   "senses": []
@@ -9173,7 +9472,8 @@
    "certainly",
    "about to become (bride, son-in-law etc)",
    "quasi-"
-  ]
+  ],
+  "gloss": "accurate; standard; to allow"
  },
  "char|溜": {
   "senses": [
@@ -9259,7 +9559,8 @@
    "packed",
    "fully",
    "completely"
-  ]
+  ],
+  "gloss": "full; to fill"
  },
  "char|漁": {
   "senses": [
@@ -9269,7 +9570,10 @@
  "char|漂": {
   "senses": [
    "to drift"
-  ]
+  ],
+  "pinyin": "piào",
+  "zhuyin": "ㄆㄧㄠˋ",
+  "gloss": "(part of 'pretty')"
  },
  "char|漆": {
   "senses": [
@@ -9287,7 +9591,8 @@
  "char|演": {
   "senses": [
    "to develop; to play out; to carry out (a task)"
-  ]
+  ],
+  "gloss": "to perform; to act"
  },
  "char|漠": {
   "senses": [
@@ -9387,7 +9692,8 @@
   ]
  },
  "char|澡": {
-  "senses": []
+  "senses": [],
+  "gloss": "bath"
  },
  "char|澤": {
   "senses": [
@@ -9479,7 +9785,8 @@
    "gulf",
    "to cast anchor",
    "to moor (a boat)"
-  ]
+  ],
+  "gloss": "bay; gulf"
  },
  "char|火": {
   "senses": [
@@ -9488,7 +9795,8 @@
    "fiery or flaming",
    "internal heat (Chinese medicine)",
    "hot (popular)"
-  ]
+  ],
+  "gloss": "fire"
  },
  "char|灰": {
   "senses": [
@@ -9541,7 +9849,7 @@
  "char|為": {
   "pinyin": "wèi",
   "zhuyin": "ㄨㄟˋ",
-  "gloss": "because of",
+  "gloss": "for; for the sake of; because of",
   "senses": [
    "for",
    "to"
@@ -9575,7 +9883,7 @@
  "char|無": {
   "pinyin": "wú",
   "zhuyin": "ㄨˊ",
-  "gloss": "not to have",
+  "gloss": "without; not have; no",
   "senses": [
    "no",
    "none",
@@ -9608,7 +9916,8 @@
  "char|煮": {
   "senses": [
    "to boil"
-  ]
+  ],
+  "gloss": "to cook; to boil"
  },
  "char|煌": {
   "senses": []
@@ -9637,7 +9946,8 @@
    "to illuminate",
    "to reflect",
    "to look at (one's reflection)"
-  ]
+  ],
+  "gloss": "photo; to shine; according to"
  },
  "char|煩": {
   "senses": [
@@ -9678,7 +9988,8 @@
    "hot (of weather)",
    "heat",
    "fervent"
-  ]
+  ],
+  "gloss": "hot; heat; to heat up"
  },
  "char|燃": {
   "senses": [
@@ -9796,7 +10107,8 @@
    "dad",
    "pa",
    "papa"
-  ]
+  ],
+  "gloss": "dad; father"
  },
  "char|爺": {
   "senses": [
@@ -9829,7 +10141,7 @@
  "char|片": {
   "pinyin": "piàn",
   "zhuyin": "ㄆㄧㄢˋ",
-  "gloss": "thin piece",
+  "gloss": "slice; piece; film",
   "senses": [
    "flake",
    "a slice",
@@ -9865,10 +10177,12 @@
    "bull",
    "newton (abbr. for 牛頓|牛顿[niu2 dun4])",
    "(slang) awesome"
-  ]
+  ],
+  "gloss": "cow; ox"
  },
  "char|牠": {
-  "senses": []
+  "senses": [],
+  "gloss": "it (animal)"
  },
  "char|牢": {
   "gloss": "pen; fold (for livestock)",
@@ -9885,7 +10199,7 @@
   ]
  },
  "char|物": {
-  "gloss": "thing",
+  "gloss": "thing; object",
   "senses": [
    "the outside world as distinct from oneself; people other than oneself"
   ]
@@ -9941,7 +10255,8 @@
   "senses": []
  },
  "char|狗": {
-  "senses": []
+  "senses": [],
+  "gloss": "dog"
  },
  "char|狠": {
   "senses": [
@@ -10002,6 +10317,9 @@
    "to encourage; to commend; to praise",
    "to award; to give as a reward"
   ]
+ },
+ "char|獗": {
+  "gloss": "to be rampant (猖獗)"
  },
  "char|獨": {
   "senses": [
@@ -10067,10 +10385,14 @@
    "toy",
    "sth used for amusement",
    "curio or antique"
-  ]
+  ],
+  "gloss": "to play; to have fun"
  },
  "char|玫": {
   "senses": []
+ },
+ "char|玻": {
+  "gloss": "glass (玻璃)"
  },
  "char|珍": {
   "senses": [
@@ -10091,7 +10413,8 @@
    "(military) squad",
    "work shift",
    "classifier for groups of people and scheduled transport vehicles"
-  ]
+  ],
+  "gloss": "class; shift; team"
  },
  "char|現": {
   "senses": [
@@ -10099,7 +10422,8 @@
    "now",
    "existing",
    "current"
-  ]
+  ],
+  "gloss": "now; current; to appear"
  },
  "char|球": {
   "senses": [
@@ -10107,7 +10431,8 @@
    "globe",
    "ball game",
    "match"
-  ]
+  ],
+  "gloss": "ball"
  },
  "char|理": {
   "senses": [
@@ -10174,7 +10499,8 @@
    "vase",
    "pitcher",
    "classifier for wine and liquids"
-  ]
+  ],
+  "gloss": "bottle; a bottle of"
  },
  "char|瓷": {
   "senses": [
@@ -10195,7 +10521,8 @@
  "char|甜": {
   "senses": [
    "(fig.) pleasant; endearing; lovely"
-  ]
+  ],
+  "gloss": "sweet"
  },
  "char|生": {
   "senses": [
@@ -10204,7 +10531,8 @@
    "to live; to be alive",
    "life",
    "raw; uncooked; unprocessed"
-  ]
+  ],
+  "gloss": "to be born; to grow; raw; life"
  },
  "char|產": {
   "senses": [
@@ -10225,7 +10553,8 @@
    "usefulness; utility",
    "expense; outlay",
    "(courteous) to eat; to drink"
-  ]
+  ],
+  "gloss": "to use; with"
  },
  "char|甩": {
   "senses": [
@@ -10250,7 +10579,8 @@
    "because of; due to",
    "by; via; through",
    "(before a noun and a verb) it is for ... to ..."
-  ]
+  ],
+  "gloss": "from; by; because of"
  },
  "char|甲": {
   "senses": [
@@ -10270,7 +10600,7 @@
   ]
  },
  "char|男": {
-  "gloss": "male",
+  "gloss": "man; male",
   "senses": [
    "baron, the lowest of the five ranks of nobility 五等爵位[wu3 deng3 jue2 wei4]"
   ]
@@ -10337,7 +10667,8 @@
    "to draw (a line) (variant of 劃|划[hua4])",
    "stroke of a Chinese character (variant of 劃|划[hua4])",
    "(calligraphy) horizontal stroke (variant of 劃|划[hua4])"
-  ]
+  ],
+  "gloss": "to draw; to paint; painting"
  },
  "char|當": {
   "senses": [
@@ -10346,7 +10677,8 @@
    "withstand",
    "when",
    "during"
-  ]
+  ],
+  "gloss": "to serve as; to be; when"
  },
  "char|畸": {
   "senses": [
@@ -10376,6 +10708,9 @@
  "char|疑": {
   "gloss": "to doubt; to suspect",
   "senses": []
+ },
+ "char|疙": {
+  "gloss": "swelling or lump on skin (疙瘩)"
  },
  "char|疫": {
   "gloss": "epidemic; plague",
@@ -10407,7 +10742,8 @@
    "disease",
    "to fall ill",
    "defect"
-  ]
+  ],
+  "gloss": "illness; sick"
  },
  "char|症": {
   "senses": [
@@ -10425,7 +10761,8 @@
    "sorrow",
    "deeply",
    "thoroughly"
-  ]
+  ],
+  "gloss": "pain; to hurt; to ache"
  },
  "char|痰": {
   "senses": [
@@ -10457,11 +10794,14 @@
    "(of clothing) tight",
    "(of meat) lean",
    "(of land) unproductive"
-  ]
+  ],
+  "gloss": "thin; slim"
  },
  "char|瘩": {
-  "pinyin": "da",
-  "zhuyin": "˙ㄉㄚ"
+  "senses": [
+   "boil",
+   "scab"
+  ]
  },
  "char|療": {
   "senses": [
@@ -10498,7 +10838,8 @@
    "to develop",
    "to make a bundle of money",
    "classifier for gunshots (rounds)"
-  ]
+  ],
+  "gloss": "to send out; to issue; to develop"
  },
  "char|白": {
   "senses": [
@@ -10507,13 +10848,15 @@
    "(of facts, the truth, a situation) clear; evident (e.g. 真相大白[zhen1 xiang4 da4 bai2])",
    "plain; without additions (e.g. 白飯|白饭[bai2 fan4])",
    "to explain; to state (e.g. 辯白|辩白[bian4 bai2])"
-  ]
+  ],
+  "gloss": "white; plain; in vain"
  },
  "char|百": {
   "senses": [
    "numerous",
    "all kinds of"
-  ]
+  ],
+  "gloss": "hundred"
  },
  "char|皂": {
   "senses": [
@@ -10525,13 +10868,15 @@
    "(used after an attribute when it modifies a noun)",
    "(used at the end of a declarative sentence for emphasis)",
    "(used after a noun, verb or adjective to form a nominal expression, as in 皮革的[pi2 ge2 de5] \"one made of leather\" or 跑堂兒的|跑堂儿的[pao3 tang2 r5 de5] \"a waiter (literally, one who runs back and forth in a restaurant)\" or 新的[xin1 de5] \"new one\")"
-  ]
+  ],
+  "gloss": "(particle) 's; of; -ly"
  },
  "char|皆": {
   "senses": [
    "each and every",
    "in all cases"
-  ]
+  ],
+  "gloss": "all (formal)"
  },
  "char|皇": {
   "senses": []
@@ -10630,7 +10975,8 @@
    "to coil (a rope, pigtail etc)",
    "to check; to examine; to investigate",
    "to transfer; to sell (property)"
-  ]
+  ],
+  "gloss": "plate; dish; tray"
  },
  "char|目": {
   "senses": [
@@ -10658,14 +11004,16 @@
    "frank",
    "straightforward",
    "(indicates continuing motion or action)"
-  ]
+  ],
+  "gloss": "straight; directly; all along"
  },
  "char|相": {
   "senses": [
    "one another",
    "mutually",
    "fret on the neck of a pipa 琵琶[pi2 pa5] (a fret on the soundboard is called a 品[pin3])"
-  ]
+  ],
+  "gloss": "each other; mutually"
  },
  "char|盼": {
   "senses": [
@@ -10696,7 +11044,7 @@
  "char|看": {
   "pinyin": "kàn",
   "zhuyin": "ㄎㄢˋ",
-  "gloss": "to look at; to see",
+  "gloss": "to look at; to watch; to read",
   "senses": [
    "to watch (a movie, game etc); to read (a book, newspaper etc)",
    "to observe; to assess",
@@ -10712,7 +11060,8 @@
    "real",
    "true",
    "genuine"
-  ]
+  ],
+  "gloss": "really; true; real"
  },
  "char|眠": {
   "senses": [
@@ -10735,7 +11084,8 @@
   ]
  },
  "char|睛": {
-  "senses": []
+  "senses": [],
+  "gloss": "eye; eyeball"
  },
  "char|睜": {
   "senses": []
@@ -10752,12 +11102,16 @@
  "char|睡": {
   "senses": [
    "to lie down"
-  ]
+  ],
+  "gloss": "to sleep"
  },
  "char|睹": {
   "senses": [
    "to see"
   ]
+ },
+ "char|瞌": {
+  "gloss": "to doze (打瞌睡)"
  },
  "char|瞎": {
   "senses": [
@@ -10798,7 +11152,8 @@
  "char|知": {
   "senses": [
    "to be aware"
-  ]
+  ],
+  "gloss": "to know"
  },
  "char|矩": {
   "senses": [
@@ -10814,13 +11169,15 @@
    "to lack",
    "weak point",
    "fault"
-  ]
+  ],
+  "gloss": "short"
  },
  "char|矮": {
   "senses": [
    "(of a wall etc) low",
    "(of rank) inferior (to); lower (than)"
-  ]
+  ],
+  "gloss": "short (not tall)"
  },
  "char|石": {
   "pinyin": "shí",
@@ -10876,6 +11233,9 @@
    "(of food) filling; substantial"
   ]
  },
+ "char|碌": {
+  "gloss": "busy (忙碌)"
+ },
  "char|碎": {
   "gloss": "(transitive or intransitive) to break into pieces",
   "senses": [
@@ -10892,7 +11252,8 @@
  "char|碗": {
   "senses": [
    "cup"
-  ]
+  ],
+  "gloss": "bowl; a bowl of"
  },
  "char|碰": {
   "senses": [
@@ -10932,7 +11293,8 @@
    "(computing) code",
    "(clothing) size",
    "yard (unit of length)"
-  ]
+  ],
+  "gloss": "number; code; yard"
  },
  "char|磅": {
   "senses": [
@@ -11024,7 +11386,8 @@
    "person held for ransom",
    "amateur performance of Chinese opera",
    "classifier for groups, batches, business transactions"
-  ]
+  ],
+  "gloss": "ticket; vote"
  },
  "char|祭": {
   "senses": [
@@ -11034,7 +11397,8 @@
   ]
  },
  "char|視": {
-  "senses": []
+  "senses": [],
+  "gloss": "to look at; to watch; sight"
  },
  "char|禁": {
   "pinyin": "jìn",
@@ -11067,12 +11431,14 @@
    "propriety",
    "etiquette",
    "courtesy"
-  ]
+  ],
+  "gloss": "gift; ceremony; courtesy"
  },
  "char|萬": {
   "senses": [
    "a great number"
-  ]
+  ],
+  "gloss": "ten thousand"
  },
  "char|禿": {
   "senses": [
@@ -11103,7 +11469,8 @@
   "senses": [
    "fall",
    "harvest time"
-  ]
+  ],
+  "gloss": "autumn; fall"
  },
  "char|科": {
   "senses": [
@@ -11112,7 +11479,8 @@
    "field",
    "branch",
    "stage directions"
-  ]
+  ],
+  "gloss": "subject; field; department"
  },
  "char|秒": {
   "senses": [
@@ -11165,7 +11533,8 @@
    "formula",
    "journey",
    "procedure"
-  ]
+  ],
+  "gloss": "process; journey; procedure"
  },
  "char|稍": {
   "senses": [
@@ -11190,12 +11559,13 @@
    "kind",
    "type",
    "classifier for types, kinds, sorts"
-  ]
+  ],
+  "gloss": "kind; type; measure word: kinds"
  },
  "char|稱": {
   "pinyin": "chēng",
   "zhuyin": "ㄔㄥ",
-  "gloss": "to weigh",
+  "gloss": "to call; to name; to weigh",
   "senses": [
    "to state",
    "to name",
@@ -11232,8 +11602,6 @@
   "senses": []
  },
  "char|穴": {
-  "pinyin": "xué",
-  "zhuyin": "ㄒㄩㄝˊ",
   "senses": [
    "cavity",
    "hole",
@@ -11241,8 +11609,6 @@
   ]
  },
  "char|究": {
-  "pinyin": "jiū",
-  "zhuyin": "ㄐㄧㄡ",
   "senses": [
    "to investigate",
    "to study carefully"
@@ -11261,11 +11627,10 @@
    "to thread; to string together",
    "to wear; to put on (clothes, shoes etc.)",
    "verb complement indicating thoroughness or completion"
-  ]
+  ],
+  "gloss": "to wear; to put on"
  },
  "char|突": {
-  "pinyin": "tū",
-  "zhuyin": "ㄊㄨ",
   "senses": [
    "to move forward quickly",
    "to bulge",
@@ -11281,7 +11646,8 @@
   ]
  },
  "char|窗": {
-  "senses": []
+  "senses": [],
+  "gloss": "window"
  },
  "char|窩": {
   "senses": [
@@ -11325,7 +11691,7 @@
   ]
  },
  "char|站": {
-  "gloss": "to stand",
+  "gloss": "to stand; station; stop",
   "senses": [
    "to stop; to halt",
    "to support; to side with (sb or sth)",
@@ -11364,7 +11730,8 @@
  "char|笑": {
   "senses": [
    "to laugh at"
-  ]
+  ],
+  "gloss": "to laugh; to smile"
  },
  "char|符": {
   "senses": [
@@ -11388,10 +11755,11 @@
    "grades in which successful candidates in the imperial examinations were placed",
    "but; however",
    "only; just"
-  ]
+  ],
+  "gloss": "(ordinal prefix) No.; -th"
  },
  "char|筆": {
-  "gloss": "writing brush",
+  "gloss": "pen; measure word: sums of money",
   "senses": [
    "brushstroke; stroke (in painting or calligraphy)",
    "style of writing; literary manner; technique of brushwork",
@@ -11407,7 +11775,8 @@
    "class; rank; grade",
    "equal to; same as",
    "(used to end an enumeration)"
-  ]
+  ],
+  "gloss": "to wait (for); and so on"
  },
  "char|筋": {
   "senses": [
@@ -11425,7 +11794,7 @@
  "char|答": {
   "pinyin": "dá",
   "zhuyin": "ㄉㄚˊ",
-  "gloss": "to answer",
+  "gloss": "to answer; to reply",
   "senses": [
    "to reply",
    "to respond"
@@ -11460,7 +11829,8 @@
    "to include; to count in",
    "to count; to be valid; to carry weight",
    "to regard as; to consider (to be ...)"
-  ]
+  ],
+  "gloss": "to calculate; to count as"
  },
  "char|管": {
   "senses": [
@@ -11532,7 +11902,8 @@
  "char|籃": {
   "senses": [
    "basket (in basketball)"
-  ]
+  ],
+  "gloss": "basket"
  },
  "char|籍": {
   "gloss": "book; record; register",
@@ -11564,7 +11935,8 @@
   "senses": [
    "meter (unit of length)",
    "(slang) Chinese yuan"
-  ]
+  ],
+  "gloss": "rice (uncooked); meter"
  },
  "char|粉": {
   "senses": [
@@ -11618,7 +11990,8 @@
   ]
  },
  "char|糕": {
-  "senses": []
+  "senses": [],
+  "gloss": "cake"
  },
  "char|糖": {
   "senses": [
@@ -11677,7 +12050,7 @@
  "char|約": {
   "pinyin": "yuē",
   "zhuyin": "ㄩㄝ",
-  "gloss": "to make an appointment",
+  "gloss": "to arrange (to meet); about",
   "senses": [
    "to invite",
    "approximately",
@@ -11689,7 +12062,7 @@
  "char|紅": {
   "pinyin": "hóng",
   "zhuyin": "ㄏㄨㄥˊ",
-  "gloss": "red",
+  "gloss": "red; popular",
   "senses": [
    "popular",
    "revolutionary",
@@ -11697,8 +12070,6 @@
   ]
  },
  "char|紊": {
-  "pinyin": "wěn",
-  "zhuyin": "ㄨㄣˇ",
   "senses": [
    "tangled",
    "disorderly",
@@ -11739,7 +12110,8 @@
    "rank",
    "step (of stairs)",
    "classifier: step, level"
-  ]
+  ],
+  "gloss": "level; grade; rank"
  },
  "char|紛": {
   "senses": [
@@ -11796,7 +12168,8 @@
  "char|紹": {
   "senses": [
    "to carry on"
-  ]
+  ],
+  "gloss": "(part of 'to introduce')"
  },
  "char|終": {
   "senses": [
@@ -11812,7 +12185,7 @@
   ]
  },
  "char|結": {
-  "gloss": "knot",
+  "gloss": "to tie; knot; to end",
   "senses": [
    "sturdy",
    "bond",
@@ -11848,7 +12221,8 @@
    "to give",
    "to allow",
    "to do sth (for sb)"
-  ]
+  ],
+  "gloss": "to give; for; to"
  },
  "char|統": {
   "senses": [
@@ -11879,9 +12253,6 @@
   ]
  },
  "char|綜": {
-  "pinyin": "zōng",
-  "zhuyin": "ㄗㄨㄥ",
-  "gloss": "to synthesize; to combine",
   "senses": []
  },
  "char|綠": {
@@ -11913,7 +12284,8 @@
   "senses": [
    "network",
    "to net; to catch with a net"
-  ]
+  ],
+  "gloss": "net; web; internet"
  },
  "char|綿": {
   "senses": [
@@ -11930,7 +12302,8 @@
    "near",
    "urgent",
    "tense"
-  ]
+  ],
+  "gloss": "tight; tense; urgent"
  },
  "char|緒": {
   "senses": [
@@ -11948,8 +12321,6 @@
   ]
  },
  "char|緝": {
-  "pinyin": "jī",
-  "zhuyin": "ㄐㄧ",
   "senses": [
    "to arrest"
   ]
@@ -11993,15 +12364,14 @@
    "to perfect (one's skill)",
    "exercise",
    "white silk"
-  ]
+  ],
+  "gloss": "to practice; to train"
  },
  "char|緻": {
   "gloss": "fine; delicate; exquisite",
   "senses": []
  },
  "char|縛": {
-  "pinyin": "fù",
-  "zhuyin": "ㄈㄨˋ",
   "senses": [
    "to tie"
   ]
@@ -12163,15 +12533,6 @@
    "to buy"
   ]
  },
- "char|署": {
-  "pinyin": "shǔ",
-  "zhuyin": "ㄕㄨˇ",
-  "senses": [
-   "bureau",
-   "to sign",
-   "to arrange"
-  ]
- },
  "char|罰": {
   "senses": []
  },
@@ -12204,7 +12565,8 @@
    "very satisfactory; good",
    "to beautify",
    "to be pleased with oneself"
-  ]
+  ],
+  "gloss": "beautiful; America"
  },
  "char|羞": {
   "senses": [
@@ -12218,7 +12580,8 @@
   "senses": [
    "crowd",
    "flock, herd, pack etc"
-  ]
+  ],
+  "gloss": "group; crowd; measure word: groups"
  },
  "char|羨": {
   "senses": []
@@ -12249,7 +12612,7 @@
   ]
  },
  "char|習": {
-  "gloss": "to practice",
+  "gloss": "to practice; to study; habit",
   "senses": [
    "to study",
    "habit",
@@ -12293,7 +12656,8 @@
    "experienced",
    "of long standing",
    "always"
-  ]
+  ],
+  "gloss": "old; always; (familiar prefix)"
  },
  "char|考": {
   "senses": [
@@ -12302,7 +12666,8 @@
    "to examine",
    "to take an exam",
    "to take an entrance exam for"
-  ]
+  ],
+  "gloss": "to take a test; to test"
  },
  "char|者": {
   "senses": [
@@ -12320,7 +12685,8 @@
    "but (not)",
    "yet (not)",
    "(indicates causal relation)"
-  ]
+  ],
+  "gloss": "and; but; and yet"
  },
  "char|耍": {
   "senses": [
@@ -12351,7 +12717,8 @@
   "senses": [
    "handle (archaeology)",
    "and that is all (Classical Chinese)"
-  ]
+  ],
+  "gloss": "ear"
  },
  "char|耽": {
   "senses": [
@@ -12374,8 +12741,6 @@
   ]
  },
  "char|聘": {
-  "pinyin": "pìn",
-  "zhuyin": "ㄆㄧㄣˋ",
   "senses": [
    "to betroth",
    "(of a woman) to get married; to be marrried off",
@@ -12432,7 +12797,8 @@
    "classifier for canned beverages",
    "to let be; to allow",
    "to administer; to deal with"
-  ]
+  ],
+  "gloss": "to listen; to hear"
  },
  "char|肅": {
   "senses": [
@@ -12448,7 +12814,8 @@
    "(of a fruit) squashy",
    "(of a person) flabby",
    "irresolute"
-  ]
+  ],
+  "gloss": "meat"
  },
  "char|肌": {
   "gloss": "flesh; muscle",
@@ -12464,7 +12831,7 @@
  "char|肚": {
   "pinyin": "dù",
   "zhuyin": "ㄉㄨˋ",
-  "gloss": "belly",
+  "gloss": "belly; stomach",
   "senses": []
  },
  "char|肝": {
@@ -12544,7 +12911,7 @@
  "char|胖": {
   "pinyin": "pàng",
   "zhuyin": "ㄆㄤˋ",
-  "gloss": "fat",
+  "gloss": "fat; chubby",
   "senses": [
    "plump"
   ]
@@ -12584,7 +12951,8 @@
    "might possibly",
    "ability",
    "(physics) energy"
-  ]
+  ],
+  "gloss": "can; to be able to"
  },
  "char|脂": {
   "senses": [
@@ -12660,7 +13028,8 @@
    "mind",
    "head",
    "essence"
-  ]
+  ],
+  "gloss": "brain"
  },
  "char|腫": {
   "senses": [
@@ -12681,7 +13050,8 @@
    "leg (of an animal or an object)",
    "base (of an object)",
    "classifier for kicks"
-  ]
+  ],
+  "gloss": "foot; leg"
  },
  "char|腸": {
   "senses": []
@@ -12746,7 +13116,8 @@
   "senses": []
  },
  "char|臉": {
-  "senses": []
+  "senses": [],
+  "gloss": "face"
  },
  "char|臘": {
   "senses": [
@@ -12773,7 +13144,7 @@
   ]
  },
  "char|自": {
-  "gloss": "self; oneself",
+  "gloss": "self; from",
   "senses": [
    "from; since",
    "naturally; as a matter of course"
@@ -12793,7 +13164,8 @@
    "most",
    "to",
    "until"
-  ]
+  ],
+  "gloss": "to; until; to arrive"
  },
  "char|致": {
   "gloss": "to send; to transmit; to convey",
@@ -12816,7 +13188,7 @@
  "char|與": {
   "pinyin": "yǔ",
   "zhuyin": "ㄩˇ",
-  "gloss": "(formal) and",
+  "gloss": "and; with (formal)",
   "senses": [
    "(formal) with; from (marking the other participant in an interaction, comparison, or contrast, e.g. 與他握手|与他握手[yu3 ta1 wo4 shou3] \"shake hands with him\", 與去年不同|与去年不同[yu3 qu4 nian2 bu4 tong2] \"different from last year\")",
    "to give; to grant; to bestow"
@@ -12825,7 +13197,7 @@
  "char|興": {
   "pinyin": "xìng",
   "zhuyin": "ㄒㄧㄥˋ",
-  "gloss": "feeling or desire to do sth",
+  "gloss": "interest; excitement",
   "senses": [
    "interest in sth",
    "excitement"
@@ -12867,7 +13239,8 @@
    "to unfold",
    "to relax",
    "leisurely"
-  ]
+  ],
+  "gloss": "at ease; to stretch"
  },
  "char|舞": {
   "senses": [
@@ -12896,7 +13269,8 @@
   "senses": [
    "vessel",
    "ship"
-  ]
+  ],
+  "gloss": "boat; ship"
  },
  "char|艘": {
   "senses": []
@@ -12921,7 +13295,8 @@
    "look",
    "appearance",
    "sex"
-  ]
+  ],
+  "gloss": "color"
  },
  "char|艶": {
   "gloss": "bright; fresh and attractive; glamorous",
@@ -12947,7 +13322,8 @@
    "florid",
    "to spend (money, time)",
    "lecherous"
-  ]
+  ],
+  "gloss": "flower; to spend"
  },
  "char|芽": {
   "senses": [
@@ -12993,7 +13369,8 @@
    "excellent",
    "flower",
    "blossom"
-  ]
+  ],
+  "gloss": "English; Britain; hero"
  },
  "char|茂": {
   "senses": [
@@ -13001,6 +13378,9 @@
   ]
  },
  "char|茄": {
+  "pinyin": "qié",
+  "zhuyin": "ㄑㄧㄝˊ",
+  "gloss": "eggplant",
   "senses": []
  },
  "char|茫": {
@@ -13014,7 +13394,8 @@
  "char|茶": {
   "senses": [
    "tea plant"
-  ]
+  ],
+  "gloss": "tea"
  },
  "char|草": {
   "senses": [
@@ -13048,15 +13429,11 @@
   "senses": []
  },
  "char|菌": {
-  "pinyin": "jūn",
-  "zhuyin": "ㄐㄩㄣ",
-  "gloss": "bacterium",
-  "senses": [
-   "fungus"
-  ]
+  "gloss": "mushroom",
+  "senses": []
  },
  "char|菜": {
-  "gloss": "vegetable; greens",
+  "gloss": "dish (of food); vegetable",
   "senses": [
    "dish (of food)",
    "(of one's skills etc) weak; poor",
@@ -13069,7 +13446,7 @@
  "char|華": {
   "pinyin": "huá",
   "zhuyin": "ㄏㄨㄚˊ",
-  "gloss": "magnificent",
+  "gloss": "Chinese; China; splendid",
   "senses": [
    "splendid",
    "flowery"
@@ -13077,6 +13454,9 @@
  },
  "char|菸": {
   "senses": []
+ },
+ "char|萄": {
+  "gloss": "grape (葡萄)"
  },
  "char|萎": {
   "senses": [
@@ -13086,12 +13466,14 @@
   ]
  },
  "char|著": {
-  "gloss": "to wear (clothes)",
+  "gloss": "(particle) -ing; ongoing state",
   "senses": [
    "to contact",
    "to use",
    "to apply"
-  ]
+  ],
+  "pinyin": "zhe",
+  "zhuyin": "˙ㄓㄜ"
  },
  "char|落": {
   "pinyin": "luò",
@@ -13205,7 +13587,8 @@
   ]
  },
  "char|蕉": {
-  "senses": []
+  "senses": [],
+  "gloss": "banana"
  },
  "char|蕩": {
   "senses": [
@@ -13244,6 +13627,9 @@
    "salary"
   ]
  },
+ "char|薩": {
+  "gloss": "(loanword) pizza (披薩)"
+ },
  "char|薯": {
   "senses": [
    "yam"
@@ -13278,15 +13664,17 @@
    "drug",
    "substance used for a specific purpose (e.g. poisoning, explosion, fermenting)",
    "to poison"
-  ]
+  ],
+  "gloss": "medicine; drug"
  },
  "char|藩": {
-  "pinyin": "fān",
-  "zhuyin": "ㄈㄢ",
   "senses": [
    "screen; barrier",
    "vassal state"
   ]
+ },
+ "char|蘋": {
+  "gloss": "(part of 'apple')"
  },
  "char|虎": {
   "senses": []
@@ -13305,7 +13693,7 @@
  "char|處": {
   "pinyin": "chù",
   "zhuyin": "ㄔㄨˋ",
-  "gloss": "place; locality",
+  "gloss": "place; department; office",
   "senses": [
    "part; aspect",
    "office; department; bureau",
@@ -13331,7 +13719,7 @@
  "char|號": {
   "pinyin": "hào",
   "zhuyin": "ㄏㄠˋ",
-  "gloss": "to call out; to command",
+  "gloss": "number; day of the month; size",
   "senses": [
    "bugle; trumpet",
    "signal; bugle call (e.g. 起床號|起床号[qi3 chuang2 hao4])",
@@ -13359,7 +13747,8 @@
  "char|蛋": {
   "senses": [
    "oval-shaped thing"
-  ]
+  ],
+  "gloss": "egg"
  },
  "char|蛙": {
   "senses": []
@@ -13453,10 +13842,13 @@
    "reckless"
   ]
  },
+ "char|血": {
+  "gloss": "blood (血液)"
+ },
  "char|行": {
   "pinyin": "xíng",
   "zhuyin": "ㄒㄧㄥˊ",
-  "gloss": "to walk; to go; to travel",
+  "gloss": "OK; all right; capable; to go",
   "senses": [
    "trip; journey; visit",
    "temporary; makeshift",
@@ -13480,7 +13872,8 @@
   ]
  },
  "char|街": {
-  "senses": []
+  "senses": [],
+  "gloss": "street"
  },
  "char|衛": {
   "senses": [
@@ -13505,7 +13898,8 @@
  "char|衣": {
   "senses": [
    "Kangxi radical 145"
-  ]
+  ],
+  "gloss": "clothes"
  },
  "char|表": {
   "senses": [
@@ -13514,7 +13908,8 @@
    "a model",
    "a table (listing information)",
    "a form"
-  ]
+  ],
+  "gloss": "form; chart; to show"
  },
  "char|衫": {
   "senses": [
@@ -13551,7 +13946,8 @@
    "to suffer (a misfortune)",
    "used to indicate passive voice (placed before the doer of the action like \"by\" in English passive-voice sentences, or, if the doer is not mentioned, before the verb)",
    "(since c. 2009) (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes (as in 被旅遊|被旅游[bei4 lu : 3 you2] to \"go on a trip\")"
-  ]
+  ],
+  "gloss": "(marks the passive) by"
  },
  "char|袱": {
   "gloss": "a cloth used to wrap or cover",
@@ -13619,7 +14015,8 @@
    "interior",
    "inside",
    "internal"
-  ]
+  ],
+  "gloss": "inside; in"
  },
  "char|裳": {
   "pinyin": "shang",
@@ -13649,12 +14046,14 @@
   "senses": [
    "trousers",
    "pants"
-  ]
+  ],
+  "gloss": "pants; trousers"
  },
  "char|襪": {
   "senses": [
    "stockings"
-  ]
+  ],
+  "gloss": "sock"
  },
  "char|襯": {
   "senses": [
@@ -13672,12 +14071,13 @@
   ]
  },
  "char|西": {
-  "senses": []
+  "senses": [],
+  "gloss": "west"
  },
  "char|要": {
   "pinyin": "yào",
   "zhuyin": "ㄧㄠˋ",
-  "gloss": "to want; to need; to ask for",
+  "gloss": "to want; to need; will; must",
   "senses": [
    "will; shall; about to",
    "need to; should",
@@ -13695,7 +14095,8 @@
    "to interview",
    "opinion",
    "view"
-  ]
+  ],
+  "gloss": "to see; to meet"
  },
  "char|規": {
   "senses": [
@@ -13718,7 +14119,7 @@
  "char|覺": {
   "pinyin": "jué",
   "zhuyin": "ㄐㄩㄝˊ",
-  "gloss": "to feel",
+  "gloss": "to feel; to sense",
   "senses": [
    "to find that",
    "thinking",
@@ -13739,7 +14140,8 @@
    "to behold",
    "to advise",
    "concept"
-  ]
+  ],
+  "gloss": "to look at; to watch; view"
  },
  "char|角": {
   "pinyin": "jué",
@@ -13771,7 +14173,8 @@
    "speech",
    "to say",
    "to talk"
-  ]
+  ],
+  "gloss": "words; speech"
  },
  "char|訂": {
   "senses": [
@@ -13788,7 +14191,8 @@
    "to regard as important",
    "to plan",
    "ruse"
-  ]
+  ],
+  "gloss": "to calculate; plan; meter"
  },
  "char|訊": {
   "gloss": "to ask; to inquire",
@@ -13825,7 +14229,8 @@
    "to remember",
    "mark",
    "sign"
-  ]
+  ],
+  "gloss": "to remember; to record"
  },
  "char|訝": {
   "senses": []
@@ -13900,7 +14305,8 @@
    "experiment",
    "examination",
    "test"
-  ]
+  ],
+  "gloss": "to try; to test"
  },
  "char|詩": {
   "senses": [
@@ -13915,7 +14321,8 @@
    "speech",
    "talk",
    "words"
-  ]
+  ],
+  "gloss": "speech; words; what is said"
  },
  "char|該": {
   "senses": [
@@ -13924,7 +14331,8 @@
    "must be",
    "to deserve",
    "to owe"
-  ]
+  ],
+  "gloss": "should; ought to"
  },
  "char|詳": {
   "senses": [
@@ -13953,7 +14361,8 @@
   "senses": [
    "to know",
    "to admit"
-  ]
+  ],
+  "gloss": "to recognize; to admit"
  },
  "char|誓": {
   "senses": [
@@ -13978,7 +14387,8 @@
   "senses": [
    "language",
    "speech"
-  ]
+  ],
+  "gloss": "language; speech"
  },
  "char|誤": {
   "senses": [
@@ -14003,7 +14413,7 @@
  "char|說": {
   "pinyin": "shuō",
   "zhuyin": "ㄕㄨㄛ",
-  "gloss": "to speak; to talk; to say",
+  "gloss": "to say; to speak; to talk",
   "senses": [
    "to explain; to comment",
    "to scold; to tell off",
@@ -14011,7 +14421,8 @@
   ]
  },
  "char|誰": {
-  "senses": []
+  "senses": [],
+  "gloss": "who"
  },
  "char|課": {
   "senses": [
@@ -14020,7 +14431,8 @@
    "lesson",
    "to levy",
    "tax"
-  ]
+  ],
+  "gloss": "class; lesson; subject"
  },
  "char|誼": {
   "senses": []
@@ -14040,7 +14452,8 @@
    "to converse",
    "to chat",
    "to discuss"
-  ]
+  ],
+  "gloss": "to talk; to discuss"
  },
  "char|請": {
   "senses": [
@@ -14048,7 +14461,8 @@
    "please (do sth)",
    "to treat (to a meal etc)",
    "to request"
-  ]
+  ],
+  "gloss": "please; to invite; to ask"
  },
  "char|諒": {
   "senses": [
@@ -14126,14 +14540,16 @@
    "to emphasize",
    "to be particular about",
    "as far as sth is concerned"
-  ]
+  ],
+  "gloss": "to speak; to say; to tell"
  },
  "char|謝": {
   "senses": [
    "to apologize",
    "to decline; to refuse",
    "(of flowers, leaves etc) to wither"
-  ]
+  ],
+  "gloss": "to thank"
  },
  "char|謠": {
   "senses": [
@@ -14158,7 +14574,8 @@
  "char|識": {
   "senses": [
    "knowledge"
-  ]
+  ],
+  "gloss": "to know; knowledge"
  },
  "char|譜": {
   "senses": [
@@ -14173,7 +14590,8 @@
   "senses": [
    "to warn",
    "police"
-  ]
+  ],
+  "gloss": "police; to warn"
  },
  "char|譬": {
   "senses": []
@@ -14190,7 +14608,7 @@
   ]
  },
  "char|護": {
-  "gloss": "to protect; to guard",
+  "gloss": "to protect",
   "senses": [
    "to defend (sb) out of partiality"
   ]
@@ -14204,7 +14622,7 @@
  "char|讀": {
   "pinyin": "dú",
   "zhuyin": "ㄉㄨˊ",
-  "gloss": "to read out; to read aloud",
+  "gloss": "to read; to study",
   "senses": [
    "to read",
    "to attend (school); to study (a subject in school)",
@@ -14217,7 +14635,8 @@
    "to transform",
    "to vary",
    "rebellion"
-  ]
+  ],
+  "gloss": "to change; to become"
  },
  "char|讓": {
   "senses": [
@@ -14226,7 +14645,8 @@
    "to have sb do sth",
    "to make sb (feel sad etc)",
    "by (indicates the agent in a passive clause, like 被[bei4])"
-  ]
+  ],
+  "gloss": "to let; to make (sb do)"
  },
  "char|讚": {
   "gloss": "to praise; to laud (variant of 贊|赞[zan4])",
@@ -14236,14 +14656,11 @@
   "senses": []
  },
  "char|豁": {
-  "pinyin": "huō",
-  "zhuyin": "ㄏㄨㄛ",
-  "gloss": "opening",
+  "pinyin": "huò",
+  "zhuyin": "ㄏㄨㄛˋ",
+  "gloss": "open; clear; liberal-minded; generous",
   "senses": [
-   "stake all",
-   "sacrifice",
-   "crack",
-   "slit"
+   "to exempt; to remit"
   ]
  },
  "char|豆": {
@@ -14369,7 +14786,8 @@
    "highly valued; precious",
    "noble; of high rank",
    "(prefix) (honorific) your"
-  ]
+  ],
+  "gloss": "expensive; noble; your (polite)"
  },
  "char|貶": {
   "senses": [
@@ -14383,7 +14801,8 @@
  "char|買": {
   "senses": [
    "to purchase"
-  ]
+  ],
+  "gloss": "to buy"
  },
  "char|貸": {
   "senses": [
@@ -14456,8 +14875,6 @@
   ]
  },
  "char|賜": {
-  "pinyin": "cì",
-  "zhuyin": "ㄘˋ",
   "gloss": "to confer; to bestow; to grant",
   "senses": [
    "gift; favor"
@@ -14487,7 +14904,8 @@
    "to betray",
    "to spare no effort",
    "to show off or flaunt"
-  ]
+  ],
+  "gloss": "to sell"
  },
  "char|賤": {
   "senses": [
@@ -14504,8 +14922,6 @@
   ]
  },
  "char|質": {
-  "pinyin": "zhì",
-  "zhuyin": "ㄓˋ",
   "senses": [
    "nature",
    "quality",
@@ -14543,7 +14959,8 @@
    "to surpass",
    "better than",
    "superior to"
-  ]
+  ],
+  "gloss": "game; match; to compete"
  },
  "char|贈": {
   "senses": [
@@ -14561,7 +14978,8 @@
   "senses": [
    "to win",
    "to profit"
-  ]
+  ],
+  "gloss": "to win"
  },
  "char|贓": {
   "senses": []
@@ -14573,7 +14991,8 @@
    "to move (of vehicle)",
    "to visit",
    "to leave"
-  ]
+  ],
+  "gloss": "to walk; to leave; to go"
  },
  "char|赴": {
   "senses": [
@@ -14588,7 +15007,8 @@
    "to set out",
    "to start",
    "to appear"
-  ]
+  ],
+  "gloss": "to rise; to get up; to start"
  },
  "char|趁": {
   "senses": [
@@ -14609,7 +15029,8 @@
    "to climb over",
    "to surpass",
    "the more... the more"
-  ]
+  ],
+  "gloss": "the more...the more; to cross"
  },
  "char|趕": {
   "senses": [
@@ -14632,7 +15053,8 @@
  "char|趣": {
   "senses": [
    "to interest"
-  ]
+  ],
+  "gloss": "interest; fun; interesting"
  },
  "char|趨": {
   "senses": [
@@ -14646,7 +15068,7 @@
  "char|足": {
   "pinyin": "zú",
   "zhuyin": "ㄗㄨˊ",
-  "gloss": "foot; leg",
+  "gloss": "foot; enough",
   "senses": [
    "sufficient; ample",
    "as much as; fully"
@@ -14691,7 +15113,8 @@
    "(of a woman) to marry sb",
    "with",
    "compared with"
-  ]
+  ],
+  "gloss": "with; and; to follow"
  },
  "char|跡": {
   "gloss": "trace; mark; vestige; clue",
@@ -14713,7 +15136,7 @@
   "senses": []
  },
  "char|路": {
-  "gloss": "road",
+  "gloss": "road; way; route",
   "senses": [
    "journey",
    "route",
@@ -14732,7 +15155,7 @@
  "char|踏": {
   "pinyin": "tà",
   "zhuyin": "ㄊㄚˋ",
-  "gloss": "to tread",
+  "gloss": "to step on; to tread",
   "senses": [
    "to stamp",
    "to step on",
@@ -14750,7 +15173,8 @@
   "senses": [
    "to play (e.g. soccer)",
    "(slang) butch (in a lesbian relationship)"
-  ]
+  ],
+  "gloss": "to kick"
  },
  "char|踩": {
   "senses": [
@@ -14765,8 +15189,6 @@
   "senses": []
  },
  "char|蹈": {
-  "pinyin": "dǎo",
-  "zhuyin": "ㄉㄠˇ",
   "senses": [
    "to trample",
    "to stamp",
@@ -14805,7 +15227,8 @@
    "personally",
    "one's morality and conduct",
    "the main part of a structure or body"
-  ]
+  ],
+  "gloss": "body"
  },
  "char|躬": {
   "gloss": "body (of a human, esp. the torso)",
@@ -14832,7 +15255,8 @@
    "machine",
    "to shape with a lathe",
    "Kangxi radical 159"
-  ]
+  ],
+  "gloss": "car; vehicle"
  },
  "char|軌": {
   "gloss": "rail; track; course; path",
@@ -14888,7 +15312,8 @@
    "soft",
    "reckless",
    "unimportant"
-  ]
+  ],
+  "gloss": "light (not heavy); gentle"
  },
  "char|輛": {
   "senses": []
@@ -14925,7 +15350,8 @@
    "to transport",
    "to donate; to contribute",
    "to enter (a password)"
-  ]
+  ],
+  "gloss": "to lose; to transport"
  },
  "char|輻": {
   "senses": []
@@ -14988,7 +15414,7 @@
   ]
  },
  "char|辦": {
-  "gloss": "to take care of (a matter)",
+  "gloss": "to do; to handle",
   "senses": [
    "to establish; to set up; to manage; to run (an enterprise)",
    "(law) to handle; to investigate; to prosecute (a case or suspect)",
@@ -15021,8 +15447,6 @@
   ]
  },
  "char|辱": {
-  "pinyin": "rǔ",
-  "zhuyin": "ㄖㄨˇ",
   "senses": [
    "dishonor",
    "to insult",
@@ -15049,13 +15473,15 @@
  "char|迎": {
   "senses": [
    "to forge ahead (esp. in the face of difficulties); to meet face to face"
-  ]
+  ],
+  "gloss": "to welcome; to meet"
  },
  "char|近": {
   "senses": [
    "close to",
    "approximately"
-  ]
+  ],
+  "gloss": "near; close"
  },
  "char|返": {
   "senses": []
@@ -15113,13 +15539,17 @@
    "to give (as a present)",
    "to see (sb) off",
    "to accompany; to go along with"
-  ]
+  ],
+  "gloss": "to give (a gift); to deliver"
  },
  "char|逃": {
   "senses": [
    "to run away",
    "to flee"
   ]
+ },
+ "char|逍": {
+  "gloss": "free and unfettered (逍遙)"
  },
  "char|透": {
   "gloss": "to penetrate; to seep through",
@@ -15153,7 +15583,8 @@
   "senses": [
    "this; the (followed by a noun)",
    "this; these (followed by a classifier) (in this sense, commonly pr. [zhei4], esp. in Beijing)"
-  ]
+  ],
+  "gloss": "this; these"
  },
  "char|通": {
   "senses": [
@@ -15205,7 +15636,8 @@
    "continuously",
    "in succession",
    "including"
-  ]
+  ],
+  "gloss": "even; to link; in a row"
  },
  "char|逮": {
   "gloss": "to catch; to seize; to capture",
@@ -15214,7 +15646,8 @@
  "char|週": {
   "senses": [
    "weekly"
-  ]
+  ],
+  "gloss": "week; cycle"
  },
  "char|進": {
   "senses": [
@@ -15223,7 +15656,8 @@
    "to enter",
    "to put in",
    "to submit"
-  ]
+  ],
+  "gloss": "to enter; to go in"
  },
  "char|逼": {
   "senses": [
@@ -15262,7 +15696,8 @@
    "to apply",
    "fortune",
    "luck"
-  ]
+  ],
+  "gloss": "to move; to transport; luck"
  },
  "char|遍": {
   "senses": [
@@ -15277,10 +15712,11 @@
    "to celebrate (a holiday)",
    "to live",
    "to get along"
-  ]
+  ],
+  "gloss": "to pass; to cross; have ever (done)"
  },
  "char|道": {
-  "gloss": "road; path",
+  "gloss": "way; road; measure word: dishes",
   "senses": [
    "way; reason; principle",
    "a skill; an art; a specialization",
@@ -15327,7 +15763,8 @@
    "remote",
    "(intensifier in a comparison) by far",
    "much (lower etc)"
-  ]
+  ],
+  "gloss": "far"
  },
  "char|遣": {
   "gloss": "to dispatch; to send",
@@ -15381,7 +15818,8 @@
    "to pick",
    "to select",
    "to elect"
-  ]
+  ],
+  "gloss": "to choose; to elect"
  },
  "char|遺": {
   "gloss": "to leave behind",
@@ -15421,7 +15859,8 @@
    "yet",
    "even more",
    "in addition"
-  ]
+  ],
+  "gloss": "still; also; even more"
  },
  "char|邊": {
   "senses": [
@@ -15430,7 +15869,8 @@
    "border",
    "boundary",
    "simultaneously"
-  ]
+  ],
+  "gloss": "side; edge"
  },
  "char|邏": {
   "senses": []
@@ -15438,7 +15878,7 @@
  "char|那": {
   "pinyin": "nà",
   "zhuyin": "ㄋㄚˋ",
-  "gloss": "(specifier) that; the",
+  "gloss": "that; those; then",
   "senses": [
    "(pronoun) that (referring to persons, things or situations)",
    "then (in that case)"
@@ -15463,19 +15903,22 @@
    "part",
    "division",
    "troops"
-  ]
+  ],
+  "gloss": "part; department; measure word: films"
  },
  "char|郵": {
   "senses": [
    "mail"
-  ]
+  ],
+  "gloss": "mail; post"
  },
  "char|都": {
   "senses": [
    "(used for emphasis) even",
    "already",
    "(not) at all"
-  ]
+  ],
+  "gloss": "all; both; already"
  },
  "char|鄉": {
   "senses": [
@@ -15511,7 +15954,8 @@
    "liquor",
    "spirits",
    "alcoholic beverage"
-  ]
+  ],
+  "gloss": "alcohol; wine; liquor"
  },
  "char|酗": {
   "senses": []
@@ -15581,7 +16025,8 @@
    "doctor",
    "to cure",
    "to treat"
-  ]
+  ],
+  "gloss": "medicine; doctor; to cure"
  },
  "char|醬": {
   "senses": [
@@ -15616,7 +16061,7 @@
  "char|重": {
   "pinyin": "zhòng",
   "zhuyin": "ㄓㄨㄥˋ",
-  "gloss": "heavy",
+  "gloss": "heavy; important",
   "senses": [
    "serious",
    "to attach importance to"
@@ -15709,7 +16154,8 @@
   "senses": [
    "silver-colored",
    "relating to money or currency"
-  ]
+  ],
+  "gloss": "silver"
  },
  "char|銅": {
   "senses": []
@@ -15772,7 +16218,8 @@
   "senses": [
    "money",
    "unit of weight, one tenth of a tael 兩|两[liang3]"
-  ]
+  ],
+  "gloss": "money"
  },
  "char|錫": {
   "pinyin": "xī",
@@ -15790,7 +16237,8 @@
    "interlocking",
    "complex",
    "to grind"
-  ]
+  ],
+  "gloss": "wrong; mistake"
  },
  "char|錶": {
   "senses": [
@@ -15836,10 +16284,11 @@
  "char|鏡": {
   "senses": [
    "lens"
-  ]
+  ],
+  "gloss": "mirror; lens"
  },
  "char|鐘": {
-  "gloss": "a (large) bell",
+  "gloss": "clock; bell",
   "senses": [
    "clock",
    "amount of time; o'clock (as in 三點鐘|三点钟[san1 dian3 zhong1] \"three o'clock\" or \"three hours\" or 五分鐘|五分钟[wu3 fen1 zhong1] \"five minutes\" etc)"
@@ -15852,7 +16301,8 @@
    "hard",
    "strong",
    "violent"
-  ]
+  ],
+  "gloss": "iron (metal)"
  },
  "char|鑰": {
   "pinyin": "yào",
@@ -15878,9 +16328,9 @@
   ]
  },
  "char|長": {
-  "pinyin": "zhǎng",
-  "zhuyin": "ㄓㄤˇ",
-  "gloss": "chief",
+  "pinyin": "cháng",
+  "zhuyin": "ㄔㄤˊ",
+  "gloss": "long",
   "senses": [
    "head",
    "elder",
@@ -15890,7 +16340,7 @@
   ]
  },
  "char|門": {
-  "gloss": "gate; door; doorway; gateway; opening",
+  "gloss": "door; gate",
   "senses": [
    "valve; switch; other door-like or gate-like structure",
    "way to do sth; knack; method; approach",
@@ -15922,7 +16372,8 @@
    "to boil",
    "to write out (a prescription, check, invoice etc)",
    "(directional complement) away; off"
-  ]
+  ],
+  "gloss": "to open; to drive; to turn on"
  },
  "char|閒": {
   "pinyin": "xián",
@@ -15940,11 +16391,11 @@
    "room",
    "section of a room or lateral space between two pairs of pillars",
    "classifier for rooms"
-  ]
+  ],
+  "gloss": "between; measure word: rooms"
  },
  "char|閡": {
-  "pinyin": "ài",
-  "zhuyin": "ㄞˋ"
+  "senses": []
  },
  "char|閣": {
   "senses": [
@@ -15970,6 +16421,9 @@
    "to experience"
   ]
  },
+ "char|闆": {
+  "gloss": "(part of 'boss')"
+ },
  "char|闊": {
   "senses": [
    "wide",
@@ -15989,7 +16443,8 @@
    "to close; to shut; to turn off",
    "to confine; to lock (sb) up; to shut (sb in a room, a bird in a cage etc)",
    "to concern; to involve"
-  ]
+  ],
+  "gloss": "to close; to turn off; relation"
  },
  "char|闢": {
   "senses": [
@@ -16024,7 +16479,8 @@
  "char|附": {
   "senses": [
    "to be close to; to be attached"
-  ]
+  ],
+  "gloss": "near; to attach; to add"
  },
  "char|陌": {
   "senses": [
@@ -16053,7 +16509,8 @@
  "char|院": {
   "senses": [
    "institution"
-  ]
+  ],
+  "gloss": "courtyard; institute; hall"
  },
  "char|陣": {
   "senses": [
@@ -16071,7 +16528,8 @@
    "to eliminate",
    "to wipe out",
    "to divide"
-  ]
+  ],
+  "gloss": "except; to remove; to divide"
  },
  "char|陪": {
   "senses": [
@@ -16127,7 +16585,8 @@
    "sun",
    "male principle (Taoism)",
    "Yang, opposite: 陰|阴[yin1]"
-  ]
+  ],
+  "gloss": "sun; sunlight"
  },
  "char|隆": {
   "pinyin": "lóng",
@@ -16205,7 +16664,8 @@
   ]
  },
  "char|隻": {
-  "senses": []
+  "senses": [],
+  "gloss": "measure word: animals; one of a pair"
  },
  "char|雀": {
   "pinyin": "què",
@@ -16258,7 +16718,8 @@
    "pair",
    "both",
    "even (number)"
-  ]
+  ],
+  "gloss": "pair; double; a pair of"
  },
  "char|雜": {
   "senses": [
@@ -16271,7 +16732,8 @@
   "senses": [
    "chicken",
    "(slang) prostitute"
-  ]
+  ],
+  "gloss": "chicken"
  },
  "char|離": {
   "senses": [
@@ -16280,7 +16742,8 @@
    "(in giving distances) from",
    "without (sth)",
    "independent of"
-  ]
+  ],
+  "gloss": "away from; to leave"
  },
  "char|難": {
   "senses": [
@@ -16288,15 +16751,18 @@
    "difficulty",
    "difficult",
    "not good"
-  ]
+  ],
+  "gloss": "difficult; hard"
  },
  "char|雨": {
-  "senses": []
+  "senses": [],
+  "gloss": "rain"
  },
  "char|雪": {
   "senses": [
    "to wipe away (a humiliation etc)"
-  ]
+  ],
+  "gloss": "snow"
  },
  "char|雲": {
   "senses": []
@@ -16308,7 +16774,8 @@
    "fractional",
    "fragmentary",
    "odd (of numbers)"
-  ]
+  ],
+  "gloss": "zero"
  },
  "char|雷": {
   "senses": [
@@ -16325,7 +16792,8 @@
    "to get (or give) an electric shock",
    "phone call or telegram etc",
    "to send via telephone or telegram etc"
-  ]
+  ],
+  "gloss": "electricity; electric"
  },
  "char|需": {
   "senses": [
@@ -16390,7 +16858,8 @@
    "calm",
    "quiet",
    "not moving"
-  ]
+  ],
+  "gloss": "quiet; still; calm"
  },
  "char|非": {
   "senses": [
@@ -16398,7 +16867,8 @@
    "non-; un-; in-; de-",
    "to reproach; to blame",
    "to insist on; simply must"
-  ]
+  ],
+  "gloss": "not; non-; un-"
  },
  "char|靠": {
   "senses": [
@@ -16407,7 +16877,8 @@
    "to depend on",
    "to trust",
    "to fuck (vulgar)"
-  ]
+  ],
+  "gloss": "to lean on; to rely on; near"
  },
  "char|面": {
   "senses": [
@@ -16416,7 +16887,8 @@
    "aspect",
    "top",
    "classifier for objects with flat surfaces such as drums, mirrors, flags etc"
-  ]
+  ],
+  "gloss": "face; side; surface"
  },
  "char|革": {
   "senses": [
@@ -16430,15 +16902,14 @@
   "senses": []
  },
  "char|鞋": {
-  "senses": []
+  "senses": [],
+  "gloss": "shoe"
  },
  "char|鞏": {
   "gloss": "to fix in place; to make firm and secure",
   "senses": []
  },
  "char|鞠": {
-  "pinyin": "jū",
-  "zhuyin": "ㄐㄩ",
   "senses": [
    "leather ball used in ancient times",
    "to bring up; to rear"
@@ -16460,7 +16931,8 @@
    "tone",
    "news",
    "syllable"
-  ]
+  ],
+  "gloss": "sound; tone; note"
  },
  "char|竟": {
   "senses": [
@@ -16511,7 +16983,8 @@
    "term (in a mathematical formula)",
    "sum (of money)",
    "classifier for principles, items, clauses, tasks, research projects etc"
-  ]
+  ],
+  "gloss": "item; measure word: items, tasks"
  },
  "char|順": {
   "senses": [
@@ -16591,7 +17064,8 @@
    "end",
    "beginning or end",
    "a stub"
-  ]
+  ],
+  "gloss": "head; top"
  },
  "char|頰": {
   "senses": []
@@ -16603,7 +17077,8 @@
   ]
  },
  "char|顆": {
-  "senses": []
+  "senses": [],
+  "gloss": "measure word: small round things"
  },
  "char|題": {
   "senses": [
@@ -16612,7 +17087,8 @@
    "subject",
    "to inscribe",
    "to mention"
-  ]
+  ],
+  "gloss": "question; topic; title"
  },
  "char|額": {
   "senses": [
@@ -16624,7 +17100,8 @@
   "senses": [
    "face",
    "countenance"
-  ]
+  ],
+  "gloss": "color; face"
  },
  "char|願": {
   "gloss": "wish; hope; desire",
@@ -16646,15 +17123,14 @@
   "senses": [
    "(classifier) kind; type",
    "to resemble; to be similar to"
-  ]
+  ],
+  "gloss": "kind; type; category"
  },
  "char|顧": {
   "gloss": "to look after; to take into consideration",
   "senses": []
  },
  "char|顫": {
-  "pinyin": "chàn",
-  "zhuyin": "ㄔㄢˋ",
   "senses": [
    "to shiver",
    "to shake",
@@ -16675,7 +17151,8 @@
    "style",
    "custom",
    "manner"
-  ]
+  ],
+  "gloss": "wind"
  },
  "char|颱": {
   "senses": []
@@ -16690,14 +17167,16 @@
   ]
  },
  "char|飛": {
-  "senses": []
+  "senses": [],
+  "gloss": "to fly"
  },
  "char|食": {
   "senses": [
    "food",
    "animal feed",
    "eclipse"
-  ]
+  ],
+  "gloss": "food; to eat"
  },
  "char|飢": {
   "gloss": "hungry",
@@ -16708,10 +17187,12 @@
    "meal",
    "(loanword) fan",
    "devotee"
-  ]
+  ],
+  "gloss": "(cooked) rice; meal"
  },
  "char|飲": {
-  "senses": []
+  "senses": [],
+  "gloss": "to drink; drink"
  },
  "char|飼": {
   "senses": [
@@ -16734,7 +17215,8 @@
   ]
  },
  "char|餃": {
-  "senses": []
+  "senses": [],
+  "gloss": "dumpling"
  },
  "char|餅": {
   "senses": [
@@ -16755,12 +17237,14 @@
   "senses": [
    "to eat",
    "classifier for meals"
-  ]
+  ],
+  "gloss": "meal; to eat"
  },
  "char|餓": {
   "senses": [
    "to starve (sb)"
-  ]
+  ],
+  "gloss": "hungry"
  },
  "char|餘": {
   "senses": [
@@ -16777,10 +17261,14 @@
    "term for certain service establishments",
    "embassy or consulate",
    "schoolroom (old)"
-  ]
+  ],
+  "gloss": "public building; hall"
  },
  "char|餵": {
   "senses": []
+ },
+ "char|饅": {
+  "gloss": "steamed roll (饅頭)"
  },
  "char|饒": {
   "senses": [
@@ -16802,7 +17290,8 @@
    "chief",
    "first (occasion, thing etc)",
    "classifier for poems, songs etc"
-  ]
+  ],
+  "gloss": "measure word: songs, poems; head"
  },
  "char|香": {
   "senses": [
@@ -16811,13 +17300,15 @@
    "savory or appetizing",
    "(to eat) with relish",
    "(of sleep) sound"
-  ]
+  ],
+  "gloss": "fragrant; nice-smelling"
  },
  "char|馬": {
   "senses": [
    "horse or cavalry piece in Chinese chess",
    "knight in Western chess"
-  ]
+  ],
+  "gloss": "horse"
  },
  "char|馴": {
   "senses": [
@@ -16867,7 +17358,7 @@
  "char|騎": {
   "pinyin": "qí",
   "zhuyin": "ㄑㄧˊ",
-  "gloss": "to sit astride",
+  "gloss": "to ride (bike, horse)",
   "senses": [
    "to ride (a horse, bike etc)",
    "classifier for saddle horses"
@@ -16923,8 +17414,6 @@
   ]
  },
  "char|驟": {
-  "pinyin": "zhòu",
-  "zhuyin": "ㄓㄡˋ",
   "senses": [
    "unexpected",
    "abrupt",
@@ -16935,10 +17424,12 @@
   "senses": []
  },
  "char|骨": {
-  "pinyin": "gǔ",
-  "zhuyin": "ㄍㄨˇ",
-  "gloss": "bone",
-  "senses": []
+  "pinyin": "gú",
+  "zhuyin": "ㄍㄨˊ",
+  "gloss": "bone (骨頭)"
+ },
+ "char|骯": {
+  "gloss": "dirty (骯髒)"
  },
  "char|髒": {
   "senses": [
@@ -16953,7 +17444,7 @@
   ]
  },
  "char|體": {
-  "gloss": "body",
+  "gloss": "body; form; style",
   "senses": [
    "form",
    "style",
@@ -16968,7 +17459,8 @@
    "above average",
    "loud",
    "your (honorific)"
-  ]
+  ],
+  "gloss": "tall; high"
  },
  "char|髦": {
   "senses": [
@@ -16977,7 +17469,8 @@
   ]
  },
  "char|髮": {
-  "senses": []
+  "senses": [],
+  "gloss": "hair"
  },
  "char|鬆": {
   "senses": [
@@ -17135,7 +17628,8 @@
    "(of food) soft (not crunchy)",
    "(slang) (of a person) ineffectual",
    "spineless"
-  ]
+  ],
+  "gloss": "noodles; flour"
  },
  "char|麻": {
   "senses": [
@@ -17149,14 +17643,15 @@
  "char|麼": {
   "pinyin": "me",
   "zhuyin": "˙ㄇㄜ",
-  "gloss": "suffix, used to form interrogative 什麼|什么[shen2 me5], what?, indefinite 這麼|这么[zhe4 me5] thus, etc",
+  "gloss": "(part of 'what', 'how', 'so')",
   "senses": []
  },
  "char|黃": {
   "senses": [
    "pornographic",
    "to fall through"
-  ]
+  ],
+  "gloss": "yellow"
  },
  "char|黎": {
   "gloss": "black",
@@ -17178,7 +17673,8 @@
    "secret",
    "shady",
    "illegal"
-  ]
+  ],
+  "gloss": "black; dark"
  },
  "char|墨": {
   "senses": [
@@ -17198,7 +17694,8 @@
    "to mention; to bring up (a topic or person)",
    "to hint at; to imply",
    "to administer (eye medicine etc) in drops"
-  ]
+  ],
+  "gloss": "o'clock; dot; a bit; to order"
  },
  "char|黨": {
   "senses": [
@@ -17272,7 +17769,8 @@
    "as soon as",
    "entire; whole; all; throughout",
    "\"one\" radical in Chinese characters (Kangxi radical 1)"
-  ]
+  ],
+  "gloss": "one; a; an"
  },
  "word|丁": {
   "pinyin": "dīng",
@@ -17289,7 +17787,8 @@
  "word|七": {
   "senses": [
    "7"
-  ]
+  ],
+  "gloss": "seven"
  },
  "word|丈夫": {
   "pinyin": "zhàng fū",
@@ -17300,11 +17799,18 @@
   "zhuyin": "ㄙㄢ",
   "senses": [
    "3"
-  ]
+  ],
+  "gloss": "three"
+ },
+ "word|上": {
+  "gloss": "on; up; above; last (week)"
  },
  "word|上司": {
   "pinyin": "shàng sī",
   "zhuyin": "ㄕㄤˋ ㄙ"
+ },
+ "word|下": {
+  "gloss": "down; under; below; next (week)"
  },
  "word|下巴": {
   "pinyin": "xià bā",
@@ -17315,7 +17821,7 @@
   "zhuyin": "ㄒㄧㄚˋ ㄉㄧㄝˊ"
  },
  "word|不": {
-  "gloss": "no; not so",
+  "gloss": "not; no",
   "senses": [
    "not; un-"
   ]
@@ -17349,7 +17855,11 @@
    "together with",
    "(not) at all",
    "simultaneously"
-  ]
+  ],
+  "gloss": "and also; (with not) not at all"
+ },
+ "word|中": {
+  "gloss": "middle; in; among; during"
  },
  "word|中和": {
   "pinyin": "zhōng hé",
@@ -17387,8 +17897,11 @@
   ]
  },
  "word|久": {
-  "gloss": "(of a period of time) long",
+  "gloss": "long (in time); a long time",
   "senses": []
+ },
+ "word|之": {
+  "gloss": "(literary) 's; of"
  },
  "word|乖": {
   "senses": [
@@ -17422,19 +17935,20 @@
  "word|九": {
   "senses": [
    "9"
-  ]
+  ],
+  "gloss": "nine"
  },
  "word|也": {
   "pinyin": "yě",
   "zhuyin": "ㄧㄝˇ",
-  "gloss": "also; too; as well; (not ...) either",
+  "gloss": "also; too; (not) either",
   "senses": [
    "(used after a verbal or nominal expression X to indicate that X is an extreme or unexpected case) even (X)",
    "particle having functions similar to 啊[a5]"
   ]
  },
  "word|了": {
-  "gloss": "(completed action marker)",
+  "gloss": "(particle) completed action; change",
   "senses": [
    "(modal particle indicating change of state, situation now)",
    "(modal particle intensifying preceding clause)"
@@ -17444,6 +17958,9 @@
   "pinyin": "liǎo bù qǐ",
   "zhuyin": "ㄌㄧㄠˇ ㄅㄨˋ ㄑㄧˇ"
  },
+ "word|事": {
+  "gloss": "matter; thing; affair"
+ },
  "word|事情": {
   "pinyin": "shì qíng",
   "zhuyin": "ㄕˋ ㄑㄧㄥˊ"
@@ -17452,7 +17969,8 @@
   "senses": [
    "2",
    "(Beijing dialect) stupid"
-  ]
+  ],
+  "gloss": "two"
  },
  "word|于": {
   "senses": [
@@ -17467,7 +17985,8 @@
  "word|五": {
   "senses": [
    "5"
-  ]
+  ],
+  "gloss": "five"
  },
  "word|井": {
   "pinyin": "jǐng",
@@ -17495,7 +18014,11 @@
   "zhuyin": "ㄐㄧㄠ ㄑㄧㄥˊ"
  },
  "word|亦": {
-  "senses": []
+  "senses": [],
+  "gloss": "also (formal)"
+ },
+ "word|亮": {
+  "gloss": "bright; light; to shine"
  },
  "word|人": {
   "gloss": "person; people",
@@ -17509,7 +18032,7 @@
   ]
  },
  "word|他": {
-  "gloss": "(third-person singular) (since the early 20th century, usu. male) he",
+  "gloss": "he; him",
   "senses": [
    "other; another; some other (as in 他日[ta1 ri4] and 他人[ta1 ren2])"
   ]
@@ -17522,8 +18045,11 @@
    "classifier for pairs or sets of things"
   ]
  },
+ "word|代": {
+  "gloss": "generation; era; on behalf of"
+ },
  "word|令": {
-  "gloss": "to order",
+  "gloss": "to make (sb feel); to order",
   "senses": [
    "to command",
    "an order",
@@ -17532,11 +18058,15 @@
    "to cause"
   ]
  },
+ "word|以": {
+  "gloss": "with; by means of; in order to"
+ },
  "word|件": {
   "senses": [
    "component",
    "classifier for events, things, clothes etc"
-  ]
+  ],
+  "gloss": "measure word: clothes, matters"
  },
  "word|任務": {
   "pinyin": "rèn wù",
@@ -17547,7 +18077,8 @@
   "zhuyin": "ㄖㄣˋ ㄑㄧˊ"
  },
  "word|份": {
-  "senses": []
+  "senses": [],
+  "gloss": "portion; share; measure word: copies"
  },
  "word|企圖": {
   "pinyin": "qì tú",
@@ -17570,6 +18101,9 @@
   "pinyin": "cì hòu",
   "zhuyin": "ㄘˋ ㄏㄡˋ"
  },
+ "word|位": {
+  "gloss": "measure word: people (polite)"
+ },
  "word|位置": {
   "pinyin": "wèi zhì",
   "zhuyin": "ㄨㄟˋ ㄓˋ"
@@ -17581,17 +18115,22 @@
    "to let droop",
    "to hang down",
    "to incline"
-  ]
+  ],
+  "gloss": "low"
  },
  "word|住": {
-  "gloss": "to live; to reside; to stay",
+  "gloss": "to live (somewhere); to stay",
   "senses": [
    "to stop; to cease",
    "(result complement indicating firmness or a stable achieved state)"
   ]
  },
  "word|你": {
-  "senses": []
+  "senses": [],
+  "gloss": "you"
+ },
+ "word|使": {
+  "gloss": "to make (sb do); to use"
  },
  "word|來": {
   "senses": [
@@ -17600,7 +18139,8 @@
    "ever since (as in 自古以來|自古以来[zi4 gu3 yi3 lai2])",
    "for the past (amount of time)",
    "(prefix) the coming ...; the next ... (as in 來世|来世[lai2 shi4])"
-  ]
+  ],
+  "gloss": "to come"
  },
  "word|來不及": {
   "pinyin": "lái bù jí",
@@ -17632,7 +18172,8 @@
    "to believe",
    "to profess faith in",
    "truthful"
-  ]
+  ],
+  "gloss": "letter (mail); to believe"
  },
  "word|信息": {
   "pinyin": "xìn xí",
@@ -17656,7 +18197,7 @@
  "word|個": {
   "pinyin": "gè",
   "zhuyin": "ㄍㄜˋ",
-  "gloss": "(classifier used before a noun that has no specific classifier)",
+  "gloss": "measure word: general",
   "senses": [
    "individual"
   ]
@@ -17666,7 +18207,11 @@
    "times (multiplier)",
    "double",
    "to increase or multiply"
-  ]
+  ],
+  "gloss": "times (-fold); double"
+ },
+ "word|們": {
+  "gloss": "(plural suffix for people)"
  },
  "word|倒": {
   "gloss": "to fall; to collapse; to lie horizontally",
@@ -17698,6 +18243,11 @@
    "(sometimes followed by 著|着[zhe5]) by; with"
   ]
  },
+ "word|假": {
+  "pinyin": "jià",
+  "zhuyin": "ㄐㄧㄚˋ",
+  "gloss": "vacation; holiday; leave"
+ },
  "word|假期": {
   "pinyin": "jià qí",
   "zhuyin": "ㄐㄧㄚˋ ㄑㄧˊ"
@@ -17712,7 +18262,7 @@
   ]
  },
  "word|做": {
-  "gloss": "to make; to produce",
+  "gloss": "to do; to make",
   "senses": [
    "to write; to compose",
    "to do; to engage in; to hold (a party etc)",
@@ -17753,6 +18303,9 @@
   "pinyin": "chuán bò",
   "zhuyin": "ㄔㄨㄢˊ ㄅㄛˋ"
  },
+ "word|傷": {
+  "gloss": "wound; to hurt; to injure"
+ },
  "word|傻": {
   "senses": []
  },
@@ -17760,7 +18313,11 @@
   "senses": [
    "only",
    "merely"
-  ]
+  ],
+  "gloss": "only; merely"
+ },
+ "word|像": {
+  "gloss": "like; to look like; such as"
  },
  "word|價錢": {
   "pinyin": "jià qián",
@@ -17788,7 +18345,7 @@
  "word|元": {
   "pinyin": "yuán",
   "zhuyin": "ㄩㄢˊ",
-  "gloss": "currency unit (esp. Chinese yuan)",
+  "gloss": "dollar (NT$); yuan",
   "senses": [
    "first; original; primary",
    "basic; fundamental",
@@ -17815,7 +18372,7 @@
   ]
  },
  "word|先": {
-  "gloss": "beforehand; first; earlier",
+  "gloss": "first; before; earlier",
   "senses": [
    "at first; originally",
    "for the time being; for now",
@@ -17827,13 +18384,19 @@
   "zhuyin": "ㄒㄧㄢ ㄕㄥ"
  },
  "word|光": {
-  "gloss": "light; ray",
+  "gloss": "light; only; used up",
   "senses": [
    "bright; shiny",
    "only; merely",
    "used up; finished",
    "to leave (a part of the body) uncovered"
   ]
+ },
+ "word|內": {
+  "gloss": "inside; within"
+ },
+ "word|全": {
+  "gloss": "whole; entire; all"
  },
  "word|全家": {
   "pinyin": "quán jiā",
@@ -17845,15 +18408,18 @@
    "some",
    "a few",
    "tael, unit of weight equal to 50 grams (modern) or 1⁄16 of a catty 斤[jin1] (old)"
-  ]
+  ],
+  "gloss": "two (before measure words)"
  },
  "word|八": {
-  "senses": []
+  "senses": [],
+  "gloss": "eight"
  },
  "word|六": {
   "senses": [
    "6"
-  ]
+  ],
+  "gloss": "six"
  },
  "word|兵": {
   "senses": [
@@ -17878,7 +18444,7 @@
   ]
  },
  "word|再": {
-  "gloss": "again; once more; re-",
+  "gloss": "again; once more; then",
   "senses": [
    "further; beyond this point of time",
    "(before an adjective) more",
@@ -17887,8 +18453,11 @@
    "(used to introduce additional information, as in 再則|再则[zai4 ze2], 再就是[zai4 jiu4 shi4] etc)"
   ]
  },
+ "word|冒": {
+  "gloss": "to give off; to risk"
+ },
  "word|最": {
-  "gloss": "(before an adjective or verb) to the highest degree",
+  "gloss": "most; -est",
   "senses": [
    "(after 之[zhi1]) best or most extreme example (e.g. 世界之最[shi4 jie4 zhi1 zui4] \"the greatest in the world\")"
   ]
@@ -17900,7 +18469,8 @@
  "word|冷": {
   "pinyin": "lěng",
   "zhuyin": "ㄌㄥˇ",
-  "senses": []
+  "senses": [],
+  "gloss": "cold"
  },
  "word|准": {
   "senses": [
@@ -17914,6 +18484,9 @@
    "to feel very cold",
    "aspic or jelly"
   ]
+ },
+ "word|出": {
+  "gloss": "to go out; to come out"
  },
  "word|出血": {
   "pinyin": "chū xiě",
@@ -17930,7 +18503,7 @@
   ]
  },
  "word|分": {
-  "gloss": "to divide; to separate",
+  "gloss": "minute; point; cent; to divide",
   "senses": [
    "to distribute; to allocate",
    "to distinguish (good and bad)",
@@ -17956,11 +18529,14 @@
   "zhuyin": "ㄏㄨㄚˊ ㄅㄨˋ ㄌㄞˊ"
  },
  "word|初": {
-  "gloss": "at first; initially",
+  "gloss": "beginning; first; early",
   "senses": [
    "first; early",
    "(in lunar calendar dates, before numerals 1–10) days 1 to 10 of a month, as in 初三[chu1 san1] \"the third\""
   ]
+ },
+ "word|別": {
+  "gloss": "don't; other; another"
  },
  "word|別人": {
   "pinyin": "bié rén",
@@ -17979,7 +18555,7 @@
   ]
  },
  "word|到": {
-  "gloss": "to reach; to arrive",
+  "gloss": "to arrive; to reach; to; until",
   "senses": [
    "to leave for; to go to",
    "to (a place); until (a time); up to (a point)",
@@ -18000,6 +18576,9 @@
    "oppressive"
   ]
  },
+ "word|則": {
+  "gloss": "(formal) then; but"
+ },
  "word|削弱": {
   "pinyin": "xuè ruò",
   "zhuyin": "ㄒㄩㄝˋ ㄖㄨㄛˋ"
@@ -18007,6 +18586,9 @@
  "word|削減": {
   "pinyin": "xuè jiǎn",
   "zhuyin": "ㄒㄩㄝˋ ㄐㄧㄢˇ"
+ },
+ "word|前": {
+  "gloss": "front; before; ago"
  },
  "word|剎": {
   "gloss": "Buddhist monastery, temple or shrine (abbr. for 剎多羅|刹多罗[cha4 duo1 luo2], Sanskrit \"ksetra\")",
@@ -18069,6 +18651,9 @@
   "pinyin": "gōng fū",
   "zhuyin": "ㄍㄨㄥ ㄈㄨ"
  },
+ "word|加": {
+  "gloss": "to add; plus"
+ },
  "word|勁": {
   "gloss": "stalwart",
   "senses": [
@@ -18076,6 +18661,9 @@
    "strong",
    "powerful"
   ]
+ },
+ "word|動": {
+  "gloss": "to move"
  },
  "word|動不動": {
   "pinyin": "dòng bù dòng",
@@ -18097,6 +18685,9 @@
  "word|勿": {
   "senses": []
  },
+ "word|包": {
+  "gloss": "bag; bun; to wrap"
+ },
  "word|包括": {
   "pinyin": "bāo guā",
   "zhuyin": "ㄅㄠ ㄍㄨㄚ"
@@ -18108,15 +18699,18 @@
  "word|北": {
   "senses": [
    "(classical) to be defeated"
-  ]
+  ],
+  "gloss": "north"
  },
  "word|十": {
   "senses": [
    "10"
-  ]
+  ],
+  "gloss": "ten"
  },
  "word|千": {
-  "senses": []
+  "senses": [],
+  "gloss": "thousand"
  },
  "word|升": {
   "gloss": "to ascend; to rise",
@@ -18131,7 +18725,8 @@
    "semi-",
    "incomplete",
    "(after a number) and a half"
-  ]
+  ],
+  "gloss": "half; half past"
  },
  "word|南": {
   "pinyin": "nán",
@@ -18194,7 +18789,8 @@
    "while",
    "to go back",
    "to decline"
-  ]
+  ],
+  "gloss": "but; yet; however"
  },
  "word|厚": {
   "senses": [
@@ -18220,7 +18816,8 @@
    "just passed",
    "to send",
    "to remove"
-  ]
+  ],
+  "gloss": "to go"
  },
  "word|又": {
   "senses": [
@@ -18228,7 +18825,8 @@
    "both... and...",
    "and yet",
    "(used for emphasis) anyway"
-  ]
+  ],
+  "gloss": "again; also; both...and"
  },
  "word|叉": {
   "senses": [
@@ -18244,7 +18842,8 @@
    "to reach",
    "up to",
    "in time for"
-  ]
+  ],
+  "gloss": "and; to reach; in time for"
  },
  "word|友好": {
   "pinyin": "yǒu hǎo",
@@ -18255,6 +18854,9 @@
   "pinyin": "yǒu yì",
   "zhuyin": "ㄧㄡˇ ㄧˋ"
  },
+ "word|反": {
+  "gloss": "opposite; reverse; against"
+ },
  "word|反擊": {
   "pinyin": "fǎn jí",
   "zhuyin": "ㄈㄢˇ ㄐㄧˊ"
@@ -18262,6 +18864,12 @@
  "word|叔叔": {
   "pinyin": "shú shu",
   "zhuyin": "ㄕㄨˊ ˙ㄕㄨ"
+ },
+ "word|受": {
+  "gloss": "to receive; to suffer; to bear"
+ },
+ "word|口": {
+  "gloss": "mouth; measure word: family members"
  },
  "word|古": {
   "senses": [
@@ -18273,15 +18881,19 @@
   "pinyin": "gǔ jī",
   "zhuyin": "ㄍㄨˇ ㄐㄧ"
  },
+ "word|句": {
+  "gloss": "sentence; measure word: sentences"
+ },
  "word|另": {
   "senses": [
    "another",
    "separate",
    "separately"
-  ]
+  ],
+  "gloss": "another; other"
  },
  "word|只": {
-  "gloss": "only; merely; just",
+  "gloss": "only; just",
   "senses": []
  },
  "word|叫": {
@@ -18291,7 +18903,11 @@
    "to ask",
    "to be called",
    "by (indicates agent in the passive mood)"
-  ]
+  ],
+  "gloss": "to be called; to call; to shout"
+ },
+ "word|可": {
+  "gloss": "can; may; but"
  },
  "word|可惜": {
   "pinyin": "kě xí",
@@ -18300,12 +18916,15 @@
  "word|台灣": {
   "gloss": "Taiwan"
  },
+ "word|右": {
+  "gloss": "right (side)"
+ },
  "word|右邊": {
   "pinyin": "yòu biān",
   "zhuyin": "ㄧㄡˋ ㄅㄧㄢ"
  },
  "word|吃": {
-  "gloss": "to eat; to consume",
+  "gloss": "to eat",
   "senses": [
    "to eat at (a cafeteria etc)",
    "to eradicate; to destroy",
@@ -18316,7 +18935,8 @@
  "word|各": {
   "senses": [
    "every"
-  ]
+  ],
+  "gloss": "each; various"
  },
  "word|吉利": {
   "pinyin": "jí lì",
@@ -18328,6 +18948,9 @@
    "to hang up",
    "to hang a person"
   ]
+ },
+ "word|名": {
+  "gloss": "name; famous"
  },
  "word|名氣": {
   "pinyin": "míng qì",
@@ -18349,7 +18972,8 @@
    "direction",
    "to support",
    "to side with"
-  ]
+  ],
+  "gloss": "towards; to; to face"
  },
  "word|吞": {
   "senses": [
@@ -18357,7 +18981,7 @@
   ]
  },
  "word|吧": {
-  "gloss": "(modal particle indicating suggestion or surmise)",
+  "gloss": "(particle) suggestion; 'right?'",
   "senses": [
    "...right?",
    "...OK?",
@@ -18392,7 +19016,8 @@
  "word|呀": {
   "pinyin": "ya",
   "zhuyin": "˙ㄧㄚ",
-  "senses": []
+  "senses": [],
+  "gloss": "(particle) ah; oh (surprise)"
  },
  "word|呆": {
   "gloss": "foolish; stupid",
@@ -18401,11 +19026,14 @@
   ]
  },
  "word|呢": {
-  "gloss": "(sentence-final particle) used in questions to link back to prior discourse or context (\"what about...?\", \"and...?\")",
+  "gloss": "(particle) 'and…?'; ongoing",
   "senses": [
    "(sentence-final particle) indicating that a state or situation still holds",
    "(discourse particle) used to mark a slight pause or emphasis in speech"
   ]
+ },
+ "word|周": {
+  "gloss": "all around; circle; week"
  },
  "word|味道": {
   "pinyin": "wèi dào",
@@ -18414,7 +19042,7 @@
  "word|和": {
   "pinyin": "hé",
   "zhuyin": "ㄏㄜˊ",
-  "gloss": "(joining two nouns) and; together with; with",
+  "gloss": "and; with; peace",
   "senses": [
    "(math.) sum",
    "to make peace",
@@ -18476,7 +19104,8 @@
  "word|哪": {
   "senses": [
    "which"
-  ]
+  ],
+  "gloss": "which; where"
  },
  "word|哭": {
   "gloss": "to cry; to weep",
@@ -18495,6 +19124,9 @@
    "to sigh"
   ]
  },
+ "word|唱": {
+  "gloss": "to sing"
+ },
  "word|唷": {
   "senses": [
    "My!"
@@ -18507,15 +19139,15 @@
  "word|啊": {
   "pinyin": "a",
   "zhuyin": "˙ㄚ",
-  "gloss": "modal particle ending sentence, showing affirmation, approval, or consent",
+  "gloss": "(particle) ah; oh; softens tone",
   "senses": []
  },
  "word|問": {
-  "gloss": "to ask; to inquire",
+  "gloss": "to ask",
   "senses": []
  },
  "word|啦": {
-  "gloss": "sentence-final particle, contraction of 了啊, indicating exclamation",
+  "gloss": "(particle) emphasis; softens tone",
   "senses": [
    "particle placed after each item in a list of examples"
   ]
@@ -18529,7 +19161,7 @@
  "word|喂": {
   "pinyin": "wèi",
   "zhuyin": "ㄨㄟˋ",
-  "gloss": "hey",
+  "gloss": "hello (on the phone); hey",
   "senses": [
    "to feed (an animal, baby, invalid etc)"
   ]
@@ -18545,7 +19177,7 @@
   ]
  },
  "word|喔": {
-  "gloss": "(interjection) oh",
+  "gloss": "(particle) oh; OK",
   "senses": []
  },
  "word|喘": {
@@ -18559,10 +19191,15 @@
   "zhuyin": "ㄒㄧˇ ㄏㄨㄢ"
  },
  "word|喝": {
-  "senses": []
+  "senses": [],
+  "gloss": "to drink"
+ },
+ "word|單": {
+  "gloss": "single; list; bill"
  },
  "word|嗎": {
-  "senses": []
+  "senses": [],
+  "gloss": "(particle) yes/no question"
  },
  "word|嗨": {
   "senses": [
@@ -18572,7 +19209,7 @@
   ]
  },
  "word|嗯": {
-  "gloss": "interjection indicating approval, appreciation or agreement",
+  "gloss": "(interjection) mm; uh-huh",
   "senses": []
  },
  "word|嘀咕": {
@@ -18593,7 +19230,8 @@
  "word|嘛": {
   "senses": [
    "particle indicating a pause for emphasis"
-  ]
+  ],
+  "gloss": "(particle) obviously; 'come on'"
  },
  "word|嘮叨": {
   "pinyin": "láo dāo",
@@ -18652,12 +19290,13 @@
  "word|四": {
   "senses": [
    "4"
-  ]
+  ],
+  "gloss": "four"
  },
  "word|回": {
   "pinyin": "huí",
   "zhuyin": "ㄏㄨㄟˊ",
-  "gloss": "to go back; to return; to turn back",
+  "gloss": "to go back; to return; to reply",
   "senses": [
    "to reply; to answer",
    "classifier for literary divisions (acts of a play, sections or chapters of a classic book)",
@@ -18677,6 +19316,9 @@
    "to circle (sth); to mark with a circle"
   ]
  },
+ "word|國": {
+  "gloss": "country; nation"
+ },
  "word|國會": {
   "pinyin": "guó huì",
   "zhuyin": "ㄍㄨㄛˊ ㄏㄨㄟˋ",
@@ -18691,6 +19333,9 @@
    "unit of Chinese currency (yuan)"
   ]
  },
+ "word|圖": {
+  "gloss": "picture; map; drawing"
+ },
  "word|土": {
   "pinyin": "tǔ",
   "zhuyin": "ㄊㄨˇ",
@@ -18704,7 +19349,7 @@
   ]
  },
  "word|在": {
-  "gloss": "to exist; to be alive",
+  "gloss": "at; in; to be at; -ing (ongoing)",
   "senses": [
    "(of sb or sth) to be (located) at",
    "(used before a verb to indicate an action in progress)"
@@ -18714,6 +19359,9 @@
   "pinyin": "zài hū",
   "zhuyin": "ㄗㄞˋ ㄏㄨ"
  },
+ "word|地": {
+  "gloss": "ground; land; place"
+ },
  "word|坐": {
   "pinyin": "zuò",
   "zhuyin": "ㄗㄨㄛˋ",
@@ -18721,7 +19369,8 @@
    "to take a seat",
    "to take (a bus, airplane etc)",
    "to bear fruit"
-  ]
+  ],
+  "gloss": "to sit; to take (a bus etc.)"
  },
  "word|坪": {
   "senses": [
@@ -18754,9 +19403,15 @@
    "stack"
   ]
  },
+ "word|報": {
+  "gloss": "newspaper; to report"
+ },
  "word|報酬": {
   "pinyin": "bào chóu",
   "zhuyin": "ㄅㄠˋ ㄔㄡˊ"
+ },
+ "word|場": {
+  "gloss": "place; field; measure word: events"
  },
  "word|堵": {
   "gloss": "to block up (a road, pipe etc)",
@@ -18768,7 +19423,7 @@
   ]
  },
  "word|塊": {
-  "gloss": "lump; chunk; piece",
+  "gloss": "piece; lump; dollar (spoken)",
   "senses": [
    "classifier for pieces of cloth, cake, soap etc",
    "classifier for money and currency units"
@@ -18819,7 +19474,8 @@
    "broken",
    "to break down",
    "(suffix) to the utmost"
-  ]
+  ],
+  "gloss": "bad; broken"
  },
  "word|壞處": {
   "pinyin": "huài chù",
@@ -18849,10 +19505,11 @@
    "in addition",
    "foreign",
    "external"
-  ]
+  ],
+  "gloss": "outside; foreign"
  },
  "word|多": {
-  "gloss": "many; much; more; a lot of",
+  "gloss": "many; much; more; how (old, far)",
   "senses": [
    "too many; in excess",
    "(after a numeral) ... odd",
@@ -18868,7 +19525,8 @@
    "enough (too much)",
    "(before adj.) really",
    "to reach by stretching out"
-  ]
+  ],
+  "gloss": "enough"
  },
  "word|夢": {
   "senses": [
@@ -18920,8 +19578,11 @@
   "zhuyin": "ㄉㄚˋ ㄌㄨˋ",
   "gloss": "continent; mainland"
  },
+ "word|天": {
+  "gloss": "day; sky"
+ },
  "word|太": {
-  "gloss": "highest",
+  "gloss": "too (much); very",
   "senses": [
    "greatest",
    "too (much)",
@@ -18961,6 +19622,9 @@
   "zhuyin": "ㄅㄣ ㄊㄥˊ",
   "gloss": "(of waves) to surge forward"
  },
+ "word|套": {
+  "gloss": "set; suit; measure word: sets"
+ },
  "word|奪": {
   "senses": [
    "to take away forcibly",
@@ -18974,7 +19638,11 @@
   "senses": [
    "woman",
    "daughter"
-  ]
+  ],
+  "gloss": "woman; female"
+ },
+ "word|她": {
+  "gloss": "she; her"
  },
  "word|好": {
   "senses": [
@@ -18983,7 +19651,8 @@
    "(before a verb) easy to",
    "(before a verb) good to",
    "(before an adjective for exclamatory effect) so"
-  ]
+  ],
+  "gloss": "good; well; OK; very"
  },
  "word|好處": {
   "pinyin": "hǎo chù",
@@ -18992,6 +19661,9 @@
  "word|妥當": {
   "pinyin": "tuǒ dàng",
   "zhuyin": "ㄊㄨㄛˇ ㄉㄤˋ"
+ },
+ "word|妳": {
+  "gloss": "you (to a woman)"
  },
  "word|妻子": {
   "pinyin": "qī zi",
@@ -19003,7 +19675,7 @@
   "zhuyin": "ㄍㄨ ㄋㄧㄤˊ"
  },
  "word|姓": {
-  "gloss": "family name; surname",
+  "gloss": "surname; to be surnamed",
   "senses": [
    "to be surnamed ..."
   ]
@@ -19030,6 +19702,12 @@
    "enmity"
   ]
  },
+ "word|子": {
+  "gloss": "child; son; (noun suffix)"
+ },
+ "word|字": {
+  "gloss": "(written) character; word"
+ },
  "word|存": {
   "senses": [
    "to deposit",
@@ -19037,6 +19715,9 @@
    "to keep",
    "to survive"
   ]
+ },
+ "word|學": {
+  "gloss": "to learn; to study"
  },
  "word|學期": {
   "pinyin": "xué qí",
@@ -19051,7 +19732,8 @@
   "zhuyin": "ㄒㄩㄝˊ ㄕˋ"
  },
  "word|它": {
-  "senses": []
+  "senses": [],
+  "gloss": "it"
  },
  "word|安寧": {
   "pinyin": "ān níng",
@@ -19077,6 +19759,9 @@
   "pinyin": "dìng qí",
   "zhuyin": "ㄉㄧㄥˋ ㄑㄧˊ"
  },
+ "word|客": {
+  "gloss": "guest; customer; visitor"
+ },
  "word|客氣": {
   "pinyin": "kè qì",
   "zhuyin": "ㄎㄜˋ ㄑㄧˋ"
@@ -19092,14 +19777,15 @@
    "classifier for families or businesses",
    "refers to the philosophical schools of pre-Han China",
    "noun suffix for a specialist in some activity, such as a musician or revolutionary, corresponding to English -ist, -er, -ary or -ian"
-  ]
+  ],
+  "gloss": "home; family; measure word: shops"
  },
  "word|寂寞": {
   "pinyin": "jí mò",
   "zhuyin": "ㄐㄧˊ ㄇㄛˋ"
  },
  "word|寄": {
-  "gloss": "to entrust; to place in sb's care",
+  "gloss": "to mail; to send (by post)",
   "senses": [
    "to depend on; to attach oneself to; to reside temporarily",
    "foster (as in 寄女[ji4 nu : 3] foster daughter)",
@@ -19124,7 +19810,8 @@
   "zhuyin": "ㄋㄧㄥˊ ㄩㄢˋ"
  },
  "word|寫": {
-  "senses": []
+  "senses": [],
+  "gloss": "to write"
  },
  "word|寬": {
   "pinyin": "kuān",
@@ -19143,16 +19830,22 @@
    "thumb"
   ]
  },
+ "word|封": {
+  "gloss": "measure word: letters; to seal"
+ },
  "word|射擊": {
   "pinyin": "shè jí",
   "zhuyin": "ㄕㄜˋ ㄐㄧˊ"
+ },
+ "word|將": {
+  "gloss": "will; going to (formal)"
  },
  "word|將軍": {
   "pinyin": "jiāng jūn",
   "zhuyin": "ㄐㄧㄤ ㄐㄩㄣ"
  },
  "word|對": {
-  "gloss": "right; correct",
+  "gloss": "right; correct; to (sb); toward",
   "senses": [
    "towards; at; for",
    "concerning; regarding",
@@ -19163,7 +19856,8 @@
  },
  "word|對不起": {
   "pinyin": "duì bù qǐ",
-  "zhuyin": "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ"
+  "zhuyin": "ㄉㄨㄟˋ ㄅㄨˋ ㄑㄧˇ",
+  "gloss": "sorry; excuse me"
  },
  "word|對付": {
   "pinyin": "duì fù",
@@ -19174,7 +19868,8 @@
    "tiny",
    "few",
    "young"
-  ]
+  ],
+  "gloss": "small; little; young"
  },
  "word|小姐": {
   "pinyin": "xiǎo jiě",
@@ -19184,6 +19879,9 @@
   "pinyin": "xiǎo zǐ",
   "zhuyin": "ㄒㄧㄠˇ ㄗˇ",
   "gloss": "youngster"
+ },
+ "word|少": {
+  "gloss": "few; little; to lack"
  },
  "word|尖": {
   "gloss": "pointed; tapering; sharp",
@@ -19196,7 +19894,7 @@
   ]
  },
  "word|就": {
-  "gloss": "(after a suppositional clause) in that case",
+  "gloss": "then; right away; just; exactly",
   "senses": [
    "(after a clause of action) as soon as; immediately after",
    "(same as 就是[jiu4 shi4]) merely; nothing else but; simply; just; precisely; exactly",
@@ -19226,6 +19924,9 @@
    "urine"
   ]
  },
+ "word|局": {
+  "gloss": "office; bureau"
+ },
  "word|屁股": {
   "pinyin": "pì gǔ",
   "zhuyin": "ㄆㄧˋ ㄍㄨˇ"
@@ -19235,7 +19936,8 @@
    "period",
    "to become due",
    "classifier for events, meetings, elections, sporting fixtures, years (of graduation)"
-  ]
+  ],
+  "gloss": "measure word: sessions; graduating class"
  },
  "word|屎": {
   "gloss": "feces; excrement; a stool",
@@ -19244,7 +19946,7 @@
   ]
  },
  "word|層": {
-  "gloss": "to pile on top of one another",
+  "gloss": "floor; layer; measure word: floors",
   "senses": [
    "layer; stratum",
    "floor (of a building); story",
@@ -19274,8 +19976,14 @@
   "pinyin": "gōng fū",
   "zhuyin": "ㄍㄨㄥ ㄈㄨ"
  },
+ "word|左": {
+  "gloss": "left (side)"
+ },
+ "word|巧": {
+  "gloss": "skillful; by chance"
+ },
  "word|差": {
-  "gloss": "difference; discrepancy",
+  "gloss": "poor; bad; short of; to differ",
   "senses": [
    "(math.) difference (amount remaining after a subtraction)",
    "a little; somewhat; slightly"
@@ -19285,10 +19993,16 @@
   "pinyin": "chā bù duō",
   "zhuyin": "ㄔㄚ ㄅㄨˋ ㄉㄨㄛ"
  },
+ "word|已": {
+  "gloss": "already"
+ },
  "word|巷": {
   "senses": [
    "alley"
   ]
+ },
+ "word|市": {
+  "gloss": "city; market"
  },
  "word|布": {
   "gloss": "cloth",
@@ -19329,7 +20043,8 @@
    "ribbon",
    "tire",
    "area"
-  ]
+  ],
+  "gloss": "to bring; to take along; belt"
  },
  "word|常識": {
   "pinyin": "cháng shì",
@@ -19345,9 +20060,15 @@
   "gloss": "banner; pennant (in ancient China)",
   "senses": []
  },
+ "word|幫": {
+  "gloss": "to help"
+ },
  "word|平安": {
   "pinyin": "píng ān",
   "zhuyin": "ㄆㄧㄥˊ ㄢ"
+ },
+ "word|年": {
+  "gloss": "year"
  },
  "word|幹": {
   "senses": [
@@ -19359,10 +20080,19 @@
   ]
  },
  "word|幾": {
-  "gloss": "how many; how much",
+  "gloss": "how many; a few; several",
   "senses": [
    "several; a few"
   ]
+ },
+ "word|床": {
+  "gloss": "bed"
+ },
+ "word|底": {
+  "gloss": "bottom; end (of a month etc.)"
+ },
+ "word|店": {
+  "gloss": "shop; store"
  },
  "word|度": {
   "senses": [
@@ -19371,7 +20101,11 @@
    "limit",
    "extent",
    "degree of intensity"
-  ]
+  ],
+  "gloss": "degree; time (occasion)"
+ },
+ "word|座": {
+  "gloss": "seat; measure word: buildings, mountains"
  },
  "word|廟": {
   "senses": [
@@ -19384,6 +20118,9 @@
  "word|廣播": {
   "pinyin": "guǎng bò",
   "zhuyin": "ㄍㄨㄤˇ ㄅㄛˋ"
+ },
+ "word|廳": {
+  "gloss": "hall; living room"
  },
  "word|延長": {
   "pinyin": "yán cháng",
@@ -19427,7 +20164,11 @@
    "sheet of paper",
    "classifier for flat objects, sheet",
    "classifier for votes"
-  ]
+  ],
+  "gloss": "measure word: flat things; to open"
+ },
+ "word|強": {
+  "gloss": "strong"
  },
  "word|彈": {
   "gloss": "to pluck (a string)",
@@ -19452,7 +20193,8 @@
    "(of a train) bound for",
    "past",
    "previous"
-  ]
+  ],
+  "gloss": "towards; to (a place)"
  },
  "word|待會": {
   "pinyin": "dài huǐ",
@@ -19464,10 +20206,16 @@
    "(also, often used before an adjective without intensifying its meaning, i.e. as a meaningless syntactic element)"
   ]
  },
+ "word|後": {
+  "gloss": "after; behind; back; later"
+ },
+ "word|得": {
+  "gloss": "to have to; must"
+ },
  "word|從": {
   "pinyin": "cóng",
   "zhuyin": "ㄘㄨㄥˊ",
-  "gloss": "from; through; via",
+  "gloss": "from; since",
   "senses": [
    "to follow",
    "to obey",
@@ -19487,6 +20235,9 @@
  "word|微笑": {
   "pinyin": "wéi xiào",
   "zhuyin": "ㄨㄟˊ ㄒㄧㄠˋ"
+ },
+ "word|心": {
+  "gloss": "heart; mind"
  },
  "word|心思": {
   "pinyin": "xīn sī",
@@ -19514,7 +20265,11 @@
    "hurriedly",
    "to hurry",
    "to rush"
-  ]
+  ],
+  "gloss": "busy"
+ },
+ "word|快": {
+  "gloss": "fast; quick; soon"
  },
  "word|快活": {
   "pinyin": "kuài huó",
@@ -19537,7 +20292,8 @@
    "to dread",
    "to be unable to endure",
    "perhaps"
-  ]
+  ],
+  "gloss": "to be afraid; to fear"
  },
  "word|性質": {
   "pinyin": "xìng zhí",
@@ -19570,7 +20326,8 @@
   ]
  },
  "word|您": {
-  "senses": []
+  "senses": [],
+  "gloss": "you (polite)"
  },
  "word|悶": {
   "senses": [
@@ -19588,7 +20345,7 @@
   "zhuyin": "ㄨㄢˋ ㄒㄧˊ"
  },
  "word|想": {
-  "gloss": "to think (about)",
+  "gloss": "to think; to want to; to miss",
   "senses": [
    "to think of; to devise",
    "to think (that); to believe (that)",
@@ -19624,7 +20381,7 @@
   "zhuyin": "ㄧˋ ㄕˋ"
  },
  "word|愛": {
-  "gloss": "to love; to be fond of; to like",
+  "gloss": "to love; love",
   "senses": [
    "affection",
    "to be inclined (to do sth); to tend to (happen)"
@@ -19657,7 +20414,8 @@
   ]
  },
  "word|慢": {
-  "senses": []
+  "senses": [],
+  "gloss": "slow"
  },
  "word|憋": {
   "senses": [
@@ -19680,7 +20438,8 @@
  "word|懂": {
   "senses": [
    "to comprehend"
-  ]
+  ],
+  "gloss": "to understand"
  },
  "word|應付": {
   "pinyin": "yìng fù",
@@ -19706,12 +20465,15 @@
   "pinyin": "xuányái",
   "zhuyin": "ㄒㄩㄢˊ ㄧㄞˊ"
  },
+ "word|成": {
+  "gloss": "to become; to succeed"
+ },
  "word|成績": {
   "pinyin": "chéng jī",
   "zhuyin": "ㄔㄥˊ ㄐㄧ"
  },
  "word|我": {
-  "gloss": "I; me; my",
+  "gloss": "I; me",
   "senses": []
  },
  "word|戒指": {
@@ -19724,7 +20486,8 @@
    "might",
    "possibly",
    "or"
-  ]
+  ],
+  "gloss": "or; maybe"
  },
  "word|戲": {
   "senses": [
@@ -19748,16 +20511,31 @@
    "family"
   ]
  },
+ "word|房": {
+  "gloss": "house; room"
+ },
+ "word|所": {
+  "gloss": "place; that which (formal)"
+ },
  "word|扁": {
   "senses": [
    "to beat (sb) up"
   ]
+ },
+ "word|手": {
+  "gloss": "hand"
+ },
+ "word|才": {
+  "gloss": "only then; just; only"
  },
  "word|扎": {
   "senses": [
    "to run or stick (a needle etc) into",
    "mug or jug used for serving beer (loanword from \"jar\")"
   ]
+ },
+ "word|打": {
+  "gloss": "to hit; to play (ball); to call"
  },
  "word|打扮": {
   "pinyin": "dǎ bàn",
@@ -19823,6 +20601,9 @@
    "to help"
   ]
  },
+ "word|批": {
+  "gloss": "measure word: batches; to criticize"
+ },
  "word|找": {
   "senses": [
    "to look for",
@@ -19830,7 +20611,8 @@
    "to find",
    "to seek",
    "to return"
-  ]
+  ],
+  "gloss": "to look for; to give change"
  },
  "word|抄": {
   "senses": [
@@ -19842,7 +20624,7 @@
   ]
  },
  "word|把": {
-  "gloss": "to hold; to grasp",
+  "gloss": "(marks the object before the verb); to hold",
   "senses": [
    "to hold a baby in position to help it urinate or defecate",
    "handlebar",
@@ -19955,7 +20737,8 @@
    "to swat",
    "to take (a photo)",
    "to shoot (a film)"
-  ]
+  ],
+  "gloss": "to take (a photo); to pat"
  },
  "word|拐": {
   "senses": [
@@ -20006,7 +20789,11 @@
    "to apprehend",
    "to take",
    "(used in the same way as 把[ba3]: to mark the following noun as a direct object)"
-  ]
+  ],
+  "gloss": "to take; to hold"
+ },
+ "word|指": {
+  "gloss": "finger; to point; to mean"
  },
  "word|按": {
   "senses": [
@@ -20157,7 +20944,8 @@
    "to connect",
    "to catch",
    "to join"
-  ]
+  ],
+  "gloss": "to pick up (sb); to receive"
  },
  "word|推": {
   "senses": [
@@ -20211,7 +20999,8 @@
    "to substitute",
    "to switch",
    "to convert (currency)"
-  ]
+  ],
+  "gloss": "to change; to exchange"
  },
  "word|揪": {
   "senses": [
@@ -20435,7 +21224,8 @@
    "to raise",
    "branch",
    "division"
-  ]
+  ],
+  "gloss": "measure word: pens, songs; to support"
  },
  "word|收": {
   "senses": [
@@ -20475,7 +21265,8 @@
    "to free",
    "to let go",
    "to let out"
-  ]
+  ],
+  "gloss": "to put; to place; to let go"
  },
  "word|政績": {
   "pinyin": "zhèng jī",
@@ -20484,6 +21275,9 @@
  "word|故事": {
   "pinyin": "gù shì",
   "zhuyin": "ㄍㄨˋ ㄕˋ"
+ },
+ "word|教": {
+  "gloss": "to teach"
  },
  "word|教訓": {
   "pinyin": "jiào xùn",
@@ -20498,6 +21292,9 @@
    "defeated"
   ]
  },
+ "word|敢": {
+  "gloss": "to dare"
+ },
  "word|敲": {
   "senses": [
    "to strike",
@@ -20508,7 +21305,7 @@
   ]
  },
  "word|整": {
-  "gloss": "whole; complete; entire",
+  "gloss": "whole; complete; to tidy up",
   "senses": [
    "in good order; tidy; neat",
    "to put in order; to straighten",
@@ -20516,6 +21313,9 @@
    "to fix sb; to give sb a hard time; to mess with sb",
    "to tinker with; to do sth to"
   ]
+ },
+ "word|數": {
+  "gloss": "to count"
  },
  "word|斜": {
   "senses": [
@@ -20525,7 +21325,7 @@
   ]
  },
  "word|斤": {
-  "gloss": "catty",
+  "gloss": "catty (600 g in Taiwan)",
   "senses": [
    "(PRC) weight equal to 500 g",
    "(Tw) weight equal to 600 g",
@@ -20542,16 +21342,23 @@
   "senses": [
    "newly",
    "meso- (chemistry)"
-  ]
+  ],
+  "gloss": "new"
  },
  "word|新興": {
   "pinyin": "xīn xīng",
   "zhuyin": "ㄒㄧㄣ ㄒㄧㄥ",
   "gloss": "(of markets, industries, infectious diseases etc) rising"
  },
+ "word|方": {
+  "gloss": "direction; side; square"
+ },
  "word|方正": {
   "pinyin": "fāng zhèng",
   "zhuyin": "ㄈㄤ ㄓㄥˋ"
+ },
+ "word|於": {
+  "gloss": "(formal) in; at; to; than"
  },
  "word|既": {
   "senses": [
@@ -20559,9 +21366,15 @@
    "both... (and...)"
   ]
  },
+ "word|日": {
+  "gloss": "day; sun; date"
+ },
  "word|日期": {
   "pinyin": "rì qí",
   "zhuyin": "ㄖˋ ㄑㄧˊ"
+ },
+ "word|早": {
+  "gloss": "early; good morning"
  },
  "word|早上": {
   "pinyin": "zǎo shàng",
@@ -20588,12 +21401,15 @@
   "zhuyin": "ㄔㄨㄣ ㄐㄧㄝˊ"
  },
  "word|是": {
-  "gloss": "to be (followed by substantives only)",
+  "gloss": "to be; yes",
   "senses": [
    "correct; right; true",
    "(respectful acknowledgement of a command) very well",
    "(adverb for emphatic assertion)"
   ]
+ },
+ "word|時": {
+  "gloss": "time; when; hour"
  },
  "word|時代": {
   "pinyin": "shí dài",
@@ -20615,6 +21431,9 @@
    "(fig.) to expose and share (one's experiences and thoughts) on the Web (loanword from \"share\")",
    "to give the cold shoulder to"
   ]
+ },
+ "word|晚": {
+  "gloss": "evening; night; late"
  },
  "word|晚上": {
   "pinyin": "wǎn shàng",
@@ -20655,7 +21474,7 @@
   "zhuyin": "ㄆㄨˋ ㄌㄨˋ"
  },
  "word|更": {
-  "gloss": "more",
+  "gloss": "more; even more",
   "senses": [
    "even more",
    "further",
@@ -20670,7 +21489,8 @@
    "letter",
    "document",
    "to write"
-  ]
+  ],
+  "gloss": "book"
  },
  "word|曾": {
   "senses": [
@@ -20679,13 +21499,14 @@
    "former",
    "previously",
    "(past tense marker used before verb or clause)"
-  ]
+  ],
+  "gloss": "once; ever (in the past)"
  },
  "word|會": {
   "pinyin": "huì",
   "zhuyin": "ㄏㄨㄟˋ",
   "mainlandPr": null,
-  "gloss": "can; to have the skill; to know how to",
+  "gloss": "can (know how); will; meeting",
   "senses": [
    "to be likely to; to be sure to",
    "to meet; to get together",
@@ -20698,14 +21519,15 @@
   "senses": [
    "month",
    "monthly"
-  ]
+  ],
+  "gloss": "month; moon"
  },
  "word|月亮": {
   "pinyin": "yuè liàng",
   "zhuyin": "ㄩㄝˋ ㄌㄧㄤˋ"
  },
  "word|有": {
-  "gloss": "to have; there is",
+  "gloss": "to have; there is; there are",
   "senses": [
    "having; with; -ful; -ed; -al (as in 有意[you3 yi4] intentional)"
   ]
@@ -20718,11 +21540,17 @@
   "pinyin": "péng yǒu",
   "zhuyin": "ㄆㄥˊ ㄧㄡˇ"
  },
+ "word|服": {
+  "gloss": "clothes; to serve; to obey"
+ },
  "word|朝": {
   "pinyin": "zhāo",
   "zhuyin": "ㄓㄠ",
-  "gloss": "morning",
+  "gloss": "morning; day",
   "senses": []
+ },
+ "word|期": {
+  "gloss": "period; time; term"
  },
  "word|期待": {
   "pinyin": "qí dài",
@@ -20748,9 +21576,21 @@
    "unresponsive; numb; wooden"
   ]
  },
+ "word|未": {
+  "gloss": "not yet"
+ },
+ "word|末": {
+  "gloss": "end; tip"
+ },
+ "word|本": {
+  "gloss": "measure word: books; origin; this"
+ },
  "word|本質": {
   "pinyin": "běn zhí",
   "zhuyin": "ㄅㄣˇ ㄓˊ"
+ },
+ "word|朵": {
+  "gloss": "measure word: flowers, clouds"
  },
  "word|束縛": {
   "pinyin": "shù fú",
@@ -20760,7 +21600,11 @@
   "senses": [
    "trophy cup",
    "classifier for certain containers of liquids: glass, cup"
-  ]
+  ],
+  "gloss": "cup; glass; a cup of"
+ },
+ "word|東": {
+  "gloss": "east"
  },
  "word|東方": {
   "pinyin": "dōng fāng",
@@ -20793,7 +21637,8 @@
    "a certain",
    "sb or sth indefinite",
    "such-and-such"
-  ]
+  ],
+  "gloss": "a certain; some"
  },
  "word|株": {
   "senses": [
@@ -20823,7 +21668,8 @@
   "senses": [
    "desk",
    "classifier for tables of guests at a banquet etc"
-  ]
+  ],
+  "gloss": "table; desk"
  },
  "word|條": {
   "senses": [
@@ -20831,7 +21677,8 @@
    "article",
    "clause (of law or treaty)",
    "classifier for long thin things (ribbon, river, road, trousers etc)"
-  ]
+  ],
+  "gloss": "measure word: long thin things"
  },
  "word|梨": {
   "senses": []
@@ -20855,6 +21702,9 @@
    "chess piece"
   ]
  },
+ "word|棒": {
+  "gloss": "great; stick; bat"
+ },
  "word|棟": {
   "senses": [
    "ridgepole (old)"
@@ -20870,6 +21720,9 @@
  "word|業績": {
   "pinyin": "yè jī",
   "zhuyin": "ㄧㄝˋ ㄐㄧ"
+ },
+ "word|極": {
+  "gloss": "extremely; extreme; pole"
  },
  "word|概括": {
   "pinyin": "gài guā",
@@ -20892,7 +21745,8 @@
   "senses": [
    "storied building",
    "floor"
-  ]
+  ],
+  "gloss": "floor (storey); building"
  },
  "word|模樣": {
   "pinyin": "mó yàng",
@@ -20902,6 +21756,9 @@
   "pinyin": "mó hú",
   "zhuyin": "ㄇㄛˊ ㄏㄨˊ"
  },
+ "word|樣": {
+  "gloss": "way; kind; appearance"
+ },
  "word|樸素": {
   "pinyin": "pú sù",
   "zhuyin": "ㄆㄨˊ ㄙㄨˋ"
@@ -20910,7 +21767,8 @@
   "senses": [
    "to cultivate",
    "to set up"
-  ]
+  ],
+  "gloss": "tree"
  },
  "word|樹林": {
   "pinyin": "shù lín",
@@ -20958,7 +21816,8 @@
    "secondary",
    "vice-",
    "sub-"
-  ]
+  ],
+  "gloss": "measure word: times (once, twice)"
  },
  "word|欸": {
   "gloss": "(Tw) (literary) to rebuke loudly",
@@ -20979,10 +21838,16 @@
    "a moment"
   ]
  },
+ "word|歌": {
+  "gloss": "song"
+ },
  "word|歐洲": {
   "pinyin": "ōu zhōu",
   "zhuyin": "ㄡ ㄓㄡ",
   "gloss": "Europe (abbr. for 歐羅巴洲|欧罗巴洲[Ou1 luo2 ba1 Zhou1])"
+ },
+ "word|正": {
+  "gloss": "just (now); straight; correct"
  },
  "word|正月": {
   "pinyin": "zhēng yuè",
@@ -20994,8 +21859,11 @@
   "gloss": "orthodoxy; tradition"
  },
  "word|此": {
-  "gloss": "this; these",
+  "gloss": "this; here (formal)",
   "senses": []
+ },
+ "word|步": {
+  "gloss": "step; pace"
  },
  "word|步驟": {
   "pinyin": "bù zòu",
@@ -21013,7 +21881,8 @@
   "senses": [
    "year",
    "year (of crop harvests)"
-  ]
+  ],
+  "gloss": "years old; year (of age)"
  },
  "word|歲數": {
   "pinyin": "suì shù",
@@ -21037,7 +21906,8 @@
    "inflexible",
    "rigid",
    "extremely"
-  ]
+  ],
+  "gloss": "to die; dead; extremely"
  },
  "word|段": {
   "pinyin": "duàn",
@@ -21047,10 +21917,11 @@
    "segment",
    "stage (of a process)",
    "classifier for stories, periods of time, lengths of thread etc"
-  ]
+  ],
+  "gloss": "section; part; period (of time)"
  },
  "word|殺": {
-  "gloss": "to kill; to slay; to murder; to attack",
+  "gloss": "to kill",
   "senses": [
    "to weaken; to reduce",
    "to smart",
@@ -21060,12 +21931,13 @@
  "word|每": {
   "senses": [
    "every"
-  ]
+  ],
+  "gloss": "every; each"
  },
  "word|比": {
   "pinyin": "bǐ",
   "zhuyin": "ㄅㄧˇ",
-  "gloss": "to compare",
+  "gloss": "than; compared with; to compare",
   "senses": [
    "(followed by a noun and adjective) more {adj.} than {noun}",
    "ratio",
@@ -21081,6 +21953,9 @@
   "pinyin": "mín guó",
   "zhuyin": "ㄇㄧㄣˊ ㄍㄨㄛˊ"
  },
+ "word|氣": {
+  "gloss": "air; gas; anger"
+ },
  "word|氣息": {
   "pinyin": "qì xí",
   "zhuyin": "ㄑㄧˋ ㄒㄧˊ"
@@ -21094,7 +21969,11 @@
    "lacking in substance; shoddy",
    "additional cost; extra income",
    "classifier for washings of a garment"
-  ]
+  ],
+  "gloss": "water"
+ },
+ "word|汁": {
+  "gloss": "juice"
  },
  "word|汙": {
   "senses": [
@@ -21120,7 +21999,7 @@
   ]
  },
  "word|沒": {
-  "gloss": "(negative prefix for verbs) have not; not",
+  "gloss": "not; did not; not have",
   "senses": []
  },
  "word|沒關係": {
@@ -21136,12 +22015,16 @@
    "to develop (a film)"
   ]
  },
+ "word|沙": {
+  "gloss": "sand"
+ },
  "word|河": {
   "senses": [
    "the Yellow River",
    "the Milky Way",
    "(on restaurant menus) rice noodles 河粉[he2 fen3]"
-  ]
+  ],
+  "gloss": "river"
  },
  "word|油": {
   "senses": [
@@ -21185,6 +22068,9 @@
    "pulp"
   ]
  },
+ "word|洗": {
+  "gloss": "to wash"
+ },
  "word|洞": {
   "senses": [
    "hole",
@@ -21194,6 +22080,9 @@
  "word|洞穴": {
   "pinyin": "dòng xuè",
   "zhuyin": "ㄉㄨㄥˋ ㄒㄩㄝˋ"
+ },
+ "word|活": {
+  "gloss": "to live; alive; lively"
  },
  "word|活潑": {
   "pinyin": "huó pō",
@@ -21229,7 +22118,8 @@
    "sea",
    "great number of people or things",
    "numerous"
-  ]
+  ],
+  "gloss": "sea; ocean"
  },
  "word|浸": {
   "senses": [
@@ -21260,7 +22150,7 @@
   ]
  },
  "word|深": {
-  "gloss": "(lit. and fig.) deep",
+  "gloss": "deep; dark (color)",
   "senses": []
  },
  "word|混淆": {
@@ -21298,7 +22188,11 @@
   ]
  },
  "word|渴": {
-  "senses": []
+  "senses": [],
+  "gloss": "thirsty"
+ },
+ "word|游": {
+  "gloss": "to swim; to tour"
  },
  "word|湊": {
   "senses": [
@@ -21308,7 +22202,8 @@
   ]
  },
  "word|湖": {
-  "senses": []
+  "senses": [],
+  "gloss": "lake"
  },
  "word|湧": {
   "gloss": "to well up; to gush forth; to surge",
@@ -21323,6 +22218,9 @@
    "decoction of medicinal herbs",
    "water in which sth has been boiled"
   ]
+ },
+ "word|準": {
+  "gloss": "accurate; standard; to allow"
  },
  "word|溜": {
   "senses": [
@@ -21354,6 +22252,9 @@
    "Get lost!"
   ]
  },
+ "word|滿": {
+  "gloss": "full; to fill"
+ },
  "word|漂亮": {
   "pinyin": "piào liàng",
   "zhuyin": "ㄆㄧㄠˋ ㄌㄧㄤˋ"
@@ -21364,6 +22265,9 @@
    "to leave out by mistake",
    "waterclock or hourglass (old)"
   ]
+ },
+ "word|演": {
+  "gloss": "to perform; to act"
  },
  "word|漢堡": {
   "pinyin": "hàn bǎo",
@@ -21412,6 +22316,9 @@
    "to shed"
   ]
  },
+ "word|火": {
+  "gloss": "fire"
+ },
  "word|灰": {
   "senses": [
    "dust",
@@ -21436,16 +22343,23 @@
    "to scamper off; to scatter"
   ]
  },
+ "word|為": {
+  "gloss": "for; for the sake of; because of"
+ },
  "word|烤": {
   "gloss": "to roast; to grill; to broil; to bake",
   "senses": [
    "to warm oneself by a fire"
   ]
  },
+ "word|無": {
+  "gloss": "without; not have; no"
+ },
  "word|煮": {
   "senses": [
    "to boil"
-  ]
+  ],
+  "gloss": "to cook; to boil"
  },
  "word|煎": {
   "senses": [
@@ -21454,6 +22368,9 @@
  },
  "word|煤": {
   "senses": []
+ },
+ "word|照": {
+  "gloss": "photo; to shine; according to"
  },
  "word|照顧": {
   "pinyin": "zhào gù",
@@ -21479,7 +22396,8 @@
    "hot (of weather)",
    "heat",
    "fervent"
-  ]
+  ],
+  "gloss": "hot; heat; to heat up"
  },
  "word|熱鬧": {
   "pinyin": "rèn ào",
@@ -21525,8 +22443,14 @@
    "(slang) to block (a website) (usu. in the passive: 被牆|被墙[bei4 qiang2])"
   ]
  },
+ "word|片": {
+  "gloss": "slice; piece; film"
+ },
+ "word|牛": {
+  "gloss": "cow; ox"
+ },
  "word|牠": {
-  "gloss": "it (pronoun for an animal)",
+  "gloss": "it (animal)",
   "senses": []
  },
  "word|牢": {
@@ -21556,7 +22480,8 @@
   ]
  },
  "word|狗": {
-  "senses": []
+  "senses": [],
+  "gloss": "dog"
  },
  "word|狠": {
   "gloss": "ruthless; fierce; ferocious",
@@ -21593,7 +22518,8 @@
    "toy",
    "sth used for amusement",
    "curio or antique"
-  ]
+  ],
+  "gloss": "to play; to have fun"
  },
  "word|玻璃": {
   "pinyin": "bō lí",
@@ -21603,22 +22529,33 @@
   "pinyin": "zhēn xí",
   "zhuyin": "ㄓㄣ ㄒㄧˊ"
  },
+ "word|班": {
+  "gloss": "class; shift; team"
+ },
  "word|現代": {
   "pinyin": "xiàn dài",
   "zhuyin": "ㄒㄧㄢˋ ㄉㄞˋ",
   "gloss": "modern times"
+ },
+ "word|球": {
+  "gloss": "ball"
  },
  "word|瓶": {
   "senses": [
    "vase",
    "pitcher",
    "classifier for wine and liquids"
-  ]
+  ],
+  "gloss": "bottle; a bottle of"
  },
  "word|甜": {
   "senses": [
    "(fig.) pleasant; endearing; lovely"
-  ]
+  ],
+  "gloss": "sweet"
+ },
+ "word|生": {
+  "gloss": "to be born; to grow; raw; life"
  },
  "word|生意": {
   "pinyin": "shēng yi",
@@ -21626,7 +22563,7 @@
   "gloss": "business"
  },
  "word|用": {
-  "gloss": "to use; to make use of; to employ",
+  "gloss": "to use; with",
   "senses": [
    "(coverb) with; using",
    "to need; to have to (usu. used in the negative or in questions)",
@@ -21663,6 +22600,9 @@
    "farm"
   ]
  },
+ "word|由": {
+  "gloss": "from; by; because of"
+ },
  "word|甲": {
   "senses": [
    "(used for an unspecified person or thing)",
@@ -21675,7 +22615,8 @@
  "word|男": {
   "senses": [
    "baron, the lowest of the five ranks of nobility 五等爵位[wu3 deng3 jue2 wei4]"
-  ]
+  ],
+  "gloss": "man; male"
  },
  "word|畝": {
   "gloss": "mu, Chinese unit of area equal to 1",
@@ -21692,13 +22633,16 @@
   ]
  },
  "word|畫": {
-  "gloss": "to draw; to paint",
+  "gloss": "to draw; to paint; painting",
   "senses": [
    "picture; painting",
    "to draw (a line) (variant of 劃|划[hua4])",
    "stroke of a Chinese character (variant of 劃|划[hua4])",
    "(calligraphy) horizontal stroke (variant of 劃|划[hua4])"
   ]
+ },
+ "word|當": {
+  "gloss": "to serve as; to be; when"
  },
  "word|當天": {
   "pinyin": "dāng tiān",
@@ -21718,6 +22662,9 @@
    "to love dearly"
   ]
  },
+ "word|病": {
+  "gloss": "illness; sick"
+ },
  "word|痕跡": {
   "pinyin": "hén jī",
   "zhuyin": "ㄏㄣˊ ㄐㄧ"
@@ -21728,7 +22675,8 @@
    "sorrow",
    "deeply",
    "thoroughly"
-  ]
+  ],
+  "gloss": "pain; to hurt; to ache"
  },
  "word|痰": {
   "senses": [
@@ -21747,7 +22695,8 @@
    "(of clothing) tight",
    "(of meat) lean",
    "(of land) unproductive"
-  ]
+  ],
+  "gloss": "thin; slim"
  },
  "word|癢": {
   "senses": [
@@ -21763,16 +22712,23 @@
    "to press down with the foot"
   ]
  },
+ "word|發": {
+  "gloss": "to send out; to issue; to develop"
+ },
+ "word|白": {
+  "gloss": "white; plain; in vain"
+ },
  "word|百": {
   "pinyin": "bǎi",
   "zhuyin": "ㄅㄞˇ",
   "senses": [
    "numerous",
    "all kinds of"
-  ]
+  ],
+  "gloss": "hundred"
  },
  "word|的": {
-  "gloss": "of; ~'s (possessive particle)",
+  "gloss": "(particle) 's; of; -ly",
   "senses": [
    "(used after an attribute when it modifies a noun)",
    "(used at the end of a declarative sentence for emphasis)",
@@ -21783,7 +22739,8 @@
   "senses": [
    "each and every",
    "in all cases"
-  ]
+  ],
+  "gloss": "all (formal)"
  },
  "word|皺": {
   "senses": [
@@ -21805,6 +22762,9 @@
    "exhausted"
   ]
  },
+ "word|盤": {
+  "gloss": "plate; dish; tray"
+ },
  "word|目擊": {
   "pinyin": "mù jí",
   "zhuyin": "ㄇㄨˋ ㄐㄧˊ"
@@ -21815,6 +22775,9 @@
    "to stare at",
    "to gaze at"
   ]
+ },
+ "word|直": {
+  "gloss": "straight; directly; all along"
  },
  "word|省": {
   "gloss": "to save; to economize; to be frugal",
@@ -21830,7 +22793,7 @@
   "zhuyin": "ㄇㄟˊ ㄇㄠˊ"
  },
  "word|看": {
-  "gloss": "to look at; to see",
+  "gloss": "to look at; to watch; to read",
   "senses": [
    "to watch (a movie, game etc); to read (a book, newspaper etc)",
    "to observe; to assess",
@@ -21858,7 +22821,11 @@
    "real",
    "true",
    "genuine"
-  ]
+  ],
+  "gloss": "really; true; real"
+ },
+ "word|眼": {
+  "gloss": "eye"
  },
  "word|眼睛": {
   "pinyin": "yǎn jīng",
@@ -21866,6 +22833,9 @@
  },
  "word|睜": {
   "senses": []
+ },
+ "word|睡": {
+  "gloss": "to sleep"
  },
  "word|瞎": {
   "senses": [
@@ -21902,14 +22872,15 @@
    "to lack",
    "weak point",
    "fault"
-  ]
+  ],
+  "gloss": "short"
  },
  "word|短暫": {
   "pinyin": "duǎn zhàn",
   "zhuyin": "ㄉㄨㄢˇ ㄓㄢˋ"
  },
  "word|矮": {
-  "gloss": "(of a person) short",
+  "gloss": "short (not tall)",
   "senses": [
    "(of a wall etc) low",
    "(of rank) inferior (to); lower (than)"
@@ -21978,7 +22949,8 @@
  "word|碗": {
   "senses": [
    "cup"
-  ]
+  ],
+  "gloss": "bowl; a bowl of"
  },
  "word|碰": {
   "senses": [
@@ -22016,7 +22988,8 @@
    "person held for ransom",
    "amateur performance of Chinese opera",
    "classifier for groups, batches, business transactions"
-  ]
+  ],
+  "gloss": "ticket; vote"
  },
  "word|福氣": {
   "pinyin": "fú qì",
@@ -22031,7 +23004,8 @@
   "zhuyin": "ㄨㄢˋ",
   "senses": [
    "a great number"
-  ]
+  ],
+  "gloss": "ten thousand"
  },
  "word|禿": {
   "gloss": "bald (lacking hair or feathers)",
@@ -22040,6 +23014,9 @@
    "blunt (lacking a point)",
    "(of a piece of writing) unsatisfactory; lacking something"
   ]
+ },
+ "word|科": {
+  "gloss": "subject; field; department"
  },
  "word|秒": {
   "senses": [
@@ -22075,14 +23052,15 @@
    "kind",
    "type",
    "classifier for types, kinds, sorts"
-  ]
+  ],
+  "gloss": "kind; type; measure word: kinds"
  },
  "word|種子": {
   "pinyin": "zhǒng zǐ",
   "zhuyin": "ㄓㄨㄥˇ ㄗˇ"
  },
  "word|稱": {
-  "gloss": "to weigh",
+  "gloss": "to call; to name; to weigh",
   "senses": [
    "to state",
    "to name",
@@ -22100,7 +23078,7 @@
   "zhuyin": "ㄐㄧㄡˋ ㄐㄧㄥˋ"
  },
  "word|穿": {
-  "gloss": "to bore through; to pierce; to perforate",
+  "gloss": "to wear; to put on",
   "senses": [
    "to go through (e.g. a tunnel); to cross (e.g. a street)",
    "to thread; to string together",
@@ -22156,7 +23134,7 @@
   ]
  },
  "word|站": {
-  "gloss": "to stand",
+  "gloss": "to stand; station; stop",
   "senses": [
    "to stop; to halt",
    "to support; to side with (sb or sth)",
@@ -22198,7 +23176,7 @@
   ]
  },
  "word|第": {
-  "gloss": "(prefix indicating ordinal number, as in 第六[di4 liu4] \"sixth\")",
+  "gloss": "(ordinal prefix) No.; -th",
   "senses": [
    "grades in which successful candidates in the imperial examinations were placed",
    "but; however",
@@ -22206,7 +23184,7 @@
   ]
  },
  "word|筆": {
-  "gloss": "writing brush",
+  "gloss": "pen; measure word: sums of money",
   "senses": [
    "brushstroke; stroke (in painting or calligraphy)",
    "style of writing; literary manner; technique of brushwork",
@@ -22216,7 +23194,7 @@
   ]
  },
  "word|等": {
-  "gloss": "to wait for; to await",
+  "gloss": "to wait (for); and so on",
   "senses": [
    "by the time; when; till",
    "and so on; etc.; et al.",
@@ -22231,6 +23209,9 @@
  },
  "word|策畫": {
   "gloss": "to plot"
+ },
+ "word|算": {
+  "gloss": "to calculate; to count as"
  },
  "word|箭": {
   "senses": []
@@ -22250,6 +23231,9 @@
   "pinyin": "qiān shù",
   "zhuyin": "ㄑㄧㄢ ㄕㄨˋ"
  },
+ "word|籃": {
+  "gloss": "basket"
+ },
  "word|籠罩": {
   "pinyin": "lóng zhào",
   "zhuyin": "ㄌㄨㄥˊ ㄓㄠˋ"
@@ -22257,7 +23241,7 @@
  "word|米": {
   "pinyin": "mǐ",
   "zhuyin": "ㄇㄧˇ",
-  "gloss": "uncooked rice",
+  "gloss": "rice (uncooked); meter",
   "senses": [
    "meter (unit of length)",
    "(slang) Chinese yuan"
@@ -22313,7 +23297,7 @@
   "zhuyin": "ㄌㄧㄤˊ ㄕˊ"
  },
  "word|約": {
-  "gloss": "to make an appointment",
+  "gloss": "to arrange (to meet); about",
   "senses": [
    "to invite",
    "approximately",
@@ -22322,6 +23306,9 @@
    "to economize"
   ]
  },
+ "word|紅": {
+  "gloss": "red; popular"
+ },
  "word|紊亂": {
   "pinyin": "wèn luàn",
   "zhuyin": "ㄨㄣˋ ㄌㄨㄢˋ"
@@ -22329,7 +23316,11 @@
  "word|紙": {
   "senses": [
    "classifier for documents, letters etc"
-  ]
+  ],
+  "gloss": "paper"
+ },
+ "word|級": {
+  "gloss": "level; grade; rank"
  },
  "word|素質": {
   "pinyin": "sù zhí",
@@ -22366,6 +23357,9 @@
   "pinyin": "zhōng jiù",
   "zhuyin": "ㄓㄨㄥ ㄐㄧㄡˋ"
  },
+ "word|結": {
+  "gloss": "to tie; knot; to end"
+ },
  "word|結實": {
   "pinyin": "jié shí",
   "zhuyin": "ㄐㄧㄝˊ ㄕˊ"
@@ -22381,7 +23375,8 @@
    "to give",
    "to allow",
    "to do sth (for sb)"
-  ]
+  ],
+  "gloss": "to give; for; to"
  },
  "word|絲": {
   "senses": [
@@ -22399,6 +23394,15 @@
   "pinyin": "zòng hé",
   "zhuyin": "ㄗㄨㄥˋ ㄏㄜˊ"
  },
+ "word|綠": {
+  "gloss": "green"
+ },
+ "word|網": {
+  "gloss": "net; web; internet"
+ },
+ "word|緊": {
+  "gloss": "tight; tense; urgent"
+ },
  "word|線": {
   "senses": [
    "string",
@@ -22415,6 +23419,9 @@
    "to arrange",
    "to edit"
   ]
+ },
+ "word|練": {
+  "gloss": "to practice; to train"
  },
  "word|縫": {
   "senses": [
@@ -22474,6 +23481,9 @@
   "gloss": "sheep; goat",
   "senses": []
  },
+ "word|美": {
+  "gloss": "beautiful; America"
+ },
  "word|美洲": {
   "pinyin": "měi zhōu",
   "zhuyin": "ㄇㄟˇ ㄓㄡ"
@@ -22482,7 +23492,8 @@
   "senses": [
    "crowd",
    "flock, herd, pack etc"
-  ]
+  ],
+  "gloss": "group; crowd; measure word: groups"
  },
  "word|翹": {
   "pinyin": "qiáo",
@@ -22499,6 +23510,9 @@
    "to translate",
    "to decode"
   ]
+ },
+ "word|老": {
+  "gloss": "old; always; (familiar prefix)"
  },
  "word|老人家": {
   "pinyin": "lǎo rén jia",
@@ -22517,6 +23531,12 @@
   "zhuyin": "ㄌㄠˇ ㄅㄢˇ",
   "gloss": "boss; proprietor"
  },
+ "word|考": {
+  "gloss": "to take a test; to test"
+ },
+ "word|而": {
+  "gloss": "and; but; and yet"
+ },
  "word|耍": {
   "pinyin": "shuǎ",
   "zhuyin": "ㄕㄨㄚˇ",
@@ -22534,6 +23554,9 @@
    "news",
    "to delay"
   ]
+ },
+ "word|耳": {
+  "gloss": "ear"
  },
  "word|耳朵": {
   "pinyin": "ěr duǒ",
@@ -22565,7 +23588,7 @@
   "pinyin": "tīng",
   "zhuyin": "ㄊㄧㄥ",
   "mainlandPr": null,
-  "gloss": "to listen to; to hear",
+  "gloss": "to listen; to hear",
   "senses": [
    "to heed; to obey",
    "a can (loanword from English \"tin\")",
@@ -22581,7 +23604,8 @@
    "(of a fruit) squashy",
    "(of a person) flabby",
    "irresolute"
-  ]
+  ],
+  "gloss": "meat"
  },
  "word|肝": {
   "senses": [
@@ -22621,7 +23645,7 @@
   ]
  },
  "word|胖": {
-  "gloss": "fat",
+  "gloss": "fat; chubby",
   "senses": [
    "plump"
   ]
@@ -22638,7 +23662,8 @@
    "might possibly",
    "ability",
    "(physics) energy"
-  ]
+  ],
+  "gloss": "can; to be able to"
  },
  "word|脫": {
   "senses": [
@@ -22661,16 +23686,23 @@
    "swollen"
   ]
  },
+ "word|腳": {
+  "gloss": "foot; leg"
+ },
  "word|腿": {
   "senses": []
  },
  "word|臉": {
-  "senses": []
+  "senses": [],
+  "gloss": "face"
  },
  "word|臉譜": {
   "pinyin": "liǎn pǔ",
   "zhuyin": "ㄌㄧㄢˇ ㄆㄨˇ",
   "gloss": "types of facial makeup in operas"
+ },
+ "word|自": {
+  "gloss": "self; from"
  },
  "word|自在": {
   "pinyin": "zì zài",
@@ -22685,8 +23717,11 @@
    "terrible"
   ]
  },
+ "word|至": {
+  "gloss": "to; until; to arrive"
+ },
  "word|與": {
-  "gloss": "(formal) and",
+  "gloss": "and; with (formal)",
   "senses": [
    "(formal) with; from (marking the other participant in an interaction, comparison, or contrast, e.g. 與他握手|与他握手[yu3 ta1 wo4 shou3] \"shake hands with him\", 與去年不同|与去年不同[yu3 qu4 nian2 bu4 tong2] \"different from last year\")",
    "to give; to grant; to bestow"
@@ -22724,10 +23759,14 @@
   "senses": [
    "vessel",
    "ship"
-  ]
+  ],
+  "gloss": "boat; ship"
  },
  "word|艘": {
   "senses": []
+ },
+ "word|色": {
+  "gloss": "color"
  },
  "word|花": {
   "pinyin": "huā",
@@ -22738,7 +23777,8 @@
    "florid",
    "to spend (money, time)",
    "lecherous"
-  ]
+  ],
+  "gloss": "flower; to spend"
  },
  "word|芽": {
   "senses": [
@@ -22748,7 +23788,8 @@
  "word|茶": {
   "senses": [
    "tea plant"
-  ]
+  ],
+  "gloss": "tea"
  },
  "word|草": {
   "senses": [
@@ -22760,7 +23801,7 @@
   ]
  },
  "word|菜": {
-  "gloss": "vegetable; greens",
+  "gloss": "dish (of food); vegetable",
   "senses": [
    "dish (of food)",
    "(of one's skills etc) weak; poor",
@@ -22788,9 +23829,9 @@
   "zhuyin": "ㄨㄟ ㄙㄨㄛ"
  },
  "word|著": {
-  "pinyin": "zhù",
-  "zhuyin": "ㄓㄨˋ",
-  "gloss": "to make known",
+  "pinyin": "zhe",
+  "zhuyin": "˙ㄓㄜ",
+  "gloss": "(particle) -ing; ongoing state",
   "senses": [
    "to show",
    "to prove",
@@ -22857,7 +23898,8 @@
    "drug",
    "substance used for a specific purpose (e.g. poisoning, explosion, fermenting)",
    "to poison"
-  ]
+  ],
+  "gloss": "medicine; drug"
  },
  "word|藩籬": {
   "pinyin": "fán lí",
@@ -22870,8 +23912,11 @@
  "word|虎": {
   "senses": []
  },
+ "word|處": {
+  "gloss": "place; department; office"
+ },
  "word|號": {
-  "gloss": "to call out; to command",
+  "gloss": "number; day of the month; size",
   "senses": [
    "bugle; trumpet",
    "signal; bugle call (e.g. 起床號|起床号[qi3 chuang2 hao4])",
@@ -22890,7 +23935,8 @@
   "zhuyin": "ㄉㄢˋ",
   "senses": [
    "oval-shaped thing"
-  ]
+  ],
+  "gloss": "egg"
  },
  "word|蛋白質": {
   "pinyin": "dàn bái zhí",
@@ -22936,12 +23982,16 @@
   "pinyin": "xiě jī",
   "zhuyin": "ㄒㄧㄝˇ ㄐㄧ"
  },
+ "word|行": {
+  "gloss": "OK; all right; capable; to go"
+ },
  "word|行李": {
   "pinyin": "xíng lǐ",
   "zhuyin": "ㄒㄧㄥˊ ㄌㄧˇ"
  },
  "word|街": {
-  "senses": []
+  "senses": [],
+  "gloss": "street"
  },
  "word|衝": {
   "senses": [
@@ -22962,13 +24012,17 @@
   "pinyin": "yī fú",
   "zhuyin": "ㄧ ㄈㄨˊ"
  },
+ "word|表": {
+  "gloss": "form; chart; to show"
+ },
  "word|被": {
   "senses": [
    "to cover (with)",
    "to suffer (a misfortune)",
    "used to indicate passive voice (placed before the doer of the action like \"by\" in English passive-voice sentences, or, if the doer is not mentioned, before the verb)",
    "(since c. 2009) (sarcastic or jocular) used to indicate that the following word should be regarded as being in air quotes (as in 被旅遊|被旅游[bei4 lu : 3 you2] to \"go on a trip\")"
-  ]
+  ],
+  "gloss": "(marks the passive) by"
  },
  "word|裂": {
   "senses": [
@@ -22998,6 +24052,9 @@
    "to play a role"
   ]
  },
+ "word|裡": {
+  "gloss": "inside; in"
+ },
  "word|複習": {
   "gloss": "to review"
  },
@@ -23005,12 +24062,15 @@
   "pinyin": "xí jí",
   "zhuyin": "ㄒㄧˊ ㄐㄧˊ"
  },
+ "word|西": {
+  "gloss": "west"
+ },
  "word|西洋": {
   "pinyin": "xī yáng",
   "zhuyin": "ㄒㄧ ㄧㄤˊ"
  },
  "word|要": {
-  "gloss": "to want; to need; to ask for",
+  "gloss": "to want; to need; will; must",
   "senses": [
    "will; shall; about to",
    "need to; should",
@@ -23025,6 +24085,9 @@
  "word|要是": {
   "pinyin": "yào shì",
   "zhuyin": "ㄧㄠˋ ㄕˋ"
+ },
+ "word|見": {
+  "gloss": "to see; to meet"
  },
  "word|見識": {
   "pinyin": "jiàn shì",
@@ -23050,8 +24113,14 @@
    "to order"
   ]
  },
+ "word|計": {
+  "gloss": "to calculate; plan; meter"
+ },
  "word|計畫": {
   "gloss": "plan"
+ },
+ "word|記": {
+  "gloss": "to remember; to record"
  },
  "word|記性": {
   "pinyin": "jì xìng",
@@ -23067,6 +24136,9 @@
    "a form of lyric poetry, flourishing in the Song dynasty 宋朝[Song4 chao2]"
   ]
  },
+ "word|試": {
+  "gloss": "to try; to test"
+ },
  "word|詩": {
   "pinyin": "shī",
   "zhuyin": "ㄕ",
@@ -23075,12 +24147,24 @@
    "verse"
   ]
  },
+ "word|話": {
+  "gloss": "speech; words; what is said"
+ },
+ "word|該": {
+  "gloss": "should; ought to"
+ },
+ "word|認": {
+  "gloss": "to recognize; to admit"
+ },
  "word|認識": {
   "pinyin": "rèn shì",
   "zhuyin": "ㄖㄣˋ ㄕˋ"
  },
+ "word|語": {
+  "gloss": "language; speech"
+ },
  "word|說": {
-  "gloss": "to speak; to talk; to say",
+  "gloss": "to say; to speak; to talk",
   "senses": [
    "to explain; to comment",
    "to scold; to tell off",
@@ -23092,7 +24176,11 @@
   "zhuyin": "ㄕㄨㄛ ㄅㄨˋ ㄉㄧㄥˋ"
  },
  "word|誰": {
-  "senses": []
+  "senses": [],
+  "gloss": "who"
+ },
+ "word|課": {
+  "gloss": "class; lesson; subject"
  },
  "word|談": {
   "pinyin": "tán",
@@ -23102,10 +24190,11 @@
    "to converse",
    "to chat",
    "to discuss"
-  ]
+  ],
+  "gloss": "to talk; to discuss"
  },
  "word|請": {
-  "gloss": "to ask",
+  "gloss": "please; to invite; to ask",
   "senses": [
    "to invite",
    "please (do sth)",
@@ -23127,7 +24216,8 @@
    "to emphasize",
    "to be particular about",
    "as far as sth is concerned"
-  ]
+  ],
+  "gloss": "to speak; to say; to tell"
  },
  "word|講究": {
   "pinyin": "jiǎng jiù",
@@ -23138,7 +24228,7 @@
   "zhuyin": "ㄏㄨˋ ㄕˋ"
  },
  "word|讀": {
-  "gloss": "to read out; to read aloud",
+  "gloss": "to read; to study",
   "senses": [
    "to read",
    "to attend (school); to study (a subject in school)",
@@ -23151,7 +24241,8 @@
    "to transform",
    "to vary",
    "rebellion"
-  ]
+  ],
+  "gloss": "to change; to become"
  },
  "word|讓": {
   "senses": [
@@ -23160,7 +24251,8 @@
    "to have sb do sth",
    "to make sb (feel sad etc)",
    "by (indicates the agent in a passive clause, like 被[bei4])"
-  ]
+  ],
+  "gloss": "to let; to make (sb do)"
  },
  "word|豆腐": {
   "pinyin": "dòu fǔ",
@@ -23176,7 +24268,8 @@
   "senses": [
    "to hide oneself",
    "(loanword) (coll.) modem"
-  ]
+  ],
+  "gloss": "cat"
  },
  "word|貪": {
   "senses": [
@@ -23192,7 +24285,8 @@
    "highly valued; precious",
    "noble; of high rank",
    "(prefix) (honorific) your"
-  ]
+  ],
+  "gloss": "expensive; noble; your (polite)"
  },
  "word|貶": {
   "senses": [
@@ -23206,7 +24300,8 @@
  "word|買": {
   "senses": [
    "to purchase"
-  ]
+  ],
+  "gloss": "to buy"
  },
  "word|資源": {
   "pinyin": "zī yuán",
@@ -23229,7 +24324,8 @@
    "to betray",
    "to spare no effort",
    "to show off or flaunt"
-  ]
+  ],
+  "gloss": "to sell"
  },
  "word|賤": {
   "senses": [
@@ -23255,7 +24351,8 @@
   "senses": [
    "to win",
    "to profit"
-  ]
+  ],
+  "gloss": "to win"
  },
  "word|走": {
   "senses": [
@@ -23264,13 +24361,17 @@
    "to move (of vehicle)",
    "to visit",
    "to leave"
-  ]
+  ],
+  "gloss": "to walk; to leave; to go"
  },
  "word|赴": {
   "senses": [
    "to visit (e.g. another country)",
    "to attend (a banquet etc)"
   ]
+ },
+ "word|起": {
+  "gloss": "to rise; to get up; to start"
  },
  "word|起來": {
   "pinyin": "qǐ lái",
@@ -23289,7 +24390,7 @@
  "word|越": {
   "pinyin": "yuè",
   "zhuyin": "ㄩㄝˋ",
-  "gloss": "to exceed",
+  "gloss": "the more...the more; to cross",
   "senses": [
    "to climb over",
    "to surpass",
@@ -23347,7 +24448,8 @@
    "(of a woman) to marry sb",
    "with",
    "compared with"
-  ]
+  ],
+  "gloss": "with; and; to follow"
  },
  "word|跨": {
   "senses": [
@@ -23367,7 +24469,8 @@
    "route",
    "line (bus etc)",
    "sort; kind"
-  ]
+  ],
+  "gloss": "road; way; route"
  },
  "word|跳": {
   "senses": [
@@ -23377,11 +24480,15 @@
    "to palpitate"
   ]
  },
+ "word|踏": {
+  "gloss": "to step on; to tread"
+ },
  "word|踢": {
   "senses": [
    "to play (e.g. soccer)",
    "(slang) butch (in a lesbian relationship)"
-  ]
+  ],
+  "gloss": "to kick"
  },
  "word|踩": {
   "senses": [
@@ -23397,6 +24504,9 @@
    "to squat",
    "to stay (somewhere)"
   ]
+ },
+ "word|身": {
+  "gloss": "body"
  },
  "word|身上": {
   "pinyin": "shēn shàng",
@@ -23415,7 +24525,7 @@
   ]
  },
  "word|車": {
-  "gloss": "car",
+  "gloss": "car; vehicle",
   "senses": [
    "vehicle",
    "machine",
@@ -23428,11 +24538,14 @@
    "flexible"
   ]
  },
+ "word|輕": {
+  "gloss": "light (not heavy); gentle"
+ },
  "word|輛": {
   "senses": []
  },
  "word|輸": {
-  "gloss": "to lose; to be beaten",
+  "gloss": "to lose; to transport",
   "senses": [
    "to transport",
    "to donate; to contribute",
@@ -23462,6 +24575,9 @@
    "to burn"
   ]
  },
+ "word|辦": {
+  "gloss": "to do; to handle"
+ },
  "word|辨識": {
   "pinyin": "biàn shì",
   "zhuyin": "ㄅㄧㄢˋ ㄕˋ"
@@ -23472,6 +24588,9 @@
    "to argue",
    "to discuss"
   ]
+ },
+ "word|近": {
+  "gloss": "near; close"
  },
  "word|迴": {
   "senses": [
@@ -23492,7 +24611,7 @@
   "zhuyin": "ㄓㄨㄟ ㄐㄧㄡˋ"
  },
  "word|送": {
-  "gloss": "to send; to deliver; to transmit",
+  "gloss": "to give (a gift); to deliver",
   "senses": [
    "to give (as a present)",
    "to see (sb) off",
@@ -23523,7 +24642,7 @@
   ]
  },
  "word|這": {
-  "gloss": "(pronoun) this; these",
+  "gloss": "this; these",
   "senses": [
    "this; the (followed by a noun)",
    "this; these (followed by a classifier) (in this sense, commonly pr. [zhei4], esp. in Beijing)"
@@ -23558,10 +24677,17 @@
    "continuously",
    "in succession",
    "including"
-  ]
+  ],
+  "gloss": "even; to link; in a row"
  },
  "word|連結": {
   "gloss": "(Tw) link (on a website); hyperlink"
+ },
+ "word|週": {
+  "gloss": "week; cycle"
+ },
+ "word|進": {
+  "gloss": "to enter; to go in"
  },
  "word|逼": {
   "gloss": "to force (sb to do sth)",
@@ -23594,11 +24720,15 @@
    "to celebrate (a holiday)",
    "to live",
    "to get along"
-  ]
+  ],
+  "gloss": "to pass; to cross; have ever (done)"
  },
  "word|過期": {
   "pinyin": "guò qí",
   "zhuyin": "ㄍㄨㄛˋ ㄑㄧˊ"
+ },
+ "word|道": {
+  "gloss": "way; road; measure word: dishes"
  },
  "word|道理": {
   "pinyin": "dào lǐ",
@@ -23616,7 +24746,8 @@
    "remote",
    "(intensifier in a comparison) by far",
    "much (lower etc)"
-  ]
+  ],
+  "gloss": "far"
  },
  "word|遮": {
   "senses": [
@@ -23637,7 +24768,8 @@
    "to pick",
    "to select",
    "to elect"
-  ]
+  ],
+  "gloss": "to choose; to elect"
  },
  "word|邁": {
   "gloss": "to step; to stride",
@@ -23646,16 +24778,22 @@
    "(loanword) mile (esp. in expressions of vehicle speed)"
   ]
  },
+ "word|還": {
+  "gloss": "still; also; even more"
+ },
  "word|還是": {
   "pinyin": "hái shì",
   "zhuyin": "ㄏㄞˊ ㄕˋ"
+ },
+ "word|邊": {
+  "gloss": "side; edge"
  },
  "word|邏輯": {
   "pinyin": "luó jí",
   "zhuyin": "ㄌㄨㄛˊ ㄐㄧˊ"
  },
  "word|那": {
-  "gloss": "(specifier) that; the",
+  "gloss": "that; those; then",
   "senses": [
    "(pronoun) that (referring to persons, things or situations)",
    "then (in that case)"
@@ -23670,6 +24808,9 @@
   "zhuyin": "ㄐㄧㄠ ㄑㄩ",
   "gloss": "suburban district; outskirts; suburbs"
  },
+ "word|部": {
+  "gloss": "part; department; measure word: films"
+ },
  "word|部署": {
   "pinyin": "bù shù",
   "zhuyin": "ㄅㄨˋ ㄕㄨˋ"
@@ -23678,7 +24819,7 @@
   "gloss": "postman; mailman (dated in mainland China)"
  },
  "word|都": {
-  "gloss": "all; both; entirely",
+  "gloss": "all; both; already",
   "senses": [
    "(used for emphasis) even",
    "already",
@@ -23703,7 +24844,8 @@
    "liquor",
    "spirits",
    "alcoholic beverage"
-  ]
+  ],
+  "gloss": "alcohol; wine; liquor"
  },
  "word|酸": {
   "senses": [
@@ -23736,6 +24878,12 @@
    "disgraceful"
   ]
  },
+ "word|醫": {
+  "gloss": "medicine; doctor; to cure"
+ },
+ "word|重": {
+  "gloss": "heavy; important"
+ },
  "word|釘": {
   "gloss": "to join things together by fixing them in place at one or more points",
   "senses": [
@@ -23758,6 +24906,9 @@
  "word|鈾": {
   "senses": []
  },
+ "word|銀": {
+  "gloss": "silver"
+ },
  "word|銅": {
   "senses": []
  },
@@ -23776,7 +24927,8 @@
   "senses": [
    "money",
    "unit of weight, one tenth of a tael 兩|两[liang3]"
-  ]
+  ],
+  "gloss": "money"
  },
  "word|錫": {
   "senses": [
@@ -23786,7 +24938,7 @@
   ]
  },
  "word|錯": {
-  "gloss": "mistake",
+  "gloss": "wrong; mistake",
   "senses": [
    "wrong",
    "bad",
@@ -23804,6 +24956,12 @@
   "senses": [
    "a lock"
   ]
+ },
+ "word|鐘": {
+  "gloss": "clock; bell"
+ },
+ "word|鐵": {
+  "gloss": "iron (metal)"
  },
  "word|鑲": {
   "senses": [
@@ -23843,7 +25001,7 @@
  "word|門": {
   "pinyin": "mén",
   "zhuyin": "ㄇㄣˊ",
-  "gloss": "gate; door; doorway; gateway; opening",
+  "gloss": "door; gate",
   "senses": [
    "valve; switch; other door-like or gate-like structure",
    "way to do sth; knack; method; approach",
@@ -23870,12 +25028,18 @@
    "to obstruct"
   ]
  },
+ "word|開": {
+  "gloss": "to open; to drive; to turn on"
+ },
  "word|閒": {
   "gloss": "idle",
   "senses": [
    "unoccupied",
    "leisure"
   ]
+ },
+ "word|間": {
+  "gloss": "between; measure word: rooms"
  },
  "word|闖": {
   "senses": [
@@ -23884,6 +25048,9 @@
    "to break through",
    "to temper oneself (through battling hardships)"
   ]
+ },
+ "word|關": {
+  "gloss": "to close; to turn off; relation"
  },
  "word|關係": {
   "pinyin": "guān xì",
@@ -23911,6 +25078,9 @@
    "short period of time"
   ]
  },
+ "word|除": {
+  "gloss": "except; to remove; to divide"
+ },
  "word|除夕": {
   "pinyin": "chú xì",
   "zhuyin": "ㄔㄨˊ ㄒㄧˋ"
@@ -23933,7 +25103,8 @@
   ]
  },
  "word|隻": {
-  "senses": []
+  "senses": [],
+  "gloss": "measure word: animals; one of a pair"
  },
  "word|集": {
   "senses": [
@@ -23956,13 +25127,15 @@
    "pair",
    "both",
    "even (number)"
-  ]
+  ],
+  "gloss": "pair; double; a pair of"
  },
  "word|雞": {
   "senses": [
    "chicken",
    "(slang) prostitute"
-  ]
+  ],
+  "gloss": "chicken"
  },
  "word|離": {
   "pinyin": "lí",
@@ -23973,7 +25146,8 @@
    "(in giving distances) from",
    "without (sth)",
    "independent of"
-  ]
+  ],
+  "gloss": "away from; to leave"
  },
  "word|難": {
   "senses": [
@@ -23981,7 +25155,14 @@
    "difficulty",
    "difficult",
    "not good"
-  ]
+  ],
+  "gloss": "difficult; hard"
+ },
+ "word|雨": {
+  "gloss": "rain"
+ },
+ "word|雪": {
+  "gloss": "snow"
  },
  "word|雲": {
   "pinyin": "yún",
@@ -23995,7 +25176,8 @@
    "fractional",
    "fragmentary",
    "odd (of numbers)"
-  ]
+  ],
+  "gloss": "zero"
  },
  "word|雷": {
   "pinyin": "léi",
@@ -24006,6 +25188,9 @@
    "(Tw) (coll.) spoiler",
    "(Tw) (coll.) to reveal plot details to (sb)"
   ]
+ },
+ "word|電": {
+  "gloss": "electricity; electric"
  },
  "word|霜": {
   "senses": [
@@ -24019,9 +25204,21 @@
    "mist"
   ]
  },
+ "word|靜": {
+  "gloss": "quiet; still; calm"
+ },
+ "word|非": {
+  "gloss": "not; non-; un-"
+ },
  "word|非洲": {
   "pinyin": "fēi zhōu",
   "zhuyin": "ㄈㄟ ㄓㄡ"
+ },
+ "word|靠": {
+  "gloss": "to lean on; to rely on; near"
+ },
+ "word|面": {
+  "gloss": "face; side; surface"
  },
  "word|靴": {
   "senses": []
@@ -24053,7 +25250,8 @@
    "term (in a mathematical formula)",
    "sum (of money)",
    "classifier for principles, items, clauses, tasks, research projects etc"
-  ]
+  ],
+  "gloss": "item; measure word: items, tasks"
  },
  "word|頓": {
   "senses": [
@@ -24083,17 +25281,22 @@
    "end",
    "beginning or end",
    "a stub"
-  ]
+  ],
+  "gloss": "head; top"
  },
  "word|頭髮": {
   "pinyin": "tóu fǎ",
   "zhuyin": "ㄊㄡˊ ㄈㄚˇ"
  },
  "word|顆": {
-  "senses": []
+  "senses": [],
+  "gloss": "measure word: small round things"
+ },
+ "word|題": {
+  "gloss": "question; topic; title"
  },
  "word|類": {
-  "gloss": "kind; type; class; category",
+  "gloss": "kind; type; category",
   "senses": [
    "(classifier) kind; type",
    "to resemble; to be similar to"
@@ -24109,7 +25312,8 @@
    "style",
    "custom",
    "manner"
-  ]
+  ],
+  "gloss": "wind"
  },
  "word|飄": {
   "gloss": "to float (in the air); to flutter; to waft",
@@ -24118,8 +25322,11 @@
    "weak; shaky; wobbly"
   ]
  },
+ "word|飛": {
+  "gloss": "to fly"
+ },
  "word|飯": {
-  "gloss": "cooked rice",
+  "gloss": "(cooked) rice; meal",
   "senses": [
    "meal",
    "(loanword) fan",
@@ -24130,6 +25337,9 @@
   "senses": [
    "satisfied"
   ]
+ },
+ "word|餐": {
+  "gloss": "meal; to eat"
  },
  "word|餓": {
   "gloss": "hungry",
@@ -24159,7 +25369,11 @@
    "chief",
    "first (occasion, thing etc)",
    "classifier for poems, songs etc"
-  ]
+  ],
+  "gloss": "measure word: songs, poems; head"
+ },
+ "word|香": {
+  "gloss": "fragrant; nice-smelling"
  },
  "word|馬": {
   "pinyin": "mǎ",
@@ -24167,7 +25381,8 @@
   "senses": [
    "horse or cavalry piece in Chinese chess",
    "knight in Western chess"
-  ]
+  ],
+  "gloss": "horse"
  },
  "word|馬虎": {
   "pinyin": "mǎ hū",
@@ -24180,7 +25395,7 @@
   ]
  },
  "word|騎": {
-  "gloss": "to sit astride",
+  "gloss": "to ride (bike, horse)",
   "senses": [
    "to ride (a horse, bike etc)",
    "classifier for saddle horses"
@@ -24198,6 +25413,9 @@
  "word|體質": {
   "pinyin": "tǐ zhí",
   "zhuyin": "ㄊㄧˇ ㄓˊ"
+ },
+ "word|高": {
+  "gloss": "tall; high"
  },
  "word|高明": {
   "pinyin": "gāo míng",
@@ -24219,7 +25437,8 @@
  "word|魚": {
   "pinyin": "yú",
   "zhuyin": "ㄩˊ",
-  "senses": []
+  "senses": [],
+  "gloss": "fish"
  },
  "word|鮮血": {
   "pinyin": "xiān xiě",
@@ -24262,17 +25481,24 @@
    "(of food) soft (not crunchy)",
    "(slang) (of a person) ineffectual",
    "spineless"
-  ]
+  ],
+  "gloss": "noodles; flour"
  },
  "word|麻煩": {
   "pinyin": "má fán",
   "zhuyin": "ㄇㄚˊ ㄈㄢˊ"
+ },
+ "word|黃": {
+  "gloss": "yellow"
  },
  "word|黏": {
   "gloss": "sticky; glutinous",
   "senses": [
    "(Tw) to adhere; to stick on; to glue"
   ]
+ },
+ "word|黑": {
+  "gloss": "black; dark"
  },
  "word|墨": {
   "pinyin": "mò",
@@ -24283,7 +25509,7 @@
   ]
  },
  "word|點": {
-  "gloss": "to touch briefly; to tap",
+  "gloss": "o'clock; dot; a bit; to order",
   "senses": [
    "to mark with a dot; to check off (on a list)",
    "to order (food etc); to select",
