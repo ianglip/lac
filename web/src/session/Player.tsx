@@ -7,9 +7,10 @@ import { stopClip } from "../audio";
 import { CheckBar } from "../components/CheckBar";
 import { DeleteWordsModal, type DeletableWord } from "../components/DeleteWordsModal";
 import { ExerciseView, isCard, replayExercise, type Grade, type Wire } from "../components/exercises";
+import type { SessionResult } from "../nav";
 import { useModalOpen } from "../overlays";
 import { playSfx, preloadSfx } from "../sfx";
-import { useSettings } from "../store";
+import { phoneticsLabel, useSettings } from "../store";
 
 type Status = "active" | "correct" | "wrong";
 
@@ -19,12 +20,15 @@ export function Player({
   onExit,
   onComplete,
 }: {
-  packId: number;
+  /** Stored pack id, or null for a drill pack built on demand. */
+  packId: number | null;
   pack: Pack;
   onExit: () => void;
-  onComplete?: () => void;
+  onComplete?: (result: SessionResult) => void;
 }) {
-  const [queue, setQueue] = useState<number[]>(() => [...pack.exercises.keys()]);
+  // "speak" is retired — archived lessons still contain it, so drop it here.
+  const exercises = useMemo(() => pack.exercises.filter((e) => e.type !== "speak"), [pack]);
+  const [queue, setQueue] = useState<number[]>(() => [...exercises.keys()]);
   const [pos, setPos] = useState(0);
   const [status, setStatus] = useState<Status>("active");
   const [grade, setGrade] = useState<Grade | null>(null);
@@ -45,7 +49,7 @@ export function Player({
   useEffect(() => stopClip, []);
 
   const exIdx = queue[pos];
-  const exercise: Exercise | undefined = exIdx === undefined ? undefined : pack.exercises[exIdx];
+  const exercise: Exercise | undefined = exIdx === undefined ? undefined : exercises[exIdx];
   const card = exercise ? isCard(exercise) : false;
 
   function onWire(w: Wire) {
@@ -79,7 +83,11 @@ export function Player({
     if (pos + 1 >= nextQueue.length) {
       playSfx("complete");
       setResults({ total: stats.current.answered, correct: stats.current.correct });
-      onComplete?.();
+      onComplete?.({
+        total: stats.current.answered,
+        correct: stats.current.correct,
+        ms: Date.now() - startedAt.current,
+      });
       return;
     }
     setPos(pos + 1);
@@ -203,9 +211,9 @@ export function Player({
         <button
           onClick={cyclePhonetics}
           className="rounded-xl border-2 border-line bg-panel px-2.5 py-1 text-sm font-bold"
-          title="Readings: pinyin, or zhuyin with pinyin underneath"
+          title="Readings: pinyin, zhuyin with pinyin underneath, or zhuyin alone once unlocked"
         >
-          {phonetics === "zhuyin" ? "ㄅㄆ+pīn" : "pīn"}
+          {phoneticsLabel(phonetics)}
         </button>
       </header>
       <main className="mx-auto w-full max-w-2xl flex-1 px-5 py-6">

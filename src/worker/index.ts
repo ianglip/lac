@@ -1,32 +1,24 @@
 import { Hono } from "hono";
 import { safeEqual } from "../../shared/auth";
 import { buildKitBytes, collectAudioKeys, type KitHeader } from "../../shared/kit";
-import { Pack } from "../../shared/schemas";
-import { applyReview, initSeen } from "../../shared/srs";
-import { advanceCourse, generateCourseLesson, getCourse, initCourse } from "./course";
-import { generateTopicPack, voiceBatch } from "./generate";
+import { Pack, type ItemData } from "../../shared/schemas";
+import { applyRating, GRADES, initSeen, type Grade } from "../../shared/srs";
+import type { Env } from "./env";
+import { listGlyphs, serveGlyph } from "./glyph";
 import { buildHanziPack, strokeData } from "./hanzi";
-import { buildReviewPack, cleanGloss, reviewSummary } from "./review";
+import { cleanGloss, parseData } from "./lib";
+import { blitz } from "./modes/blitz";
+import { build } from "./modes/build";
+import { grammar } from "./modes/grammar";
+import { lessons } from "./modes/lessons";
+import { origins } from "./modes/origins";
+import { radicals } from "./modes/radicals";
+import { zhuyin } from "./modes/zhuyin";
+import { checkMilestones, getProgress, recordActivity } from "./progress";
+import { buildReviewPack, reviewSummary } from "./review";
 import { withSoundCards } from "./teach";
-import { getOrSynthesize } from "./tts-cache";
 
-export type Env = {
-  DB: D1Database;
-  AUDIO: R2Bucket;
-  ASSETS: Fetcher;
-  ACCESS_TOKEN: string;
-  PIN?: string; // short mobile login PIN (worker secret); exchanges for the session cookie
-  // Provider keys (worker secrets; optional until their phase lands)
-  ANTHROPIC_API_KEY?: string;
-  OPENAI_API_KEY?: string;
-  DASHSCOPE_API_KEY?: string;
-  AZURE_SPEECH_KEY?: string;
-  AZURE_SPEECH_REGION?: string;
-  // Config knobs
-  TTS_PROVIDER?: string;
-  TTS_VOICE?: string;
-  GEN_MODEL?: string;
-};
+export type { Env } from "./env";
 
 const app = new Hono<{ Bindings: Env }>();
 
@@ -103,7 +95,8 @@ app.delete("/api/session", (c) => {
   return c.json({ ok: true });
 });
 
-// Cached TTS audio out of R2. Keys are constrained to the tts/ prefix.
+// Clips synthesized before lac moved to the device voice, out of R2. Keys are
+// constrained to the tts/ prefix.
 app.get("/api/audio/*", async (c) => {
   const key = c.req.path.replace(/^\/api\/audio\//, "");
   if (!key.startsWith("tts/") || key.includes("..")) {
@@ -117,19 +110,6 @@ app.get("/api/audio/*", async (c) => {
       "Cache-Control": "private, max-age=31536000, immutable",
     },
   });
-});
-
-// Synthesize (or fetch cached) speech for a piece of text.
-app.post("/api/tts", async (c) => {
-  const body = (await c.req.json().catch(() => null)) as {
-    text?: string;
-    pace?: "normal" | "slow";
-  } | null;
-  const text = body?.text?.trim();
-  if (!text || text.length > 300) return c.json({ error: "text required (≤300 chars)" }, 400);
-  const pace = body?.pace === "slow" ? "slow" : "normal";
-  const key = await getOrSynthesize(c.env, text, pace);
-  return c.json({ key, url: `/api/audio/${key}` });
 });
 
 // ---------- packs ----------
@@ -166,12 +146,14 @@ async function taught(env: Env, data: string): Promise<unknown> {
   }
 }
 
-// Recent playable lessons (for the Home list + kit prefetch).
-app.get("/api/packs/recent", async (c) => {
+// The archive: lessons the old Claude generator wrote (Course and Topic of the
+// day). Authored lessons live on the lesson path (/api/lessons) instead.
+app.get("/api/packs/archive", async (c) => {
   const rows = await c.env.DB.prepare(
     `SELECT id, kind, title, topic, status, data, created_at FROM packs
-     WHERE kind IN ('lesson','topic') AND status = 'ready'
-     ORDER BY id DESC LIMIT 10`,
+     WHERE kind IN ('lesson','topic') AND COALESCE(topic, '') != 'sounds-primer'
+       AND id NOT IN (SELECT id FROM lessons)
+     ORDER BY id DESC LIMIT 100`,
   ).all<{ id: number; kind: string; title: string; topic: string | null; status: string; data: string; created_at: number }>();
   const out = [];
   for (const r of rows.results) {
@@ -225,7 +207,7 @@ app.get("/api/pack/:id/kit", async (c) => {
   });
 });
 
-// Upsert a pack (used by authoring scripts now, the generator later).
+// Upsert a pack (used by the authoring scripts).
 app.post("/api/pack", async (c) => {
   const body = (await c.req.json().catch(() => null)) as { id?: number; pack?: unknown } | null;
   const parsed = Pack.safeParse(body?.pack);
@@ -260,6 +242,8 @@ app.post("/api/attempts", async (c) => {
     exerciseType?: string;
     itemIds?: number[];
     correct?: boolean;
+    /** Optional finer grade (timed modes); defaults to good / again from `correct`. */
+    grade?: Grade;
     detail?: unknown;
   } | null;
   if (!body?.exerciseType || typeof body.correct !== "boolean") {
@@ -298,7 +282,12 @@ app.post("/api/attempts", async (c) => {
     for (const itemId of itemIds) {
       const prev = prevById.get(itemId) ?? null;
       if (isCard && prev) continue; // re-reading a card doesn't reschedule
-      const next = isCard ? initSeen(now) : applyReview(prev, body.correct, now);
+      const grade: Grade = !body.correct
+        ? "again"
+        : body.grade && GRADES.includes(body.grade) && body.grade !== "again"
+          ? body.grade
+          : "good";
+      const next = isCard ? initSeen(now) : applyRating(prev, grade, now);
       stmts.push(
         c.env.DB.prepare(
           "INSERT INTO mastery (item_id, state, due_at, last_review_at, source) VALUES (?,?,?,unixepoch(),'session') " +
@@ -308,8 +297,20 @@ app.post("/api/attempts", async (c) => {
     }
   }
   await c.env.DB.batch(stmts);
-  return c.json({ ok: true });
+
+  // Streak, XP and splits. Teaching cards are exposure, not work.
+  const isCard = (body.detail as { card?: boolean } | undefined)?.card === true;
+  let milestones: string[] = [];
+  if (!isCard) {
+    await recordActivity(c.env, { xp: body.correct ? 10 : 2, cards: 1, correct: body.correct ? 1 : 0 });
+    if (body.correct && itemIds.length > 0) milestones = await checkMilestones(c.env);
+  }
+  return c.json({ ok: true, milestones });
 });
+
+// ---------- progress ----------
+
+app.get("/api/progress", async (c) => c.json(await getProgress(c.env)));
 
 // ---------- items & reviews ----------
 
@@ -406,10 +407,11 @@ app.get("/api/hanzi/:char", async (c) => strokeData(c.env, c.req.param("char")))
 app.get("/api/char/:char", async (c) => {
   const ch = c.req.param("char");
   const row = await c.env.DB.prepare(
-    "SELECT id, trad, pinyin, zhuyin, gloss FROM items WHERE trad = ? AND kind IN ('char','component') ORDER BY CASE kind WHEN 'char' THEN 0 ELSE 1 END LIMIT 1",
+    "SELECT id, trad, pinyin, zhuyin, gloss, data FROM items WHERE trad = ? AND kind IN ('char','component') ORDER BY CASE kind WHEN 'char' THEN 0 ELSE 1 END LIMIT 1",
   )
     .bind(ch)
-    .first<{ id: number; trad: string; pinyin: string | null; zhuyin: string | null; gloss: string | null }>();
+    .first<{ id: number; trad: string; pinyin: string | null; zhuyin: string | null; gloss: string | null; data: string | null }>();
+  const data = row ? parseData<ItemData>(row) : {};
   const components = row
     ? (
         await c.env.DB.prepare(
@@ -438,8 +440,18 @@ app.get("/api/char/:char", async (c) => {
     gloss: row?.gloss ? cleanGloss(row.gloss) : null,
     components: components.map((k) => ({ ...k, gloss: k.gloss ? cleanGloss(k.gloss) : null })),
     words,
+    simp: data.simp ?? null,
+    radical: data.radical ?? null,
+    strokes: data.strokes ?? null,
+    etym: data.etym ?? null,
+    glyphs: await listGlyphs(c.env, ch),
   });
 });
+
+// One attested ancient form of a character (oracle / bronze / seal), R2-cached.
+app.get("/api/glyph/:char/:form/:n", async (c) =>
+  serveGlyph(c.env, c.req.param("char"), c.req.param("form"), c.req.param("n")),
+);
 
 app.post("/api/hanzi/practice", async (c) => {
   const body = (await c.req.json().catch(() => null)) as { chars?: string } | null;
@@ -448,93 +460,22 @@ app.post("/api/hanzi/practice", async (c) => {
   return c.json({ ...built, data: await withSoundCards(c.env, built.data, { max: 8 }) });
 });
 
-// ---------- course ----------
-
-app.get("/api/course", async (c) => c.json(await getCourse(c.env)));
-
-app.post("/api/course/init", async (c) => {
-  if (!c.env.ANTHROPIC_API_KEY) return c.json({ error: "ANTHROPIC_API_KEY not configured" }, 500);
-  try {
-    return c.json(await initCourse(c.env));
-  } catch (err) {
-    return c.json({ error: `course init failed: ${String(err).slice(0, 400)}` }, 502);
-  }
-});
-
-app.post("/api/course/lesson", async (c) => {
-  const body = (await c.req.json().catch(() => null)) as { unit?: number; lesson?: number } | null;
-  if (!Number.isInteger(body?.unit) || !Number.isInteger(body?.lesson)) {
-    return c.json({ error: "unit and lesson required" }, 400);
-  }
-  try {
-    return c.json(await generateCourseLesson(c.env, body!.unit!, body!.lesson!));
-  } catch (err) {
-    return c.json({ error: `lesson generation failed: ${String(err).slice(0, 400)}` }, 502);
-  }
-});
-
-app.post("/api/course/advance", async (c) => {
-  const body = (await c.req.json().catch(() => null)) as { unit?: number; lesson?: number } | null;
-  if (!Number.isInteger(body?.unit) || !Number.isInteger(body?.lesson)) {
-    return c.json({ error: "unit and lesson required" }, 400);
-  }
-  return c.json(await advanceCourse(c.env, body!.unit!, body!.lesson!));
-});
-
-// Temporary diagnostics for generation-path failures.
-app.post("/api/debug/gen", async (c) => {
-  const body = (await c.req.json().catch(() => null)) as {
-    system?: string;
-    user?: string;
-  } | null;
-  const started = Date.now();
-  try {
-    const { callClaude } = await import("./generate");
-    const text = await callClaude(c.env, body?.system ?? "Reply tersely.", body?.user ?? "Say OK");
-    return c.json({ ok: true, ms: Date.now() - started, head: text.slice(0, 120) });
-  } catch (err) {
-    const e = err as { status?: number; message?: string; headers?: Record<string, string>; requestID?: string };
-    return c.json({
-      ok: false,
-      ms: Date.now() - started,
-      status: e.status,
-      requestID: e.requestID,
-      message: String(e.message).slice(0, 300),
-      headers: e.headers ? JSON.stringify(e.headers).slice(0, 400) : undefined,
-    });
-  }
-});
-
-// ---------- topic-of-the-day generation ----------
-
-app.post("/api/topic/generate", async (c) => {
-  const body = (await c.req.json().catch(() => null)) as { topic?: string } | null;
-  const topic = body?.topic?.trim();
-  if (!topic || topic.length > 500) return c.json({ error: "topic required (≤500 chars)" }, 400);
-  if (!c.env.ANTHROPIC_API_KEY) return c.json({ error: "ANTHROPIC_API_KEY not configured" }, 500);
-  try {
-    return c.json(await generateTopicPack(c.env, topic));
-  } catch (err) {
-    return c.json({ error: `generation failed: ${String(err).slice(0, 400)}` }, 502);
-  }
-});
-
-app.post("/api/pack/:id/voice", async (c) => {
-  const id = Number(c.req.param("id"));
-  if (!Number.isInteger(id)) return c.json({ error: "bad id" }, 400);
-  try {
-    return c.json(await voiceBatch(c.env, id));
-  } catch (err) {
-    return c.json({ error: String(err).slice(0, 400) }, 502);
-  }
-});
-
 app.post("/api/review/start", async (c) => {
   const built = await buildReviewPack(c.env);
   if (!built) return c.json({ empty: true });
   // Re-teach the sound of anything he hasn't cleanly answered twice yet.
   return c.json({ ...built, data: await withSoundCards(c.env, built.data, { max: 4 }) });
 });
+
+// ---------- modes ----------
+
+app.route("/api/zhuyin", zhuyin);
+app.route("/api/radicals", radicals);
+app.route("/api/build", build);
+app.route("/api/origins", origins);
+app.route("/api/blitz", blitz);
+app.route("/api/grammar", grammar);
+app.route("/api/lessons", lessons);
 
 app.notFound((c) => c.json({ error: "not found" }, 404));
 

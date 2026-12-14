@@ -1,6 +1,6 @@
 import { useSettings } from "./store";
 
-const NAMES = ["correct", "wrong", "complete", "tap", "record-start", "record-stop"] as const;
+const NAMES = ["correct", "wrong", "complete", "tap"] as const;
 export type SfxName = (typeof NAMES)[number];
 
 const cache = new Map<SfxName, HTMLAudioElement>();

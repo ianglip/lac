@@ -1,6 +1,6 @@
 // Tone-colored phonetic readings (pinyin or zhuyin), the lac signature.
-// In zhuyin mode the pinyin rides underneath (pinyin stays primary until a
-// timed zhuyin test says otherwise).
+// In zhuyin mode the pinyin rides underneath; zhuyin-only (unlocked by the
+// timed zhuyin sprint) drops it.
 import type { ReactNode } from "react";
 import { parseSyllable } from "../../shared/pinyin";
 import type { Token } from "../../shared/schemas";
@@ -53,9 +53,16 @@ export function Reading({
   stacked?: boolean;
 }): ReactNode {
   if (mode === "off") return null;
-  if (mode === "zhuyin") {
-    if (!token.z) return null;
-    if (stacked && token.p) {
+  if (mode === "zhuyin" || mode === "zhuyin-only") {
+    // No zhuyin for this token: pinyin is better than no reading at all.
+    if (!token.z) {
+      return token.p ? (
+        <span className={className}>
+          <ColoredLine text={token.p} zhuyin={false} />
+        </span>
+      ) : null;
+    }
+    if (mode === "zhuyin" && stacked && token.p) {
       return (
         <span className={`inline-flex flex-col items-center leading-tight ${className ?? ""}`}>
           <span>

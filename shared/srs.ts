@@ -28,17 +28,42 @@ function revive(json: string): Card {
   };
 }
 
+/** How well an answer went. Timed modes derive this from answer speed. */
+export type Grade = "again" | "hard" | "good" | "easy";
+export const GRADES: readonly Grade[] = ["again", "hard", "good", "easy"];
+
+const RATING = {
+  again: Rating.Again,
+  hard: Rating.Hard,
+  good: Rating.Good,
+  easy: Rating.Easy,
+} as const;
+
 /** First exposure without grading (teaching cards): schedule as a fresh Good. */
 export function initSeen(now: Date): MasteryState {
   return applyReview(null, true, now);
 }
 
 /** Apply one graded review. `prev` is the stored card JSON or null on first contact. */
-export function applyReview(prev: string | null, correct: boolean, now: Date): MasteryState {
+export function applyRating(prev: string | null, grade: Grade, now: Date): MasteryState {
   const card = prev ? revive(prev) : createEmptyCard(now);
-  const rating = correct ? Rating.Good : Rating.Again;
-  const { card: next } = scheduler.next(card, now, rating);
+  const { card: next } = scheduler.next(card, now, RATING[grade]);
   return { card: serialize(next), dueAt: Math.floor(next.due.getTime() / 1000) };
+}
+
+/** Right/wrong review, for exercises that don't time the answer. */
+export function applyReview(prev: string | null, correct: boolean, now: Date): MasteryState {
+  return applyRating(prev, correct ? "good" : "again", now);
+}
+
+/** FSRS state of a stored card: 0 new · 1 learning · 2 review · 3 relearning. */
+export function cardState(card: string | null): number {
+  if (!card) return 0;
+  try {
+    return (JSON.parse(card) as { state?: number }).state ?? 0;
+  } catch {
+    return 0;
+  }
 }
 
 /** Days until due (negative = overdue), for display/debugging. */

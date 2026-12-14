@@ -6,6 +6,7 @@ import type { Pack } from "../../shared/schemas";
 import { api } from "./api";
 import { CharGuide } from "./components/WriteChar";
 import { Reading } from "./reading";
+import { isRole, ROLE_NAME } from "./roles";
 import { useSettings } from "./store";
 
 type CharInfo = {
@@ -125,7 +126,6 @@ function CharCard({ char }: { char: string }) {
       .catch(() => {});
   }, [char]);
 
-  const roleName: Record<string, string> = { semantic: "meaning", phonetic: "sound", form: "form" };
   return (
     <div className="rounded-2xl border-2 border-line bg-panel2/40 p-5">
       <div className="flex flex-wrap items-start gap-6">
@@ -152,7 +152,7 @@ function CharCard({ char }: { char: string }) {
                 >
                   <span className="mr-1.5 text-lg font-semibold">{k.trad}</span>
                   <span className="text-muted">
-                    {k.role ? `${roleName[k.role] ?? k.role} · ` : ""}
+                    {isRole(k.role) ? `${ROLE_NAME[k.role]} · ` : ""}
                     {k.gloss ?? ""}
                   </span>
                 </span>

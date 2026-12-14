@@ -1,5 +1,5 @@
-// Publish a pack JSON: fill zhuyin from pinyin, synthesize + cache audio for
-// every sentence via the deployed /api/tts, validate, upsert to D1.
+// Publish a hand-authored pack JSON: fill zhuyin from pinyin, attribute items,
+// validate, upsert to D1. Audio is the device voice, so nothing is synthesized.
 // Run: npx tsx scripts/put-pack.ts data/packs/demo.json 1 [--base http://localhost:8787]
 import fs from "node:fs";
 import { anyPinyinToZhuyin } from "../shared/pinyin";
@@ -35,47 +35,17 @@ async function apiPost<T>(path: string, body: unknown): Promise<T> {
   return (await res.json()) as T;
 }
 
-let synthCount = 0;
-async function fillSentence(s: Sentence): Promise<void> {
+function fillSentence(s: Sentence): void {
   s.tokens.forEach(fillToken);
-  const text = s.tokens.map((t) => t.t).join("");
-  const spoken = /[。？！，]$/.test(text) ? text : text + "。";
-  if (!s.audio) {
-    s.audio = (await apiPost<{ key: string }>("/api/tts", { text: spoken, pace: "normal" })).key;
-    synthCount++;
-  }
-  if (!s.audioSlow) {
-    s.audioSlow = (await apiPost<{ key: string }>("/api/tts", { text: spoken, pace: "slow" })).key;
-    synthCount++;
-  }
-  console.log(`  ♪ ${text}`);
-}
-
-/** Word-level clips (sound cards, listening drills) are spoken bare, so the
- *  cache key matches what the player asks /api/tts for. */
-async function fillClip(target: { audio?: string; audioSlow?: string }, text: string) {
-  if (!target.audio) {
-    target.audio = (await apiPost<{ key: string }>("/api/tts", { text, pace: "normal" })).key;
-    synthCount++;
-  }
-  if (!target.audioSlow) {
-    target.audioSlow = (await apiPost<{ key: string }>("/api/tts", { text, pace: "slow" })).key;
-    synthCount++;
-  }
-  console.log(`  ♪ ${text}`);
 }
 
 // Walk every exercise shape.
 for (const ex of raw.exercises as Array<Record<string, unknown>>) {
-  if (ex.sentence) await fillSentence(ex.sentence as Sentence);
-  if (Array.isArray(ex.examples)) for (const s of ex.examples as Sentence[]) await fillSentence(s);
+  if (ex.sentence) fillSentence(ex.sentence as Sentence);
+  if (Array.isArray(ex.examples)) for (const s of ex.examples as Sentence[]) fillSentence(s);
   if (ex.type === "sound_card") {
-    const word = fillToken(ex.word as Token);
+    fillToken(ex.word as Token);
     if (Array.isArray(ex.chars)) (ex.chars as Token[]).forEach(fillToken);
-    await fillClip(ex as { audio?: string; audioSlow?: string }, word.t);
-  }
-  if (ex.type === "listen_choice") {
-    await fillClip(ex as { audio?: string; audioSlow?: string }, ex.text as string);
   }
   if (Array.isArray(ex.bank)) {
     for (const t of ex.bank as Array<Token | string>) {
@@ -127,4 +97,4 @@ if (all.size > 0) {
 const parsed = Pack.parse(raw);
 const id = idArg ? Number(idArg) : undefined;
 const result = await apiPost<{ id: number }>("/api/pack", { id, pack: parsed });
-console.log(`\npack upserted: id=${result.id}, ${parsed.exercises.length} exercises, ${synthCount} clips synthesized`);
+console.log(`\npack upserted: id=${result.id}, ${parsed.exercises.length} exercises`);

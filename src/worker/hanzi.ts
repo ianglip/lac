@@ -1,7 +1,7 @@
 // Hanzi practice: stroke data proxy (R2-cached hanzi-writer-data) and
 // auto-built writing packs from typed characters or recently learned words.
 import type { Exercise, Pack } from "../../shared/schemas";
-import type { Env } from "./index";
+import type { Env } from "./env";
 
 const HAN = /[㐀-鿿]/;
 

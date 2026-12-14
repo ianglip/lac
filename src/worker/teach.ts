@@ -2,22 +2,21 @@
 // Walks a pack and inserts a "meet the sound" card in front of the first
 // exercise that uses each word Ian hasn't actually drilled yet.
 import type { Exercise, Pack, Token } from "../../shared/schemas";
-import { ttsCacheKey } from "../../shared/tts";
-import type { Env } from "./index";
-import { ttsConfig } from "./tts-cache";
+import { legacyClipKey } from "../../shared/tts";
+import type { Env } from "./env";
 
 const HAN = /[㐀-鿿]/;
 const isHan = (s: string) => HAN.test(s);
 
-/** The R2 key for a word's clip if it's already been synthesized — never
- *  synthesizes here, so building a pack stays fast; the player asks /api/tts
- *  for anything still missing. */
+/** The R2 key for a word's clip if one was synthesized back when lac used a
+ *  server voice. Anything without a stored clip is spoken by the device's
+ *  own zh-TW voice in the player. */
 async function cachedClip(
   env: Env,
   text: string,
   pace: "normal" | "slow",
 ): Promise<string | undefined> {
-  const key = await ttsCacheKey(text, ttsConfig(env, pace));
+  const key = await legacyClipKey(text, pace);
   return (await env.AUDIO.head(key)) ? key : undefined;
 }
 
@@ -181,8 +180,7 @@ export async function withSoundCards(
     }
   }
 
-  // Attach clips that already exist in R2; the rest are voiced later (generated
-  // packs) or fetched on first play (review, writing, older lessons).
+  // Attach clips that already exist in R2; the device voice covers the rest.
   for (const ex of out) {
     if (ex.type !== "sound_card") continue;
     ex.audio = await cachedClip(env, ex.word.t, "normal");

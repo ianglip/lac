@@ -1,5 +1,6 @@
-// Pack / exercise schemas — the contract between the generator, the D1 store,
-// and the session player. Everything the LLM produces is validated against these.
+// Pack / exercise schemas — the contract between the authored lessons, the
+// mode builders, the D1 store and the session player. Every pack, authored or
+// built, is validated against these.
 import { z } from "zod";
 
 /** One display token of Chinese text with tap-for-hint data. */
@@ -18,6 +19,46 @@ export const Sentence = z.object({
   audioSlow: z.string().optional(), // R2 key, 0.7×
 });
 export type Sentence = z.infer<typeof Sentence>;
+
+/** How many attested images exist per ancient script form for a character.
+ *  Image n of a form is served at /api/glyph/<char>/<form>/<n>, n < count. */
+export const Forms = z.object({
+  oracle: z.number().int().min(0).default(0), // 甲骨文
+  bronze: z.number().int().min(0).default(0), // 金文
+  seal: z.number().int().min(0).default(0), // 篆書
+});
+export type Forms = z.infer<typeof Forms>;
+export const ANCIENT_FORMS = ["oracle", "bronze", "seal"] as const;
+export type AncientForm = (typeof ANCIENT_FORMS)[number];
+
+/** A glyph shown large: a modern character / radical / zhuyin symbol, or one
+ *  attested ancient form of a character. */
+export const Glyph = z.object({
+  c: z.string().min(1), // the modern character this is (also the lookup key for ancient forms)
+  form: z.enum(["modern", "oracle", "bronze", "seal"]).default("modern"),
+  n: z.number().int().min(0).default(0), // which attested variant, for ancient forms
+});
+export type Glyph = z.infer<typeof Glyph>;
+
+/** What a component contributes to a character. */
+export const ComponentRole = z.enum([
+  "semantic", // carries meaning (the radical, usually)
+  "phonetic", // carries sound
+  "iconic", // depicts the thing itself (pictographs, ideographs)
+  "form", // shape only: remnant, distinguishing mark, unknown
+]);
+export type ComponentRole = z.infer<typeof ComponentRole>;
+
+/** One face in a `pick` exercise — the thing asked about, or an option. */
+export const PickFace = z.object({
+  text: z.string().optional(), // plain label ("water", "shuǐ")
+  glyph: Glyph.optional(), // big glyph (modern or ancient form)
+  token: Token.optional(), // Chinese with its reading (shown per the reading setting)
+  sub: z.string().optional(), // small caption underneath
+  hideReading: z.boolean().optional(), // suppress token reading (it would give the answer away)
+  highlight: z.boolean().optional(), // modern glyph: draw it with its radical strokes highlighted
+});
+export type PickFace = z.infer<typeof PickFace>;
 
 const base = {
   id: z.string(), // stable within the pack
@@ -62,7 +103,8 @@ export const Exercise = z.discriminatedUnion("type", [
     type: z.literal("match_pairs"),
     pairs: z.array(z.object({ zh: Token, en: z.string() })).min(3).max(6),
   }),
-  // Say the sentence aloud (STT-graded).
+  // Retired: say the sentence aloud. Kept so archived lessons still parse; the
+  // player drops these (Ian practises speaking with people, not the app).
   z.object({
     ...base,
     type: z.literal("speak"),
@@ -125,12 +167,18 @@ export const Exercise = z.discriminatedUnion("type", [
     components: z.array(
       z.object({
         c: z.string(),
-        role: z.enum(["semantic", "phonetic", "form"]),
+        role: ComponentRole,
         gloss: z.string(),
       }),
     ),
     story: z.string(),
     storyKind: z.enum(["attested", "mnemonic"]),
+    // v2 (all optional so cards written before them stay valid):
+    p: z.string().optional(),
+    z: z.string().optional(),
+    etymType: z.enum(["pictograph", "ideograph", "phonosemantic", "other"]).optional(),
+    forms: Forms.optional(), // ancient forms to show in the evolution strip
+    simp: z.string().optional(), // simplified form, when it differs
   }),
   // Teaching card: grammar pattern / Taiwan-usage accelerator.
   z.object({
@@ -140,12 +188,69 @@ export const Exercise = z.discriminatedUnion("type", [
     explanation: z.string(),
     examples: z.array(Sentence).min(1).max(4),
   }),
+  // Generic multiple choice: one stem, several faces, one right answer.
+  // Radical, zhuyin, origin and simplified→traditional drills are all `pick`s.
+  z.object({
+    ...base,
+    type: z.literal("pick"),
+    prompt: z.string(), // instruction line: "Which radical is in this character?"
+    stem: PickFace.optional(), // the thing being asked about
+    say: z.string().optional(), // Chinese text spoken when shown (audio-first drills)
+    options: z.array(PickFace).min(2).max(6),
+    answer: z.number().int().min(0), // index into options
+    explain: z.string().optional(), // shown once answered
+    layout: z.enum(["list", "grid"]).default("list"),
+  }),
+  // Teaching card: one Kangxi radical — meaning, variant forms, where it sits,
+  // where it came from, and characters that carry it.
+  z.object({
+    ...base,
+    type: z.literal("radical_card"),
+    radical: z.string().min(1), // canonical glyph: 水
+    n: z.number().int().min(1).max(214), // Kangxi number
+    variants: z.array(z.string()).default([]), // 氵 氺
+    meaning: z.string(),
+    p: z.string().optional(), // the radical's own reading
+    z: z.string().optional(),
+    strokes: z.number().int().optional(),
+    position: z.string().optional(), // "left side", "top" …
+    note: z.string().optional(), // origin / how to spot it
+    forms: Forms.optional(), // ancient forms of the radical
+    examples: z
+      .array(z.object({ char: Token, as: z.string().optional() })) // `as`: the variant used in this character
+      .max(6)
+      .default([]),
+  }),
+  // Assemble a character from component tiles (or a word from characters).
+  z.object({
+    ...base,
+    type: z.literal("build_char"),
+    level: z.enum(["char", "word"]).default("char"),
+    target: Token, // what gets built — revealed once checked
+    clue: z.string(), // "mother — sounds like 馬 mǎ"
+    parts: z
+      .array(z.object({ c: z.string(), role: ComponentRole.optional(), gloss: z.string().optional() }))
+      .min(2)
+      .max(4), // the right pieces, in writing order
+    bank: z.array(z.string()).min(3), // tiles, distractors included
+  }),
+  // Type the zhuyin for what is shown or heard, on the Taiwan (大千) layout.
+  z.object({
+    ...base,
+    type: z.literal("zhuyin_type"),
+    word: Token, // the word or character (its reading stays hidden until checked)
+    answer: z.string(), // zhuyin, syllables space-separated: "ㄒㄧㄝˋ ㄒㄧㄝ˙"
+    say: z.boolean().default(true), // speak the word when shown
+    showWord: z.boolean().default(true), // false = audio only
+  }),
 ]);
 export type Exercise = z.infer<typeof Exercise>;
 
 export const Pack = z.object({
   version: z.literal(1),
-  kind: z.enum(["lesson", "topic", "review", "placement"]),
+  // lesson: authored, stored · topic: archived generated lessons · review /
+  // placement: stored sessions · drill: built on demand by a mode, never stored
+  kind: z.enum(["lesson", "topic", "review", "placement", "drill"]),
   title: z.string(),
   topic: z.string().optional(),
   exercises: z.array(Exercise).min(1),
@@ -161,6 +266,16 @@ export const ItemData = z
     tags: z.array(z.string()).optional(),
     taiwanPr: z.string().optional(), // Taiwan pronunciation when it differs (e.g. 垃圾 lèsè)
     taiwanNote: z.string().optional(),
+    simp: z.string().optional(), // simplified form, only when it differs from trad
+    radical: z.number().int().optional(), // chars: Kangxi radical number
+    strokes: z.number().int().optional(), // chars: total strokes
+    etym: z
+      .object({
+        type: z.enum(["pictograph", "ideograph", "phonosemantic", "other"]).optional(),
+        hint: z.string().optional(), // one-line origin ("Pictograph of a horse.")
+        forms: Forms.optional(),
+      })
+      .optional(),
   })
   .passthrough();
 export type ItemData = z.infer<typeof ItemData>;

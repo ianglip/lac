@@ -134,13 +134,3 @@ writeWav(
 
 // tap: tiny filtered click for tile selection
 writeWav("tap.wav", noiseTap(0.03));
-
-// record start/stop: short chirps up / down
-writeWav(
-  "record-start.wav",
-  render([{ freq: 440, glideTo: 880, start: 0, dur: 0.13, partials: [[1, 1]] }], 0.16, 0.4),
-);
-writeWav(
-  "record-stop.wav",
-  render([{ freq: 880, glideTo: 440, start: 0, dur: 0.13, partials: [[1, 1]] }], 0.16, 0.4),
-);

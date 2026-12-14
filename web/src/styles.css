@@ -98,3 +98,10 @@ body {
     transition: none;
   }
 }
+
+/* Ancient-form images (oracle bone / bronze / seal) are dark ink on a light or
+   transparent ground. Flip them to light ink and let the dark page show through. */
+.glyph-ancient {
+  filter: invert(1) grayscale(1) contrast(1.6);
+  mix-blend-mode: screen;
+}

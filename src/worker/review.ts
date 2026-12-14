@@ -1,8 +1,8 @@
 // Review session builder: due FSRS items + top error-bank offenders become an
 // auto-generated pack of choice exercises (no LLM involved).
 import type { Exercise, Pack } from "../../shared/schemas";
-import type { Env } from "./index";
-import { getOrSynthesize } from "./tts-cache";
+import type { Env } from "./env";
+import { cleanGloss } from "./lib";
 
 type ItemRow = {
   id: number;
@@ -11,17 +11,6 @@ type ItemRow = {
   zhuyin: string | null;
   gloss: string | null;
 };
-
-/** Trim raw dictionary glosses for display: drop classifier refs and long parentheticals. */
-export function cleanGloss(gloss: string): string {
-  const cleaned = gloss
-    .replace(/CL:[^,;/]+/g, "")
-    .replace(/\([^)]{12,}\)/g, "")
-    .replace(/\s+/g, " ")
-    .replace(/^[,;\s]+|[,;\s]+$/g, "")
-    .trim();
-  return cleaned.length > 0 ? cleaned : gloss;
-}
 
 export async function reviewSummary(env: Env): Promise<{ due: number; errors: number }> {
   const due = await env.DB.prepare(
@@ -74,18 +63,11 @@ export async function buildReviewPack(env: Env): Promise<{ id: number; data: Pac
     const distractors = pickDistractors(pool, t, 3, i);
     const token = { t: t.trad, p: t.pinyin ?? undefined, z: t.zhuyin ?? undefined, g: cleanGloss(t.gloss!) };
     if (i % 2 === 0) {
-      let audio: string | undefined;
-      try {
-        audio = await getOrSynthesize(env, t.trad, "normal");
-      } catch {
-        audio = undefined; // review still works without audio
-      }
       exercises.push({
         id: `rg${t.id}`,
         itemIds: [t.id],
         type: "choice_gloss",
         word: token,
-        audio,
         options: shuffle([cleanGloss(t.gloss!), ...distractors.map((d) => cleanGloss(d.gloss!))], t.id),
         answer: cleanGloss(t.gloss!),
       });

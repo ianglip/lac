@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import type { Exercise } from "../../../shared/schemas";
 import { Reading } from "../reading";
 import { useSettings } from "../store";
-import type { Wire } from "./exercises";
+import type { Wire } from "./exercises/types";
 
 /** Writer size that fills the wrapper width up to a sensible cap. */
 function fitSize(wrapper: HTMLElement | null, max: number, min = 180): number {

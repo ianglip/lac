@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import type { Sentence, Token } from "../../../shared/schemas";
 import { api } from "../api";
-import { playClip, preloadClip } from "../audio";
+import { preloadClip, speak } from "../audio";
 import { usePopoverSlot } from "../overlays";
 import { Reading } from "../reading";
 import { useSettings } from "../store";
@@ -16,32 +16,31 @@ export function SpeakerButton({
   sentence: Sentence;
   autoplay?: boolean;
 }) {
+  // A stored clip when the pack has one, else the device voice — always audible.
+  const text = sentence.tokens.map((t) => t.t).join("");
   useEffect(() => {
     preloadClip(sentence.audio);
     preloadClip(sentence.audioSlow);
-    if (autoplay) playClip(sentence.audio);
+    if (autoplay) void speak(sentence.audio, text);
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [sentence.audio]);
-  if (!sentence.audio) return null;
+  }, [sentence.audio, text]);
   return (
     <span className="inline-flex gap-1.5">
       <button
         aria-label="Play audio"
-        onClick={() => playClip(sentence.audio)}
+        onClick={() => void speak(sentence.audio, text)}
         className="btn3d rounded-xl border-b-blue-900/70 bg-bluesoft px-3 py-2 text-lg leading-none"
       >
         🔊
       </button>
-      {sentence.audioSlow && (
-        <button
-          aria-label="Play slowly"
-          onClick={() => playClip(sentence.audioSlow)}
-          className="btn3d rounded-xl border-b-blue-900/70 bg-bluesoft px-2.5 py-2 text-sm leading-none"
-          title="Slow"
-        >
-          🐢
-        </button>
-      )}
+      <button
+        aria-label="Play slowly"
+        onClick={() => void speak(sentence.audioSlow, text, "slow")}
+        className="btn3d rounded-xl border-b-blue-900/70 bg-bluesoft px-2.5 py-2 text-sm leading-none"
+        title="Slow"
+      >
+        🐢
+      </button>
     </span>
   );
 }
@@ -154,7 +153,7 @@ export function TokenHint({
       {confirming && (
         <ConfirmModal
           title={`Skip ${token.t}?`}
-          body="It will never be taught, drilled, or used in generated lessons again. You can undo this any time in the Word bank."
+          body="It will never be taught or drilled again. You can undo this any time in the Word bank."
           confirmLabel="Skip it"
           busy={busy}
           onConfirm={() => void skipWord()}
