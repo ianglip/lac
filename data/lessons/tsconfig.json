@@ -1,0 +1,7 @@
+{
+  // Typecheck the lesson files (the root tsconfig does not include data/):
+  //   npx tsc -p data/lessons
+  "extends": "../../tsconfig.json",
+  "compilerOptions": { "noEmit": true },
+  "include": ["./**/*.ts", "../../scripts/build-lessons.ts"]
+}

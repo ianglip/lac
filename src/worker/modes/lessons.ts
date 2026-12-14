@@ -1,8 +1,117 @@
-// /api/lessons — routes for the lessons mode. Mounted from src/worker/index.ts.
+// /api/lessons — the authored lesson path. Lessons are files in the repo
+// (data/lessons), built into stored packs by scripts/build-lessons.ts; this
+// route only reads the `lessons` table and records completion. The packs
+// themselves are served by GET /api/pack/:id.
 import { Hono } from "hono";
 import type { Env } from "../env";
 
 export const lessons = new Hono<{ Bindings: Env }>();
 
-// Placeholder until the mode is built.
-lessons.get("/", (c) => c.json({ mode: "lessons", ready: false }));
+export const TRACKS = [
+  { track: "foundations", title: "Foundations", blurb: "One radical family at a time, from its oracle-bone origin to use." },
+  { track: "grammar", title: "Grammar", blurb: "One gap at a time, from recognising to producing." },
+  { track: "life", title: "Taiwan life", blurb: "Scenes you walk into every day." },
+] as const;
+export type Track = (typeof TRACKS)[number]["track"];
+
+export type LessonRow = {
+  id: number;
+  slug: string;
+  track: string;
+  unit: number;
+  ord: number;
+  title: string;
+  focus: string | null;
+  grammar: string | null;
+  done_at: number | null;
+  n: number | null; // exercises in the pack
+};
+export type LessonInfo = {
+  id: number;
+  slug: string;
+  unit: number;
+  ord: number;
+  title: string;
+  focus: string;
+  grammar: string[];
+  exercises: number;
+  minutes: number;
+  doneAt: number | null;
+};
+export type LessonPath = {
+  tracks: Array<{
+    track: Track;
+    title: string;
+    blurb: string;
+    done: number;
+    total: number;
+    next: number | null; // first lesson on the track not yet done
+    units: Array<{ unit: number; lessons: LessonInfo[] }>;
+  }>;
+  next: number | null; // the lesson to do now
+};
+
+const SECONDS_PER_EXERCISE = 20;
+const list = (json: string | null): string[] => {
+  try {
+    const v: unknown = json ? JSON.parse(json) : [];
+    return Array.isArray(v) ? v.filter((x): x is string => typeof x === "string") : [];
+  } catch {
+    return [];
+  }
+};
+
+/** Rows → tracks → units → lessons. The overall next lesson is the earliest unfinished one across the tracks. */
+export function pathOf(rows: LessonRow[]): LessonPath {
+  const tracks = TRACKS.map((t) => {
+    const mine = rows.filter((r) => r.track === t.track).sort((a, b) => a.unit - b.unit || a.ord - b.ord || a.id - b.id);
+    const units = new Map<number, LessonInfo[]>();
+    for (const r of mine) {
+      const n = r.n ?? 0;
+      const info: LessonInfo = {
+        id: r.id,
+        slug: r.slug,
+        unit: r.unit,
+        ord: r.ord,
+        title: r.title,
+        focus: r.focus ?? "",
+        grammar: list(r.grammar),
+        exercises: n,
+        minutes: Math.max(1, Math.round((n * SECONDS_PER_EXERCISE) / 60)),
+        doneAt: r.done_at,
+      };
+      units.set(r.unit, [...(units.get(r.unit) ?? []), info]);
+    }
+    return {
+      ...t,
+      done: mine.filter((r) => r.done_at !== null).length,
+      total: mine.length,
+      next: mine.find((r) => r.done_at === null)?.id ?? null,
+      units: [...units.entries()].map(([unit, lessons]) => ({ unit, lessons })),
+    };
+  });
+  const candidates = tracks
+    .map((t, i) => ({ i, row: rows.find((r) => r.id === t.next) }))
+    .filter((c): c is { i: number; row: LessonRow } => c.row !== undefined)
+    .sort((a, b) => a.row.unit - b.row.unit || a.row.ord - b.row.ord || a.i - b.i);
+  return { tracks, next: candidates[0]?.row.id ?? null };
+}
+
+lessons.get("/", async (c) => {
+  const rows = await c.env.DB.prepare(
+    `SELECT l.id, l.slug, l.track, l.unit, l.ord, l.title, l.focus, l.grammar, l.done_at,
+            json_array_length(p.data, '$.exercises') AS n
+       FROM lessons l JOIN packs p ON p.id = l.id`,
+  ).all<LessonRow>();
+  return c.json(pathOf(rows.results));
+});
+
+// Finishing a lesson. The first completion is the one kept: replaying does not move it.
+lessons.post("/:id/done", async (c) => {
+  const id = Number(c.req.param("id"));
+  if (!Number.isInteger(id)) return c.json({ error: "bad id" }, 400);
+  await c.env.DB.prepare("UPDATE lessons SET done_at = COALESCE(done_at, unixepoch()) WHERE id = ?").bind(id).run();
+  const row = await c.env.DB.prepare("SELECT done_at FROM lessons WHERE id = ?").bind(id).first<{ done_at: number }>();
+  if (!row) return c.json({ error: "not found" }, 404);
+  return c.json({ ok: true, doneAt: row.done_at });
+});

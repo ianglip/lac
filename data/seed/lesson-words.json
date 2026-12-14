@@ -1,0 +1,65 @@
+[
+ {
+  "trad": "聽不懂",
+  "pinyin": "tīng bù dǒng",
+  "zhuyin": "ㄊㄧㄥ ㄅㄨˋ ㄉㄨㄥˇ",
+  "gloss": "can't understand (what one hears)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "台語",
+  "pinyin": "Tái yǔ",
+  "zhuyin": "ㄊㄞˊ ㄩˇ",
+  "gloss": "Taiwanese (language)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "那個",
+  "pinyin": "nà ge",
+  "zhuyin": "ㄋㄚˋ ˙ㄍㄜ",
+  "gloss": "that one",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "高雄",
+  "pinyin": "Gāo xióng",
+  "zhuyin": "ㄍㄠ ㄒㄩㄥˊ",
+  "gloss": "Kaohsiung",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "台北",
+  "pinyin": "Tái běi",
+  "zhuyin": "ㄊㄞˊ ㄅㄟˇ",
+  "gloss": "Taipei",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "很多",
+  "pinyin": "hěn duō",
+  "zhuyin": "ㄏㄣˇ ㄉㄨㄛ",
+  "gloss": "a lot; many",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "載具",
+  "pinyin": "zài jù",
+  "zhuyin": "ㄗㄞˋ ㄐㄩˋ",
+  "gloss": "e-receipt barcode",
+  "data": {
+   "source": "lesson"
+  }
+ }
+]
