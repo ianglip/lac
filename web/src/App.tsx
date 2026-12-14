@@ -7,6 +7,7 @@ import { HanziView } from "./HanziView";
 import { Home } from "./Home";
 import { Login } from "./Login";
 import { BlitzScreen } from "./modes/blitz";
+import { Credits } from "./Credits";
 import { BuildScreen } from "./modes/build";
 import { GrammarScreen } from "./modes/grammar";
 import { LessonsScreen } from "./modes/lessons";
@@ -116,5 +117,7 @@ function ScreenFor({ view, nav }: { view: View; nav: Nav }) {
       return <GrammarScreen nav={nav} />;
     case "lessons":
       return <LessonsScreen nav={nav} />;
+    case "credits":
+      return <Credits onExit={nav.home} />;
   }
 }

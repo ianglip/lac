@@ -13,7 +13,8 @@ export type View =
   | { name: "origins"; char?: string }
   | { name: "blitz" }
   | { name: "grammar" }
-  | { name: "lessons"; tab?: "path" | "archive" };
+  | { name: "lessons"; tab?: "path" | "archive" }
+  | { name: "credits" };
 
 export type SessionResult = { total: number; correct: number; ms: number };
 

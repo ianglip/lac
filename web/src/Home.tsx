@@ -165,6 +165,7 @@ export function Home({ nav }: ScreenProps) {
       <Section title="Tools">
         <Tile onClick={() => nav.go({ name: "words" })} title="📚 Word bank" sub="Search · skip · review state" />
         <Tile onClick={() => nav.go({ name: "hanzi" })} title="✍️ Hanzi" sub="Stroke guide · writing drills" />
+        <Tile onClick={() => nav.go({ name: "credits" })} title="Credits" sub="Open data this is built from" />
       </Section>
 
       {settings && <SettingsModal onClose={() => setSettings(false)} />}
