@@ -8,3 +8,4 @@ dist/
 *.log
 node_modules/
 .wrangler/
+data/seed/lessons.sql

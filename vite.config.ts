@@ -4,6 +4,8 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   root: "web",
+  // One dependency cache per dev server, so side-by-side copies don't fight over it.
+  cacheDir: `../node_modules/.vite-${process.env.API_PORT ?? "main"}`,
   plugins: [react(), tailwindcss()],
   build: {
     outDir: "../dist/web",

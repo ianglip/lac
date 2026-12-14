@@ -17,6 +17,7 @@ A private, single-user web app for speedrunning Traditional Chinese as used in T
 - `web/src/` — React 19 + Tailwind 4 SPA. `App.tsx` is the shell, `nav.ts` the navigation contract, `Home.tsx` the dashboard. Each mode's screen lives in `modes/<mode>/`. `session/Player.tsx` plays a pack; exercise renderers are in `components/exercises/` (one file per type, registered in `index.tsx`).
 - `shared/` — code used by both sides: `schemas.ts` (zod: `Exercise`, `Pack`, `ItemData`), `srs.ts` (FSRS), `pinyin.ts`, `zhuyin.ts`, `milestones.ts`.
 - `data/seed/` — committed seed JSON. `scripts/fetch-raw.sh` downloads the open datasets into `data/raw` (gitignored), `scripts/enrich.ts` turns them into seed JSON, `scripts/seed-sql.ts` writes `data/seed/seed.sql`.
+- `scripts/authoring.ts` — for hand-written content: write Chinese as space-separated words, get tokens with readings, zhuyin, glosses and item ids from the seed lexicon (`sentence(lex, "我 去 台北 。", "…")`). Authored Chinese never carries hand-typed readings.
 - `migrations/` — D1 migrations. `tests/` — vitest.
 
 ## How a mode works

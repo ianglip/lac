@@ -10,7 +10,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { plainPinyin } from "../shared/pinyin";
-import { AUTHORED_PATTERN_FIRST, IdLock, type ItemKind } from "./ids";
+import { AUTHORED_PATTERN_FIRST, IdLock, LESSON_WORD_FIRST, type ItemKind } from "./ids";
 
 const SEED = path.join(import.meta.dirname, "..", "data", "seed");
 type Row = {
@@ -29,6 +29,7 @@ const components = read<Row[]>("components.json");
 const decomp = read<Array<{ char: string; components: string[] }>>("decomp.json");
 const extraWords = readOr<Array<Row & { id: number }>>("extra-words.json", []);
 const tbclWords = readOr<Row[]>("tbcl-words.json", []);
+const lessonWords = readOr<Row[]>("lesson-words.json", []); // words authored lessons introduce (scripts/build-lessons.ts)
 const extraChars = readOr<Row[]>("extra-chars.json", []);
 const extraComponents = readOr<Row[]>("extra-components.json", []);
 type Part = { c: string; role: string; note?: string };
@@ -99,6 +100,10 @@ for (const w of extraWords) {
   add("word", withWordInfo(row), lock.assign("word", w.trad, { fixed: id }));
 }
 for (const w of tbclWords) add("word", w, lock.assign("word", w.trad));
+for (const w of lessonWords) {
+  if (seen.has(`word|${w.trad}`)) continue; // the lexicon has caught up with it
+  add("word", w, lock.assign("word", w.trad, { from: LESSON_WORD_FIRST }));
+}
 
 // ----- characters and components -----
 const radicalOfVariant = new Map<string, Radical>();
