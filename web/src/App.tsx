@@ -3,17 +3,18 @@
 // it keeps its state and gets `onClose` when the session ends).
 import { useEffect, useMemo, useState } from "react";
 import { api, clearToken, getToken } from "./api";
+import { Credits } from "./Credits";
 import { HanziView } from "./HanziView";
 import { Home } from "./Home";
 import { Login } from "./Login";
 import { BlitzScreen } from "./modes/blitz";
-import { Credits } from "./Credits";
 import { BuildScreen } from "./modes/build";
 import { GrammarScreen } from "./modes/grammar";
 import { LessonsScreen } from "./modes/lessons";
 import { OriginsScreen } from "./modes/origins";
 import { RadicalsScreen } from "./modes/radicals";
 import { ZhuyinScreen } from "./modes/zhuyin";
+import { syncUnlock } from "./modes/zhuyin/api";
 import type { Nav, PlayOptions, View } from "./nav";
 import { useOverlayDismiss } from "./overlays";
 import { Player } from "./session/Player";
@@ -38,6 +39,7 @@ export function App() {
           void api("/api/session", { method: "POST", body: "{}" }).catch(() => {});
         }
         setPhase("ready");
+        void syncUnlock(); // zhuyin as the main reading, once the sprint is passed (any device)
       })
       .catch(() => {
         clearToken();
@@ -63,7 +65,16 @@ export function App() {
   if (phase === "checking") {
     return <div className="flex min-h-dvh items-center justify-center text-muted">…</div>;
   }
-  if (phase === "login") return <Login onDone={() => setPhase("ready")} />;
+  if (phase === "login") {
+    return (
+      <Login
+        onDone={() => {
+          setPhase("ready");
+          void syncUnlock();
+        }}
+      />
+    );
+  }
 
   return (
     <>
