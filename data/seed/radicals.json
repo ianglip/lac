@@ -570,7 +570,7 @@
   "term": null,
   "pinyin": "kǒu",
   "zhuyin": "ㄎㄡˇ",
-  "count": 132,
+  "count": 133,
   "examples": [
    "台",
    "名",
@@ -620,7 +620,7 @@
   "term": "提土旁",
   "pinyin": "tǔ",
   "zhuyin": "ㄊㄨˇ",
-  "count": 51,
+  "count": 52,
   "examples": [
    "在",
    "坐",
@@ -2068,13 +2068,14 @@
   "term": null,
   "pinyin": "mǐn",
   "zhuyin": "ㄇㄧㄣˇ",
-  "count": 10,
+  "count": 11,
   "examples": [
    "盤",
    "盒",
    "盡",
    "益",
    "盜",
+   "盃",
    "盆",
    "監",
    "盛",
@@ -3938,9 +3939,10 @@
   "term": null,
   "pinyin": "chǐ",
   "zhuyin": "ㄔˇ",
-  "count": 2,
+  "count": 3,
   "examples": [
-   "齡"
+   "齡",
+   "齣"
   ]
  },
  {

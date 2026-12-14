@@ -46,12 +46,20 @@ export function parseData<T = Record<string, unknown>>(row: { data: string | nul
   }
 }
 
-/** Deterministic shuffle (same seed → same order), in place. */
+/** Deterministic shuffle (same seed → same order), in place. Fisher–Yates over mulberry32. */
 export function shuffle<T>(arr: T[], seed: number): T[] {
-  let h = (seed * 2654435761) >>> 0;
+  // (The old version multiplied as a double, lost the low bits for large seeds and
+  // left the answer first two times in three; found by the Origins session.)
+  let a = Math.imul(seed | 0, 2654435761) >>> 0;
+  const next = (): number => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
   for (let i = arr.length - 1; i > 0; i--) {
-    h = (Math.imul(h, 1664525) + 1013904223) >>> 0;
-    const j = h % (i + 1);
+    const j = Math.floor(next() * (i + 1));
     [arr[i], arr[j]] = [arr[j]!, arr[i]!];
   }
   return arr;

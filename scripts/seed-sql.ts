@@ -46,6 +46,22 @@ type GrammarPoint = { key: string; n: number; title: string; level: number; star
 const grammar = readOr<GrammarPoint[]>("grammar.json", []);
 // Authored on top of the official list by the Grammar mode: English titles, explanations, Duolingo coverage.
 const grammarNotes = readOr<Record<string, Record<string, unknown>>>("grammar-notes.json", {});
+// Corrected readings and meanings (scripts/enrich.ts, data/curated/glosses.json), keyed "kind|trad".
+type Fix = { pinyin?: string; zhuyin?: string; gloss?: string; senses?: string[]; mainlandPr?: null };
+const fixes = readOr<Record<string, Fix>>("fixes.json", {});
+const withFix = (kind: ItemKind, r: Row): Row => {
+  const f = fixes[`${kind}|${r.trad}`];
+  if (!f) return r;
+  const { pinyin, zhuyin, gloss, ...dataFix } = f;
+  return {
+    ...r,
+    pinyin: pinyin ?? r.pinyin,
+    zhuyin: zhuyin ?? r.zhuyin,
+    gloss: gloss ?? r.gloss,
+    // mainlandPr: null removes a stale key from rows already in the database (json_patch).
+    data: { ...r.data, ...dataFix },
+  };
+};
 type Glyph = { char: string; form: string; n: number; url: string; src: string; era: string | null; note: string | null };
 const glyphs = readOr<Glyph[]>("glyphs.json", []);
 
@@ -87,7 +103,7 @@ function add(kind: ItemKind, row: Row, id: number): void {
   const key = `${kind}|${row.trad}`;
   if (seen.has(key)) throw new Error(`duplicate item ${key}`);
   seen.add(key);
-  items.push({ id, kind, row });
+  items.push({ id, kind, row: withFix(kind, row) });
 }
 const drop = <T extends Record<string, unknown>>(o: T): T =>
   Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== null)) as T;

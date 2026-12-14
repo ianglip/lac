@@ -107,9 +107,9 @@ function ScreenFor({ view, nav }: { view: View; nav: Nav }) {
     case "radicals":
       return <RadicalsScreen nav={nav} />;
     case "build":
-      return <BuildScreen nav={nav} />;
+      return <BuildScreen key={view.tab ?? "build"} nav={nav} tab={view.tab} />;
     case "origins":
-      return <OriginsScreen nav={nav} />;
+      return <OriginsScreen key={view.char ?? ""} nav={nav} char={view.char} />;
     case "blitz":
       return <BlitzScreen nav={nav} />;
     case "grammar":

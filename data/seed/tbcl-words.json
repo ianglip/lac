@@ -3,17 +3,17 @@
   "trad": "本",
   "pinyin": "běn",
   "zhuyin": "ㄅㄣˇ",
-  "gloss": "(bound form) root; stem",
+  "gloss": "root; stem",
   "data": {
    "tocflBand": 1,
    "tbcl": 1,
    "rank": 175,
    "senses": [
-    "(bound form) origin; source",
-    "(bound form) one's own; this",
-    "(bound form) this; the current (year etc)",
-    "(bound form) original",
-    "(bound form) inherent"
+    "origin; source",
+    "one's own; this",
+    "this; the current (year etc)",
+    "original",
+    "inherent"
    ],
    "source": "tbcl"
   }
@@ -63,7 +63,41 @@
    "senses": [
     "to fight",
     "(in many expressions) a semantically light transitive verb used with various objects to form expressions with a wide range of meanings, e.g. 打傘|打伞[da3 san3] \"to hold an umbrella\", 打電話|打电话[da3 dian4 hua4] \"to make a phone call\", 打針|打针[da3 zhen1] \"to get an injection\"",
-    "(coll.) from; since"
+    "from; since"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "高",
+  "pinyin": "gāo",
+  "zhuyin": "ㄍㄠ",
+  "gloss": "high",
+  "data": {
+   "tocflBand": 1,
+   "tbcl": 1,
+   "rank": 160,
+   "senses": [
+    "tall",
+    "above average",
+    "loud",
+    "your (honorific)"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "國",
+  "pinyin": "guó",
+  "zhuyin": "ㄍㄨㄛˊ",
+  "gloss": "country; nation; state",
+  "data": {
+   "tocflBand": 1,
+   "tbcl": 1,
+   "rank": 304,
+   "simp": "国",
+   "senses": [
+    "national"
    ],
    "source": "tbcl"
   }
@@ -121,7 +155,6 @@
    "senses": [
     "leg (of an animal or an object)",
     "base (of an object)",
-    "CL:雙|双[shuang1],隻|只[zhi1]",
     "classifier for kicks"
    ],
    "source": "tbcl"
@@ -136,9 +169,6 @@
    "tocflBand": 1,
    "tbcl": 1,
    "rank": 6152,
-   "senses": [
-    "CL:個|个[ge4]"
-   ],
    "altForms": [
     "姐"
    ],
@@ -191,6 +221,18 @@
   }
  },
  {
+  "trad": "年",
+  "pinyin": "nián",
+  "zhuyin": "ㄋㄧㄢˊ",
+  "gloss": "year",
+  "data": {
+   "tocflBand": 1,
+   "tbcl": 1,
+   "rank": 35,
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "前",
   "pinyin": "qián",
   "zhuyin": "ㄑㄧㄢˊ",
@@ -213,7 +255,7 @@
   "trad": "日",
   "pinyin": "rì",
   "zhuyin": "ㄖˋ",
-  "gloss": "(bound form) sun",
+  "gloss": "sun",
   "data": {
    "tocflBand": 1,
    "tbcl": 1,
@@ -221,7 +263,7 @@
    "senses": [
     "day",
     "day of the month",
-    "(bound form) Japan (abbr. for 日本[Ri4 ben3])",
+    "Japan (abbr. for 日本[Ri4 ben3])",
     "(vulgar) to fuck; to have sex with"
    ],
    "source": "tbcl"
@@ -231,7 +273,7 @@
   "trad": "上",
   "pinyin": "shàng",
   "zhuyin": "ㄕㄤˋ",
-  "gloss": "(bound form) up; upper; above; previous",
+  "gloss": "up; upper; above; previous",
   "data": {
    "tocflBand": 1,
    "tbcl": 1,
@@ -343,18 +385,6 @@
   }
  },
  {
-  "trad": "星期一",
-  "pinyin": "xīng qí yī",
-  "zhuyin": "ㄒㄧㄥ ㄑㄧˊ ㄧ",
-  "gloss": "Monday",
-  "data": {
-   "tocflBand": 1,
-   "tbcl": 1,
-   "rank": 12502,
-   "source": "tbcl"
-  }
- },
- {
   "trad": "學",
   "pinyin": "xué",
   "zhuyin": "ㄒㄩㄝˊ",
@@ -375,7 +405,7 @@
  },
  {
   "trad": "一月",
-  "pinyin": "Yī yuè",
+  "pinyin": "yī yuè",
   "zhuyin": "ㄧ ㄩㄝˋ",
   "gloss": "January",
   "data": {
@@ -431,7 +461,6 @@
     "symbol",
     "character",
     "word",
-    "CL:個|个[ge4]",
     "courtesy or style name traditionally given to males aged 20 in dynastic China"
    ],
    "source": "tbcl"
@@ -439,13 +468,20 @@
  },
  {
   "trad": "白",
-  "pinyin": "Bái",
+  "pinyin": "bái",
   "zhuyin": "ㄅㄞˊ",
-  "gloss": "Bai ethnic group",
+  "gloss": "white",
   "data": {
    "tocflBand": 1,
    "tbcl": 1,
    "rank": 801,
+   "senses": [
+    "in vain",
+    "free of charge",
+    "(of facts, the truth, a situation) clear; evident (e.g. 真相大白[zhen1 xiang4 da4 bai2])",
+    "plain; without additions (e.g. 白飯|白饭[bai2 fan4])",
+    "to explain; to state (e.g. 辯白|辩白[bian4 bai2])"
+   ],
    "source": "tbcl"
   }
  },
@@ -464,7 +500,27 @@
     "margin",
     "border",
     "boundary",
-    "CL:個|个[ge4]"
+    "simultaneously"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "別",
+  "pinyin": "bié",
+  "zhuyin": "ㄅㄧㄝˊ",
+  "gloss": "to leave; to part (from)",
+  "data": {
+   "tocflBand": 1,
+   "tbcl": 1,
+   "rank": 625,
+   "simp": "别",
+   "senses": [
+    "to differentiate; to distinguish",
+    "to turn away; to turn aside; to avert (one's face, gaze etc)",
+    "other; another; different",
+    "don't ...!",
+    "to fasten with a pin or clip"
    ],
    "source": "tbcl"
   }
@@ -479,7 +535,6 @@
    "tbcl": 1,
    "rank": 1271,
    "senses": [
-    "CL:場|场[chang2]",
     "disease",
     "to fall ill",
     "defect"
@@ -497,11 +552,11 @@
    "tbcl": 1,
    "rank": 2444,
    "senses": [
-    "CL:塊|块[kuai4]",
     "to chill sth",
     "(of an object or substance) to feel cold",
     "(of a person) cold",
-    "unfriendly"
+    "unfriendly",
+    "(slang) methamphetamine"
    ],
    "source": "tbcl"
   }
@@ -515,9 +570,6 @@
    "tocflBand": 1,
    "tbcl": 1,
    "rank": 3367,
-   "senses": [
-    "CL:個|个[ge4],隻|只[zhi1]"
-   ],
    "altForms": [
     "鼻"
    ],
@@ -563,7 +615,7 @@
   "trad": "床",
   "pinyin": "chuáng",
   "zhuyin": "ㄔㄨㄤˊ",
-  "gloss": "bed; couch (furniture that one can lie down on) (CL:張|张[zhang1])",
+  "gloss": "bed; couch (furniture that one can lie down on)",
   "data": {
    "tocflBand": 1,
    "tbcl": 1,
@@ -597,13 +649,13 @@
   "trad": "店",
   "pinyin": "diàn",
   "zhuyin": "ㄉㄧㄢˋ",
-  "gloss": "inn; old-style hotel (CL:家[jia1])",
+  "gloss": "inn; old-style hotel",
   "data": {
    "tocflBand": 1,
    "tbcl": 1,
    "rank": 1251,
    "senses": [
-    "(bound form) shop; store"
+    "shop; store"
    ],
    "source": "tbcl"
   }
@@ -612,13 +664,13 @@
   "trad": "歌",
   "pinyin": "gē",
   "zhuyin": "ㄍㄜ",
-  "gloss": "song (CL:首[shou3],支[zhi1])",
+  "gloss": "song",
   "data": {
    "tocflBand": 1,
    "tbcl": 1,
    "rank": 1410,
    "senses": [
-    "(bound form) to sing"
+    "to sing"
    ],
    "source": "tbcl"
   }
@@ -645,13 +697,38 @@
  },
  {
   "trad": "黑",
-  "pinyin": "Hēi",
+  "pinyin": "hēi",
   "zhuyin": "ㄏㄟ",
-  "gloss": "short name for Heilongjiang 黑龍江|黑龙江[Hei1 long2 jiang1]",
+  "gloss": "black",
   "data": {
    "tocflBand": 1,
    "tbcl": 1,
    "rank": 978,
+   "senses": [
+    "dark",
+    "sinister",
+    "secret",
+    "shady",
+    "illegal"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "紅",
+  "pinyin": "hóng",
+  "zhuyin": "ㄏㄨㄥˊ",
+  "gloss": "red",
+  "data": {
+   "tocflBand": 1,
+   "tbcl": 1,
+   "rank": 880,
+   "simp": "红",
+   "senses": [
+    "popular",
+    "revolutionary",
+    "bonus"
+   ],
    "source": "tbcl"
   }
  },
@@ -751,10 +828,10 @@
    "simp": "课",
    "senses": [
     "course",
-    "CL:門|门[men2]",
     "class",
     "lesson",
-    "CL:堂[tang2],節|节[jie2]"
+    "to levy",
+    "tax"
    ],
    "source": "tbcl"
   }
@@ -791,23 +868,42 @@
    "senses": [
     "interior",
     "inside",
-    "internal",
-    "also written 裏|里[li3]"
+    "internal"
    ],
    "source": "tbcl"
   }
  },
  {
   "trad": "美",
-  "pinyin": "Měi",
+  "pinyin": "měi",
   "zhuyin": "ㄇㄟˇ",
-  "gloss": "(bound form) the Americas (abbr. for 美洲[Mei3 zhou1])",
+  "gloss": "beautiful",
   "data": {
    "tocflBand": 1,
    "tbcl": 1,
    "rank": 422,
    "senses": [
-    "(bound form) USA (abbr. for 美國|美国[Mei3 guo2])"
+    "very satisfactory; good",
+    "to beautify",
+    "to be pleased with oneself"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "牛",
+  "pinyin": "niú",
+  "zhuyin": "ㄋㄧㄡˊ",
+  "gloss": "ox",
+  "data": {
+   "tocflBand": 1,
+   "tbcl": 1,
+   "rank": 1671,
+   "senses": [
+    "cow",
+    "bull",
+    "newton (abbr. for 牛頓|牛顿[niu2 dun4])",
+    "(slang) awesome"
    ],
    "source": "tbcl"
   }
@@ -824,8 +920,7 @@
    "senses": [
     "in front",
     "preceding",
-    "above",
-    "also pr. [qian2 mian5]"
+    "above"
    ],
    "source": "tbcl"
   }
@@ -842,7 +937,6 @@
    "senses": [
     "sphere",
     "globe",
-    "CL:個|个[ge4]",
     "ball game",
     "match"
    ],
@@ -862,8 +956,7 @@
     "thing",
     "item",
     "work",
-    "affair",
-    "CL:件[jian4],樁|桩[zhuang1],回[hui2]"
+    "affair"
    ],
    "source": "tbcl"
   }
@@ -907,7 +1000,7 @@
   "trad": "晚餐",
   "pinyin": "wǎn cān",
   "zhuyin": "ㄨㄢˇ ㄘㄢ",
-  "gloss": "evening meal; dinner (CL:份[fen4],頓|顿[dun4],次[ci4])",
+  "gloss": "evening meal; dinner",
   "data": {
    "tocflBand": 1,
    "tbcl": 1,
@@ -928,8 +1021,7 @@
    "tbcl": 1,
    "rank": 2640,
    "senses": [
-    "luncheon",
-    "CL:份[fen4],頓|顿[dun4],次[ci4]"
+    "luncheon"
    ],
    "altForms": [
     "午飯"
@@ -979,15 +1071,15 @@
   "trad": "右",
   "pinyin": "yòu",
   "zhuyin": "ㄧㄡˋ",
-  "gloss": "(bound form) right; right-hand side",
+  "gloss": "right; right-hand side",
   "data": {
    "tocflBand": 1,
    "tbcl": 1,
    "rank": 1765,
    "senses": [
-    "(bound form) (politics) right of center",
-    "(bound form) (old) west",
-    "(literary) the right side as the side of precedence"
+    "(politics) right of center",
+    "(old) west",
+    "the right side as the side of precedence"
    ],
    "source": "tbcl"
   }
@@ -1017,9 +1109,6 @@
    "tocflBand": 1,
    "tbcl": 1,
    "rank": 1729,
-   "senses": [
-    "CL:陣|阵[zhen4],場|场[chang2]"
-   ],
    "source": "tbcl"
   }
  },
@@ -1032,9 +1121,6 @@
    "tocflBand": 1,
    "tbcl": 1,
    "rank": 2512,
-   "senses": [
-    "CL:份[fen4],頓|顿[dun4],次[ci4]"
-   ],
    "altForms": [
     "早飯"
    ],
@@ -1043,13 +1129,18 @@
  },
  {
   "trad": "中",
-  "pinyin": "Zhōng",
+  "pinyin": "zhōng",
   "zhuyin": "ㄓㄨㄥ",
-  "gloss": "(bound form) China; Chinese",
+  "gloss": "within; among; in",
   "data": {
    "tocflBand": 1,
    "tbcl": 1,
    "rank": 33,
+   "senses": [
+    "middle; center",
+    "while (doing sth); during",
+    "OK; all right"
+   ],
    "source": "tbcl"
   }
  },
@@ -1063,11 +1154,46 @@
    "tbcl": 1,
    "rank": 3556,
    "senses": [
-    "desk",
-    "CL:張|张[zhang1],套[tao4]"
+    "desk"
    ],
    "altForms": [
     "桌"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "左",
+  "pinyin": "zuǒ",
+  "zhuyin": "ㄗㄨㄛˇ",
+  "gloss": "left",
+  "data": {
+   "tocflBand": 1,
+   "tbcl": 1,
+   "rank": 1753,
+   "senses": [
+    "the Left (politics)",
+    "east",
+    "unorthodox",
+    "queer",
+    "wrong"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "班",
+  "pinyin": "bān",
+  "zhuyin": "ㄅㄢ",
+  "gloss": "team; class; grade",
+  "data": {
+   "tocflBand": 2,
+   "tbcl": 2,
+   "rank": 1172,
+   "senses": [
+    "(military) squad",
+    "work shift",
+    "classifier for groups of people and scheduled transport vehicles"
    ],
    "source": "tbcl"
   }
@@ -1107,6 +1233,25 @@
     "for sb (i.e. as a help)",
     "hired (as worker)",
     "side (of pail, boat etc)"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "包",
+  "pinyin": "bāo",
+  "zhuyin": "ㄅㄠ",
+  "gloss": "to cover",
+  "data": {
+   "tocflBand": 2,
+   "tbcl": 2,
+   "rank": 1103,
+   "senses": [
+    "to wrap",
+    "to hold",
+    "to include",
+    "to take charge of",
+    "to contract (to or for)"
    ],
    "source": "tbcl"
   }
@@ -1192,17 +1337,17 @@
   "trad": "道",
   "pinyin": "dào",
   "zhuyin": "ㄉㄠˋ",
-  "gloss": "road; path (CL:條|条[tiao2],股[gu3])",
+  "gloss": "road; path",
   "data": {
    "tocflBand": 2,
    "tbcl": 2,
    "rank": 377,
    "senses": [
-    "(bound form) way; reason; principle",
-    "(bound form) a skill; an art; a specialization",
+    "way; reason; principle",
+    "a skill; an art; a specialization",
     "(Daoism) the Way; the Dao",
     "to say (introducing a direct quotation, as in a novel)",
-    "(bound form) to express; to extend (polite words)"
+    "to express; to extend (polite words)"
    ],
    "source": "tbcl"
   }
@@ -1220,8 +1365,7 @@
     "ground",
     "field",
     "place",
-    "land",
-    "CL:片[pian4]"
+    "land"
    ],
    "source": "tbcl"
   }
@@ -1281,30 +1425,71 @@
   "trad": "行",
   "pinyin": "xíng",
   "zhuyin": "ㄒㄧㄥˊ",
-  "gloss": "(bound form) to walk; to go; to travel",
+  "gloss": "to walk; to go; to travel",
   "data": {
    "tocflBand": 2,
    "tbcl": 2,
    "rank": 643,
    "senses": [
-    "(literary) trip; journey; visit",
-    "(bound form) temporary; makeshift",
-    "(bound form) current; in circulation",
-    "(bound form) to do; to perform",
+    "trip; journey; visit",
+    "temporary; makeshift",
+    "current; in circulation",
+    "to do; to perform",
     "capable; competent"
    ],
    "source": "tbcl"
   }
  },
  {
+  "trad": "黃",
+  "pinyin": "huáng",
+  "zhuyin": "ㄏㄨㄤˊ",
+  "gloss": "yellow",
+  "data": {
+   "tocflBand": 2,
+   "tbcl": 2,
+   "rank": 1197,
+   "simp": "黄",
+   "senses": [
+    "pornographic",
+    "to fall through"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "火",
+  "pinyin": "huǒ",
+  "zhuyin": "ㄏㄨㄛˇ",
+  "gloss": "fire",
+  "data": {
+   "tocflBand": 2,
+   "tbcl": 2,
+   "rank": 1455,
+   "senses": [
+    "urgent",
+    "ammunition",
+    "fiery or flaming",
+    "internal heat (Chinese medicine)",
+    "hot (popular)"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "加",
-  "pinyin": "Jiā",
+  "pinyin": "jiā",
   "zhuyin": "ㄐㄧㄚ",
-  "gloss": "Canada (abbr. for 加拿大[Jia1 na2 da4])",
+  "gloss": "to add",
   "data": {
    "tocflBand": 2,
    "tbcl": 2,
    "rank": 588,
+   "senses": [
+    "(math.) plus",
+    "to increase; to augment",
+    "(used before a disyllabic verb, often after an adverb like 不[bu4], 大[da4], 稍[shao1] etc, to indicate that the action applies to sth previously mentioned, as in 稍加改良[shao1 jia1 gai3 liang2] \"make some minor improvements to (it)\")"
+   ],
    "source": "tbcl"
   }
  },
@@ -1342,8 +1527,7 @@
     "project",
     "program",
     "to plan",
-    "to map out",
-    "CL:個|个[ge4],項|项[xiang4]"
+    "to map out"
    ],
    "source": "tbcl"
   }
@@ -1454,6 +1638,24 @@
   }
  },
  {
+  "trad": "全",
+  "pinyin": "quán",
+  "zhuyin": "ㄑㄩㄢˊ",
+  "gloss": "all",
+  "data": {
+   "tocflBand": 2,
+   "tbcl": 2,
+   "rank": 121,
+   "senses": [
+    "whole",
+    "entire",
+    "every",
+    "complete"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "聲",
   "pinyin": "shēng",
   "zhuyin": "ㄕㄥ",
@@ -1522,22 +1724,28 @@
     "place",
     "classifier for houses, small buildings, institutions etc",
     "that which",
-    "particle introducing a relative clause or passive",
-    "CL:個|个[ge4]"
+    "particle introducing a relative clause or passive"
    ],
    "source": "tbcl"
   }
  },
  {
   "trad": "臺",
-  "pinyin": "Tái",
+  "pinyin": "tái",
   "zhuyin": "ㄊㄞˊ",
-  "gloss": "Taiwan (abbr.)",
+  "gloss": "platform",
   "data": {
    "tocflBand": 2,
    "tbcl": 2,
    "rank": 3685,
    "simp": "台",
+   "senses": [
+    "stage",
+    "terrace",
+    "stand",
+    "support",
+    "station"
+   ],
    "source": "tbcl"
   }
  },
@@ -1588,7 +1796,7 @@
     "drawing",
     "chart",
     "map",
-    "CL:張|张[zhang1]"
+    "to plan"
    ],
    "source": "tbcl"
   }
@@ -1612,17 +1820,13 @@
  },
  {
   "trad": "西",
-  "pinyin": "Xī",
+  "pinyin": "xī",
   "zhuyin": "ㄒㄧ",
-  "gloss": "the West",
+  "gloss": "west",
   "data": {
    "tocflBand": 2,
    "tbcl": 2,
    "rank": 1285,
-   "senses": [
-    "abbr. for Spain 西班牙[Xi1 ban1 ya2]",
-    "Spanish"
-   ],
    "source": "tbcl"
   }
  },
@@ -1671,8 +1875,7 @@
     "mind",
     "intention",
     "center",
-    "core",
-    "CL:顆|颗[ke1],個|个[ge4]"
+    "core"
    ],
    "source": "tbcl"
   }
@@ -1681,7 +1884,7 @@
   "trad": "一下",
   "pinyin": "yī xià",
   "zhuyin": "ㄧ ㄒㄧㄚˋ",
-  "gloss": "(after a verb) a bit; a little (indicating brief duration, or softening the tone, or suggesting giving sth a try)",
+  "gloss": "(after a verb) a bit",
   "data": {
    "tocflBand": 2,
    "tbcl": 2,
@@ -1832,7 +2035,7 @@
   "trad": "叉子",
   "pinyin": "chā zi",
   "zhuyin": "ㄔㄚ ˙ㄗ",
-  "gloss": "fork (CL:把[ba3])",
+  "gloss": "fork",
   "data": {
    "tocflBand": 2,
    "tbcl": 2,
@@ -1865,9 +2068,6 @@
    "tbcl": 2,
    "rank": 3697,
    "simp": "窗户",
-   "senses": [
-    "CL:個|个[ge4],扇[shan4]"
-   ],
    "altForms": [
     "窗子",
     "窗"
@@ -1896,13 +2096,30 @@
   "trad": "刀子",
   "pinyin": "dāo zi",
   "zhuyin": "ㄉㄠ ˙ㄗ",
-  "gloss": "knife (CL:把[ba3])",
+  "gloss": "knife",
   "data": {
    "tocflBand": 2,
    "tbcl": 2,
    "rank": 9220,
    "altForms": [
     "刀"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "東",
+  "pinyin": "dōng",
+  "zhuyin": "ㄉㄨㄥ",
+  "gloss": "east",
+  "data": {
+   "tocflBand": 2,
+   "tbcl": 2,
+   "rank": 1682,
+   "simp": "东",
+   "senses": [
+    "host (i.e. sitting on east side of guest)",
+    "landlord"
    ],
    "source": "tbcl"
   }
@@ -1938,6 +2155,24 @@
   }
  },
  {
+  "trad": "關",
+  "pinyin": "guān",
+  "zhuyin": "ㄍㄨㄢ",
+  "gloss": "mountain pass",
+  "data": {
+   "tocflBand": 2,
+   "tbcl": 2,
+   "rank": 1686,
+   "simp": "关",
+   "senses": [
+    "to close; to shut; to turn off",
+    "to confine; to lock (sb) up; to shut (sb in a room, a bird in a cage etc)",
+    "to concern; to involve"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "盒",
   "pinyin": "hé",
   "zhuyin": "ㄏㄜˊ",
@@ -1956,14 +2191,14 @@
   "trad": "機場",
   "pinyin": "jī chǎng",
   "zhuyin": "ㄐㄧ ㄔㄤˇ",
-  "gloss": "airport; airfield (CL:座[zuo4],處|处[chu4])",
+  "gloss": "airport; airfield",
   "data": {
    "tocflBand": 2,
    "tbcl": 2,
    "rank": 1841,
    "simp": "机场",
    "senses": [
-    "(slang) service provider for Shadowsocks or similar software for circumventing Internet censorship (CL:家[jia1])"
+    "(slang) service provider for Shadowsocks or similar software for circumventing Internet censorship"
    ],
    "source": "tbcl"
   }
@@ -2002,6 +2237,22 @@
     "space",
     "leisure",
     "free time"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "藍",
+  "pinyin": "lán",
+  "zhuyin": "ㄌㄢˊ",
+  "gloss": "blue",
+  "data": {
+   "tocflBand": 2,
+   "tbcl": 2,
+   "rank": 1678,
+   "simp": "蓝",
+   "senses": [
+    "indigo plant"
    ],
    "source": "tbcl"
   }
@@ -2056,7 +2307,6 @@
    "tbcl": 2,
    "rank": 3467,
    "senses": [
-    "CL:種|种[zhong3]",
     "look",
     "appearance",
     "sex"
@@ -2076,7 +2326,22 @@
    "senses": [
     "city",
     "municipality (administrative unit)",
-    "(literary) to trade; to buy and sell goods"
+    "to trade; to buy and sell goods"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "雪",
+  "pinyin": "xuě",
+  "zhuyin": "ㄒㄩㄝˇ",
+  "gloss": "snow",
+  "data": {
+   "tocflBand": 2,
+   "tbcl": 2,
+   "rank": 2993,
+   "senses": [
+    "to wipe away (a humiliation etc)"
    ],
    "source": "tbcl"
   }
@@ -2093,17 +2358,28 @@
    "simp": "一会",
    "senses": [
     "a while",
-    "in a moment",
-    "also pr. [yi1 hui3]"
+    "in a moment"
    ],
    "source": "tbcl"
   }
  },
  {
+  "trad": "游",
+  "pinyin": "yóu",
+  "zhuyin": "ㄧㄡˊ",
+  "gloss": "to swim",
+  "data": {
+   "tocflBand": 2,
+   "tbcl": 2,
+   "rank": 6238,
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "週日",
-  "pinyin": "Zhōu rì",
+  "pinyin": "zhōu rì",
   "zhuyin": "ㄓㄡ ㄖˋ",
-  "gloss": "Sunday",
+  "gloss": "weekday",
   "data": {
    "tocflBand": 2,
    "tbcl": 2,
@@ -2114,7 +2390,7 @@
  },
  {
   "trad": "週一",
-  "pinyin": "Zhōu yī",
+  "pinyin": "zhōu yī",
   "zhuyin": "ㄓㄡ ㄧ",
   "gloss": "Monday",
   "data": {
@@ -2122,6 +2398,22 @@
    "tbcl": 2,
    "rank": 15469,
    "simp": "周一",
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "祝",
+  "pinyin": "zhù",
+  "zhuyin": "ㄓㄨˋ",
+  "gloss": "to pray for",
+  "data": {
+   "tocflBand": 2,
+   "tbcl": 2,
+   "rank": 7116,
+   "senses": [
+    "to wish (sb bon voyage, happy birthday etc)",
+    "person who invokes the spirits during sacrificial ceremonies"
+   ],
    "source": "tbcl"
   }
  },
@@ -2176,8 +2468,7 @@
    "senses": [
     "cookie",
     "cake",
-    "pastry",
-    "CL:張|张[zhang1]"
+    "pastry"
    ],
    "source": "tbcl"
   }
@@ -2192,7 +2483,6 @@
    "tbcl": 3,
    "rank": 5526,
    "senses": [
-    "CL:顆|颗[ke1]",
     "(Tw) hickey",
     "love bite"
    ],
@@ -2203,7 +2493,7 @@
   "trad": "廁所",
   "pinyin": "cè suǒ",
   "zhuyin": "ㄘㄜˋ ㄙㄨㄛˇ",
-  "gloss": "toilet; lavatory (CL:間|间[jian1],處|处[chu4])",
+  "gloss": "toilet; lavatory",
   "data": {
    "tocflBand": 3,
    "tbcl": 3,
@@ -2270,6 +2560,43 @@
    "tocflBand": 3,
    "tbcl": 3,
    "rank": 3029,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "封",
+  "pinyin": "fēng",
+  "zhuyin": "ㄈㄥ",
+  "gloss": "to confer",
+  "data": {
+   "tocflBand": 3,
+   "tbcl": 3,
+   "rank": 1673,
+   "senses": [
+    "to grant",
+    "to bestow a title",
+    "to seal",
+    "classifier for sealed objects, esp. letters"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "乾",
+  "pinyin": "gān",
+  "zhuyin": "ㄍㄢ",
+  "gloss": "dry",
+  "data": {
+   "tocflBand": 3,
+   "tbcl": 3,
+   "rank": 2209,
+   "senses": [
+    "dried food",
+    "empty; hollow",
+    "taken in to nominal kinship; adoptive; foster",
+    "futile; in vain",
+    "rude; blunt"
+   ],
    "source": "tbcl"
   }
  },
@@ -2350,7 +2677,7 @@
    "rank": 1643,
    "simp": "机车",
    "senses": [
-    "(coll.) motorcycle",
+    "motorcycle",
     "(Tw) scooter; motorcycle",
     "(Tw) (slang) hard to get along with; annoying",
     "(Tw) damn!; crap!"
@@ -2415,14 +2742,21 @@
  },
  {
   "trad": "滿",
-  "pinyin": "Mǎn",
+  "pinyin": "mǎn",
   "zhuyin": "ㄇㄢˇ",
-  "gloss": "Manchu ethnic group",
+  "gloss": "to fill",
   "data": {
    "tocflBand": 3,
    "tbcl": 3,
    "rank": 406,
    "simp": "满",
+   "senses": [
+    "full",
+    "filled",
+    "packed",
+    "fully",
+    "completely"
+   ],
    "source": "tbcl"
   }
  },
@@ -2508,7 +2842,7 @@
   "trad": "球拍",
   "pinyin": "qiú pāi",
   "zhuyin": "ㄑㄧㄡˊ ㄆㄞ",
-  "gloss": "(tennis, badminton etc) racket; (table tennis) paddle; (cricket) bat",
+  "gloss": "(tennis, badminton etc) racket; (cricket) bat",
   "data": {
    "tocflBand": 3,
    "tbcl": 3,
@@ -2526,7 +2860,23 @@
    "tbcl": 3,
    "rank": 9799,
    "senses": [
-    "(coll.) to have sex"
+    "to have sex"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "溼",
+  "pinyin": "shī",
+  "zhuyin": "ㄕ",
+  "gloss": "moist",
+  "data": {
+   "tocflBand": 3,
+   "tbcl": 3,
+   "rank": 10672,
+   "simp": "湿",
+   "senses": [
+    "wet"
    ],
    "source": "tbcl"
   }
@@ -2555,9 +2905,6 @@
    "tocflBand": 3,
    "tbcl": 3,
    "rank": 7074,
-   "senses": [
-    "CL:粒[li4]"
-   ],
    "source": "tbcl"
   }
  },
@@ -2592,6 +2939,26 @@
    "senses": [
     "to halt",
     "to park (a car)"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "聞",
+  "pinyin": "wén",
+  "zhuyin": "ㄨㄣˊ",
+  "gloss": "to hear",
+  "data": {
+   "tocflBand": 3,
+   "tbcl": 3,
+   "rank": 2353,
+   "simp": "闻",
+   "senses": [
+    "news",
+    "well-known",
+    "famous",
+    "reputation",
+    "fame"
    ],
    "source": "tbcl"
   }
@@ -2684,9 +3051,9 @@
    "tbcl": 3,
    "rank": 119,
    "senses": [
-    "(bound form) to stop; to cease; to end",
-    "(literary) thereafter; afterward",
-    "(literary) too; excessively"
+    "to stop; to cease; to end",
+    "thereafter; afterward",
+    "too; excessively"
    ],
    "source": "tbcl"
   }
@@ -2701,9 +3068,6 @@
    "tbcl": 3,
    "rank": 10433,
    "simp": "雨伞",
-   "senses": [
-    "CL:把[ba3]"
-   ],
    "source": "tbcl"
   }
  },
@@ -2727,7 +3091,7 @@
   "trad": "自行車",
   "pinyin": "zì xíng chē",
   "zhuyin": "ㄗˋ ㄒㄧㄥˊ ㄔㄜ",
-  "gloss": "bicycle; bike (CL:輛|辆[liang4])",
+  "gloss": "bicycle; bike",
   "data": {
    "tocflBand": 3,
    "tbcl": 3,
@@ -2757,7 +3121,7 @@
   "trad": "辦",
   "pinyin": "bàn",
   "zhuyin": "ㄅㄢˋ",
-  "gloss": "to take care of (a matter); to deal with (a task, procedure etc); to organize (an event)",
+  "gloss": "to take care of (a matter)",
   "data": {
    "tocflBand": 3,
    "tbcl": 3,
@@ -2766,7 +3130,7 @@
    "senses": [
     "to establish; to set up; to manage; to run (an enterprise)",
     "(law) to handle; to investigate; to prosecute (a case or suspect)",
-    "(bound form) office (as in 招辦|招办[zhao1 ban4], admissions office) (abbr. for 辦公室|办公室[ban4 gong1 shi4])"
+    "office (as in 招辦|招办[zhao1 ban4], admissions office) (abbr. for 辦公室|办公室[ban4 gong1 shi4])"
    ],
    "source": "tbcl"
   }
@@ -2800,6 +3164,25 @@
    "rank": 22868,
    "senses": [
     "snivel"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "步",
+  "pinyin": "bù",
+  "zhuyin": "ㄅㄨˋ",
+  "gloss": "a step",
+  "data": {
+   "tocflBand": 3,
+   "tbcl": 3,
+   "rank": 852,
+   "senses": [
+    "a pace",
+    "walk",
+    "march",
+    "stages in a process",
+    "situation"
    ],
    "source": "tbcl"
   }
@@ -2955,8 +3338,7 @@
    "tbcl": 3,
    "rank": 9763,
    "senses": [
-    "pea",
-    "CL:顆|颗[ke1]"
+    "pea"
    ],
    "altForms": [
     "豆"
@@ -3001,10 +3383,46 @@
   }
  },
  {
+  "trad": "房",
+  "pinyin": "fáng",
+  "zhuyin": "ㄈㄤˊ",
+  "gloss": "house",
+  "data": {
+   "tocflBand": 3,
+   "tbcl": 3,
+   "rank": 2192,
+   "senses": [
+    "room",
+    "branch of an extended family",
+    "classifier for family members (or concubines)"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "方",
+  "pinyin": "fāng",
+  "zhuyin": "ㄈㄤ",
+  "gloss": "square",
+  "data": {
+   "tocflBand": 3,
+   "tbcl": 3,
+   "rank": 1177,
+   "senses": [
+    "power or involution (math.)",
+    "upright",
+    "honest",
+    "fair and square",
+    "direction"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "姑媽",
   "pinyin": "gū mā",
   "zhuyin": "ㄍㄨ ㄇㄚ",
-  "gloss": "(coll.) father's married sister",
+  "gloss": "father's married sister",
   "data": {
    "tocflBand": 3,
    "tbcl": 3,
@@ -3027,7 +3445,6 @@
    "rank": 4890,
    "senses": [
     "sweat",
-    "CL:滴[di1],頭|头[tou2],身[shen1]",
     "to be speechless (out of helplessness, embarrassment etc) (Internet slang used as an interjection)"
    ],
    "source": "tbcl"
@@ -3121,14 +3538,17 @@
  },
  {
   "trad": "涼",
-  "pinyin": "Liáng",
+  "pinyin": "liáng",
   "zhuyin": "ㄌㄧㄤˊ",
-  "gloss": "the five Liang of the Sixteen Kingdoms, namely: Former Liang 前涼|前凉 (314-376), Later Liang 後涼|后凉 (386-403), Northern Liang 北涼|北凉 (398-439), Southern Liang 南涼|南凉[Nan2 Liang2] (397-414), Western Liang 西涼|西凉 (400-421)",
+  "gloss": "cool",
   "data": {
    "tocflBand": 3,
    "tbcl": 3,
    "rank": 4258,
    "simp": "凉",
+   "senses": [
+    "cold"
+   ],
    "source": "tbcl"
   }
  },
@@ -3165,6 +3585,25 @@
     "to remain",
     "to keep",
     "not to let (sb) go"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "毛",
+  "pinyin": "máo",
+  "zhuyin": "ㄇㄠˊ",
+  "gloss": "hair",
+  "data": {
+   "tocflBand": 3,
+   "tbcl": 3,
+   "rank": 2076,
+   "senses": [
+    "feather",
+    "down",
+    "wool",
+    "mildew",
+    "mold"
    ],
    "source": "tbcl"
   }
@@ -3240,6 +3679,23 @@
   }
  },
  {
+  "trad": "時",
+  "pinyin": "shí",
+  "zhuyin": "ㄕˊ",
+  "gloss": "time; hour; period; season",
+  "data": {
+   "tocflBand": 3,
+   "tbcl": 3,
+   "rank": 64,
+   "simp": "时",
+   "senses": [
+    "(after a numeral) o'clock; hour(s)",
+    "(after a verb phrase or clause) when; while"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "時鐘",
   "pinyin": "shí zhōng",
   "zhuyin": "ㄕˊ ㄓㄨㄥ",
@@ -3268,8 +3724,7 @@
     "thoroughly cooked; done",
     "familiar; acquainted",
     "experienced; skilled",
-    "(of sleep etc) deep; profound",
-    "also pr. [shou2]"
+    "(of sleep etc) deep; profound"
    ],
    "source": "tbcl"
   }
@@ -3341,6 +3796,26 @@
   }
  },
  {
+  "trad": "題",
+  "pinyin": "tí",
+  "zhuyin": "ㄊㄧˊ",
+  "gloss": "topic",
+  "data": {
+   "tocflBand": 3,
+   "tbcl": 3,
+   "rank": 2575,
+   "simp": "题",
+   "senses": [
+    "problem for discussion",
+    "exam question",
+    "subject",
+    "to inscribe",
+    "to mention"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "廳",
   "pinyin": "tīng",
   "zhuyin": "ㄊㄧㄥ",
@@ -3401,8 +3876,7 @@
    "rank": 3789,
    "senses": [
     "bouquet",
-    "sweet smell",
-    "CL:股[gu3]"
+    "sweet smell"
    ],
    "source": "tbcl"
   }
@@ -3411,7 +3885,7 @@
   "trad": "眼",
   "pinyin": "yǎn",
   "zhuyin": "ㄧㄢˇ",
-  "gloss": "eye (CL:隻|只[zhi1],雙|双[shuang1])",
+  "gloss": "eye",
   "data": {
    "tocflBand": 3,
    "tbcl": 3,
@@ -3419,7 +3893,7 @@
    "senses": [
     "(often used with 一[yi1]) a look; a glance",
     "small hole",
-    "(bound form) salient point",
+    "salient point",
     "classifier for wells, cave-dwellings etc"
    ],
    "source": "tbcl"
@@ -3517,22 +3991,22 @@
   "trad": "鐘",
   "pinyin": "zhōng",
   "zhuyin": "ㄓㄨㄥ",
-  "gloss": "a (large) bell (CL:架[jia4])",
+  "gloss": "a (large) bell",
   "data": {
    "tocflBand": 3,
    "tbcl": 3,
    "rank": 6956,
    "simp": "钟",
    "senses": [
-    "clock (CL:座[zuo4])",
-    "amount of time; o'clock (CL:點|点[dian3],分[fen1],秒[miao3]) (as in 三點鐘|三点钟[san1 dian3 zhong1] \"three o'clock\" or \"three hours\" or 五分鐘|五分钟[wu3 fen1 zhong1] \"five minutes\" etc)"
+    "clock",
+    "amount of time; o'clock (as in 三點鐘|三点钟[san1 dian3 zhong1] \"three o'clock\" or \"three hours\" or 五分鐘|五分钟[wu3 fen1 zhong1] \"five minutes\" etc)"
    ],
    "source": "tbcl"
   }
  },
  {
   "trad": "中式",
-  "pinyin": "Zhōng shì",
+  "pinyin": "zhōng shì",
   "zhuyin": "ㄓㄨㄥ ㄕˋ",
   "gloss": "Chinese style",
   "data": {
@@ -3572,7 +4046,7 @@
    "rank": 619,
    "senses": [
     "base; stand",
-    "(bound form) constellation",
+    "constellation",
     "(archaic) suffix used in a respectful form of address (e.g. 師座|师座[shi1 zuo4])",
     "classifier for large immovable objects such as buildings, mountains, bridges etc"
    ],
@@ -3610,13 +4084,12 @@
   "trad": "阿公",
   "pinyin": "ā gōng",
   "zhuyin": "ㄚ ㄍㄨㄥ",
-  "gloss": "(old) grandfather",
+  "gloss": "polite address for an elderly man, or a woman's father-in-law",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
    "rank": 1905,
    "senses": [
-    "polite address for an elderly man, or a woman's father-in-law",
     "(Taiwanese) grandfather"
    ],
    "source": "tbcl"
@@ -3654,7 +4127,7 @@
   "trad": "筆記本",
   "pinyin": "bǐ jì běn",
   "zhuyin": "ㄅㄧˇ ㄐㄧˋ ㄅㄣˇ",
-  "gloss": "notebook (stationery) (CL:本[ben3])",
+  "gloss": "notebook (stationery)",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
@@ -3816,7 +4289,7 @@
   "trad": "代",
   "pinyin": "dài",
   "zhuyin": "ㄉㄞˋ",
-  "gloss": "to be a substitute for; to act on behalf of; to replace; to substitute",
+  "gloss": "to be a substitute for; to act on behalf of",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
@@ -3831,7 +4304,7 @@
   "trad": "單車",
   "pinyin": "dān chē",
   "zhuyin": "ㄉㄢ ㄔㄜ",
-  "gloss": "(coll.) bicycle; bike (esp. in Hong Kong, Taiwan and southern China and, more generally, used across China to refer to a bike-share bicycle)",
+  "gloss": "bicycle",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
@@ -3863,9 +4336,6 @@
    "tbcl": 4,
    "rank": 14315,
    "simp": "电风扇",
-   "senses": [
-    "CL:架[jia4],臺|台[tai2]"
-   ],
    "altForms": [
     "風扇",
     "電扇"
@@ -3885,8 +4355,7 @@
    "simp": "队",
    "senses": [
     "team",
-    "group",
-    "CL:個|个[ge4]"
+    "group"
    ],
    "source": "tbcl"
   }
@@ -3974,6 +4443,19 @@
   }
  },
  {
+  "trad": "顧",
+  "pinyin": "gù",
+  "zhuyin": "ㄍㄨˋ",
+  "gloss": "to look after; to take into consideration",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 4123,
+   "simp": "顾",
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "怪",
   "pinyin": "guài",
   "zhuyin": "ㄍㄨㄞˋ",
@@ -3983,10 +4465,29 @@
    "tbcl": 4,
    "rank": 2376,
    "senses": [
-    "(bound form) monster; supernatural being",
+    "monster; supernatural being",
     "to find strange; to regard as odd",
     "to blame",
-    "(coll.) somewhat; rather"
+    "somewhat; rather"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "管",
+  "pinyin": "guǎn",
+  "zhuyin": "ㄍㄨㄢˇ",
+  "gloss": "to take care (of)",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 1599,
+   "senses": [
+    "to control",
+    "to manage",
+    "to be in charge of",
+    "to look after",
+    "to run"
    ],
    "source": "tbcl"
   }
@@ -4040,15 +4541,17 @@
  },
  {
   "trad": "哈",
-  "pinyin": "Hā",
+  "pinyin": "hā",
   "zhuyin": "ㄏㄚ",
-  "gloss": "abbr. for 哈薩克斯坦|哈萨克斯坦[Ha1 sa4 ke4 si1 tan3], Kazakhstan",
+  "gloss": "(interj.) ha!",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
    "rank": 4491,
    "senses": [
-    "abbr. for 哈爾濱|哈尔滨[Ha1 er3 bin1], Harbin"
+    "(onom. for laughter)",
+    "(slang) to be infatuated with; to adore",
+    "husky (dog) (abbr. for 哈士奇[ha1 shi4 qi2])"
    ],
    "source": "tbcl"
   }
@@ -4131,7 +4634,6 @@
     "grade",
     "rank",
     "step (of stairs)",
-    "CL:個|个[ge4]",
     "classifier: step, level"
    ],
    "source": "tbcl"
@@ -4212,7 +4714,7 @@
    "rank": 1601,
    "simp": "奖",
    "senses": [
-    "(bound form) to encourage; to commend; to praise",
+    "to encourage; to commend; to praise",
     "to award; to give as a reward"
    ],
    "source": "tbcl"
@@ -4229,11 +4731,11 @@
    "rank": 2389,
    "simp": "节",
    "senses": [
-    "(bound form) section; segment",
+    "section; segment",
     "solar term (one of the 24 divisions of the year in the traditional Chinese calendar)",
     "seasonal festival",
-    "(bound form) to economize; to save",
-    "(bound form) moral integrity; chastity"
+    "to economize; to save",
+    "moral integrity; chastity"
    ],
    "source": "tbcl"
   }
@@ -4280,9 +4782,6 @@
    "tbcl": 4,
    "rank": 4986,
    "simp": "镜子",
-   "senses": [
-    "CL:面[mian4],個|个[ge4]"
-   ],
    "altForms": [
     "鏡"
    ],
@@ -4369,7 +4868,7 @@
     "to drill",
     "to perfect (one's skill)",
     "exercise",
-    "(literary) white silk"
+    "white silk"
    ],
    "source": "tbcl"
   }
@@ -4423,7 +4922,6 @@
     "quantity",
     "amount",
     "to estimate",
-    "abbr. for 量詞|量词[liang4 ci2], classifier (in Chinese grammar)",
     "measure word"
    ],
    "source": "tbcl"
@@ -4491,7 +4989,7 @@
    "rank": 5804,
    "senses": [
     "butter",
-    "(coll.) effeminate"
+    "effeminate"
    ],
    "source": "tbcl"
   }
@@ -4523,7 +5021,7 @@
    "rank": 1527,
    "senses": [
     "to exclude; to eliminate; to repel; to expel; to discharge",
-    "(literary) to push aside; to force open",
+    "to push aside; to force open",
     "to rehearse",
     "row; line",
     "platoon"
@@ -4542,6 +5040,25 @@
    "rank": 14518,
    "senses": [
     "fatty"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "皮",
+  "pinyin": "pí",
+  "zhuyin": "ㄆㄧˊ",
+  "gloss": "skin; peel; rind; outer layer",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 2279,
+   "senses": [
+    "leather; hide; fur",
+    "cover; wrapping; outer covering",
+    "(of food) no longer crisp; soggy",
+    "naughty; mischievous",
+    "pico- (10⁻¹²)"
    ],
    "source": "tbcl"
   }
@@ -4568,7 +5085,7 @@
   "trad": "平板電腦",
   "pinyin": "píng bǎn diàn nǎo",
   "zhuyin": "ㄆㄧㄥˊ ㄅㄢˇ ㄉㄧㄢˋ ㄋㄠˇ",
-  "gloss": "tablet computer (CL:台[tai2])",
+  "gloss": "tablet computer",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
@@ -4613,6 +5130,26 @@
   }
  },
  {
+  "trad": "強",
+  "pinyin": "qiáng",
+  "zhuyin": "ㄑㄧㄤˊ",
+  "gloss": "strong",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 742,
+   "simp": "强",
+   "senses": [
+    "powerful",
+    "better",
+    "slightly more than",
+    "vigorous",
+    "violent"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "切",
   "pinyin": "qiē",
   "zhuyin": "ㄑㄧㄝ",
@@ -4641,8 +5178,7 @@
     "region",
     "district",
     "small",
-    "distinguish",
-    "CL:個|个[ge4]"
+    "distinguish"
    ],
    "source": "tbcl"
   }
@@ -4761,13 +5297,20 @@
  },
  {
   "trad": "神",
-  "pinyin": "Shén",
+  "pinyin": "shén",
   "zhuyin": "ㄕㄣˊ",
-  "gloss": "God",
+  "gloss": "god; deity",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
    "rank": 1154,
+   "senses": [
+    "supernatural; magical; mysterious",
+    "spirit; mind; energy",
+    "lively; expressive",
+    "look; expression",
+    "awesome; amazing"
+   ],
    "source": "tbcl"
   }
  },
@@ -4998,9 +5541,6 @@
    "tbcl": 4,
    "rank": 6894,
    "simp": "下载",
-   "senses": [
-    "also pr. [xia4zai4]"
-   ],
    "source": "tbcl"
   }
  },
@@ -5037,7 +5577,7 @@
   "trad": "香菸",
   "pinyin": "xiāng yān",
   "zhuyin": "ㄒㄧㄤ ㄧㄢ",
-  "gloss": "cigarette (CL:支[zhi1],條|条[tiao2],根[gen1],包[bao1],盒[he2]) (variant of 香煙|香烟[xiang1 yan1])",
+  "gloss": "cigarette (variant of 香煙|香烟[xiang1 yan1])",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
@@ -5080,7 +5620,7 @@
   "trad": "血",
   "pinyin": "xiě",
   "zhuyin": "ㄒㄧㄝˇ",
-  "gloss": "blood (CL:滴[di1])",
+  "gloss": "blood",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
@@ -5101,7 +5641,7 @@
    "tbcl": 4,
    "rank": 1858,
    "senses": [
-    "(bound form) to develop; to play out; to carry out (a task)"
+    "to develop; to play out; to carry out (a task)"
    ],
    "source": "tbcl"
   }
@@ -5200,13 +5740,20 @@
  },
  {
   "trad": "直",
-  "pinyin": "Zhí",
+  "pinyin": "zhí",
   "zhuyin": "ㄓˊ",
-  "gloss": "Zhi (c. 2000 BC), fifth of the legendary Flame Emperors 炎帝[Yan2 di4] descended from Shennong 神農|神农[Shen2 nong2] Farmer God",
+  "gloss": "straight",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
    "rank": 1028,
+   "senses": [
+    "to straighten",
+    "fair and reasonable",
+    "frank",
+    "straightforward",
+    "(indicates continuing motion or action)"
+   ],
    "source": "tbcl"
   }
  },
@@ -5263,7 +5810,7 @@
   "trad": "竹子",
   "pinyin": "zhú zi",
   "zhuyin": "ㄓㄨˊ ˙ㄗ",
-  "gloss": "bamboo (CL:棵[ke1],根[gen1])",
+  "gloss": "bamboo",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
@@ -5334,6 +5881,19 @@
   }
  },
  {
+  "trad": "作夢",
+  "pinyin": "zuò mèng",
+  "zhuyin": "ㄗㄨㄛˋ ㄇㄥˋ",
+  "gloss": "to dream; to have a dream",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 12109,
+   "simp": "作梦",
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "迷",
   "pinyin": "mí",
   "zhuyin": "ㄇㄧˊ",
@@ -5376,8 +5936,7 @@
    "senses": [
     "pipette",
     "eyedropper",
-    "snorkel",
-    "CL:支[zhi1]"
+    "snorkel"
    ],
    "source": "tbcl"
   }
@@ -5543,13 +6102,20 @@
  },
  {
   "trad": "成",
-  "pinyin": "Chéng",
+  "pinyin": "chéng",
   "zhuyin": "ㄔㄥˊ",
-  "gloss": "short name for Chengdu 成都[Cheng2 du1]",
+  "gloss": "to succeed",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
    "rank": 404,
+   "senses": [
+    "to finish",
+    "to complete",
+    "to accomplish",
+    "to become",
+    "to turn into"
+   ],
    "source": "tbcl"
   }
  },
@@ -5586,15 +6152,15 @@
   "trad": "處",
   "pinyin": "chù",
   "zhuyin": "ㄔㄨˋ",
-  "gloss": "(bound form) place; locality",
+  "gloss": "place; locality",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
    "rank": 389,
    "simp": "处",
    "senses": [
-    "(bound form) part; aspect",
-    "(bound form) office; department; bureau",
+    "part; aspect",
+    "office; department; bureau",
     "classifier for locations: spot, point"
    ],
    "source": "tbcl"
@@ -5689,6 +6255,23 @@
   }
  },
  {
+  "trad": "大名",
+  "pinyin": "dà míng",
+  "zhuyin": "ㄉㄚˋ ㄇㄧㄥˊ",
+  "gloss": "famous name",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 8655,
+   "senses": [
+    "your distinguished name",
+    "one's formal personal name",
+    "(Japanese history) daimyo"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "打噴嚏",
   "pinyin": "dǎ pēn tì",
   "zhuyin": "ㄉㄚˇ ㄆㄣ ㄊㄧˋ",
@@ -5745,6 +6328,19 @@
    "senses": [
     "cellar"
    ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "電視臺",
+  "pinyin": "diàn shì tái",
+  "zhuyin": "ㄉㄧㄢˋ ㄕˋ ㄊㄞˊ",
+  "gloss": "television station",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 30303,
+   "simp": "电视台",
    "source": "tbcl"
   }
  },
@@ -5836,6 +6432,25 @@
   }
  },
  {
+  "trad": "費",
+  "pinyin": "fèi",
+  "zhuyin": "ㄈㄟˋ",
+  "gloss": "to cost",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 6472,
+   "simp": "费",
+   "senses": [
+    "to spend",
+    "fee",
+    "wasteful",
+    "expenses"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "粉",
   "pinyin": "fěn",
   "zhuyin": "ㄈㄣˇ",
@@ -5848,7 +6463,7 @@
     "cosmetic face powder",
     "food prepared from starch; noodles or pasta made from any kind of flour",
     "to turn to powder",
-    "(dialect) to whitewash",
+    "to whitewash",
     "white"
    ],
    "source": "tbcl"
@@ -6054,8 +6669,7 @@
    "simp": "货",
    "senses": [
     "money",
-    "commodity",
-    "CL:個|个[ge4]"
+    "commodity"
    ],
    "source": "tbcl"
   }
@@ -6247,13 +6861,17 @@
  },
  {
   "trad": "林",
-  "pinyin": "Lín",
+  "pinyin": "lín",
   "zhuyin": "ㄌㄧㄣˊ",
-  "gloss": "Japanese surname Hayashi",
+  "gloss": "woods; forest",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
    "rank": 1515,
+   "senses": [
+    "circle(s) (i.e. specific group of people)",
+    "a collection (of similar things)"
+   ],
    "source": "tbcl"
   }
  },
@@ -6281,6 +6899,22 @@
    "tocflBand": 4,
    "tbcl": 4,
    "rank": 7711,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "麥",
+  "pinyin": "mài",
+  "zhuyin": "ㄇㄞˋ",
+  "gloss": "wheat; barley; oats",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 11645,
+   "simp": "麦",
+   "senses": [
+    "mic (abbr. for 麥克風|麦克风[mai4 ke4 feng1])"
+   ],
    "source": "tbcl"
   }
  },
@@ -6352,7 +6986,7 @@
   "trad": "民宿",
   "pinyin": "mín sù",
   "zhuyin": "ㄇㄧㄣˊ ㄙㄨˋ",
-  "gloss": "(orthographic borrowing from Japanese 民宿 \"minshuku\") property rented via Airbnb or similar platform; guesthouse; bed-and-breakfast; homestay; pension",
+  "gloss": "(orthographic borrowing from Japanese 民宿 \"minshuku\") property rented via Airbnb or similar platform",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
@@ -6488,7 +7122,7 @@
  },
  {
   "trad": "年糕",
-  "pinyin": "nián gāo",
+  "pinyin": "niáng āo",
   "zhuyin": "ㄋㄧㄢˊ ㄍㄠ",
   "gloss": "nian gao, New Year cake, typically a sweet, steamed cake made with glutinous rice flour",
   "data": {
@@ -6603,6 +7237,25 @@
   }
  },
  {
+  "trad": "平",
+  "pinyin": "píng",
+  "zhuyin": "ㄆㄧㄥˊ",
+  "gloss": "flat; level; smooth",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 3136,
+   "senses": [
+    "to make even; to level",
+    "equal; on the same level",
+    "fair; impartial",
+    "to tie; to draw",
+    "average; ordinary"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "氣功",
   "pinyin": "qì gōng",
   "zhuyin": "ㄑㄧˋ ㄍㄨㄥ",
@@ -6633,13 +7286,19 @@
  },
  {
   "trad": "清",
-  "pinyin": "Qīng",
+  "pinyin": "qīng",
   "zhuyin": "ㄑㄧㄥ",
-  "gloss": "Qing (Wade-Giles: Ch'ing) dynasty of China (1644–1911)",
+  "gloss": "(of water etc) clear; clean",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
    "rank": 1637,
+   "senses": [
+    "quiet; still",
+    "pure; uncorrupted",
+    "clear; distinct",
+    "to clear; to settle (accounts)"
+   ],
    "source": "tbcl"
   }
  },
@@ -6750,8 +7409,7 @@
    "rank": 1123,
    "senses": [
     "to join; to become a member of",
-    "(bound form) to conform to (as in 入時|入时[ru4 shi2])",
-    "abbr. for 入聲|入声[ru4 sheng1]",
+    "to conform to (as in 入時|入时[ru4 shi2])",
     "(on product packaging, after {number n} + {classifier}) containing (n pieces) (from Japanese 入 \"iri\")"
    ],
    "source": "tbcl"
@@ -6802,6 +7460,24 @@
   }
  },
  {
+  "trad": "沙",
+  "pinyin": "shā",
+  "zhuyin": "ㄕㄚ",
+  "gloss": "granule",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 4617,
+   "senses": [
+    "hoarse",
+    "raspy",
+    "sand",
+    "powder"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "身",
   "pinyin": "shēn",
   "zhuyin": "ㄕㄣ",
@@ -6822,7 +7498,7 @@
  },
  {
   "trad": "室內",
-  "pinyin": "shì nèi",
+  "pinyin": "shìn èi",
   "zhuyin": "ㄕˋ ㄋㄟˋ",
   "gloss": "indoor",
   "data": {
@@ -6884,9 +7560,6 @@
    "tocflBand": 4,
    "tbcl": 4,
    "rank": 27747,
-   "senses": [
-    "CL:把[ba3]"
-   ],
    "source": "tbcl"
   }
  },
@@ -6916,9 +7589,6 @@
    "tocflBand": 4,
    "tbcl": 4,
    "rank": 15626,
-   "senses": [
-    "CL:頭|头[tou2],瓣[ban4]"
-   ],
    "source": "tbcl"
   }
  },
@@ -6942,7 +7612,7 @@
   "trad": "談戀愛",
   "pinyin": "tán liàn ài",
   "zhuyin": "ㄊㄢˊ ㄌㄧㄢˋ ㄞˋ",
-  "gloss": "to be in a romantic relationship; to go steady; to be dating",
+  "gloss": "to be in a romantic relationship; to go steady",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
@@ -7006,6 +7676,26 @@
     "disposition",
     "innate",
     "natural"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "鐵",
+  "pinyin": "tiě",
+  "zhuyin": "ㄊㄧㄝˇ",
+  "gloss": "iron (metal)",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 3120,
+   "simp": "铁",
+   "senses": [
+    "arms",
+    "weapons",
+    "hard",
+    "strong",
+    "violent"
    ],
    "source": "tbcl"
   }
@@ -7107,6 +7797,23 @@
   }
  },
  {
+  "trad": "王",
+  "pinyin": "wáng",
+  "zhuyin": "ㄨㄤˊ",
+  "gloss": "king or monarch",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 1459,
+   "senses": [
+    "best or strongest of its type",
+    "grand",
+    "great"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "餵",
   "pinyin": "wèi",
   "zhuyin": "ㄨㄟˋ",
@@ -7132,6 +7839,26 @@
    "senses": [
     "for",
     "to"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "溫",
+  "pinyin": "wēn",
+  "zhuyin": "ㄨㄣ",
+  "gloss": "warm; lukewarm",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 6178,
+   "simp": "温",
+   "senses": [
+    "to warm up",
+    "temperature",
+    "mild; soft; tender",
+    "to review (a lesson etc)",
+    "(TCM) fever"
    ],
    "source": "tbcl"
   }
@@ -7165,7 +7892,7 @@
    "rank": 3775,
    "senses": [
     "to clench (one's fist)",
-    "(bound form) to have in one's control",
+    "to have in one's control",
     "classifier: a handful"
    ],
    "source": "tbcl"
@@ -7335,7 +8062,7 @@
   "trad": "鴨子",
   "pinyin": "yā zi",
   "zhuyin": "ㄧㄚ ˙ㄗ",
-  "gloss": "duck (CL:隻|只[zhi1])",
+  "gloss": "duck",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
@@ -7361,11 +8088,11 @@
    "rank": 3922,
    "simp": "烟",
    "senses": [
-    "CL:根[gen1]",
     "smoke",
     "mist",
     "vapour",
-    "CL:縷|缕[lu:3]"
+    "tobacco plant",
+    "(of the eyes) to be irritated by smoke"
    ],
    "source": "tbcl"
   }
@@ -7412,10 +8139,10 @@
    "tbcl": 4,
    "rank": 2995,
    "senses": [
-    "(bound form) kidney of an animal (as food)",
+    "kidney of an animal (as food)",
     "the waist of trousers or a skirt",
     "(metonym) money pouch; pocket",
-    "(bound form) the middle section of an upright object (mountain, bottle etc)"
+    "the middle section of an upright object (mountain, bottle etc)"
    ],
    "source": "tbcl"
   }
@@ -7443,7 +8170,7 @@
   "trad": "姨媽",
   "pinyin": "yí mā",
   "zhuyin": "ㄧˊ ㄇㄚ",
-  "gloss": "(coll.) mother's sister",
+  "gloss": "mother's sister",
   "data": {
    "tocflBand": 4,
    "tbcl": 4,
@@ -7610,6 +8337,38 @@
   }
  },
  {
+  "trad": "章",
+  "pinyin": "zhāng",
+  "zhuyin": "ㄓㄤ",
+  "gloss": "chapter",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 1300,
+   "senses": [
+    "section",
+    "clause",
+    "movement (of symphony)",
+    "seal",
+    "badge"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "帳號",
+  "pinyin": "zhàng hào",
+  "zhuyin": "ㄓㄤˋ ㄏㄠˋ",
+  "gloss": "account number; account; username",
+  "data": {
+   "tocflBand": 4,
+   "tbcl": 4,
+   "rank": 8555,
+   "simp": "帐号",
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "爭",
   "pinyin": "zhēng",
   "zhuyin": "ㄓㄥ",
@@ -7761,6 +8520,19 @@
   }
  },
  {
+  "trad": "汙垢",
+  "pinyin": "wū gòu",
+  "zhuyin": "ㄨ ㄍㄡˋ",
+  "gloss": "dirt; filth; grime",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 28312,
+   "simp": "污垢",
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "挨打",
   "pinyin": "āi dǎ",
   "zhuyin": "ㄞ ㄉㄚˇ",
@@ -7822,7 +8594,7 @@
   "trad": "案例",
   "pinyin": "àn lì",
   "zhuyin": "ㄢˋ ㄌㄧˋ",
-  "gloss": "case (of fraud, hepatitis, international cooperation etc); instance; example",
+  "gloss": "case (of fraud, hepatitis, international cooperation etc)",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -7903,9 +8675,9 @@
    "tbcl": 5,
    "rank": 3734,
    "senses": [
-    "(bound form) to extend greetings (on a specific occasion)",
+    "to extend greetings (on a specific occasion)",
     "to make a courtesy call",
-    "(bound form) (of a monarch) to appoint sb to (a position) by performing a ceremony",
+    "(of a monarch) to appoint sb to (a position) by performing a ceremony",
     "to acknowledge sb as one's (master, godfather etc)",
     "(used before some verbs to indicate politeness)"
    ],
@@ -8123,7 +8895,24 @@
     "group of people",
     "class",
     "classifier for generations",
-    "(literary) classifier for people"
+    "classifier for people"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "盃",
+  "pinyin": "bēi",
+  "zhuyin": "ㄅㄟ",
+  "gloss": "cup",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 55336,
+   "simp": "杯",
+   "senses": [
+    "trophy cup",
+    "classifier for certain containers of liquids: glass, cup"
    ],
    "source": "tbcl"
   }
@@ -8239,9 +9028,6 @@
    "tbcl": 5,
    "rank": 27592,
    "simp": "避风港",
-   "senses": [
-    "CL:座[zuo4],個|个[ge4]"
-   ],
    "source": "tbcl"
   }
  },
@@ -8341,13 +9127,18 @@
  },
  {
   "trad": "波",
-  "pinyin": "Bō",
+  "pinyin": "bō",
   "zhuyin": "ㄅㄛ",
-  "gloss": "(bound form) Poland (abbr. for 波蘭|波兰[Bo1 lan2])",
+  "gloss": "wave",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
    "rank": 1705,
+   "senses": [
+    "ripple",
+    "storm",
+    "surge"
+   ],
    "source": "tbcl"
   }
  },
@@ -8382,7 +9173,7 @@
   "trad": "不可思議",
   "pinyin": "bù kě sī yì",
   "zhuyin": "ㄅㄨˋ ㄎㄜˇ ㄙ ㄧˋ",
-  "gloss": "(idiom) inconceivable; unimaginable; unfathomable",
+  "gloss": "(idiom) inconceivable; unimaginable",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -8463,9 +9254,6 @@
    "tbcl": 5,
    "rank": 6873,
    "simp": "才华",
-   "senses": [
-    "CL:份[fen4]"
-   ],
    "source": "tbcl"
   }
  },
@@ -8571,6 +9359,22 @@
    "tbcl": 5,
    "rank": 2811,
    "simp": "场景",
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "長壽",
+  "pinyin": "cháng shòu",
+  "zhuyin": "ㄔㄤˊ ㄕㄡˋ",
+  "gloss": "longevity",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 8089,
+   "simp": "长寿",
+   "senses": [
+    "long-lived"
+   ],
    "source": "tbcl"
   }
  },
@@ -8713,7 +9517,7 @@
   "trad": "乘坐",
   "pinyin": "chéng zuò",
   "zhuyin": "ㄔㄥˊ ㄗㄨㄛˋ",
-  "gloss": "to take (a ship, plane etc); to ride (in a train or other vehicle)",
+  "gloss": "to take (a ship, plane etc)",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -8769,8 +9573,7 @@
    "rank": 2402,
    "simp": "重复",
    "senses": [
-    "to duplicate",
-    "CL:個|个[ge4]"
+    "to duplicate"
    ],
    "source": "tbcl"
   }
@@ -8812,8 +9615,7 @@
    "simp": "虫子",
    "senses": [
     "bug",
-    "worm",
-    "CL:條|条[tiao2],隻|只[zhi1]"
+    "worm"
    ],
    "altForms": [
     "蟲"
@@ -8831,6 +9633,26 @@
    "tbcl": 5,
    "rank": 10341,
    "simp": "重组",
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "齣",
+  "pinyin": "chū",
+  "zhuyin": "ㄔㄨ",
+  "gloss": "to go out; to come out",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 5576,
+   "simp": "出",
+   "senses": [
+    "to arise; to occur",
+    "to produce; to yield",
+    "to go beyond; to exceed",
+    "(used after a verb to indicate an outward direction or a positive result)",
+    "classifier for dramas, plays, operas etc"
+   ],
    "source": "tbcl"
   }
  },
@@ -9009,7 +9831,7 @@
   "trad": "闖禍",
   "pinyin": "chuǎng huò",
   "zhuyin": "ㄔㄨㄤˇ ㄏㄨㄛˋ",
-  "gloss": "to cause an accident; to make trouble; to get into trouble",
+  "gloss": "to cause an accident; to make trouble",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -9049,7 +9871,7 @@
    "senses": [
     "to dismiss",
     "to decline",
-    "(literary) to take leave",
+    "to take leave",
     "(archaic poetic genre) ballad"
    ],
    "source": "tbcl"
@@ -9213,7 +10035,7 @@
   "trad": "大街小巷",
   "pinyin": "dà jiē xiǎo xiàng",
   "zhuyin": "ㄉㄚˋ ㄐㄧㄝ ㄒㄧㄠˇ ㄒㄧㄤˋ",
-  "gloss": "great streets and small alleys (idiom); everywhere in the city",
+  "gloss": "great streets and small alleys (idiom)",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -9299,7 +10121,7 @@
  },
  {
   "trad": "大西洋",
-  "pinyin": "Dà xī yáng",
+  "pinyin": "dà xī yáng",
   "zhuyin": "ㄉㄚˋ ㄒㄧ ㄧㄤˊ",
   "gloss": "Atlantic Ocean",
   "data": {
@@ -9440,9 +10262,6 @@
    "tbcl": 5,
    "rank": 7210,
    "simp": "当今",
-   "senses": [
-    "(old) (in reference to the reigning monarch) His Majesty"
-   ],
    "source": "tbcl"
   }
  },
@@ -9529,8 +10348,7 @@
    "rank": 6766,
    "simp": "灯泡",
    "senses": [
-    "third-wheel or unwanted third party spoiling a couple's date (slang)",
-    "CL:個|个[ge4]"
+    "third-wheel or unwanted third party spoiling a couple's date (slang)"
    ],
    "source": "tbcl"
   }
@@ -9978,6 +10796,25 @@
   }
  },
  {
+  "trad": "噁心",
+  "pinyin": "ě xīn",
+  "zhuyin": "ㄜˇ ㄒㄧㄣ",
+  "gloss": "nausea",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 8553,
+   "simp": "恶心",
+   "senses": [
+    "to feel sick",
+    "disgust",
+    "nauseating",
+    "to embarrass (deliberately)"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "而",
   "pinyin": "ér",
   "zhuyin": "ㄦˊ",
@@ -10006,9 +10843,6 @@
    "tbcl": 5,
    "rank": 12510,
    "simp": "耳环",
-   "senses": [
-    "CL:隻|只[zhi1],對|对[dui4]"
-   ],
    "source": "tbcl"
   }
  },
@@ -10182,25 +11016,34 @@
  },
  {
   "trad": "方言",
-  "pinyin": "Fāng yán",
+  "pinyin": "fāng yán",
   "zhuyin": "ㄈㄤ ㄧㄢˊ",
-  "gloss": "the first Chinese dialect dictionary, edited by Yang Xiong 揚雄|扬雄[Yang2 Xiong2] in 1st century, containing over 9000 characters",
+  "gloss": "topolect",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
    "rank": 12499,
+   "senses": [
+    "dialect"
+   ],
    "source": "tbcl"
   }
  },
  {
   "trad": "非",
-  "pinyin": "Fēi",
+  "pinyin": "fēi",
   "zhuyin": "ㄈㄟ",
-  "gloss": "abbr. for 非洲[Fei1 zhou1], Africa",
+  "gloss": "to not be; not",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
    "rank": 364,
+   "senses": [
+    "wrong; incorrect",
+    "non-; un-; in-; de-",
+    "to reproach; to blame",
+    "to insist on; simply must"
+   ],
    "source": "tbcl"
   }
  },
@@ -10237,7 +11080,7 @@
   "trad": "粉絲",
   "pinyin": "fěn sī",
   "zhuyin": "ㄈㄣˇ ㄙ",
-  "gloss": "bean vermicelli; mung bean starch noodles; cellophane noodles",
+  "gloss": "bean vermicelli; mung bean starch noodles",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -10420,7 +11263,7 @@
   "trad": "告",
   "pinyin": "gào",
   "zhuyin": "ㄍㄠˋ",
-  "gloss": "(bound form) to say; to tell",
+  "gloss": "to say; to tell",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -10455,7 +11298,7 @@
   "trad": "搞不好",
   "pinyin": "gǎo bù hǎo",
   "zhuyin": "ㄍㄠˇ ㄅㄨˋ ㄏㄠˇ",
-  "gloss": "(coll.) maybe",
+  "gloss": "maybe",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -10578,10 +11421,10 @@
    "rank": 4281,
    "senses": [
     "compartment; partition; slot (within a larger unit)",
-    "(bound form) standard; norm; specification",
-    "(bound form) character; disposition; moral quality; style; aesthetic tone",
-    "(bound form) rhetorical form; stylistic pattern",
-    "(bound form) (linguistics) grammatical case"
+    "standard; norm; specification",
+    "character; disposition; moral quality; style; aesthetic tone",
+    "rhetorical form; stylistic pattern",
+    "(linguistics) grammatical case"
    ],
    "source": "tbcl"
   }
@@ -10738,6 +11581,18 @@
   }
  },
  {
+  "trad": "谷",
+  "pinyin": "gǔ",
+  "zhuyin": "ㄍㄨˇ",
+  "gloss": "valley",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 8827,
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "古典樂",
   "pinyin": "gǔ diǎn yuè",
   "zhuyin": "ㄍㄨˇ ㄉㄧㄢˇ ㄩㄝˋ",
@@ -10777,7 +11632,7 @@
    "senses": [
     "the ancients",
     "extinct human species such as Homo erectus or Homo neanderthalensis",
-    "(literary) deceased person"
+    "deceased person"
    ],
    "source": "tbcl"
   }
@@ -10854,7 +11709,7 @@
   "trad": "觀賞",
   "pinyin": "guān shǎng",
   "zhuyin": "ㄍㄨㄢ ㄕㄤˇ",
-  "gloss": "to look at sth with pleasure; to watch (sth marvelous)",
+  "gloss": "to look at sth with pleasure",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -10870,7 +11725,7 @@
   "trad": "關注",
   "pinyin": "guān zhù",
   "zhuyin": "ㄍㄨㄢ ㄓㄨˋ",
-  "gloss": "to pay attention to; to follow sth closely; to follow (on social media)",
+  "gloss": "to pay attention to; to follow sth closely",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -10878,6 +11733,23 @@
    "simp": "关注",
    "senses": [
     "concern; interest; attention"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "廣",
+  "pinyin": "guǎng",
+  "zhuyin": "ㄍㄨㄤˇ",
+  "gloss": "wide",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 2878,
+   "simp": "广",
+   "senses": [
+    "numerous",
+    "to spread"
    ],
    "source": "tbcl"
   }
@@ -11164,7 +12036,7 @@
  },
  {
   "trad": "核能",
-  "pinyin": "hé néng",
+  "pinyin": "hén éng",
   "zhuyin": "ㄏㄜˊ ㄋㄥˊ",
   "gloss": "nuclear energy",
   "data": {
@@ -11282,9 +12154,6 @@
    "tbcl": 5,
    "rank": 24633,
    "simp": "户头",
-   "senses": [
-    "CL:個|个[ge4]"
-   ],
    "source": "tbcl"
   }
  },
@@ -11488,7 +12357,7 @@
   "trad": "回復",
   "pinyin": "huí fù",
   "zhuyin": "ㄏㄨㄟˊ ㄈㄨˋ",
-  "gloss": "to recover; to revert; to return to (good health, normal condition etc)",
+  "gloss": "to recover; to revert",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -11607,8 +12476,7 @@
    "tbcl": 5,
    "rank": 17868,
    "senses": [
-    "marriage",
-    "CL:門|门[men2],樁|桩[zhuang1]"
+    "marriage"
    ],
    "source": "tbcl"
   }
@@ -11700,6 +12568,26 @@
    "tbcl": 5,
    "rank": 7242,
    "simp": "获胜",
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "計",
+  "pinyin": "jì",
+  "zhuyin": "ㄐㄧˋ",
+  "gloss": "to calculate",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 3165,
+   "simp": "计",
+   "senses": [
+    "to compute",
+    "to count",
+    "to regard as important",
+    "to plan",
+    "ruse"
+   ],
    "source": "tbcl"
   }
  },
@@ -11796,6 +12684,22 @@
   }
  },
  {
+  "trad": "佳",
+  "pinyin": "jiā",
+  "zhuyin": "ㄐㄧㄚ",
+  "gloss": "beautiful",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 2880,
+   "senses": [
+    "fine",
+    "good"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "加倍",
   "pinyin": "jiā bèi",
   "zhuyin": "ㄐㄧㄚ ㄅㄟˋ",
@@ -11880,7 +12784,6 @@
    "rank": 2979,
    "simp": "剑",
    "senses": [
-    "CL:口[kou3],把[ba3]",
     "classifier for blows of a sword"
    ],
    "source": "tbcl"
@@ -12077,6 +12980,23 @@
   }
  },
  {
+  "trad": "角",
+  "pinyin": "jué",
+  "zhuyin": "ㄐㄩㄝˊ",
+  "gloss": "role (theater)",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 3613,
+   "senses": [
+    "to compete",
+    "ancient three legged wine vessel",
+    "third note of pentatonic scale"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "焦點",
   "pinyin": "jiāo diǎn",
   "zhuyin": "ㄐㄧㄠ ㄉㄧㄢˇ",
@@ -12134,7 +13054,7 @@
  },
  {
   "trad": "教育部",
-  "pinyin": "Jiào yù bù",
+  "pinyin": "jiào yù bù",
   "zhuyin": "ㄐㄧㄠˋ ㄩˋ ㄅㄨˋ",
   "gloss": "Ministry of Education",
   "data": {
@@ -12206,7 +13126,7 @@
   "trad": "節能",
   "pinyin": "jié néng",
   "zhuyin": "ㄐㄧㄝˊ ㄋㄥˊ",
-  "gloss": "to conserve energy; to minimize energy consumption",
+  "gloss": "to conserve energy",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -12339,9 +13259,6 @@
    "tocflBand": 5,
    "tbcl": 5,
    "rank": 4248,
-   "senses": [
-    "CL:枚[mei2]"
-   ],
    "source": "tbcl"
   }
  },
@@ -12578,7 +13495,7 @@
   "trad": "軍",
   "pinyin": "jūn",
   "zhuyin": "ㄐㄩㄣ",
-  "gloss": "(bound form) army",
+  "gloss": "army",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -12603,8 +13520,8 @@
     "to block",
     "(computing) (coll.) slow",
     "(loanword) card",
-    "CL:張|张[zhang1],片[pian4]",
-    "truck (from \"car\")"
+    "truck (from \"car\")",
+    "calorie (abbr. for 卡路里[ka3 lu4 li3])"
    ],
    "source": "tbcl"
   }
@@ -12658,7 +13575,7 @@
   "trad": "看診",
   "pinyin": "kàn zhěn",
   "zhuyin": "ㄎㄢˋ ㄓㄣˇ",
-  "gloss": "(of a doctor) to see a patient; to give a consultation",
+  "gloss": "(of a doctor) to see a patient",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -13066,6 +13983,25 @@
   }
  },
  {
+  "trad": "利",
+  "pinyin": "lì",
+  "zhuyin": "ㄌㄧˋ",
+  "gloss": "sharp",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 4153,
+   "senses": [
+    "favorable",
+    "advantage",
+    "benefit",
+    "profit",
+    "interest"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "曆",
   "pinyin": "lì",
   "zhuyin": "ㄌㄧˋ",
@@ -13311,7 +14247,7 @@
   "trad": "籠",
   "pinyin": "lóng",
   "zhuyin": "ㄌㄨㄥˊ",
-  "gloss": "enclosing frame made of bamboo, wire etc; cage; basket",
+  "gloss": "enclosing frame made of bamboo, wire etc; cage",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -13319,6 +14255,43 @@
    "simp": "笼",
    "senses": [
     "steamer basket"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "露",
+  "pinyin": "lù",
+  "zhuyin": "ㄌㄨˋ",
+  "gloss": "dew",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 4066,
+   "senses": [
+    "syrup",
+    "nectar",
+    "outdoors (not under cover)",
+    "to show",
+    "to reveal"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "錄",
+  "pinyin": "lù",
+  "zhuyin": "ㄌㄨˋ",
+  "gloss": "diary",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 6928,
+   "simp": "录",
+   "senses": [
+    "record",
+    "to hit",
+    "to copy"
    ],
    "source": "tbcl"
   }
@@ -13495,6 +14468,24 @@
   }
  },
  {
+  "trad": "冒",
+  "pinyin": "mào",
+  "zhuyin": "ㄇㄠˋ",
+  "gloss": "to emit; to give off; to send out (or up, forth)",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 4284,
+   "senses": [
+    "to brave; to face",
+    "reckless",
+    "to falsely adopt (sb's identity etc); to feign",
+    "to cover"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "毛髮",
   "pinyin": "máo fǎ",
   "zhuyin": "ㄇㄠˊ ㄈㄚˇ",
@@ -13662,7 +14653,7 @@
   "trad": "面向",
   "pinyin": "miàn xiàng",
   "zhuyin": "ㄇㄧㄢˋ ㄒㄧㄤˋ",
-  "gloss": "to face; to turn towards; geared towards; catering for; -oriented",
+  "gloss": "to face; to turn towards; geared towards",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -13790,9 +14781,6 @@
    "tocflBand": 5,
    "tbcl": 5,
    "rank": 15820,
-   "senses": [
-    "also pr. [mo3 bu4]"
-   ],
    "source": "tbcl"
   }
  },
@@ -13857,7 +14845,7 @@
   "trad": "耐",
   "pinyin": "nài",
   "zhuyin": "ㄋㄞˋ",
-  "gloss": "(bound form) to bear; to endure; to withstand",
+  "gloss": "to bear; to endure; to withstand",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -13981,7 +14969,7 @@
   "trad": "泥巴",
   "pinyin": "ní bā",
   "zhuyin": "ㄋㄧˊ ㄅㄚ",
-  "gloss": "(coll.) mud",
+  "gloss": "mud",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -14065,9 +15053,9 @@
  },
  {
   "trad": "農家",
-  "pinyin": "Nóng jiā",
+  "pinyin": "nóng jiā",
   "zhuyin": "ㄋㄨㄥˊ ㄐㄧㄚ",
-  "gloss": "School of Agriculture, school of thought of the Warring States Period (475-221 BC)",
+  "gloss": "peasant family",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -14169,8 +15157,7 @@
    "rank": 6215,
    "senses": [
     "flower pot",
-    "unit of volume equal to 12 斗[dou3] and 8 升[sheng1], approx 128 liters",
-    "CL:個|个[ge4]"
+    "unit of volume equal to 12 斗[dou3] and 8 升[sheng1], approx 128 liters"
    ],
    "source": "tbcl"
   }
@@ -14301,6 +15288,19 @@
     "to risk all; to go all out",
     "to spell (words)"
    ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "品嘗",
+  "pinyin": "pǐn cháng",
+  "zhuyin": "ㄆㄧㄣˇ ㄔㄤˊ",
+  "gloss": "to have a taste of; to sample",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 5140,
+   "simp": "品尝",
    "source": "tbcl"
   }
  },
@@ -14863,9 +15863,6 @@
    "tocflBand": 5,
    "tbcl": 5,
    "rank": 5585,
-   "senses": [
-    "CL:個|个[ge4]"
-   ],
    "source": "tbcl"
   }
  },
@@ -14879,8 +15876,7 @@
    "tbcl": 5,
    "rank": 5820,
    "senses": [
-    "song",
-    "CL:支[zhi1]"
+    "song"
    ],
    "source": "tbcl"
   }
@@ -14913,8 +15909,7 @@
    "rank": 10436,
    "senses": [
     "tune",
-    "music",
-    "CL:支[zhi1]"
+    "music"
    ],
    "source": "tbcl"
   }
@@ -15262,7 +16257,7 @@
     "to disperse",
     "to disseminate",
     "to dispel",
-    "(coll.) to sack"
+    "to sack"
    ],
    "source": "tbcl"
   }
@@ -15450,7 +16445,7 @@
   "trad": "設定",
   "pinyin": "shè dìng",
   "zhuyin": "ㄕㄜˋ ㄉㄧㄥˋ",
-  "gloss": "to set (a goal, rule, limit, parameter etc); to specify",
+  "gloss": "to set (a goal, rule, limit, parameter etc)",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -15608,7 +16603,7 @@
   "trad": "繩子",
   "pinyin": "shéng zi",
   "zhuyin": "ㄕㄥˊ ˙ㄗ",
-  "gloss": "cord; string; rope (CL:條|条[tiao2])",
+  "gloss": "cord; string; rope",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -15774,13 +16769,13 @@
   "trad": "售",
   "pinyin": "shòu",
   "zhuyin": "ㄕㄡˋ",
-  "gloss": "(bound form) to sell; to retail",
+  "gloss": "to sell; to retail",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
    "rank": 6128,
    "senses": [
-    "(literary) to carry out (a plan or intrigue etc)"
+    "to carry out (a plan or intrigue etc)"
    ],
    "source": "tbcl"
   }
@@ -15801,7 +16796,7 @@
   "trad": "手臂",
   "pinyin": "shǒu bì",
   "zhuyin": "ㄕㄡˇ ㄅㄧˋ",
-  "gloss": "arm (from shoulder to wrist); (fig.) assistant; helper",
+  "gloss": "arm (from shoulder to wrist); (fig.) assistant",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -15825,7 +16820,7 @@
   "trad": "手忙腳亂",
   "pinyin": "shǒu máng jiǎo luàn",
   "zhuyin": "ㄕㄡˇ ㄇㄤˊ ㄐㄧㄠˇ ㄌㄨㄢˋ",
-  "gloss": "(idiom) to act with confusion or in a disorderly manner; flustered",
+  "gloss": "(idiom) to act with confusion or in a disorderly manner",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -15894,6 +16889,24 @@
    "tocflBand": 5,
    "tbcl": 5,
    "rank": 8137,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "束",
+  "pinyin": "shù",
+  "zhuyin": "ㄕㄨˋ",
+  "gloss": "to bind",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 10259,
+   "senses": [
+    "bunch",
+    "bundle",
+    "classifier for bunches, bundles, beams of light etc",
+    "to control"
+   ],
    "source": "tbcl"
   }
  },
@@ -16285,7 +17298,7 @@
  },
  {
   "trad": "太平洋",
-  "pinyin": "Tài píng Yáng",
+  "pinyin": "tài píng yáng",
   "zhuyin": "ㄊㄞˋ ㄆㄧㄥˊ ㄧㄤˊ",
   "gloss": "Pacific Ocean",
   "data": {
@@ -16369,10 +17382,10 @@
    "rank": 3346,
    "senses": [
     "large room for a specific purpose",
-    "CL:間|间[jian1]",
     "relationship between cousins etc on the paternal side of a family",
     "of the same clan",
-    "classifier for classes, lectures etc"
+    "classifier for classes, lectures etc",
+    "classifier for sets of furniture"
    ],
    "source": "tbcl"
   }
@@ -16862,9 +17875,9 @@
  },
  {
   "trad": "頭條",
-  "pinyin": "Tóu tiáo",
+  "pinyin": "tóu tiáo",
   "zhuyin": "ㄊㄡˊ ㄊㄧㄠˊ",
-  "gloss": "Toutiao, personalized content recommendation app (abbr. for 今日頭條|今日头条[Jin1 ri4 Tou2 tiao2])",
+  "gloss": "lead story (on the news)",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -17053,7 +18066,7 @@
   "trad": "完蛋",
   "pinyin": "wán dàn",
   "zhuyin": "ㄨㄢˊ ㄉㄢˋ",
-  "gloss": "(coll.) to be done for",
+  "gloss": "to be done for",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -17442,6 +18455,22 @@
   }
  },
  {
+  "trad": "武功",
+  "pinyin": "wǔ gōng",
+  "zhuyin": "ㄨˇ ㄍㄨㄥ",
+  "gloss": "martial art",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 7588,
+   "senses": [
+    "military accomplishments",
+    "(Peking opera) martial arts feats"
+   ],
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "無關",
   "pinyin": "wú guān",
   "zhuyin": "ㄨˊ ㄍㄨㄢ",
@@ -17603,8 +18632,7 @@
    "rank": 4211,
    "simp": "携带",
    "senses": [
-    "to support (old)",
-    "Taiwan pr. [xi1 dai4]"
+    "to support (old)"
    ],
    "source": "tbcl"
   }
@@ -17793,9 +18821,6 @@
    "tbcl": 5,
    "rank": 5274,
    "simp": "现代化",
-   "senses": [
-    "CL:個|个[ge4]"
-   ],
    "source": "tbcl"
   }
  },
@@ -17819,7 +18844,7 @@
   "trad": "限量",
   "pinyin": "xiàn liàng",
   "zhuyin": "ㄒㄧㄢˋ ㄌㄧㄤˋ",
-  "gloss": "to limit the amount (of); to restrict the quantity (of)",
+  "gloss": "to limit the amount (of)",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -18558,9 +19583,6 @@
    "tbcl": 5,
    "rank": 13922,
    "simp": "哟",
-   "senses": [
-    "also pr. [yao1]"
-   ],
    "source": "tbcl"
   }
  },
@@ -18597,13 +19619,20 @@
  },
  {
   "trad": "以",
-  "pinyin": "Yǐ",
+  "pinyin": "yǐ",
   "zhuyin": "ㄧˇ",
-  "gloss": "abbr. for Israel 以色列[Yi3 se4 lie4]",
+  "gloss": "to use",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
    "rank": 55,
+   "senses": [
+    "by means of",
+    "according to",
+    "in order to",
+    "because of",
+    "at (a certain date or place)"
+   ],
    "source": "tbcl"
   }
  },
@@ -18677,9 +19706,6 @@
    "tbcl": 5,
    "rank": 6940,
    "simp": "一模一样",
-   "senses": [
-    "also pr. [yi1mo2-yi1yang4]"
-   ],
    "source": "tbcl"
   }
  },
@@ -18760,7 +19786,7 @@
  },
  {
   "trad": "印度洋",
-  "pinyin": "Yìn dù yáng",
+  "pinyin": "yìn dù yáng",
   "zhuyin": "ㄧㄣˋ ㄉㄨˋ ㄧㄤˊ",
   "gloss": "Indian Ocean",
   "data": {
@@ -18805,9 +19831,6 @@
    "tbcl": 5,
    "rank": 20468,
    "simp": "隐形眼镜",
-   "senses": [
-    "CL:隻|只[zhi1],副[fu4]"
-   ],
    "source": "tbcl"
   }
  },
@@ -18837,9 +19860,6 @@
    "tbcl": 5,
    "rank": 11511,
    "simp": "硬币",
-   "senses": [
-    "CL:枚[mei2]"
-   ],
    "source": "tbcl"
   }
  },
@@ -18847,7 +19867,7 @@
   "trad": "影集",
   "pinyin": "yǐng jí",
   "zhuyin": "ㄧㄥˇ ㄐㄧˊ",
-  "gloss": "photo album (CL:本[ben3])",
+  "gloss": "photo album",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -18888,7 +19908,7 @@
   "trad": "應有盡有",
   "pinyin": "yīng yǒu jìn yǒu",
   "zhuyin": "ㄧㄥ ㄧㄡˇ ㄐㄧㄣˋ ㄧㄡˇ",
-  "gloss": "everything that should be here is here (idiom); all one can think of is on hand",
+  "gloss": "everything that should be here is here (idiom)",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -19150,7 +20170,7 @@
   "trad": "願",
   "pinyin": "yuàn",
   "zhuyin": "ㄩㄢˋ",
-  "gloss": "(bound form) wish; hope; desire",
+  "gloss": "wish; hope; desire",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -19344,7 +20364,7 @@
   "trad": "讚",
   "pinyin": "zàn",
   "zhuyin": "ㄗㄢˋ",
-  "gloss": "(bound form) to praise; to laud (variant of 贊|赞[zan4])",
+  "gloss": "to praise; to laud (variant of 贊|赞[zan4])",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -19372,16 +20392,16 @@
   "trad": "則",
   "pinyin": "zé",
   "zhuyin": "ㄗㄜˊ",
-  "gloss": "(literary) (conjunction used to express contrast with a previous clause) but; then",
+  "gloss": "(conjunction used to express contrast with a previous clause) but",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
    "rank": 138,
    "simp": "则",
    "senses": [
-    "(bound form) standard; norm",
-    "(bound form) principle",
-    "(literary) to imitate; to follow",
+    "standard; norm",
+    "principle",
+    "to imitate; to follow",
     "classifier for written items"
    ],
    "source": "tbcl"
@@ -19398,11 +20418,11 @@
    "rank": 6371,
    "simp": "贼",
    "senses": [
-    "(bound form) traitor; subversive",
-    "(bound form) evil; wicked",
+    "traitor; subversive",
+    "evil; wicked",
     "sly; shifty; devious",
-    "(literary) to harm; to injure",
-    "(coll.) extremely; insanely; damn (common in NE China and Taiwan)"
+    "to harm; to injure",
+    "extremely; insanely; damn (common in NE China and Taiwan)"
    ],
    "source": "tbcl"
   }
@@ -19437,6 +20457,19 @@
     "standing",
     "on one's feet"
    ],
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "帳戶",
+  "pinyin": "zhàng hù",
+  "zhuyin": "ㄓㄤˋ ㄏㄨˋ",
+  "gloss": "(bank, computer etc) account",
+  "data": {
+   "tocflBand": 5,
+   "tbcl": 5,
+   "rank": 5074,
+   "simp": "帐户",
    "source": "tbcl"
   }
  },
@@ -19549,8 +20582,7 @@
    "senses": [
     "pin",
     "injection",
-    "stitch",
-    "CL:根[gen1],支[zhi1]"
+    "stitch"
    ],
    "source": "tbcl"
   }
@@ -19976,8 +21008,7 @@
     "end point",
     "finishing line (in a race)",
     "destination",
-    "terminus",
-    "CL:個|个[ge4]"
+    "terminus"
    ],
    "source": "tbcl"
   }
@@ -19997,15 +21028,19 @@
  },
  {
   "trad": "中古",
-  "pinyin": "Zhōng Gǔ",
+  "pinyin": "zhōng gǔ",
   "zhuyin": "ㄓㄨㄥ ㄍㄨˇ",
-  "gloss": "Sino-Cuban",
+  "gloss": "medieval",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
    "rank": 13257,
    "senses": [
-    "China-Cuba"
+    "Middle Ages",
+    "Chinese middle antiquity, 3rd to 9th centuries, including Sui and Tang Dynasties",
+    "Middle (of a language, e.g. Middle English)",
+    "used",
+    "second-hand"
    ],
    "source": "tbcl"
   }
@@ -20061,13 +21096,20 @@
  },
  {
   "trad": "周",
-  "pinyin": "Zhōu",
+  "pinyin": "zhōu",
   "zhuyin": "ㄓㄡ",
-  "gloss": "Zhou Dynasty (1046–256 BC)",
+  "gloss": "to make a circuit",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
    "rank": 663,
+   "senses": [
+    "to circle",
+    "circle",
+    "circumference",
+    "lap",
+    "cycle"
+   ],
    "source": "tbcl"
   }
  },
@@ -20160,8 +21202,7 @@
    "rank": 13346,
    "senses": [
     "dwelling place",
-    "residence",
-    "CL:處|处[chu4]"
+    "residence"
    ],
    "source": "tbcl"
   }
@@ -20222,8 +21263,7 @@
    "tbcl": 5,
    "rank": 23156,
    "senses": [
-    "bead",
-    "CL:粒[li4],顆|颗[ke1]"
+    "bead"
    ],
    "source": "tbcl"
   }
@@ -20232,7 +21272,7 @@
   "trad": "抓狂",
   "pinyin": "zhuā kuáng",
   "zhuyin": "ㄓㄨㄚ ㄎㄨㄤˊ",
-  "gloss": "(coll.) to be driven crazy (with frustration, stress, anger etc); to tear one's hair out; to freak out (from Taiwanese 掠狂, Tai-lo pr. [lia̍h-kông])",
+  "gloss": "to be driven crazy (with frustration, stress, anger etc)",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -20328,7 +21368,7 @@
   "trad": "專注",
   "pinyin": "zhuān zhù",
   "zhuyin": "ㄓㄨㄢ ㄓㄨˋ",
-  "gloss": "to focus; to concentrate; to give one's full attention",
+  "gloss": "to focus; to concentrate",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -20406,7 +21446,7 @@
   "trad": "自",
   "pinyin": "zì",
   "zhuyin": "ㄗˋ",
-  "gloss": "(bound form) self; oneself",
+  "gloss": "self; oneself",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,
@@ -20509,7 +21549,7 @@
    "simp": "走动",
    "senses": [
     "to visit one another; to socialize",
-    "(dialect) to go to the toilet"
+    "to go to the toilet"
    ],
    "source": "tbcl"
   }
@@ -20580,7 +21620,7 @@
   "trad": "作客",
   "pinyin": "zuò kè",
   "zhuyin": "ㄗㄨㄛˋ ㄎㄜˋ",
-  "gloss": "to live somewhere as a visitor; to stay with sb as a guest; to sojourn",
+  "gloss": "to live somewhere as a visitor; to sojourn",
   "data": {
    "tocflBand": 5,
    "tbcl": 5,

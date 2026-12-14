@@ -330,10 +330,30 @@
   }
  },
  {
+  "trad": "噁",
+  "pinyin": "è",
+  "zhuyin": "ㄜˋ",
+  "gloss": "variant of 惡|恶[e4], used in names of chemical compounds",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
   "trad": "坡",
   "pinyin": "pō",
   "zhuyin": "ㄆㄛ",
   "gloss": "slope; hillside",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "垢",
+  "pinyin": "gòu",
+  "zhuyin": "ㄍㄡˋ",
+  "gloss": "dirt",
   "data": {
    "tocflBand": 5,
    "source": "tbcl"
@@ -474,6 +494,16 @@
   "pinyin": "chī",
   "zhuyin": "ㄔ",
   "gloss": "imbecile",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "盃",
+  "pinyin": "bēi",
+  "zhuyin": "ㄅㄟ",
+  "gloss": "variant of 杯[bei1] (e.g. 獎盃|奖杯[jiang3 bei1], 世界盃|世界杯[shi4 jie4 bei1])",
   "data": {
    "tocflBand": 5,
    "source": "tbcl"
@@ -684,6 +714,16 @@
   "pinyin": "bó",
   "zhuyin": "ㄅㄛˊ",
   "gloss": "variegated",
+  "data": {
+   "tocflBand": 5,
+   "source": "tbcl"
+  }
+ },
+ {
+  "trad": "齣",
+  "pinyin": "chū",
+  "zhuyin": "ㄔㄨ",
+  "gloss": "variant of 出[chu1] (classifier for plays or chapters of classical novels)",
   "data": {
    "tocflBand": 5,
    "source": "tbcl"

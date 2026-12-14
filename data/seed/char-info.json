@@ -56707,6 +56707,25 @@
    }
   }
  },
+ "噁": {
+  "radical": 30,
+  "strokes": 15,
+  "simp": "𫫇",
+  "parts": [
+   {
+    "c": "口",
+    "role": "semantic"
+   },
+   {
+    "c": "惡",
+    "role": "phonetic",
+    "note": "foul"
+   }
+  ],
+  "etym": {
+   "type": "phonosemantic"
+  }
+ },
  "坡": {
   "radical": 32,
   "strokes": 8,
@@ -56725,6 +56744,27 @@
    "hint": "Phonosemantic compound. 土 represents the meaning and 皮 represents the sound.",
    "forms": {
     "bronze": 1,
+    "seal": 1
+   }
+  }
+ },
+ "垢": {
+  "radical": 32,
+  "strokes": 9,
+  "parts": [
+   {
+    "c": "土",
+    "role": "semantic"
+   },
+   {
+    "c": "后",
+    "role": "phonetic"
+   }
+  ],
+  "etym": {
+   "type": "phonosemantic",
+   "hint": "Phonosemantic compound. 土 represents the meaning and 后 represents the sound.",
+   "forms": {
     "seal": 1
    }
   }
@@ -57027,6 +57067,25 @@
   "etym": {
    "type": "phonosemantic",
    "hint": "Phonosemantic compound. 疒 represents the meaning and 知 represents the sound. Simplified form of 癡."
+  }
+ },
+ "盃": {
+  "radical": 108,
+  "strokes": 9,
+  "simp": "杯",
+  "parts": [
+   {
+    "c": "不",
+    "role": "phonetic"
+   },
+   {
+    "c": "皿",
+    "role": "semantic"
+   }
+  ],
+  "etym": {
+   "type": "phonosemantic",
+   "hint": "Phonosemantic compound. 皿 represents the meaning and 不 represents the sound."
   }
  },
  "瞌": {
@@ -57492,6 +57551,25 @@
     "oracle": 1,
     "seal": 4
    }
+  }
+ },
+ "齣": {
+  "radical": 211,
+  "strokes": 20,
+  "simp": "出",
+  "parts": [
+   {
+    "c": "齒",
+    "role": "semantic"
+   },
+   {
+    "c": "句",
+    "role": "phonetic"
+   }
+  ],
+  "etym": {
+   "type": "phonosemantic",
+   "hint": "Phonosemantic compound. 齒 represents the meaning and 句 represents the sound."
   }
  },
  "⺼": {

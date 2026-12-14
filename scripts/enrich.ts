@@ -87,6 +87,18 @@ const cedictPick = (trad: string): Cedict | null => {
   return list.find((e) => /^[a-z]/.test(e.pinyinNum)) ?? list[0] ?? null;
 };
 
+// Unihan: the customary reading (kMandarin lists the mainland one first and Taiwan's second when they differ).
+const mandarin = new Map<string, string>();
+const definition = new Map<string, string>();
+for (const line of raw("Unihan_Readings.txt").split("\n")) {
+  if (!line.startsWith("U+")) continue;
+  const [cp, field, value] = line.split("\t");
+  if (!cp || !value) continue;
+  const ch = String.fromCodePoint(parseInt(cp.slice(2), 16));
+  if (field === "kMandarin") mandarin.set(ch, value.trim().split(" ").pop()!);
+  else if (field === "kDefinition") definition.set(ch, value.split(";")[0]!.trim());
+}
+
 const simpOf = (trad: string): string | undefined => {
   const e = cedictPick(trad);
   return e && e.simp !== trad && [...e.simp].length === [...trad].length ? e.simp : undefined;
@@ -94,7 +106,7 @@ const simpOf = (trad: string): string | undefined => {
 
 // ---------- TBCL word list + NAER frequency: Taiwan's own levels and commonness ----------
 const norm = (p: string) => p.toLowerCase().replace(/[\s'’\-·]/g, "").normalize("NFC");
-type Tbcl = { trad: string; level: number; pinyin: string; zhuyin: string; alt: string[] };
+type Tbcl = { trad: string; level: number; pinyin: string; zhuyin: string; alt: string[]; hom: number | null };
 const tbcl: Tbcl[] = [];
 for (const row of readXlsx("tbcl-words.xlsx").slice(1)) {
   const lvl = /第(\d)\*?級/.exec(row.C ?? "");
@@ -102,7 +114,8 @@ for (const row of readXlsx("tbcl-words.xlsx").slice(1)) {
   const forms = (row.B ?? "").split(/[／/]/).map((f) => f.replace(/\d+$/, "").trim()).filter(Boolean);
   const first = (cell: string | undefined) => (cell ?? "").split(" / ")[0]!.split("(變)")[0]!.trim();
   if (!lvl || !forms[0]) continue;
-  tbcl.push({ trad: forms[0], level: Number(lvl[1]), pinyin: first(row.E), zhuyin: first(row.D), alt: forms.slice(1) });
+  const hom = /(\d+)$/.exec((row.B ?? "").split(/[／/]/)[0]!.trim());
+  tbcl.push({ trad: forms[0], level: Number(lvl[1]), pinyin: first(row.E), zhuyin: first(row.D), alt: forms.slice(1), hom: hom ? Number(hom[1]) : null });
 }
 const tbclLevel = new Map<string, number>();
 for (const t of tbcl) for (const f of [t.trad, ...t.alt]) tbclLevel.set(f, Math.min(tbclLevel.get(f) ?? 9, t.level));
@@ -114,6 +127,93 @@ for (const row of readXlsx("tbcl-freq.xlsx").slice(1)) {
   const n = Number(row.A);
   if (row.B && Number.isInteger(n) && rankWanted.has(row.B) && !rank.has(row.B)) rank.set(row.B, n);
 }
+
+// ---------- Lexicon fixes: the reading and meaning a learner should meet first ----------
+// The original ingest took the first CC-CEDICT entry in pinyin order, which for many
+// common characters is a rare, literary, vulgar or proper-noun one (會 huǐ, 上 shǎng,
+// 說 shuì "to persuade", 鳥 diǎo, 中 "China"). A reading is replaced when Taiwan's TBCL
+// list does not know it (or, for characters outside TBCL, when it is not Unihan's
+// customary Taiwan reading); the meaning then comes from the CEDICT entry for that
+// reading, and data/curated/glosses.json has the last word on the commonest items.
+const JUNK_DEF =
+  /^(surname |(old |archaic |euphemistic |Japanese |erhua )?variant of|used in |abbr\. (for|of)|see |also (written|pr\.)|CL:|Taiwan pr\.|old name for|\(old\) )/i;
+const cleanDef = (d: string) =>
+  d
+    .replace(/\s*\((Taiwan|also|old|ancient) pr\.[^)]*\)/g, "")
+    .replace(/\s*\(CL:[^)]*\)/g, "")
+    .replace(/^\((bound form|literary|coll\.|dialect)\)\s*/i, "")
+    .replace(/\s+/g, " ")
+    .trim();
+const sensesOf = (e: Cedict): string[] => e.defs.filter((d) => !JUNK_DEF.test(d.trim())).map(cleanDef).filter(Boolean);
+const marked = (p: string) => numberedWordToMarked(p) ?? p;
+/** The CEDICT entry for a reading: common-noun (lower-case) entries first; else one whose own Taiwan reading it is. */
+function entryFor(trad: string, reading: string): Cedict | null {
+  const list = (cedict.get(trad) ?? []).filter((e) => sensesOf(e).length > 0);
+  const target = norm(reading);
+  const lowerFirst = (es: Cedict[]) => es.find((e) => /^[a-z]/.test(e.pinyinNum)) ?? es[0];
+  const byReading = list.filter((e) => norm(marked(e.pinyinNum)) === target);
+  // Only a stand-alone "Taiwan pr. [...]" applies to the whole entry; one inside a sense is that sense's.
+  const byTaiwan = list.filter((e) =>
+    e.defs.some((d) => {
+      const m = /^Taiwan pr\. \[([^\]]+)\]$/.exec(d.trim());
+      return m && norm(marked(m[1]!)) === target;
+    }),
+  );
+  const found = lowerFirst(byReading) ?? lowerFirst(byTaiwan);
+  if (found) return found;
+  // "台灣: variant of 臺灣" — take the meaning of the form it points to.
+  for (const e of cedict.get(trad) ?? []) {
+    const m = /^variant of ([^|\[]+)/.exec(e.defs[0] ?? "");
+    if (m && m[1] !== trad && norm(marked(e.pinyinNum)) === target) return entryFor(m[1]!, reading);
+  }
+  return null;
+}
+const tbclReadings = new Map<string, Tbcl[]>(); // form → its TBCL entries, homograph order
+for (const t of tbcl) tbclReadings.set(t.trad, [...(tbclReadings.get(t.trad) ?? []), t]);
+const spacedPinyin = (p: string) => normalizePinyin(p) ?? p;
+const sameReading = (a: string, b: string) => a.replace(/\s+/g, "").normalize("NFC") === b.replace(/\s+/g, "").normalize("NFC");
+
+type Fix = { pinyin?: string; zhuyin?: string; gloss?: string; senses?: string[]; mainlandPr?: null };
+const fixes: Record<string, Fix> = {};
+const GLOSS_MAX = 48;
+const shortSense = (s: string) => (s.length <= GLOSS_MAX ? s : s.split("; ").reduce((acc, part) => (acc && (acc + "; " + part).length > GLOSS_MAX ? acc : acc ? acc + "; " + part : part), ""));
+function fixRow(kind: "word" | "char", r: SeedRow): void {
+  const single = [...r.trad].length === 1;
+  const fix: Fix = {};
+  let reading = r.pinyin;
+  const known = tbclReadings.get(r.trad) ?? [];
+  if (known.length) {
+    // A character takes Unihan's customary Taiwan reading when TBCL lists it (行 xíng, 得 dé),
+    // else TBCL's first (commonest) one. A word keeps any reading TBCL lists.
+    // Case matters: "Zhōng" is the proper-noun entry, "zhōng" the word.
+    const customary = kind === "char" ? known.find((t) => sameReading(spacedPinyin(t.pinyin), mandarin.get(r.trad) ?? "")) : undefined;
+    const keep = !customary && known.some((t) => sameReading(spacedPinyin(t.pinyin), reading));
+    const t = customary ?? known[0]!;
+    if (!keep && !sameReading(spacedPinyin(t.pinyin), reading)) {
+      reading = spacedPinyin(t.pinyin);
+      fix.pinyin = reading;
+      fix.zhuyin = t.zhuyin || anyPinyinToZhuyin(reading) || undefined;
+    }
+  } else if (kind === "char" && mandarin.has(r.trad) && !sameReading(mandarin.get(r.trad)!, reading)) {
+    reading = mandarin.get(r.trad)!;
+    fix.pinyin = reading;
+    fix.zhuyin = anyPinyinToZhuyin(reading) ?? undefined;
+  }
+  if (fix.pinyin && r.data.mainlandPr && sameReading(String(r.data.mainlandPr), fix.pinyin)) fix.mainlandPr = null;
+  // Single characters: the meaning of the reading shown. Longer words keep their gloss unless it is a cross-reference.
+  if (single || fix.pinyin || JUNK_DEF.test(r.gloss) || !r.gloss) {
+    const e = entryFor(r.trad, reading);
+    const senses = e ? sensesOf(e) : [];
+    if (senses.length) {
+      const gloss = shortSense(senses[0]!);
+      if (gloss !== r.gloss) fix.gloss = gloss;
+      if (single) fix.senses = senses.slice(1, 6);
+    }
+  }
+  if (Object.keys(fix).length) fixes[`${kind}|${r.trad}`] = fix;
+}
+for (const w of [...words, ...extraWords]) fixRow("word", w);
+for (const c of chars) fixRow("char", c);
 
 type WordInfo = { simp?: string; tbcl?: number; rank?: number };
 const wordInfo: Record<string, WordInfo> = {};
@@ -135,17 +235,15 @@ const tbclNewChars = new Set<string>();
   for (const t of tbcl) {
     if (t.level > 5 || haveWord.has(t.trad) || seen.has(t.trad)) continue;
     seen.add(t.trad);
-    const entries = cedict.get(t.trad) ?? [];
-    const target = norm(t.pinyin);
-    const byReading = entries.find((e) => norm(numberedWordToMarked(e.pinyinNum) ?? "") === target);
-    const entry = byReading ?? entries.find((e) => /^[a-z]/.test(e.pinyinNum)) ?? entries[0];
-    const defs = (entry?.defs ?? []).filter((d) => !/^(old |archaic )?variant of|^surname |^see /i.test(d));
+    const byReading = entryFor(t.trad, t.pinyin);
+    const entry = byReading ?? (cedict.get(t.trad) ?? []).find((e) => /^[a-z]/.test(e.pinyinNum) && sensesOf(e).length);
+    const defs = entry ? sensesOf(entry) : [];
     if (!entry || defs.length === 0) {
       tbclNoGloss++;
       continue;
     }
     // TBCL prints pinyin unspaced; CEDICT's spacing is the app's convention when the reading agrees.
-    const pinyin = (byReading && numberedWordToMarked(byReading.pinyinNum)) || normalizePinyin(t.pinyin) || t.pinyin;
+    const pinyin = spacedPinyin(t.pinyin);
     const simp = simpOf(t.trad);
     const r = rank.get(t.trad);
     for (const c of t.trad) if (/[㐀-鿿]/.test(c) && !charSet.has(c)) tbclNewChars.add(c);
@@ -153,7 +251,7 @@ const tbclNewChars = new Set<string>();
       trad: t.trad,
       pinyin,
       zhuyin: t.zhuyin || anyPinyinToZhuyin(pinyin),
-      gloss: defs[0]!,
+      gloss: shortSense(defs[0]!),
       data: {
         tocflBand: t.level, // the same 7-step scale the rest of the app orders by
         tbcl: t.level,
@@ -186,6 +284,7 @@ const extraChars: SeedRow[] = [];
       gloss: e?.defs.find((d) => !/variant of|^surname /i.test(d)) ?? e?.defs[0] ?? "",
       data: { tocflBand: level.get(ch)!, source: "tbcl" },
     };
+    fixRow("char", row);
     extraChars.push(row);
     chars.push(row);
     charSet.add(ch);
@@ -430,16 +529,6 @@ for (const ch of wanted) {
 }
 
 // Components the etymology names but the seed lacked: reading and gloss from CEDICT, else Unihan / Dong.
-const mandarin = new Map<string, string>();
-const definition = new Map<string, string>();
-for (const line of raw("Unihan_Readings.txt").split("\n")) {
-  if (!line.startsWith("U+")) continue;
-  const [cp, field, value] = line.split("\t");
-  if (!cp || !value) continue;
-  const ch = String.fromCodePoint(parseInt(cp.slice(2), 16));
-  if (field === "kMandarin") mandarin.set(ch, value.split(" ")[0]!);
-  else if (field === "kDefinition") definition.set(ch, value.split(";")[0]!.trim());
-}
 const variantOwner = new Map<string, Radical>();
 for (const r of radicals) for (const v of r.variants) if (!variantOwner.has(v)) variantOwner.set(v, r);
 const extraComponents: SeedRow[] = [...newComponents].sort().map((ch) => {
@@ -589,6 +678,26 @@ const grammar: GrammarPoint[] = [];
 
 // ---------- write ----------
 write("char-info.json", info);
+// Hand-curated meanings for the commonest items win over everything above.
+const curatedPath = path.join(ROOT, "data", "curated", "glosses.json");
+const curated = fs.existsSync(curatedPath)
+  ? (JSON.parse(fs.readFileSync(curatedPath, "utf8")) as Record<string, string | { gloss: string; pinyin?: string; senses?: string[] }>)
+  : {};
+let curatedUsed = 0;
+for (const [key, value] of Object.entries(curated)) {
+  if (key.startsWith("_")) continue; // comments
+  const v = typeof value === "string" ? { gloss: value } : value;
+  const targets = key.includes("|") ? [key] : [`word|${key}`, `char|${key}`];
+  for (const t of targets) {
+    const [kind, trad] = t.split("|") as ["word" | "char", string];
+    const exists = kind === "word" ? haveWord.has(trad) || tbclWords.some((w) => w.trad === trad) : charSet.has(trad);
+    if (!exists) continue;
+    const reading = v.pinyin ? { pinyin: spacedPinyin(v.pinyin), zhuyin: anyPinyinToZhuyin(v.pinyin) ?? undefined } : {};
+    fixes[t] = { ...fixes[t], ...reading, gloss: v.gloss, ...(v.senses ? { senses: v.senses } : {}) };
+    curatedUsed++;
+  }
+}
+write("fixes.json", Object.fromEntries(Object.entries(fixes).sort(([a], [b]) => a.localeCompare(b))));
 write("word-info.json", wordInfo);
 write("tbcl-words.json", tbclWords);
 write("extra-chars.json", extraChars);
@@ -607,6 +716,7 @@ console.log(`TBCL:            ${tbcl.length} entries; seed words with a level ${
 console.log(`  added ${tbclWords.length} missing words — ${[1, 2, 3, 4, 5].map((l) => `L${l} ${tbclWords.filter((w) => w.data.tbcl === l).length}`).join(", ")}; no CEDICT gloss: ${tbclNoGloss}; characters outside the seed: ${tbclNewChars.size}`);
 console.log(`ancient forms:   ${glyphs.length} images — oracle ${withForm("oracle")}, bronze ${withForm("bronze")}, seal ${withForm("seal")}, clerical ${withForm("clerical")} entries`);
 console.log(`  of the app's ${chars.length} chars: oracle ${inChars((i) => (i.etym?.forms?.oracle ?? 0) > 0)}, bronze ${inChars((i) => (i.etym?.forms?.bronze ?? 0) > 0)}, seal ${inChars((i) => (i.etym?.forms?.seal ?? 0) > 0)}`);
+console.log(`lexicon fixes:   ${Object.values(fixes).filter((f) => f.pinyin).length} readings, ${Object.values(fixes).filter((f) => f.gloss).length} glosses (${curatedUsed} curated)`);
 console.log(`radicals:        ${radicals.length} (with characters in the app: ${radicals.filter((r) => r.count > 0).length})`);
 console.log(`new components:  ${extraComponents.length}`);
 console.log(`bridge rows:     ${bridge.length} (${bridge.filter((b) => b.kind === "component").length} pure components)`);

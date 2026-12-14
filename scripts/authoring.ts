@@ -35,6 +35,8 @@ export const shortGloss = (g: string): string =>
 
 export function loadLexicon(): Lexicon {
   const ids = read<Record<string, number>>("ids.lock.json");
+  // The same corrected readings and meanings the database gets (scripts/seed-sql.ts).
+  const fixes = readOr<Record<string, { pinyin?: string; zhuyin?: string; gloss?: string }>>("fixes.json", {});
   const load = (kind: "word" | "char", files: string[]) => {
     const map = new Map<string, Entry>();
     for (const f of files) {
@@ -42,7 +44,16 @@ export function loadLexicon(): Lexicon {
         const id = ids[`${kind}|${r.trad}`];
         if (id === undefined || map.has(r.trad)) continue;
         const level = Number(r.data?.tbcl ?? r.data?.tocflBand ?? 7);
-        map.set(r.trad, { id, kind, trad: r.trad, pinyin: r.pinyin || null, zhuyin: r.zhuyin, gloss: r.gloss, level });
+        const f = fixes[`${kind}|${r.trad}`] ?? {};
+        map.set(r.trad, {
+          id,
+          kind,
+          trad: r.trad,
+          pinyin: f.pinyin ?? (r.pinyin || null),
+          zhuyin: f.zhuyin ?? r.zhuyin,
+          gloss: f.gloss ?? r.gloss,
+          level,
+        });
       }
     }
     return map;
