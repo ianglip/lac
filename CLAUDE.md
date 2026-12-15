@@ -1,6 +1,6 @@
 # lac
 
-A private, single-user web app for speedrunning Traditional Chinese as used in Taiwan. The learner knows early-A1 Mandarin from Duolingo in **simplified** characters and lives in Taiwan.
+A private web app for speedrunning Traditional Chinese as used in Taiwan. The owner knows early-A1 Mandarin from Duolingo in **simplified** characters and lives in Taiwan; friends can have their own accounts (username + password).
 
 ## Ground rules
 
@@ -13,7 +13,7 @@ A private, single-user web app for speedrunning Traditional Chinese as used in T
 
 ## Layout
 
-- `src/worker/` — Cloudflare Worker (Hono), D1 (`DB`), R2 (`AUDIO`). `index.ts` holds the shared routes and mounts one sub-app per mode from `modes/<mode>.ts` at `/api/<mode>`. Helpers: `lib.ts` (item rows, tokens, seeded shuffle/sample, `drillPack`, `selectIn`, settings), `attempts.ts` (`recordAttempts`: attempt log, error bank, FSRS, XP, milestones), `progress.ts`, `glyph.ts`.
+- `src/worker/` — Cloudflare Worker (Hono), D1 (`DB`), R2 (`AUDIO`). `auth.ts` signs users in (session cookie; the owner's `ACCESS_TOKEN` and old PIN act as user 1). `index.ts` holds the shared routes and mounts one sub-app per mode from `modes/<mode>.ts` at `/api/<mode>`. Helpers: `lib.ts` (item rows, tokens, seeded shuffle/sample, `drillPack`, `selectIn`, settings), `attempts.ts` (`recordAttempts`: attempt log, error bank, FSRS, XP, milestones), `progress.ts`, `glyph.ts`.
 - `web/src/` — React 19 + Tailwind 4 SPA. `App.tsx` is the shell, `nav.ts` the navigation contract, `Home.tsx` the dashboard. Each mode's screen lives in `modes/<mode>/`. `session/Player.tsx` plays a pack; exercise renderers are in `components/exercises/` (one file per type, registered in `index.tsx`).
 - `shared/` — code used by both sides: `schemas.ts` (zod: `Exercise`, `Pack`, `ItemData`), `srs.ts` (FSRS), `pinyin.ts`, `zhuyin.ts`, `milestones.ts`.
 - `data/seed/` — committed seed JSON. `scripts/fetch-raw.sh` downloads the open datasets into `data/raw` (gitignored), `scripts/enrich.ts` turns them into seed JSON, `scripts/seed-sql.ts` writes `data/seed/seed.sql`. Readings and meanings are corrected in `data/seed/fixes.json` (written by `enrich.ts`: Taiwan readings from TBCL, meanings from the CEDICT entry for that reading), which `seed-sql.ts` and `authoring.ts` apply; `data/curated/glosses.json` (hand-written, each entry with the reading it was written for) has the last word. Fix a bad reading or meaning there, never in the generated JSON.
@@ -29,11 +29,13 @@ A private, single-user web app for speedrunning Traditional Chinese as used in T
 
 Items in FSRS Review state count as known (`knownCounts` in `progress.ts`); the splits on Home come from `shared/milestones.ts`.
 
+Progress is per user. Content tables (`items`, `packs`, `lessons`, `glyphs`) are shared; `mastery`, `attempts`, `error_bank`, `daily`, `milestones`, `runs`, `settings` and `lesson_done` carry `user_id`. Routes pass `ue(c)` (a `UEnv` with `uid`) to anything that touches them, and every such SQL string names `user_id` (`tests/user-scope.test.ts` fails otherwise).
+
 ## Commands
 
 - `npm run verify` — typecheck, tests, build. Run before calling work done.
 - `npm run db:reset:local` — recreate the local database: migrations, `seed.sql`, apply.
-- `bash scripts/dev-mode.sh <mode>` — API (wrangler) and web (vite, hot reload) on the mode's own ports with its own copy of the local database; `main` uses the shared one. Login on a dev server is the dev-only token or PIN in `dev.vars.example`.
+- `bash scripts/dev-mode.sh <mode>` — API (wrangler) and web (vite, hot reload) on the mode's own ports with its own copy of the local database; `main` uses the shared one. On a dev server the dev-only token or PIN in `dev.vars.example` signs in as user 1; create test accounts with the sign-up form.
 - `npm run data:fetch && npm run data:enrich && npm run data:seed` — rebuild the seed data from the datasets.
 - Production (`npm run deploy`, `db:migrate:remote`, `db:seed:remote`) only when the owner says so, after a D1 export.
 

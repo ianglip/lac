@@ -1,6 +1,6 @@
 # lac
 
-A private, single-user trainer for speedrunning Traditional Chinese as used in Taiwan, for a
+A private trainer for speedrunning Traditional Chinese as used in Taiwan, for a
 learner who already knows early-A1 Mandarin in simplified characters. Fundamentals first:
 
 - **Zhuyin** — the 37 symbols taught from pinyin, read and typed on the Taiwan 大千 layout; a timed
@@ -38,7 +38,7 @@ bash scripts/dev-mode.sh <mode>   # one mode on its own ports and its own copy o
 npm run verify             # typecheck + tests + build
 ```
 
-On a dev server, sign in with the dev-only token or PIN from `dev.vars.example`.
+On a dev server, the dev-only token or PIN from `dev.vars.example` signs in as the owner (user 1); friends sign up with a username and password.
 `bash scripts/phone.sh open [mode]` opens the dev server on an Android phone over USB.
 
 ## Data
@@ -70,8 +70,9 @@ from the encrypted `secrets/dev.vars.env` (SOPS + age — edit locally then `npm
 
 ## Access
 
-The SPA shell is public but empty; every `/api/*` route requires `Authorization: Bearer <ACCESS_TOKEN>`
-or the session cookie set by the PIN login.
+The SPA shell is public but empty; every `/api/*` route except sign-in needs a session cookie (username +
+password, `/api/auth/*`) or, for the owner and the authoring scripts, `Authorization: Bearer <ACCESS_TOKEN>`.
+Progress is kept per user; everything from before accounts belongs to user 1.
 
 ## Credits
 
