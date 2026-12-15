@@ -1,5 +1,7 @@
-// Settings: reading mode, device voice, sound effects.
+// Settings: account, reading mode, device voice, sound effects.
 import { useEffect, useState } from "react";
+import { signOut, useAccount } from "../account";
+import { AccountForm } from "./AccountForm";
 import { useModalShell } from "../overlays";
 import { useSettings, type PhoneticMode } from "../store";
 import { currentVoice, mandarinVoices, onVoicesChanged, speakText, voiceIsTaiwan } from "../voice";
@@ -17,6 +19,8 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
   useEffect(() => onVoicesChanged(() => bump((n) => n + 1)), []);
   const voices = mandarinVoices();
   const active = currentVoice();
+  const me = useAccount((s) => s.me);
+  const [editing, setEditing] = useState(false);
 
   return (
     <div
@@ -25,6 +29,32 @@ export function SettingsModal({ onClose }: { onClose: () => void }) {
     >
       <div className="w-full max-w-md rounded-2xl border-2 border-line bg-panel p-5">
         <h2 className="mb-4 text-xl font-extrabold">Settings</h2>
+
+        {me && (
+          <>
+            <h3 className="mb-2 text-xs font-bold uppercase tracking-widest text-muted">Account</h3>
+            <div className="mb-5">
+              {editing ? (
+                <AccountForm onSaved={() => setEditing(false)} onCancel={() => setEditing(false)} />
+              ) : (
+                <div className="flex items-center gap-2 rounded-xl border-2 border-line bg-panel2 px-3 py-2">
+                  <span className="flex-1">
+                    Signed in as <span className="font-bold">{me.username}</span>
+                  </span>
+                  <button onClick={() => setEditing(true)} className="text-sm font-bold text-blue">
+                    {me.hasPassword ? "Change password" : "Set password"}
+                  </button>
+                  {/* Without a password there would be no way back in. */}
+                  {me.hasPassword && (
+                    <button onClick={() => void signOut()} className="text-sm font-bold text-muted hover:text-ink">
+                      Sign out
+                    </button>
+                  )}
+                </div>
+              )}
+            </div>
+          </>
+        )}
 
         <h3 className="mb-2 text-xs font-bold uppercase tracking-widest text-muted">Readings</h3>
         <div className="mb-5 flex flex-col gap-2">

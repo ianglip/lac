@@ -13,10 +13,10 @@ import { Hono } from "hono";
 import type { Exercise, Sentence, Token } from "../../../shared/schemas";
 import { applyRating, cardState, type Grade } from "../../../shared/srs";
 import { recordAttempts, type AttemptInput } from "../attempts";
-import type { Env } from "../env";
+import { type AppEnv, type Env, ue, type UEnv } from "../env";
 import { drillPack, getSetting, selectIn, setSetting } from "../lib";
 
-export const grammar = new Hono<{ Bindings: Env }>();
+export const grammar = new Hono<AppEnv>();
 
 /** Levels 1 and 2 with their starred halves: the scope for now. */
 export const MAX_LEVEL = 2;
@@ -118,18 +118,18 @@ const practised = (r: { mstate: string | null; msource: string | null }): boolea
 const fsrsOf = (r: { mstate: string | null; msource: string | null }): number | null =>
   r.mstate && r.msource !== "skipped" ? cardState(r.mstate) || null : null;
 
-async function listRows(env: Env): Promise<ListRow[]> {
+async function listRows(env: UEnv): Promise<ListRow[]> {
   const res = await env.DB.prepare(
     `SELECT i.id, i.trad key, i.gloss zh,
             json_extract(i.data, '$.n') n, json_extract(i.data, '$.level') level, json_extract(i.data, '$.star') star,
             json_extract(i.data, '$.title') title, json_extract(i.data, '$.duo') duo,
             json_extract(i.data, '$.structure') structure,
             m.state mstate, m.source msource, m.due_at dueAt
-     FROM items i LEFT JOIN mastery m ON m.item_id = i.id
+     FROM items i LEFT JOIN mastery m ON m.item_id = i.id AND m.user_id = ?
      WHERE i.kind = 'pattern' AND json_extract(i.data, '$.level') <= ?
      ORDER BY json_extract(i.data, '$.n')`,
   )
-    .bind(MAX_LEVEL)
+    .bind(env.uid, MAX_LEVEL)
     .all<ListRow>();
   return res.results;
 }
@@ -181,7 +181,7 @@ type Overview = {
   nextGaps: string[];
 };
 
-async function overview(env: Env): Promise<Overview> {
+async function overview(env: UEnv): Promise<Overview> {
   const [rows, diag] = await Promise.all([listRows(env), getSetting<Diag>(env, DIAG_KEY)]);
   const now = Math.floor(Date.now() / 1000);
   const points = rows.map((r): PointSummary => {
@@ -218,7 +218,7 @@ async function overview(env: Env): Promise<Overview> {
 
 // ---------- routes ----------
 
-grammar.get("/", async (c) => c.json(await overview(c.env)));
+grammar.get("/", async (c) => c.json(await overview(ue(c))));
 
 // One point in full, for the catalogue.
 grammar.get("/point/:key", async (c) => {
@@ -245,7 +245,8 @@ grammar.get("/point/:key", async (c) => {
 
 // The diagnostic's question bank: two quick probes per point, and what earlier runs found.
 grammar.get("/diagnostic", async (c) => {
-  const res = await c.env.DB.prepare(
+  const env = ue(c);
+  const res = await env.DB.prepare(
     `SELECT i.id, i.trad key, json_extract(i.data, '$.n') n, json_extract(i.data, '$.level') level,
             json_extract(i.data, '$.star') star, json_extract(i.data, '$.duo') duo,
             json_extract(i.data, '$.title') title, json_extract(i.data, '$.practice') practice,
@@ -269,7 +270,7 @@ grammar.get("/diagnostic", async (c) => {
   });
   // What is already known about each point: the verdicts of earlier runs, and
   // anything practised since — a later run asks only what is left.
-  const [diag, rows] = await Promise.all([getSetting<Diag>(c.env, DIAG_KEY), listRows(c.env)]);
+  const [diag, rows] = await Promise.all([getSetting<Diag>(env, DIAG_KEY), listRows(env)]);
   const prior: Record<string, Verdict> = { ...(diag?.verdicts ?? {}) };
   for (const r of rows) {
     if (prior[r.key]?.tested || !practised(r)) continue;
@@ -287,7 +288,8 @@ grammar.post("/diagnostic", async (c) => {
     seconds?: number;
   } | null;
   if (!body?.verdicts || !Array.isArray(body.answers)) return c.json({ error: "answers and verdicts required" }, 400);
-  const rows = await listRows(c.env);
+  const env = ue(c);
+  const rows = await listRows(env);
   const byKey = new Map(rows.map((r) => [r.key, r]));
   const STATUSES: Status[] = ["solid", "shaky", "missing"];
   const verdicts: Record<string, Verdict> = {};
@@ -311,7 +313,7 @@ grammar.post("/diagnostic", async (c) => {
     grade: diagGrade(a.correct, lastOf.get(a.key) === i && verdicts[a.key]?.status === "solid"),
     detail: { diagnostic: true, ...(a.idk ? { idk: true } : {}) },
   }));
-  const { milestones } = await recordAttempts(c.env, attempts, { seconds: body.seconds });
+  const { milestones } = await recordAttempts(env, attempts, { seconds: body.seconds });
 
   // A point assumed solid without being asked gets a Review card of its own, so it
   // counts as known and still comes back for review, where the assumption is checked.
@@ -320,27 +322,28 @@ grammar.post("/diagnostic", async (c) => {
     .filter((r) => verdicts[r.key]?.status === "solid" && !asked.has(r.key) && !r.mstate)
     .map((r) => {
       const next = applyRating(null, "easy", now);
-      return c.env.DB.prepare(
-        "INSERT INTO mastery (item_id, state, due_at, last_review_at, source) VALUES (?,?,?,unixepoch(),'placement') ON CONFLICT(item_id) DO NOTHING",
-      ).bind(r.id, next.card, next.dueAt);
+      return env.DB.prepare(
+        "INSERT INTO mastery (user_id, item_id, state, due_at, last_review_at, source) VALUES (?,?,?,?,unixepoch(),'placement') ON CONFLICT(user_id, item_id) DO NOTHING",
+      ).bind(env.uid, r.id, next.card, next.dueAt);
     });
-  for (let i = 0; i < seeds.length; i += 50) await c.env.DB.batch(seeds.slice(i, i + 50));
+  for (let i = 0; i < seeds.length; i += 50) await env.DB.batch(seeds.slice(i, i + 50));
 
-  const before = await getSetting<Diag>(c.env, DIAG_KEY);
-  await setSetting(c.env, DIAG_KEY, { at: Date.now(), runs: (before?.runs ?? 0) + 1, verdicts } satisfies Diag);
-  return c.json({ ...(await overview(c.env)), milestones });
+  const before = await getSetting<Diag>(env, DIAG_KEY);
+  await setSetting(env, DIAG_KEY, { at: Date.now(), runs: (before?.runs ?? 0) + 1, verdicts } satisfies Diag);
+  return c.json({ ...(await overview(env)), milestones });
 });
 
 // Forget the diagnostic's verdicts (progress made in lessons stays).
 grammar.delete("/diagnostic", async (c) => {
-  await c.env.DB.prepare("DELETE FROM settings WHERE key = ?").bind(DIAG_KEY).run();
-  return c.json(await overview(c.env));
+  const env = ue(c);
+  await env.DB.prepare("DELETE FROM settings WHERE user_id = ? AND key = ?").bind(env.uid, DIAG_KEY).run();
+  return c.json(await overview(env));
 });
 
 // A gap lesson: the given points, or the next gaps in level order.
 grammar.post("/lesson", async (c) => {
   const body = (await c.req.json().catch(() => null)) as { keys?: string[] } | null;
-  const keys = (body?.keys?.length ? body.keys : (await overview(c.env)).nextGaps).slice(0, 6);
+  const keys = (body?.keys?.length ? body.keys : (await overview(ue(c))).nextGaps).slice(0, 6);
   if (keys.length === 0) return c.json({ empty: true });
   const rows = await fullRows(c.env, keys);
   const exercises: Exercise[] = [];
@@ -357,15 +360,15 @@ grammar.post("/lesson", async (c) => {
 });
 
 /** Practice for the grammar points that are due, most overdue first. Null when none are. */
-export async function buildGrammarReview(env: Env, limit = REVIEW_POINTS): Promise<{ exercises: Exercise[]; keys: string[] } | null> {
+export async function buildGrammarReview(env: UEnv, limit = REVIEW_POINTS): Promise<{ exercises: Exercise[]; keys: string[] } | null> {
   const due = await env.DB.prepare(
     `SELECT i.trad key, json_extract(m.state, '$.reps') reps
      FROM mastery m JOIN items i ON i.id = m.item_id
-     WHERE i.kind = 'pattern' AND m.due_at <= unixepoch() AND COALESCE(m.source, '') != 'skipped'
+     WHERE m.user_id = ? AND i.kind = 'pattern' AND m.due_at <= unixepoch() AND COALESCE(m.source, '') != 'skipped'
        AND json_extract(i.data, '$.title') IS NOT NULL
      ORDER BY m.due_at LIMIT ?`,
   )
-    .bind(limit)
+    .bind(env.uid, limit)
     .all<{ key: string; reps: number | null }>();
   if (due.results.length === 0) return null;
   const rows = await fullRows(env, due.results.map((r) => r.key));
@@ -382,7 +385,7 @@ export async function buildGrammarReview(env: Env, limit = REVIEW_POINTS): Promi
 }
 
 grammar.post("/review", async (c) => {
-  const built = await buildGrammarReview(c.env);
+  const built = await buildGrammarReview(ue(c));
   if (!built) return c.json({ empty: true });
   return c.json({ pack: drillPack(`Grammar review · ${built.keys.length} points`, built.exercises), keys: built.keys });
 });
@@ -391,26 +394,27 @@ grammar.post("/review", async (c) => {
 grammar.post("/status", async (c) => {
   const body = (await c.req.json().catch(() => null)) as { key?: string; status?: Status } | null;
   if (!body?.key || (body.status !== "solid" && body.status !== "missing")) return c.json({ error: "key and status (solid | missing) required" }, 400);
-  const row = await c.env.DB.prepare(
-    `SELECT i.id, m.state mstate, m.source msource FROM items i LEFT JOIN mastery m ON m.item_id = i.id
+  const env = ue(c);
+  const row = await env.DB.prepare(
+    `SELECT i.id, m.state mstate, m.source msource FROM items i LEFT JOIN mastery m ON m.item_id = i.id AND m.user_id = ?
      WHERE i.kind = 'pattern' AND i.trad = ?`,
   )
-    .bind(body.key)
+    .bind(env.uid, body.key)
     .first<{ id: number; mstate: string | null; msource: string | null }>();
   if (!row) return c.json({ error: "not found" }, 404);
   const prev = row.mstate && row.msource !== "skipped" && cardState(row.mstate) ? row.mstate : null;
   if (body.status === "solid" || prev) {
     // Known: straight to Review. Not known: a lapse, so the card leaves Review.
     const next = applyRating(prev, body.status === "solid" ? "easy" : "again", new Date());
-    await c.env.DB.prepare(
-      "INSERT INTO mastery (item_id, state, due_at, last_review_at, source) VALUES (?,?,?,unixepoch(),'placement') " +
-        "ON CONFLICT(item_id) DO UPDATE SET state=excluded.state, due_at=excluded.due_at, last_review_at=unixepoch()",
+    await env.DB.prepare(
+      "INSERT INTO mastery (user_id, item_id, state, due_at, last_review_at, source) VALUES (?,?,?,?,unixepoch(),'placement') " +
+        "ON CONFLICT(user_id, item_id) DO UPDATE SET state=excluded.state, due_at=excluded.due_at, last_review_at=unixepoch()",
     )
-      .bind(row.id, next.card, next.dueAt)
+      .bind(env.uid, row.id, next.card, next.dueAt)
       .run();
   }
-  const diag = (await getSetting<Diag>(c.env, DIAG_KEY)) ?? { at: Date.now(), runs: 0, verdicts: {} };
+  const diag = (await getSetting<Diag>(env, DIAG_KEY)) ?? { at: Date.now(), runs: 0, verdicts: {} };
   diag.verdicts[body.key] = { status: body.status, tested: true };
-  await setSetting(c.env, DIAG_KEY, diag);
-  return c.json(await overview(c.env));
+  await setSetting(env, DIAG_KEY, diag);
+  return c.json(await overview(env));
 });

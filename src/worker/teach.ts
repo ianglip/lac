@@ -3,7 +3,7 @@
 // exercise that uses each word Ian hasn't actually drilled yet.
 import type { Exercise, Pack, Token } from "../../shared/schemas";
 import { legacyClipKey } from "../../shared/tts";
-import type { Env } from "./env";
+import type { UEnv } from "./env";
 
 const HAN = /[㐀-鿿]/;
 const isHan = (s: string) => HAN.test(s);
@@ -12,7 +12,7 @@ const isHan = (s: string) => HAN.test(s);
  *  server voice. Anything without a stored clip is spoken by the device's
  *  own zh-TW voice in the player. */
 async function cachedClip(
-  env: Env,
+  env: UEnv,
   text: string,
   pace: "normal" | "slow",
 ): Promise<string | undefined> {
@@ -62,17 +62,17 @@ function wordsOf(ex: Exercise): Token[] {
 type Reading = { id?: number; p?: string; z?: string; g?: string; taught: boolean; skipped: boolean };
 
 /** Readings + "has he actually drilled this" for every candidate word. */
-async function lookup(env: Env, trads: string[]): Promise<Map<string, Reading>> {
+async function lookup(env: UEnv, trads: string[]): Promise<Map<string, Reading>> {
   const out = new Map<string, Reading>();
   if (trads.length === 0) return out;
   const holes = trads.map(() => "?").join(",");
   const rows = await env.DB.prepare(
     `SELECT i.id, i.trad, i.kind, i.pinyin, i.zhuyin, i.gloss, m.state, m.source
-       FROM items i LEFT JOIN mastery m ON m.item_id = i.id
+       FROM items i LEFT JOIN mastery m ON m.item_id = i.id AND m.user_id = ?
       WHERE i.trad IN (${holes}) AND i.kind IN ('word','char')
       ORDER BY CASE i.kind WHEN 'word' THEN 0 ELSE 1 END`,
   )
-    .bind(...trads)
+    .bind(env.uid, ...trads)
     .all<{
       id: number;
       trad: string;
@@ -111,7 +111,7 @@ async function lookup(env: Env, trads: string[]): Promise<Map<string, Reading>> 
  * lessons that were written before sound cards existed).
  */
 export async function withSoundCards(
-  env: Env,
+  env: UEnv,
   pack: Pack,
   opts: { max?: number; force?: boolean } = {},
 ): Promise<Pack> {

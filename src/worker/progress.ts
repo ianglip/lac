@@ -1,7 +1,7 @@
 // Cross-mode progress: what is known per kind, the daily streak and XP, and
 // the speedrun splits. Every graded attempt and every timed run feeds this.
 import { reachedKeys, type KindCounts } from "../../shared/milestones";
-import type { Env } from "./env";
+import type { UEnv } from "./env";
 
 /** Calendar day in Taiwan (the streak rolls over at Taipei midnight). */
 export function taipeiDay(at: Date = new Date()): string {
@@ -9,38 +9,40 @@ export function taipeiDay(at: Date = new Date()): string {
 }
 
 export async function recordActivity(
-  env: Env,
+  env: UEnv,
   a: { xp?: number; cards?: number; correct?: number; seconds?: number },
 ): Promise<void> {
   await env.DB.prepare(
-    `INSERT INTO daily (day, xp, cards, correct, seconds) VALUES (?1, ?2, ?3, ?4, ?5)
-     ON CONFLICT(day) DO UPDATE SET xp = xp + ?2, cards = cards + ?3,
+    `INSERT INTO daily (user_id, day, xp, cards, correct, seconds) VALUES (?6, ?1, ?2, ?3, ?4, ?5)
+     ON CONFLICT(user_id, day) DO UPDATE SET xp = xp + ?2, cards = cards + ?3,
        correct = correct + ?4, seconds = seconds + ?5`,
   )
-    .bind(taipeiDay(), a.xp ?? 0, a.cards ?? 0, a.correct ?? 0, Math.round(a.seconds ?? 0))
+    .bind(taipeiDay(), a.xp ?? 0, a.cards ?? 0, a.correct ?? 0, Math.round(a.seconds ?? 0), env.uid)
     .run();
 }
 
 /** Items per kind in FSRS Review state (ts-fsrs State.Review = 2), skipped excluded. */
-export async function knownCounts(env: Env): Promise<Record<string, number>> {
+export async function knownCounts(env: UEnv): Promise<Record<string, number>> {
   const rows = await env.DB.prepare(
     `SELECT i.kind kind, count(*) n FROM mastery m JOIN items i ON i.id = m.item_id
-     WHERE COALESCE(m.source, '') != 'skipped' AND json_extract(m.state, '$.state') = 2
+     WHERE m.user_id = ? AND COALESCE(m.source, '') != 'skipped' AND json_extract(m.state, '$.state') = 2
      GROUP BY i.kind`,
-  ).all<{ kind: string; n: number }>();
+  )
+    .bind(env.uid)
+    .all<{ kind: string; n: number }>();
   return Object.fromEntries(rows.results.map((r) => [r.kind, r.n]));
 }
 
 /** Record any milestone newly reached; returns the keys that were new. */
-export async function checkMilestones(env: Env): Promise<string[]> {
+export async function checkMilestones(env: UEnv): Promise<string[]> {
   const reached = reachedKeys((await knownCounts(env)) as KindCounts);
   if (reached.length === 0) return [];
-  const have = await env.DB.prepare("SELECT key FROM milestones").all<{ key: string }>();
+  const have = await env.DB.prepare("SELECT key FROM milestones WHERE user_id = ?").bind(env.uid).all<{ key: string }>();
   const seen = new Set(have.results.map((r) => r.key));
   const fresh = reached.filter((k) => !seen.has(k));
   if (fresh.length > 0) {
     await env.DB.batch(
-      fresh.map((k) => env.DB.prepare("INSERT OR IGNORE INTO milestones (key) VALUES (?)").bind(k)),
+      fresh.map((k) => env.DB.prepare("INSERT OR IGNORE INTO milestones (user_id, key) VALUES (?, ?)").bind(env.uid, k)),
     );
   }
   return fresh;
@@ -58,28 +60,31 @@ export type Progress = {
   startedAt: number | null; // first ever attempt — the speedrun clock
 };
 
-export async function getProgress(env: Env): Promise<Progress> {
+export async function getProgress(env: UEnv): Promise<Progress> {
+  const u = env.uid;
   const [known, seenRows, totalRows, due, days, xp, ms, first] = await Promise.all([
     knownCounts(env),
     env.DB.prepare(
       `SELECT i.kind kind, count(*) n FROM mastery m JOIN items i ON i.id = m.item_id
-       WHERE COALESCE(m.source, '') != 'skipped' GROUP BY i.kind`,
-    ).all<{ kind: string; n: number }>(),
+       WHERE m.user_id = ? AND COALESCE(m.source, '') != 'skipped' GROUP BY i.kind`,
+    )
+      .bind(u)
+      .all<{ kind: string; n: number }>(),
     env.DB.prepare("SELECT kind, count(*) n FROM items GROUP BY kind").all<{ kind: string; n: number }>(),
-    env.DB.prepare("SELECT count(*) n FROM mastery WHERE due_at <= unixepoch()").first<{ n: number }>(),
-    env.DB.prepare("SELECT day, xp, cards, correct, seconds FROM daily ORDER BY day DESC LIMIT 400").all<{
+    env.DB.prepare("SELECT count(*) n FROM mastery WHERE user_id = ? AND due_at <= unixepoch()").bind(u).first<{ n: number }>(),
+    env.DB.prepare("SELECT day, xp, cards, correct, seconds FROM daily WHERE user_id = ? ORDER BY day DESC LIMIT 400").bind(u).all<{
       day: string;
       xp: number;
       cards: number;
       correct: number;
       seconds: number;
     }>(),
-    env.DB.prepare("SELECT COALESCE(sum(xp), 0) n FROM daily").first<{ n: number }>(),
-    env.DB.prepare("SELECT key, reached_at reachedAt FROM milestones ORDER BY reached_at").all<{
+    env.DB.prepare("SELECT COALESCE(sum(xp), 0) n FROM daily WHERE user_id = ?").bind(u).first<{ n: number }>(),
+    env.DB.prepare("SELECT key, reached_at reachedAt FROM milestones WHERE user_id = ? ORDER BY reached_at").bind(u).all<{
       key: string;
       reachedAt: number;
     }>(),
-    env.DB.prepare("SELECT min(at) n FROM attempts").first<{ n: number | null }>(),
+    env.DB.prepare("SELECT min(at) n FROM attempts WHERE user_id = ?").bind(u).first<{ n: number | null }>(),
   ]);
 
   const active = new Set(days.results.filter((d) => d.cards > 0).map((d) => d.day));

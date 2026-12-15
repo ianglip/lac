@@ -1,4 +1,5 @@
 import { useEffect } from "react";
+import { isAccepted } from "../../../../shared/answers";
 import type { Token } from "../../../../shared/schemas";
 import { TileRow, useTiles } from "../Tiles";
 import { Instruction, sentenceText, TileFace } from "./common";
@@ -12,7 +13,7 @@ export function TranslateToZh({ exercise, status, onWire }: Props<"translate_to_
     onWire({
       ready: tiles.picked.length > 0,
       grade: () => ({
-        correct: picked === answer,
+        correct: isAccepted(picked, answer, exercise.accept),
         correctAnswer: answer,
         detail: { given: picked },
       }),

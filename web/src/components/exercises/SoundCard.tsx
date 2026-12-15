@@ -4,6 +4,7 @@ import { Reading } from "../../reading";
 import { soleTone, toneColor } from "../../tones";
 import { Instruction } from "./common";
 import type { Props } from "./types";
+import { SpeakButtons } from "../SpeakButtons";
 
 /** Teach-before-test: how the word sounds, before anything drills it. */
 export function SoundCard({ exercise, onWire }: Props<"sound_card">) {
@@ -50,18 +51,7 @@ export function SoundCard({ exercise, onWire }: Props<"sound_card">) {
       {word.g && <p className="mt-4 text-2xl">{word.g}</p>}
 
       <div className="mt-5 flex flex-wrap items-center gap-3">
-        <button
-          onClick={() => say("normal")}
-          className="btn3d rounded-2xl border-b-4 border-b-blue-900/70 bg-bluesoft px-5 py-3 text-lg font-bold"
-        >
-          🔊 Play
-        </button>
-        <button
-          onClick={() => say("slow")}
-          className="btn3d rounded-2xl border-b-4 border-b-blue-900/70 bg-bluesoft px-4 py-3"
-        >
-          🐢 Slow
-        </button>
+        <SpeakButtons size="labelled" onPlay={say} />
       </div>
 
       {chars.length > 1 && (

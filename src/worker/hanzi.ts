@@ -1,7 +1,7 @@
 // Hanzi practice: stroke data proxy (R2-cached hanzi-writer-data) and
 // auto-built writing packs from typed characters or recently learned words.
 import type { Exercise, Pack } from "../../shared/schemas";
-import type { Env } from "./env";
+import type { Env, UEnv } from "./env";
 
 const HAN = /[㐀-鿿]/;
 
@@ -39,7 +39,7 @@ type CharRow = { id: number; trad: string; pinyin: string | null; zhuyin: string
 /** Build a writing-practice pack from explicit characters, or from the
  *  characters of recently learned words when none are given. */
 export async function buildHanziPack(
-  env: Env,
+  env: UEnv,
   chars?: string,
 ): Promise<{ id: number; data: Pack } | null> {
   let targets: string[] = [];
@@ -48,9 +48,11 @@ export async function buildHanziPack(
   } else {
     const recent = await env.DB.prepare(
       `SELECT i.trad FROM mastery m JOIN items i ON i.id = m.item_id
-       WHERE i.kind='word' AND COALESCE(m.source,'') != 'skipped'
+       WHERE m.user_id = ? AND i.kind='word' AND COALESCE(m.source,'') != 'skipped'
        ORDER BY m.last_review_at DESC LIMIT 12`,
-    ).all<{ trad: string }>();
+    )
+      .bind(env.uid)
+      .all<{ trad: string }>();
     const seen = new Set<string>();
     for (const r of recent.results) {
       for (const c of [...r.trad]) {

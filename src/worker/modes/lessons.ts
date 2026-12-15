@@ -3,9 +3,9 @@
 // route only reads the `lessons` table and records completion. The packs
 // themselves are served by GET /api/pack/:id.
 import { Hono } from "hono";
-import type { Env } from "../env";
+import { type AppEnv, ue } from "../env";
 
-export const lessons = new Hono<{ Bindings: Env }>();
+export const lessons = new Hono<AppEnv>();
 
 export const TRACKS = [
   { track: "foundations", title: "Foundations", blurb: "One radical family at a time, from its oracle-bone origin to use." },
@@ -98,11 +98,15 @@ export function pathOf(rows: LessonRow[]): LessonPath {
 }
 
 lessons.get("/", async (c) => {
-  const rows = await c.env.DB.prepare(
-    `SELECT l.id, l.slug, l.track, l.unit, l.ord, l.title, l.focus, l.grammar, l.done_at,
+  const env = ue(c);
+  const rows = await env.DB.prepare(
+    `SELECT l.id, l.slug, l.track, l.unit, l.ord, l.title, l.focus, l.grammar, d.done_at AS done_at,
             json_array_length(p.data, '$.exercises') AS n
-       FROM lessons l JOIN packs p ON p.id = l.id`,
-  ).all<LessonRow>();
+       FROM lessons l JOIN packs p ON p.id = l.id
+       LEFT JOIN lesson_done d ON d.lesson_id = l.id AND d.user_id = ?`,
+  )
+    .bind(env.uid)
+    .all<LessonRow>();
   return c.json(pathOf(rows.results));
 });
 
@@ -110,8 +114,15 @@ lessons.get("/", async (c) => {
 lessons.post("/:id/done", async (c) => {
   const id = Number(c.req.param("id"));
   if (!Number.isInteger(id)) return c.json({ error: "bad id" }, 400);
-  await c.env.DB.prepare("UPDATE lessons SET done_at = COALESCE(done_at, unixepoch()) WHERE id = ?").bind(id).run();
-  const row = await c.env.DB.prepare("SELECT done_at FROM lessons WHERE id = ?").bind(id).first<{ done_at: number }>();
+  const env = ue(c);
+  const lesson = await env.DB.prepare("SELECT id FROM lessons WHERE id = ?").bind(id).first<{ id: number }>();
+  if (!lesson) return c.json({ error: "not found" }, 404);
+  await env.DB.prepare("INSERT INTO lesson_done (user_id, lesson_id) VALUES (?, ?) ON CONFLICT(user_id, lesson_id) DO NOTHING")
+    .bind(env.uid, id)
+    .run();
+  const row = await env.DB.prepare("SELECT done_at FROM lesson_done WHERE user_id = ? AND lesson_id = ?")
+    .bind(env.uid, id)
+    .first<{ done_at: number }>();
   if (!row) return c.json({ error: "not found" }, 404);
   return c.json({ ok: true, doneAt: row.done_at });
 });

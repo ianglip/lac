@@ -1,10 +1,10 @@
 import { Hono } from "hono";
-import { safeEqual } from "../../shared/auth";
 import { buildKitBytes, collectAudioKeys, type KitHeader } from "../../shared/kit";
 import { Pack, type ItemData } from "../../shared/schemas";
 import type { Grade } from "../../shared/srs";
 import { recordAttempts } from "./attempts";
-import type { Env } from "./env";
+import { auth, legacy, requireUser } from "./auth";
+import { OWNER_ID, ue, type AppEnv, type UEnv } from "./env";
 import { listGlyphs, serveGlyph } from "./glyph";
 import { buildHanziPack, strokeData } from "./hanzi";
 import { cleanGloss, parseData } from "./lib";
@@ -21,80 +21,16 @@ import { withSoundCards } from "./teach";
 
 export type { Env } from "./env";
 
-const app = new Hono<{ Bindings: Env }>();
+const app = new Hono<AppEnv>();
 
-const COOKIE = "lac_t";
-
-function cookieToken(c: { req: { header: (n: string) => string | undefined } }): string {
-  const raw = c.req.header("cookie") ?? "";
-  const m = raw.match(new RegExp(`(?:^|;\\s*)${COOKIE}=([^;]+)`));
-  return m ? decodeURIComponent(m[1]!) : "";
-}
-
-// Every /api route requires the private access token (single-user app),
-// via Authorization: Bearer …  or the session cookie (for <audio> etc.).
-// /api/session/pin is the one unauthenticated route: it exchanges the PIN
-// for the session cookie.
-app.use("/api/*", async (c, next) => {
-  if (c.req.path === "/api/session/pin") return next();
-  const header = c.req.header("authorization") ?? "";
-  const bearer = header.replace(/^Bearer\s+/i, "");
-  const token = bearer || cookieToken(c);
-  if (!c.env.ACCESS_TOKEN || !(await safeEqual(token, c.env.ACCESS_TOKEN))) {
-    return c.json({ error: "unauthorized" }, 401);
-  }
-  await next();
-});
-
-// PIN login (mobile): correct PIN sets the session cookie. Throttled — 5
-// misses locks the route for 10 minutes.
-app.post("/api/session/pin", async (c) => {
-  if (!c.env.PIN) return c.json({ error: "pin login not configured" }, 404);
-  const guardRow = await c.env.DB.prepare("SELECT value FROM settings WHERE key='pin.guard'")
-    .first<{ value: string }>();
-  const guard = guardRow ? (JSON.parse(guardRow.value) as { fails: number; until: number }) : { fails: 0, until: 0 };
-  const now = Math.floor(Date.now() / 1000);
-  if (guard.until > now) {
-    return c.json({ error: "locked", retryIn: guard.until - now }, 429);
-  }
-  const body = (await c.req.json().catch(() => null)) as { pin?: string } | null;
-  if (!body?.pin || !(await safeEqual(body.pin, c.env.PIN))) {
-    const fails = guard.fails + 1;
-    const next = fails >= 5 ? { fails: 0, until: now + 600 } : { fails, until: 0 };
-    await c.env.DB.prepare(
-      "INSERT INTO settings (key, value) VALUES ('pin.guard', ?) ON CONFLICT(key) DO UPDATE SET value=excluded.value",
-    )
-      .bind(JSON.stringify(next))
-      .run();
-    return c.json({ error: "wrong pin" }, 401);
-  }
-  await c.env.DB.prepare("DELETE FROM settings WHERE key='pin.guard'").run();
-  const secure = new URL(c.req.url).protocol === "https:" ? "; Secure" : "";
-  c.header(
-    "Set-Cookie",
-    `${COOKIE}=${encodeURIComponent(c.env.ACCESS_TOKEN)}; HttpOnly${secure}; SameSite=Lax; Path=/; Max-Age=31536000`,
-  );
-  return c.json({ ok: true });
-});
+// Every /api route needs a signed-in user (see auth.ts) except the sign-in routes.
+app.use("/api/*", requireUser);
+app.route("/api/auth", auth);
+app.route("/api/session", legacy);
 
 app.get("/api/health", (c) =>
   c.json({ ok: true, service: "lac", now: new Date().toISOString() }),
 );
-
-// Establish the cookie session (bearer already validated by middleware).
-app.post("/api/session", (c) => {
-  const secure = new URL(c.req.url).protocol === "https:" ? "; Secure" : "";
-  c.header(
-    "Set-Cookie",
-    `${COOKIE}=${encodeURIComponent(c.env.ACCESS_TOKEN)}; HttpOnly${secure}; SameSite=Lax; Path=/; Max-Age=31536000`,
-  );
-  return c.json({ ok: true });
-});
-
-app.delete("/api/session", (c) => {
-  c.header("Set-Cookie", `${COOKIE}=; HttpOnly; SameSite=Lax; Path=/; Max-Age=0`);
-  return c.json({ ok: true });
-});
 
 // Clips synthesized before lac moved to the device voice, out of R2. Keys are
 // constrained to the tts/ prefix.
@@ -133,13 +69,13 @@ app.get("/api/pack/:id", async (c) => {
     .bind(id)
     .first<{ id: number; kind: string; title: string; topic: string | null; status: string; data: string; created_at: number }>();
   if (!row) return c.json({ error: "not found" }, 404);
-  return c.json({ ...row, rev: await rev8(row.data), data: await taught(c.env, row.data) });
+  return c.json({ ...row, rev: await rev8(row.data), data: await taught(ue(c), row.data) });
 });
 
 /** Parse a stored pack and add sound cards for words not yet drilled.
  *  Older lessons were written before sound cards existed, so this is where
  *  they pick them up. Falls back to the raw JSON if anything is off. */
-async function taught(env: Env, data: string): Promise<unknown> {
+async function taught(env: UEnv, data: string): Promise<unknown> {
   try {
     return await withSoundCards(env, Pack.parse(JSON.parse(data)));
   } catch {
@@ -178,7 +114,7 @@ app.get("/api/pack/:id/kit", async (c) => {
     .bind(id)
     .first<{ data: string }>();
   if (!row) return c.json({ error: "not found" }, 404);
-  const pack = (await taught(c.env, row.data)) as { exercises: Array<Record<string, unknown>> };
+  const pack = (await taught(ue(c), row.data)) as { exercises: Array<Record<string, unknown>> };
   const rev = await rev8(row.data);
 
   const keys = collectAudioKeys(pack);
@@ -210,6 +146,7 @@ app.get("/api/pack/:id/kit", async (c) => {
 
 // Upsert a pack (used by the authoring scripts).
 app.post("/api/pack", async (c) => {
+  if (c.get("uid") !== OWNER_ID) return c.json({ error: "owner only" }, 403);
   const body = (await c.req.json().catch(() => null)) as { id?: number; pack?: unknown } | null;
   const parsed = Pack.safeParse(body?.pack);
   if (!parsed.success) {
@@ -251,7 +188,7 @@ app.post("/api/attempts", async (c) => {
     return c.json({ error: "exerciseType and correct required" }, 400);
   }
   const { card, ...detail } = (body.detail ?? {}) as { card?: boolean };
-  const { milestones } = await recordAttempts(c.env, [
+  const { milestones, xp } = await recordAttempts(ue(c), [
     {
       packId: body.packId,
       exerciseId: body.exerciseId,
@@ -263,12 +200,12 @@ app.post("/api/attempts", async (c) => {
       detail,
     },
   ]);
-  return c.json({ ok: true, milestones });
+  return c.json({ ok: true, milestones, xp });
 });
 
 // ---------- progress ----------
 
-app.get("/api/progress", async (c) => c.json(await getProgress(c.env)));
+app.get("/api/progress", async (c) => c.json(await getProgress(ue(c))));
 
 // ---------- items & reviews ----------
 
@@ -289,7 +226,7 @@ app.get("/api/items/resolve", async (c) => {
   return c.json({ items: map });
 });
 
-app.get("/api/review/summary", async (c) => c.json(await reviewSummary(c.env)));
+app.get("/api/review/summary", async (c) => c.json(await reviewSummary(ue(c))));
 
 // ---------- word bank ----------
 
@@ -297,16 +234,16 @@ app.get("/api/words", async (c) => {
   const q = (c.req.query("q") ?? "").trim().toLowerCase();
   const scope = c.req.query("scope") ?? "known";
   const where: string[] = ["i.kind = 'word'"];
-  const binds: unknown[] = [];
+  const binds: unknown[] = [c.get("uid")];
   if (scope === "known") where.push("m.item_id IS NOT NULL AND COALESCE(m.source,'') != 'skipped'");
   else if (scope === "skipped") where.push("m.source = 'skipped'");
   if (q) {
-    where.push("(i.trad LIKE ?1 OR lower(i.gloss) LIKE ?1 OR i.pinyin LIKE ?1 OR i.zhuyin LIKE ?1 OR i.plain LIKE ?1)");
+    where.push("(i.trad LIKE ?2 OR lower(i.gloss) LIKE ?2 OR i.pinyin LIKE ?2 OR i.zhuyin LIKE ?2 OR i.plain LIKE ?2)");
     binds.push(`%${q}%`);
   }
   const rows = await c.env.DB.prepare(
     `SELECT i.id, i.trad, i.pinyin, i.zhuyin, i.gloss, m.due_at dueAt, m.source, m.last_review_at lastReviewAt
-     FROM items i LEFT JOIN mastery m ON m.item_id = i.id
+     FROM items i LEFT JOIN mastery m ON m.item_id = i.id AND m.user_id = ?1
      WHERE ${where.join(" AND ")}
      ORDER BY (m.last_review_at IS NULL), m.last_review_at DESC, i.id LIMIT 60`,
   )
@@ -340,10 +277,10 @@ app.post("/api/words/skip", async (c) => {
   }
   if (!itemId) return c.json({ ok: false, reason: "untracked" });
   await c.env.DB.prepare(
-    "INSERT INTO mastery (item_id, state, due_at, source) VALUES (?, '{}', NULL, 'skipped') " +
-      "ON CONFLICT(item_id) DO UPDATE SET source='skipped', due_at=NULL",
+    "INSERT INTO mastery (user_id, item_id, state, due_at, source) VALUES (?, ?, '{}', NULL, 'skipped') " +
+      "ON CONFLICT(user_id, item_id) DO UPDATE SET source='skipped', due_at=NULL",
   )
-    .bind(itemId)
+    .bind(c.get("uid"), itemId)
     .run();
   return c.json({ ok: true, itemId });
 });
@@ -351,8 +288,8 @@ app.post("/api/words/skip", async (c) => {
 app.post("/api/words/unskip", async (c) => {
   const body = (await c.req.json().catch(() => null)) as { itemId?: number } | null;
   if (!Number.isInteger(body?.itemId)) return c.json({ error: "itemId required" }, 400);
-  await c.env.DB.prepare("DELETE FROM mastery WHERE item_id = ? AND source = 'skipped'")
-    .bind(body!.itemId)
+  await c.env.DB.prepare("DELETE FROM mastery WHERE user_id = ? AND item_id = ? AND source = 'skipped'")
+    .bind(c.get("uid"), body!.itemId)
     .run();
   return c.json({ ok: true });
 });
@@ -384,11 +321,11 @@ app.get("/api/char/:char", async (c) => {
   const words = (
     await c.env.DB.prepare(
       `SELECT i.trad, i.pinyin, i.gloss, (m.item_id IS NOT NULL AND COALESCE(m.source,'') != 'skipped') known
-       FROM items i LEFT JOIN mastery m ON m.item_id = i.id
+       FROM items i LEFT JOIN mastery m ON m.item_id = i.id AND m.user_id = ?
        WHERE i.kind='word' AND i.trad LIKE ? AND i.gloss IS NOT NULL
        ORDER BY known DESC, length(i.trad) LIMIT 6`,
     )
-      .bind(`%${ch}%`)
+      .bind(c.get("uid"), `%${ch}%`)
       .all<{ trad: string; pinyin: string | null; gloss: string | null; known: number }>()
   ).results.map((w) => ({ ...w, gloss: w.gloss ? cleanGloss(w.gloss) : null }));
   return c.json({
@@ -413,16 +350,18 @@ app.get("/api/glyph/:char/:form/:n", async (c) =>
 
 app.post("/api/hanzi/practice", async (c) => {
   const body = (await c.req.json().catch(() => null)) as { chars?: string } | null;
-  const built = await buildHanziPack(c.env, body?.chars);
+  const env = ue(c);
+  const built = await buildHanziPack(env, body?.chars);
   if (!built) return c.json({ empty: true });
-  return c.json({ ...built, data: await withSoundCards(c.env, built.data, { max: 8 }) });
+  return c.json({ ...built, data: await withSoundCards(env, built.data, { max: 8 }) });
 });
 
 app.post("/api/review/start", async (c) => {
-  const built = await buildReviewPack(c.env);
+  const env = ue(c);
+  const built = await buildReviewPack(env);
   if (!built) return c.json({ empty: true });
-  // Re-teach the sound of anything he hasn't cleanly answered twice yet.
-  return c.json({ ...built, data: await withSoundCards(c.env, built.data, { max: 4 }) });
+  // Re-teach the sound of anything not yet cleanly answered twice.
+  return c.json({ ...built, data: await withSoundCards(env, built.data, { max: 4 }) });
 });
 
 // ---------- modes ----------

@@ -82,6 +82,9 @@ export const Exercise = z.discriminatedUnion("type", [
     type: z.literal("translate_to_zh"),
     sentence: Sentence, // canonical answer sentence (also carries audio)
     bank: z.array(Token).min(2), // includes distractor tiles
+    // Other correct sentences (Chinese text). Optional 的 and a fronted time word
+    // are already accepted without listing them (shared/answers.ts).
+    accept: z.array(z.string()).optional(),
   }),
   // Hear the audio, assemble what was said.
   z.object({

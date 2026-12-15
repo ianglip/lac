@@ -2,7 +2,7 @@
 // radicals, zhuyin symbols and grammar points — plus the worst offenders from
 // the error bank, as one stored pack of quick exercises. No LLM involved.
 import type { Exercise, Pack, PickFace } from "../../shared/schemas";
-import type { Env } from "./env";
+import type { Env, UEnv } from "./env";
 import { cleanGloss, type ItemKind, parseData, randomSeed, sample, shuffle, withAnswer } from "./lib";
 
 type Row = {
@@ -22,11 +22,15 @@ const PATTERN_ITEMS = 2; // practice items per due grammar point
 const COLS = "i.id, i.kind, i.trad, i.pinyin, i.zhuyin, i.gloss, i.data";
 const NOT_SKIPPED = "COALESCE(m.source, '') <> 'skipped'";
 
-export async function reviewSummary(env: Env): Promise<{ due: number; errors: number }> {
+export async function reviewSummary(env: UEnv): Promise<{ due: number; errors: number }> {
   const due = await env.DB.prepare(
-    `SELECT count(*) n FROM mastery m WHERE m.due_at <= unixepoch() AND ${NOT_SKIPPED}`,
-  ).first<{ n: number }>();
-  const errors = await env.DB.prepare("SELECT count(DISTINCT item_id) n FROM error_bank").first<{ n: number }>();
+    `SELECT count(*) n FROM mastery m WHERE m.user_id = ? AND m.due_at <= unixepoch() AND ${NOT_SKIPPED}`,
+  )
+    .bind(env.uid)
+    .first<{ n: number }>();
+  const errors = await env.DB.prepare("SELECT count(DISTINCT item_id) n FROM error_bank WHERE user_id = ?")
+    .bind(env.uid)
+    .first<{ n: number }>();
   return { due: due?.n ?? 0, errors: errors?.n ?? 0 };
 }
 
@@ -192,25 +196,29 @@ async function poolsFor(env: Env, kinds: Set<ItemKind>): Promise<Map<ItemKind, R
   return pools;
 }
 
-export async function buildReviewPack(env: Env): Promise<{ id: number; data: Pack } | null> {
+export async function buildReviewPack(env: UEnv): Promise<{ id: number; data: Pack } | null> {
   const due = (
     await env.DB.prepare(
       `SELECT ${COLS}, json_extract(m.state, '$.reps') reps
        FROM mastery m JOIN items i ON i.id = m.item_id
-       WHERE m.due_at <= unixepoch() AND ${NOT_SKIPPED}
+       WHERE m.user_id = ? AND m.due_at <= unixepoch() AND ${NOT_SKIPPED}
          AND (i.gloss IS NOT NULL OR i.kind IN ('pattern', 'zhuyin'))
        ORDER BY m.due_at LIMIT ${DUE_LIMIT}`,
-    ).all<Row>()
+    )
+      .bind(env.uid)
+      .all<Row>()
   ).results;
   const dueIds = due.map((r) => r.id);
   const errors = (
     await env.DB.prepare(
       `SELECT ${COLS}, json_extract(m.state, '$.reps') reps
-       FROM error_bank e JOIN items i ON i.id = e.item_id LEFT JOIN mastery m ON m.item_id = i.id
-       WHERE ${NOT_SKIPPED} AND (i.gloss IS NOT NULL OR i.kind IN ('pattern', 'zhuyin'))
+       FROM error_bank e JOIN items i ON i.id = e.item_id LEFT JOIN mastery m ON m.item_id = i.id AND m.user_id = ?1
+       WHERE e.user_id = ?1 AND ${NOT_SKIPPED} AND (i.gloss IS NOT NULL OR i.kind IN ('pattern', 'zhuyin'))
          ${dueIds.length ? `AND i.id NOT IN (${dueIds.join(",")})` : ""}
        GROUP BY i.id ORDER BY max(e.count) DESC, max(e.last_at) DESC LIMIT ${ERROR_LIMIT}`,
-    ).all<Row>()
+    )
+      .bind(env.uid)
+      .all<Row>()
   ).results;
 
   const targets = [...due, ...errors];

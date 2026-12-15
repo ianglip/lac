@@ -25,6 +25,7 @@ import { Reading } from "../../reading";
 import { playSfx } from "../../sfx";
 import { Instruction } from "./common";
 import type { Props } from "./types";
+import { SpeakButtons } from "../SpeakButtons";
 
 const HAN = /^[㐀-鿿]+$/;
 const HINT_KEY = "lac.zhuyin.pinyinHint";
@@ -112,22 +113,7 @@ export function ZhuyinType({ exercise, status, onWire }: Props<"zhuyin_type">) {
 
       <div className="mb-4 flex min-h-9 flex-wrap items-center gap-x-3 gap-y-1">
         {audible && (
-          <span className="inline-flex gap-1.5">
-            <button
-              aria-label="Play audio"
-              onClick={() => say()}
-              className="btn3d rounded-xl border-b-4 border-b-blue-900/70 bg-bluesoft px-3 py-1.5 text-lg"
-            >
-              🔊
-            </button>
-            <button
-              aria-label="Play slowly"
-              onClick={() => say("slow")}
-              className="btn3d rounded-xl border-b-4 border-b-blue-900/70 bg-bluesoft px-2.5 py-1.5"
-            >
-              🐢
-            </button>
-          </span>
+          <SpeakButtons onPlay={say} />
         )}
         {exercise.showWord && word.g && <span className="text-muted">{word.g}</span>}
         {word.p && (hint || !active) && (

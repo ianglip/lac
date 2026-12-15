@@ -10,7 +10,7 @@
 // comes next and hand back a drill pack.
 import { Hono } from "hono";
 import { Pack, type ComponentRole, type Exercise, type PickFace, type Sentence, type Token } from "../../../shared/schemas";
-import type { Env } from "../env";
+import { type AppEnv, type Env, ue, type UEnv } from "../env";
 import { cleanGloss, drillPack, randomSeed, shuffle } from "../lib";
 // @ts-ignore JSON module: wrangler and vite bundle it; the repo tsconfig has no resolveJsonModule.
 import bridgeJson from "../../../data/seed/bridge.json";
@@ -1277,7 +1277,7 @@ export function packFor(
 
 // ---------------------------------------------------------------- routes
 
-export const build = new Hono<{ Bindings: Env }>();
+export const build = new Hono<AppEnv>();
 
 const CATALOG_TTL_MS = 10 * 60_000;
 let cached: { at: number; cat: Promise<Catalog> } | null = null;
@@ -1318,10 +1318,12 @@ function catalog(env: Env): Promise<Catalog> {
   return cached.cat;
 }
 
-async function loadMastery(env: Env): Promise<Mastery> {
+async function loadMastery(env: UEnv): Promise<Mastery> {
   const rows = await env.DB.prepare(
-    "SELECT item_id id, json_extract(state,'$.state') st, COALESCE(source,'') source FROM mastery",
-  ).all<{ id: number; st: number | null; source: string }>();
+    "SELECT item_id id, json_extract(state,'$.state') st, COALESCE(source,'') source FROM mastery WHERE user_id = ?",
+  )
+    .bind(env.uid)
+    .all<{ id: number; st: number | null; source: string }>();
   const m: Mastery = { state: new Map(), skipped: new Set() };
   for (const r of rows.results) {
     if (r.source === "skipped") m.skipped.add(r.id);
@@ -1332,14 +1334,14 @@ async function loadMastery(env: Env): Promise<Mastery> {
 
 // Both tabs in one call: counts, what comes next, and the lists the screen shows.
 build.get("/overview", async (c) => {
-  const [cat, m] = await Promise.all([catalog(c.env), loadMastery(c.env)]);
+  const [cat, m] = await Promise.all([catalog(c.env), loadMastery(ue(c))]);
   return c.json(overview(cat, m));
 });
 
 // One family in full, for its teaching view.
 build.get("/family", async (c) => {
   const role = c.req.query("role") === "semantic" ? "semantic" : "phonetic";
-  const [cat, m] = await Promise.all([catalog(c.env), loadMastery(c.env)]);
+  const [cat, m] = await Promise.all([catalog(c.env), loadMastery(ue(c))]);
   const fam = (role === "phonetic" ? cat.sound : cat.meaning).find((f) => f.key === c.req.query("key"));
   if (!fam) return c.json({ error: "no such family" }, 404);
   return c.json(familyDetail(cat, fam, m));
@@ -1363,7 +1365,7 @@ build.post("/pack", async (c) => {
   const body = (await c.req.json().catch(() => null)) as { kind?: string; key?: string; seed?: number } | null;
   const kind = KINDS.find((k) => k === body?.kind);
   if (!kind) return c.json({ error: `kind: ${KINDS.join(" | ")}` }, 400);
-  const [cat, m] = await Promise.all([catalog(c.env), loadMastery(c.env)]);
+  const [cat, m] = await Promise.all([catalog(c.env), loadMastery(ue(c))]);
   const seed = Number.isInteger(body?.seed) ? (body!.seed as number) : randomSeed();
   const made = packFor(cat, m, kind, typeof body?.key === "string" ? body.key : undefined, seed);
   if (!made || made.exercises.length === 0) return c.json({ empty: true });

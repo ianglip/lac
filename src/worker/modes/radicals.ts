@@ -11,7 +11,7 @@
 // feeds it the seed JSON); the routes at the bottom only load rows and mastery.
 import { Hono } from "hono";
 import type { Exercise, Forms, ItemData, Pack, PickFace, Token } from "../../../shared/schemas";
-import type { Env } from "../env";
+import { type AppEnv, type Env, ue, type UEnv } from "../env";
 import { drillPack, parseData, randomSeed, shuffle } from "../lib";
 
 // ---------- authored tables ----------
@@ -1007,7 +1007,7 @@ export function practicePack(w: World, ns: number[], seed: Seed): Pack | null {
 
 // ---------- routes ----------
 
-export const radicals = new Hono<{ Bindings: Env }>();
+export const radicals = new Hono<AppEnv>();
 
 // The lexicon only changes when the database is reseeded; mastery is always read fresh.
 let cache: { at: number; world: World } | null = null;
@@ -1068,12 +1068,12 @@ async function loadWorld(env: Env): Promise<World> {
 type Learned = 0 | 1 | 2;
 type Mastery = { state: Learned; due: boolean; dueAt: number | null; last: number | null };
 
-async function loadMastery(env: Env): Promise<Map<number, Mastery>> {
+async function loadMastery(env: UEnv): Promise<Map<number, Mastery>> {
   const rows = await env.DB.prepare(
     `SELECT item_id id, json_extract(state, '$.state') s, due_at dueAt, last_review_at last
-     FROM mastery WHERE item_id BETWEEN ?1 AND ?2 AND COALESCE(source, '') != 'skipped'`,
+     FROM mastery WHERE user_id = ?3 AND item_id BETWEEN ?1 AND ?2 AND COALESCE(source, '') != 'skipped'`,
   )
-    .bind(RADICAL_ID + 1, RADICAL_ID + 214)
+    .bind(RADICAL_ID + 1, RADICAL_ID + 214, env.uid)
     .all<{ id: number; s: number | null; dueAt: number | null; last: number | null }>();
   const now = Math.floor(Date.now() / 1000);
   return new Map(
@@ -1106,7 +1106,7 @@ function primer(w: World) {
 
 // The path, the browser and the progress line in one read.
 radicals.get("/", async (c) => {
-  const [w, mastery] = await Promise.all([loadWorld(c.env), loadMastery(c.env)]);
+  const [w, mastery] = await Promise.all([loadWorld(c.env), loadMastery(ue(c))]);
   let known = 0;
   let met = 0;
   let due = 0;
@@ -1152,7 +1152,7 @@ radicals.get("/pack", async (c) => {
   } else if (c.req.query("n") !== undefined) {
     pack = onePack(w, Number(c.req.query("n")), seed);
   } else if (c.req.query("practice") !== undefined) {
-    pack = practicePack(w, await practiceTargets(c.env), seed);
+    pack = practicePack(w, await practiceTargets(ue(c)), seed);
     if (!pack) return c.json({ empty: true });
   }
   if (!pack) return c.json({ error: "no such pack" }, 404);
@@ -1161,13 +1161,13 @@ radicals.get("/pack", async (c) => {
 
 /** Up to twelve radicals to practise: due first, then the most missed, then
  *  those still being learned, then the ones not seen for longest. */
-async function practiceTargets(env: Env): Promise<number[]> {
+async function practiceTargets(env: UEnv): Promise<number[]> {
   const [mastery, missed] = await Promise.all([
     loadMastery(env),
     env.DB.prepare(
-      "SELECT item_id id, sum(count) n FROM error_bank WHERE item_id BETWEEN ?1 AND ?2 GROUP BY item_id",
+      "SELECT item_id id, sum(count) n FROM error_bank WHERE user_id = ?3 AND item_id BETWEEN ?1 AND ?2 GROUP BY item_id",
     )
-      .bind(RADICAL_ID + 1, RADICAL_ID + 214)
+      .bind(RADICAL_ID + 1, RADICAL_ID + 214, env.uid)
       .all<{ id: number; n: number }>(),
   ]);
   const misses = new Map(missed.results.map((r) => [r.id - RADICAL_ID, r.n]));
@@ -1186,7 +1186,7 @@ async function practiceTargets(env: Env): Promise<number[]> {
 // One radical: forms, origin, and the characters filed under it.
 radicals.get("/:n", async (c) => {
   const n = Number(c.req.param("n"));
-  const [w, mastery] = await Promise.all([loadWorld(c.env), loadMastery(c.env)]);
+  const [w, mastery] = await Promise.all([loadWorld(c.env), loadMastery(ue(c))]);
   const r = w.byN.get(n);
   if (!r) return c.json({ error: "no such radical" }, 404);
   const m = mastery.get(n);

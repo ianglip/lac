@@ -8,6 +8,7 @@ import { usePopoverSlot } from "../overlays";
 import { Reading } from "../reading";
 import { useSettings } from "../store";
 import { ConfirmModal } from "./Modal";
+import { SpeakButtons } from "./SpeakButtons";
 
 export function SpeakerButton({
   sentence,
@@ -25,23 +26,7 @@ export function SpeakerButton({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [sentence.audio, text]);
   return (
-    <span className="inline-flex gap-1.5">
-      <button
-        aria-label="Play audio"
-        onClick={() => void speak(sentence.audio, text)}
-        className="btn3d rounded-xl border-b-blue-900/70 bg-bluesoft px-3 py-2 text-lg leading-none"
-      >
-        🔊
-      </button>
-      <button
-        aria-label="Play slowly"
-        onClick={() => void speak(sentence.audioSlow, text, "slow")}
-        className="btn3d rounded-xl border-b-blue-900/70 bg-bluesoft px-2.5 py-2 text-sm leading-none"
-        title="Slow"
-      >
-        🐢
-      </button>
-    </span>
+    <SpeakButtons onPlay={(pace) => void speak(pace === "slow" ? sentence.audioSlow : sentence.audio, text, pace)} />
   );
 }
 

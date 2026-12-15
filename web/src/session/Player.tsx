@@ -122,6 +122,24 @@ export function Player({
     advance(nextQueue);
   }
 
+  // Skip: move on without answering — nothing is recorded, nothing requeued.
+  function skip() {
+    if (!exercise || status !== "active") return;
+    stopClip();
+    advance(queue);
+  }
+
+  // Back: the previous card again, fresh. What was already answered stays recorded.
+  function back() {
+    if (pos === 0) return;
+    stopClip();
+    setPos(pos - 1);
+    setStatus("active");
+    setGrade(null);
+    setReady(false);
+    setNonce((n) => n + 1);
+  }
+
   // "Idk": reveal the answer, counted as a miss (requeues + trains FSRS as a lapse).
   function giveUp() {
     if (!exercise || status !== "active" || card) return;
@@ -143,7 +161,7 @@ export function Player({
     }).catch(() => {});
   }
 
-  // Keyboard: Enter check/continue, 1-9 tiles, R replay.
+  // Keyboard: Enter check/continue, 1-9 tiles, R replay, ← back, → skip.
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
       if (modalOpen) return; // a dialog is up — it owns the keyboard
@@ -164,6 +182,10 @@ export function Player({
         el?.click();
       } else if (e.key.toLowerCase() === "r" && exercise) {
         replayExercise(exercise);
+      } else if (e.key === "ArrowLeft") {
+        back();
+      } else if (e.key === "ArrowRight" && status === "active") {
+        skip();
       }
     }
     window.addEventListener("keydown", onKey);
@@ -198,9 +220,18 @@ export function Player({
   if (!exercise) return null;
   return (
     <div className="flex min-h-dvh flex-col">
-      <header className="mx-auto flex w-full max-w-2xl items-center gap-4 px-5 pb-2 pt-5">
+      <header className="mx-auto flex w-full max-w-2xl items-center gap-2.5 px-5 pb-2 pt-5 sm:gap-4">
         <button onClick={onExit} aria-label="Exit lesson" className="text-2xl text-muted hover:text-ink">
           ✕
+        </button>
+        <button
+          onClick={back}
+          disabled={pos === 0}
+          aria-label="Previous card"
+          title="Previous card (←)"
+          className="rounded-xl border-2 border-line bg-panel px-2.5 py-1 text-sm font-bold text-muted hover:text-ink disabled:opacity-30"
+        >
+          ‹ Back
         </button>
         <div className="h-4 flex-1 overflow-hidden rounded-full bg-panel2">
           <div
@@ -208,6 +239,15 @@ export function Player({
             style={{ width: `${Math.round(progress * 100)}%` }}
           />
         </div>
+        <button
+          onClick={skip}
+          disabled={status !== "active"}
+          aria-label="Skip this card"
+          title="Skip — move on without answering, nothing is recorded (→)"
+          className="rounded-xl border-2 border-line bg-panel px-2.5 py-1 text-sm font-bold text-muted hover:text-ink disabled:opacity-30"
+        >
+          Skip ›
+        </button>
         <button
           onClick={cyclePhonetics}
           className="rounded-xl border-2 border-line bg-panel px-2.5 py-1 text-sm font-bold"

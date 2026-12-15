@@ -371,14 +371,16 @@ const picks = (exercises: Exercise[]) => exercises.filter((e) => e.type === "pic
 const answerOf = (e: Extract<Exercise, { type: "pick" }>) => faceKey(e.options[e.answer]!).replace(/\u2003/g, " ");
 
 describe("drill builders", () => {
-  test("each group step: read, find, hear and key every symbol of the group", () => {
+  test("each group step: read, find and key every symbol, hear only medials and finals", () => {
     for (const seed of SEEDS) {
       for (const g of ZHUYIN_GROUPS) {
         const drill = groupDrill(g.n, pool, seed);
         expectSound(drill, `group ${g.n} seed ${seed}`);
         for (const s of g.title) {
           const id = zhuyinItemId(s)!;
-          for (const kind of ["read", "find", "hear", "key"]) {
+          const initial = zhuyinSymbol(s)!.kind === "initial";
+          expect(drill.some((x) => x.id === `g${g.n}-hear-${s}`)).toBe(!initial);
+          for (const kind of initial ? ["read", "find", "key"] : ["read", "find", "hear", "key"]) {
             const e = drill.find((x) => x.id === `g${g.n}-${kind}-${s}`);
             expect(e, `g${g.n}-${kind}-${s}`).toBeDefined();
             expect(e!.itemIds).toEqual([id]);
@@ -388,6 +390,7 @@ describe("drill builders", () => {
           expect(answerOf(read)).toBe(zhuyinSymbol(s)!.pinyin);
           const find = drill.find((x) => x.id === `g${g.n}-find-${s}`) as Extract<Exercise, { type: "pick" }>;
           expect(answerOf(find)).toBe(s);
+          if (initial) continue;
           const hear = drill.find((x) => x.id === `g${g.n}-hear-${s}`) as Extract<Exercise, { type: "pick" }>;
           expect(answerOf(hear)).toBe(s);
           expect(hear.say).toMatch(/^[㐀-鿿]$/); // one character, read by the device voice

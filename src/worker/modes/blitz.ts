@@ -23,11 +23,11 @@ import {
 } from "../../../shared/blitz";
 import { MILESTONES } from "../../../shared/milestones";
 import { type AttemptInput, recordAttempts } from "../attempts";
-import type { Env } from "../env";
+import { type AppEnv, ue, type UEnv } from "../env";
 import { cleanGloss, isHan, randomSeed, selectIn, shuffle } from "../lib";
 import { knownCounts, taipeiDay } from "../progress";
 
-export const blitz = new Hono<{ Bindings: Env }>();
+export const blitz = new Hono<AppEnv>();
 
 // ---------- deck building (pure: rows in, deck out) ----------
 
@@ -386,12 +386,14 @@ const MAX_DUE = 100;
 const MAX_NEW = 50;
 const POOL_SIZE = 900;
 
-async function bestsOf(env: Env): Promise<Bests> {
+async function bestsOf(env: UEnv): Promise<Bests> {
   const rows = await env.DB.prepare(
     `SELECT CAST(json_extract(detail, '$.seconds') AS INTEGER) s, max(score) score, max(correct) correct,
             max(max_combo) maxCombo, count(*) runs
-     FROM runs WHERE mode = 'blitz' GROUP BY s`,
-  ).all<{ s: number | null; score: number; correct: number; maxCombo: number; runs: number }>();
+     FROM runs WHERE user_id = ? AND mode = 'blitz' GROUP BY s`,
+  )
+    .bind(env.uid)
+    .all<{ s: number | null; score: number; correct: number; maxCombo: number; runs: number }>();
   const out: Bests = {};
   for (const r of rows.results) {
     if (isRoundSeconds(r.s)) out[r.s] = { score: r.score, correct: r.correct, maxCombo: r.maxCombo, runs: r.runs };
@@ -402,26 +404,28 @@ async function bestsOf(env: Env): Promise<Bests> {
 const DAY = 86_400;
 
 /** Words known against the word milestones, with the pace of the last week. */
-export async function splitsBoard(env: Env, now: Date = new Date()): Promise<Splits> {
+export async function splitsBoard(env: UEnv, now: Date = new Date()): Promise<Splits> {
   const nowS = Math.floor(now.getTime() / 1000);
   const weekAgo = taipeiDay(new Date(now.getTime() - 6 * DAY * 1000));
   const [known, reachedRows, gained, first, days] = await Promise.all([
     knownCounts(env),
-    env.DB.prepare("SELECT key, reached_at reachedAt FROM milestones WHERE key LIKE 'word:%'").all<{
+    env.DB.prepare("SELECT key, reached_at reachedAt FROM milestones WHERE user_id = ? AND key LIKE 'word:%'").bind(env.uid).all<{
       key: string;
       reachedAt: number;
     }>(),
     // Words first met in the last 7 days that have already left the learning steps.
     env.DB.prepare(
       `SELECT count(*) n FROM mastery m JOIN items i ON i.id = m.item_id
-       WHERE i.kind = 'word' AND COALESCE(m.source, '') != 'skipped'
+       WHERE m.user_id = ? AND i.kind = 'word' AND COALESCE(m.source, '') != 'skipped'
          AND json_extract(m.state, '$.state') = 2
-         AND (SELECT min(a.at) FROM attempts a WHERE a.item_id = m.item_id) >= ?`,
+         AND (SELECT min(a.at) FROM attempts a WHERE a.user_id = m.user_id AND a.item_id = m.item_id) >= ?`,
     )
-      .bind(nowS - 7 * DAY)
+      .bind(env.uid, nowS - 7 * DAY)
       .first<{ n: number }>(),
-    env.DB.prepare("SELECT min(at) n FROM attempts").first<{ n: number | null }>(),
-    env.DB.prepare("SELECT day, xp, cards, correct, seconds FROM daily WHERE day >= ? ORDER BY day").bind(weekAgo).all<{
+    env.DB.prepare("SELECT min(at) n FROM attempts WHERE user_id = ?").bind(env.uid).first<{ n: number | null }>(),
+    env.DB.prepare("SELECT day, xp, cards, correct, seconds FROM daily WHERE user_id = ? AND day >= ? ORDER BY day")
+      .bind(env.uid, weekAgo)
+      .all<{
       day: string;
       xp: number;
       cards: number;
@@ -455,28 +459,30 @@ export async function splitsBoard(env: Env, now: Date = new Date()): Promise<Spl
   };
 }
 
-async function buildDeck(env: Env, seed: number): Promise<BlitzDeck> {
+async function buildDeck(env: UEnv, seed: number): Promise<BlitzDeck> {
   const [due, dueCount, fresh] = await Promise.all([
     env.DB.prepare(
       `SELECT ${WORD_COLS} FROM mastery m JOIN items i ON i.id = m.item_id
-       WHERE i.kind = 'word' AND m.due_at IS NOT NULL AND m.due_at <= unixepoch()
+       WHERE m.user_id = ? AND i.kind = 'word' AND m.due_at IS NOT NULL AND m.due_at <= unixepoch()
          AND COALESCE(m.source, '') != 'skipped'
        ORDER BY m.due_at, i.id LIMIT ?`,
     )
-      .bind(MAX_DUE + 20)
+      .bind(env.uid, MAX_DUE + 20)
       .all<WordRow>(),
     env.DB.prepare(
       `SELECT count(*) n FROM mastery m JOIN items i ON i.id = m.item_id
-       WHERE i.kind = 'word' AND m.due_at IS NOT NULL AND m.due_at <= unixepoch()
+       WHERE m.user_id = ? AND i.kind = 'word' AND m.due_at IS NOT NULL AND m.due_at <= unixepoch()
          AND COALESCE(m.source, '') != 'skipped'`,
-    ).first<{ n: number }>(),
+    )
+      .bind(env.uid)
+      .first<{ n: number }>(),
     // Never met and not skipped: a skipped word has a mastery row, so it is left out here too.
     env.DB.prepare(
-      `SELECT ${WORD_COLS} FROM items i LEFT JOIN mastery m ON m.item_id = i.id
+      `SELECT ${WORD_COLS} FROM items i LEFT JOIN mastery m ON m.item_id = i.id AND m.user_id = ?
        WHERE i.kind = 'word' AND m.item_id IS NULL AND COALESCE(i.gloss, '') != ''
        ORDER BY ${LEVEL_SQL}, ${RANK_SQL}, i.id LIMIT ?`,
     )
-      .bind(MAX_NEW * 2)
+      .bind(env.uid, MAX_NEW * 2)
       .all<WordRow>(),
   ]);
 
@@ -570,16 +576,20 @@ export function attemptsFor(answers: readonly BlitzAnswer[], fresh: ReadonlySet<
 blitz.get("/deck", async (c) => {
   const asked = Number(c.req.query("seed"));
   const seed = Number.isInteger(asked) && asked > 0 ? asked : randomSeed();
-  return c.json(await buildDeck(c.env, seed));
+  return c.json(await buildDeck(ue(c), seed));
 });
 
-blitz.get("/splits", async (c) => c.json({ bests: await bestsOf(c.env), splits: await splitsBoard(c.env) }));
+blitz.get("/splits", async (c) => {
+  const env = ue(c);
+  return c.json({ bests: await bestsOf(env), splits: await splitsBoard(env) });
+});
 
 blitz.post("/finish", async (c) => {
   const body = (await c.req.json().catch(() => null)) as Partial<FinishBody> | null;
   if (!body || !isRoundSeconds(body.seconds) || typeof body.key !== "string" || !/^[\w-]{8,64}$/.test(body.key)) {
     return c.json({ error: "key, seconds (60 | 90 | 120) and answers required" }, 400);
   }
+  const env = ue(c);
   const seconds = body.seconds;
   let answers = cleanAnswers(body.answers);
 
@@ -588,7 +598,7 @@ blitz.post("/finish", async (c) => {
   const words = new Set(
     (
       await selectIn<{ id: number }>(
-        c.env,
+        env,
         (holes) => `SELECT id FROM items WHERE kind = 'word' AND id IN (${holes})`,
         ids,
       )
@@ -598,47 +608,49 @@ blitz.post("/finish", async (c) => {
   const score = scoreRun(answers);
 
   // A retried post (the reply was lost on a bad connection) is recorded once.
-  const prior = await c.env.DB.prepare(
-    "SELECT new_items FROM runs WHERE mode = 'blitz' AND json_extract(detail, '$.key') = ? LIMIT 1",
+  const prior = await env.DB.prepare(
+    "SELECT new_items FROM runs WHERE user_id = ? AND mode = 'blitz' AND json_extract(detail, '$.key') = ? LIMIT 1",
   )
-    .bind(body.key)
+    .bind(env.uid, body.key)
     .first<{ new_items: number }>();
   if (prior) {
     const result: FinishResult = {
       ...score,
       newWords: prior.new_items,
       pb: { score: false, combo: false, correct: false },
-      bests: await bestsOf(c.env),
+      bests: await bestsOf(env),
       milestones: [],
-      splits: await splitsBoard(c.env),
+      splits: await splitsBoard(env),
       duplicate: true,
     };
     return c.json(result);
   }
 
-  const before = await bestsOf(c.env);
-  const met = new Set(
-    (
-      await selectIn<{ item_id: number }>(
-        c.env,
-        (holes) => `SELECT item_id FROM mastery WHERE item_id IN (${holes})`,
-        [...words],
-      )
-    ).map((r) => r.item_id),
-  );
+  const before = await bestsOf(env);
+  // In chunks like selectIn, with the user bound first.
+  const met = new Set<number>();
+  const wordIds = [...words];
+  for (let i = 0; i < wordIds.length; i += 80) {
+    const part = wordIds.slice(i, i + 80);
+    const res = await env.DB.prepare(`SELECT item_id FROM mastery WHERE user_id = ? AND item_id IN (${part.map(() => "?").join(",")})`)
+      .bind(env.uid, ...part)
+      .all<{ item_id: number }>();
+    for (const r of res.results) met.add(r.item_id);
+  }
   const fresh = new Set([...words].filter((id) => !met.has(id)));
   const newWords = fresh.size;
 
   const ms = Math.min(15 * 60_000, Math.max(0, Math.round(Number(body.ms) || seconds * 1000)));
   const attempts = attemptsFor(answers, fresh);
-  const { milestones } = await recordAttempts(c.env, attempts, { seconds: ms / 1000 });
+  const { milestones } = await recordAttempts(env, attempts, { seconds: ms / 1000 });
 
   const grades: Record<string, number> = { easy: 0, good: 0, hard: 0, again: 0 };
   for (const a of attempts) grades[a.grade ?? "good"]! += 1;
-  await c.env.DB.prepare(
-    "INSERT INTO runs (mode, ms, score, answered, correct, max_combo, new_items, detail) VALUES ('blitz',?,?,?,?,?,?,?)",
+  await env.DB.prepare(
+    "INSERT INTO runs (user_id, mode, ms, score, answered, correct, max_combo, new_items, detail) VALUES (?,'blitz',?,?,?,?,?,?,?)",
   )
     .bind(
+      env.uid,
       ms,
       score.score,
       score.answered,
@@ -664,9 +676,9 @@ blitz.post("/finish", async (c) => {
       combo: !!best && score.maxCombo > best.maxCombo,
       correct: !!best && score.correct > best.correct,
     },
-    bests: await bestsOf(c.env),
+    bests: await bestsOf(env),
     milestones,
-    splits: await splitsBoard(c.env),
+    splits: await splitsBoard(env),
   };
   return c.json(result);
 });

@@ -3,7 +3,7 @@
 // (cookie-authenticated). Everything else is spoken by the device's own
 // zh-TW voice (voice.ts).
 import { kitAudioUrl } from "./kit";
-import { speakText, stopSpeech } from "./voice";
+import { speakText, stopSpeech, useVoice, type Pace } from "./voice";
 
 const cache = new Map<string, HTMLAudioElement>();
 let current: HTMLAudioElement | null = null;
@@ -38,6 +38,7 @@ export function stopClip(): void {
   current?.pause();
   current = null;
   stopSpeech();
+  useVoice.setState({ playing: null });
 }
 
 export function preloadClip(key: string | undefined): void {
@@ -48,12 +49,13 @@ export function preloadClip(key: string | undefined): void {
  * Say `text`: the stored clip when the pack has one, otherwise (or if the clip
  * fails to load) the device voice. Every word and sentence always has a voice.
  */
-export async function speak(
-  key: string | undefined,
-  text: string,
-  pace: "normal" | "slow" = "normal",
-): Promise<void> {
-  if (key && (await playClip(key))) return;
+export async function speak(key: string | undefined, text: string, pace: Pace = "normal"): Promise<void> {
+  if (key && (await playClip(key))) {
+    const a = current;
+    useVoice.setState({ playing: pace });
+    if (a) a.onended = a.onpause = () => useVoice.setState({ playing: null });
+    return;
+  }
   current?.pause();
   await speakText(text, pace);
 }

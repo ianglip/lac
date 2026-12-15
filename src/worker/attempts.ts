@@ -2,7 +2,7 @@
 // day's activity. One code path for the session player (one attempt at a
 // time) and for timed modes that post a whole run at the end.
 import { applyRating, GRADES, type Grade, initSeen } from "../../shared/srs";
-import type { Env } from "./env";
+import type { UEnv } from "./env";
 import { checkMilestones, recordActivity } from "./progress";
 
 export type AttemptInput = {
@@ -22,13 +22,13 @@ export type AttemptInput = {
 
 const STATEMENTS_PER_BATCH = 60;
 
-/** Record answers in order. Returns the milestone keys newly reached. */
+/** Record answers in order. Returns the milestone keys newly reached and the XP credited. */
 export async function recordAttempts(
-  env: Env,
+  env: UEnv,
   attempts: AttemptInput[],
   opts: { seconds?: number; now?: Date } = {},
-): Promise<{ milestones: string[] }> {
-  if (attempts.length === 0) return { milestones: [] };
+): Promise<{ milestones: string[]; xp: number }> {
+  if (attempts.length === 0) return { milestones: [], xp: 0 };
   const now = opts.now ?? new Date();
 
   // Current mastery of every item touched; then carried forward in memory so an
@@ -38,9 +38,9 @@ export async function recordAttempts(
   for (let i = 0; i < allIds.length; i += 80) {
     const part = allIds.slice(i, i + 80);
     const rows = await env.DB.prepare(
-      `SELECT item_id, state FROM mastery WHERE item_id IN (${part.map(() => "?").join(",")})`,
+      `SELECT item_id, state FROM mastery WHERE user_id = ? AND item_id IN (${part.map(() => "?").join(",")})`,
     )
-      .bind(...part)
+      .bind(env.uid, ...part)
       .all<{ item_id: number; state: string }>();
     for (const r of rows.results) state.set(r.item_id, r.state);
   }
@@ -53,7 +53,8 @@ export async function recordAttempts(
   for (const a of attempts) {
     const itemIds = a.itemIds.filter((n) => Number.isInteger(n));
     stmts.push(
-      env.DB.prepare("INSERT INTO attempts (pack_id, item_id, exercise_type, correct, detail) VALUES (?,?,?,?,?)").bind(
+      env.DB.prepare("INSERT INTO attempts (user_id, pack_id, item_id, exercise_type, correct, detail) VALUES (?,?,?,?,?,?)").bind(
+        env.uid,
         a.packId ?? null,
         itemIds[0] ?? null,
         a.exerciseType,
@@ -65,9 +66,9 @@ export async function recordAttempts(
       if (!a.correct) {
         stmts.push(
           env.DB.prepare(
-            "INSERT INTO error_bank (item_id, exercise_type, count, last_at) VALUES (?,?,1,unixepoch()) " +
-              "ON CONFLICT(item_id, exercise_type) DO UPDATE SET count = count + 1, last_at = unixepoch()",
-          ).bind(itemId, a.exerciseType),
+            "INSERT INTO error_bank (user_id, item_id, exercise_type, count, last_at) VALUES (?,?,?,1,unixepoch()) " +
+              "ON CONFLICT(user_id, item_id, exercise_type) DO UPDATE SET count = count + 1, last_at = unixepoch()",
+          ).bind(env.uid, itemId, a.exerciseType),
         );
       }
       const prev = state.get(itemId) ?? null;
@@ -77,9 +78,9 @@ export async function recordAttempts(
       state.set(itemId, next.card);
       stmts.push(
         env.DB.prepare(
-          "INSERT INTO mastery (item_id, state, due_at, last_review_at, source) VALUES (?,?,?,unixepoch(),'session') " +
-            "ON CONFLICT(item_id) DO UPDATE SET state=excluded.state, due_at=excluded.due_at, last_review_at=unixepoch()",
-        ).bind(itemId, next.card, next.dueAt),
+          "INSERT INTO mastery (user_id, item_id, state, due_at, last_review_at, source) VALUES (?,?,?,?,unixepoch(),'session') " +
+            "ON CONFLICT(user_id, item_id) DO UPDATE SET state=excluded.state, due_at=excluded.due_at, last_review_at=unixepoch()",
+        ).bind(env.uid, itemId, next.card, next.dueAt),
       );
     }
     if (!a.card) {
@@ -95,5 +96,5 @@ export async function recordAttempts(
 
   // Streak, XP and splits. Teaching cards are exposure, not work.
   if (cards > 0 || opts.seconds) await recordActivity(env, { xp, cards, correct, seconds: opts.seconds });
-  return { milestones: learned ? await checkMilestones(env) : [] };
+  return { milestones: learned ? await checkMilestones(env) : [], xp };
 }

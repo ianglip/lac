@@ -10,6 +10,7 @@ import { useSettings } from "../../store";
 import { GlyphView } from "../Glyph";
 import { Instruction } from "./common";
 import type { Props } from "./types";
+import { SpeakButtons } from "../SpeakButtons";
 
 /** Plain-text name of a face, for the "Answer: …" line. */
 export function faceLabel(face: PickFace | undefined): string {
@@ -68,22 +69,7 @@ export function Pick({ exercise, status, onWire }: Props<"pick">) {
       {(exercise.stem || exercise.say) && (
         <div className="mb-7 flex items-center gap-4">
           {exercise.say && (
-            <span className="inline-flex gap-2">
-              <button
-                aria-label="Play audio"
-                onClick={() => say()}
-                className="btn3d rounded-2xl border-b-4 border-b-blue-900/70 bg-bluesoft px-5 py-3 text-2xl"
-              >
-                🔊
-              </button>
-              <button
-                aria-label="Play slowly"
-                onClick={() => say("slow")}
-                className="btn3d rounded-2xl border-b-4 border-b-blue-900/70 bg-bluesoft px-3 py-3 text-lg"
-              >
-                🐢
-              </button>
-            </span>
+            <SpeakButtons size="md" onPlay={say} />
           )}
           {exercise.stem && <Face face={exercise.stem} big />}
         </div>

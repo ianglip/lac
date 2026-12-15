@@ -19,7 +19,7 @@ import {
   type ItemData,
   type PickFace,
 } from "../../../shared/schemas";
-import type { Env } from "../env";
+import { type AppEnv, type Env, ue, type UEnv } from "../env";
 import { cleanGloss, drillPack, getSetting, isHan, parseData, randomSeed, setSetting, type ItemRow } from "../lib";
 
 // ───────────────────────── types ─────────────────────────
@@ -539,27 +539,30 @@ async function lexicon(env: Env): Promise<Lexicon> {
 
 const DONE_KEY = "origins.done"; // item ids of characters whose set has been finished
 
-async function doneIds(env: Env): Promise<Set<number>> {
+async function doneIds(env: UEnv): Promise<Set<number>> {
   return new Set((await getSetting<number[]>(env, DONE_KEY)) ?? []);
 }
 
 /** Characters he has deleted from his course (the Delete button in a session). */
-async function skippedIds(env: Env): Promise<Set<number>> {
+async function skippedIds(env: UEnv): Promise<Set<number>> {
   const rows = await env.DB.prepare(
-    "SELECT m.item_id id FROM mastery m JOIN items i ON i.id = m.item_id WHERE m.source = 'skipped' AND i.kind = 'char'",
-  ).all<{ id: number }>();
+    "SELECT m.item_id id FROM mastery m JOIN items i ON i.id = m.item_id WHERE m.user_id = ? AND m.source = 'skipped' AND i.kind = 'char'",
+  )
+    .bind(env.uid)
+    .all<{ id: number }>();
   return new Set(rows.results.map((r) => r.id));
 }
 
 // ───────────────────────── routes ─────────────────────────
 
-export const origins = new Hono<{ Bindings: Env }>();
+export const origins = new Hono<AppEnv>();
 
 origins.get("/", (c) => c.json({ mode: "origins", ready: true }));
 
 // The path: stages → sets → characters, with what is done.
 origins.get("/path", async (c) => {
-  const [lex, done, skipped] = await Promise.all([lexicon(c.env), doneIds(c.env), skippedIds(c.env)]);
+  const env = ue(c);
+  const [lex, done, skipped] = await Promise.all([lexicon(env), doneIds(env), skippedIds(env)]);
   let total = 0;
   let learned = 0;
   let next: string | null = null;
@@ -594,7 +597,8 @@ origins.get("/path", async (c) => {
 
 // A set's session, built fresh each time.
 origins.get("/set/:id", async (c) => {
-  const [lex, skipped] = await Promise.all([lexicon(c.env), skippedIds(c.env)]);
+  const env = ue(c);
+  const [lex, skipped] = await Promise.all([lexicon(env), skippedIds(env)]);
   const set = findSet(lex.path, c.req.param("id"));
   if (!set) return c.json({ error: "no such set" }, 404);
   const stage = lex.path.find((s) => s.key === set.stage)!;
@@ -606,25 +610,29 @@ origins.get("/set/:id", async (c) => {
 // The set was played to the end: its characters count as learned here.
 origins.post("/done", async (c) => {
   const body = (await c.req.json().catch(() => null)) as { set?: string } | null;
-  const lex = await lexicon(c.env);
+  const env = ue(c);
+  const lex = await lexicon(env);
   const set = body?.set ? findSet(lex.path, body.set) : undefined;
   if (!set) return c.json({ error: "no such set" }, 404);
-  const done = await doneIds(c.env);
+  const done = await doneIds(env);
   for (const ch of set.chars) done.add(ch.id);
-  await setSetting(c.env, DONE_KEY, [...done].sort((a, b) => a - b));
+  await setSetting(env, DONE_KEY, [...done].sort((a, b) => a - b));
   return c.json({ ok: true, learned: done.size });
 });
 
 // Mixed drill over what has been learned: due characters first, then the rest.
 origins.get("/drill", async (c) => {
-  const [lex, done, skipped] = await Promise.all([lexicon(c.env), doneIds(c.env), skippedIds(c.env)]);
+  const env = ue(c);
+  const [lex, done, skipped] = await Promise.all([lexicon(env), doneIds(env), skippedIds(env)]);
   const learned = pathSets(lex.path)
     .flatMap((s) => s.chars)
     .filter((ch) => done.has(ch.id) && !skipped.has(ch.id));
   if (learned.length === 0) return c.json({ empty: true });
-  const due = await c.env.DB.prepare(
-    "SELECT m.item_id id FROM mastery m JOIN items i ON i.id = m.item_id WHERE i.kind = 'char' AND m.due_at <= unixepoch()",
-  ).all<{ id: number }>();
+  const due = await env.DB.prepare(
+    "SELECT m.item_id id FROM mastery m JOIN items i ON i.id = m.item_id WHERE m.user_id = ? AND i.kind = 'char' AND m.due_at <= unixepoch()",
+  )
+    .bind(env.uid)
+    .all<{ id: number }>();
   const dueSet = new Set(due.results.map((r) => r.id));
   const seed = randomSeed();
   const ordered = shuffle([...learned], seed).sort((a, b) => Number(dueSet.has(b.id)) - Number(dueSet.has(a.id)));

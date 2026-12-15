@@ -1,6 +1,6 @@
 // Helpers shared by the pack builders (review, hanzi, and every mode).
 import type { Exercise, Pack, Token } from "../../shared/schemas";
-import type { Env } from "./env";
+import type { Env, UEnv } from "./env";
 
 export const HAN = /[㐀-鿿]/;
 export const isHan = (s: string): boolean => HAN.test(s);
@@ -109,9 +109,10 @@ export async function selectIn<T>(
   return out;
 }
 
-export async function getSetting<T>(env: Env, key: string): Promise<T | null> {
-  const row = await env.DB.prepare("SELECT value FROM settings WHERE key = ?")
-    .bind(key)
+/** A setting of the signed-in user (settings with user_id 0 are app-wide). */
+export async function getSetting<T>(env: UEnv, key: string): Promise<T | null> {
+  const row = await env.DB.prepare("SELECT value FROM settings WHERE user_id = ? AND key = ?")
+    .bind(env.uid, key)
     .first<{ value: string }>();
   if (!row) return null;
   try {
@@ -121,10 +122,10 @@ export async function getSetting<T>(env: Env, key: string): Promise<T | null> {
   }
 }
 
-export async function setSetting(env: Env, key: string, value: unknown): Promise<void> {
+export async function setSetting(env: UEnv, key: string, value: unknown): Promise<void> {
   await env.DB.prepare(
-    "INSERT INTO settings (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value",
+    "INSERT INTO settings (user_id, key, value) VALUES (?, ?, ?) ON CONFLICT(user_id, key) DO UPDATE SET value = excluded.value",
   )
-    .bind(key, JSON.stringify(value))
+    .bind(env.uid, key, JSON.stringify(value))
     .run();
 }

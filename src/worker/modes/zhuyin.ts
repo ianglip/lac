@@ -40,7 +40,7 @@ import {
   type ZhuyinSymbol,
 } from "../../../shared/zhuyin";
 import { recordAttempts, type AttemptInput } from "../attempts";
-import type { Env } from "../env";
+import { type AppEnv, ue, type UEnv } from "../env";
 import { cleanGloss, drillPack, getSetting, randomSeed, setSetting, shuffle, withAnswer } from "../lib";
 
 // ---------- the word pool ----------
@@ -110,11 +110,13 @@ export function toPool(rows: WordRow[]): PoolWord[] {
   return out;
 }
 
-let poolCache: { at: number; pool: PoolWord[] } | null = null;
+// Per user: the pool leaves out the words that user skipped.
+const poolCache = new Map<number, { at: number; pool: PoolWord[] }>();
 
 /** The commonest words: TBCL level 1–2, by level then frequency rank. */
-async function loadPool(env: Env): Promise<PoolWord[]> {
-  if (poolCache && Date.now() - poolCache.at < 60_000) return poolCache.pool;
+async function loadPool(env: UEnv): Promise<PoolWord[]> {
+  const cached = poolCache.get(env.uid);
+  if (cached && Date.now() - cached.at < 60_000) return cached.pool;
   const rows = await env.DB.prepare(
     `SELECT w.id, w.trad, w.pinyin, w.zhuyin, w.gloss,
        (SELECT json_extract(c.data, '$.readings') FROM items c WHERE c.kind = 'char' AND c.trad = w.trad LIMIT 1) readings,
@@ -122,13 +124,15 @@ async function loadPool(env: Env): Promise<PoolWord[]> {
      FROM items w
      WHERE w.kind = 'word' AND w.zhuyin IS NOT NULL AND w.gloss IS NOT NULL
        AND CAST(json_extract(w.data, '$.tbcl') AS INTEGER) <= 2
-       AND NOT EXISTS (SELECT 1 FROM mastery m WHERE m.item_id = w.id AND m.source = 'skipped')
+       AND NOT EXISTS (SELECT 1 FROM mastery m WHERE m.user_id = ? AND m.item_id = w.id AND m.source = 'skipped')
      ORDER BY CAST(json_extract(w.data, '$.tbcl') AS INTEGER),
        COALESCE(CAST(json_extract(w.data, '$.rank') AS INTEGER), 999999), w.id
      LIMIT 600`,
-  ).all<WordRow>();
+  )
+    .bind(env.uid)
+    .all<WordRow>();
   const pool = toPool(rows.results);
-  poolCache = { at: Date.now(), pool };
+  poolCache.set(env.uid, { at: Date.now(), pool });
   return pool;
 }
 
@@ -259,8 +263,9 @@ function rivals(target: ZhuyinSymbol, seed: number): ZhuyinSymbol[] {
   return out;
 }
 
-const HEAR_PROMPT: Record<ZhuyinSymbol["kind"], string> = {
-  initial: "Listen — which sound does it start with?",
+// No listening drill for initials: a starting consonant is too hard to pick out
+// by ear from the device voice (owner's call, 2026-12-15).
+const HEAR_PROMPT: Record<Exclude<ZhuyinSymbol["kind"], "initial">, string> = {
   medial: "Listen — which of these is in it?",
   final: "Listen — which sound does it end with?",
 };
@@ -285,6 +290,7 @@ function findSymbol(z: ZhuyinSymbol, others: ZhuyinSymbol[], id: string, seed: n
 }
 
 function hearSymbol(z: ZhuyinSymbol, others: ZhuyinSymbol[], pool: PoolWord[], id: string, seed: number): PickEx | null {
+  if (z.kind === "initial") return null;
   const heard = take(heardIn(pool, z), 1, seed)[0];
   const say = heard?.t ?? z.example.t;
   const explain = heard ? `${heard.t} ${heard.p} = ${heard.z} (${heard.g})` : symbolLine(z);
@@ -295,7 +301,7 @@ function hearSymbol(z: ZhuyinSymbol, others: ZhuyinSymbol[], pool: PoolWord[], i
   });
 }
 
-/** Read it, find it, hear it, key it — for each symbol of the group — then two from earlier groups. */
+/** Read it, find it, hear it (medials and finals only), key it — for each symbol of the group — then two from earlier groups. */
 export function groupDrill(n: number, pool: PoolWord[], seed: number): Exercise[] {
   const group = symbolsInGroup(n);
   const out: Exercise[] = [];
@@ -656,7 +662,7 @@ export function sprintGrade(type: string, ms: number, syllables: number): Grade 
 
 // ---------- routes ----------
 
-export const zhuyin = new Hono<{ Bindings: Env }>();
+export const zhuyin = new Hono<AppEnv>();
 
 const UNLOCK_KEY = "zhuyin.unlocked";
 const STEPS_KEY = "zhuyin.steps";
@@ -665,11 +671,11 @@ const LAST_ID = ZHUYIN_ID_BASE + ZHUYIN.length - 1;
 type StepRecord = { runs: number; best: number; at: number };
 type Unlock = { at: number; correct: number };
 
-async function symbolStates(env: Env): Promise<Array<{ s: string; id: number; state: number; seen: boolean; due: boolean }>> {
+async function symbolStates(env: UEnv): Promise<Array<{ s: string; id: number; state: number; seen: boolean; due: boolean }>> {
   const rows = await env.DB.prepare(
-    "SELECT item_id, state, due_at FROM mastery WHERE item_id BETWEEN ? AND ? AND COALESCE(source, '') != 'skipped'",
+    "SELECT item_id, state, due_at FROM mastery WHERE user_id = ? AND item_id BETWEEN ? AND ? AND COALESCE(source, '') != 'skipped'",
   )
-    .bind(ZHUYIN_ID_BASE, LAST_ID)
+    .bind(env.uid, ZHUYIN_ID_BASE, LAST_ID)
     .all<{ item_id: number; state: string; due_at: number | null }>();
   const by = new Map(rows.results.map((r) => [r.item_id, r]));
   const now = Math.floor(Date.now() / 1000);
@@ -688,18 +694,23 @@ async function symbolStates(env: Env): Promise<Array<{ s: string; id: number; st
 // Where the learner stands: every symbol's state, finished steps, the sprint record,
 // and the teaching examples (found in the word pool, never hand-typed).
 zhuyin.get("/", async (c) => {
+  const env = ue(c);
   const [symbols, steps, unlock, pool, best, count, last] = await Promise.all([
-    symbolStates(c.env),
-    getSetting<Record<string, StepRecord>>(c.env, STEPS_KEY),
-    getSetting<Unlock>(c.env, UNLOCK_KEY),
-    loadPool(c.env),
-    c.env.DB.prepare(
-      "SELECT score, answered, correct, max_combo, ms, at FROM runs WHERE mode = 'zhuyin-sprint' ORDER BY score DESC, at DESC LIMIT 1",
-    ).first<{ score: number; answered: number; correct: number; max_combo: number; ms: number; at: number }>(),
-    c.env.DB.prepare("SELECT count(*) n FROM runs WHERE mode = 'zhuyin-sprint'").first<{ n: number }>(),
-    c.env.DB.prepare(
-      "SELECT score, answered, correct, at FROM runs WHERE mode = 'zhuyin-sprint' ORDER BY at DESC, id DESC LIMIT 1",
-    ).first<{ score: number; answered: number; correct: number; at: number }>(),
+    symbolStates(env),
+    getSetting<Record<string, StepRecord>>(env, STEPS_KEY),
+    getSetting<Unlock>(env, UNLOCK_KEY),
+    loadPool(env),
+    env.DB.prepare(
+      "SELECT score, answered, correct, max_combo, ms, at FROM runs WHERE user_id = ? AND mode = 'zhuyin-sprint' ORDER BY score DESC, at DESC LIMIT 1",
+    )
+      .bind(env.uid)
+      .first<{ score: number; answered: number; correct: number; max_combo: number; ms: number; at: number }>(),
+    env.DB.prepare("SELECT count(*) n FROM runs WHERE user_id = ? AND mode = 'zhuyin-sprint'").bind(env.uid).first<{ n: number }>(),
+    env.DB.prepare(
+      "SELECT score, answered, correct, at FROM runs WHERE user_id = ? AND mode = 'zhuyin-sprint' ORDER BY at DESC, id DESC LIMIT 1",
+    )
+      .bind(env.uid)
+      .first<{ score: number; answered: number; correct: number; at: number }>(),
   ]);
   const face = (w: PoolWord) => ({ t: w.t, p: w.p, z: w.z, g: w.g });
   const singles = pool.filter(single);
@@ -724,7 +735,7 @@ zhuyin.get("/", async (c) => {
 });
 
 // Cheap check for a new device: has the sprint been passed?
-zhuyin.get("/unlock", async (c) => c.json({ unlocked: !!(await getSetting<Unlock>(c.env, UNLOCK_KEY)) }));
+zhuyin.get("/unlock", async (c) => c.json({ unlocked: !!(await getSetting<Unlock>(ue(c), UNLOCK_KEY)) }));
 
 const STEP_TITLE: Record<string, string> = {
   tones: "Tone marks",
@@ -738,7 +749,8 @@ const STEP_TITLE: Record<string, string> = {
 zhuyin.get("/drill/:step", async (c) => {
   const step = c.req.param("step");
   const seed = randomSeed();
-  const pool = await loadPool(c.env);
+  const env = ue(c);
+  const pool = await loadPool(env);
   let title = STEP_TITLE[step] ?? "";
   let exercises: Exercise[] = [];
   const g = /^g(\d+)$/.exec(step);
@@ -754,7 +766,7 @@ zhuyin.get("/drill/:step", async (c) => {
   else if (step === "type") exercises = typeDrill(pool, seed);
   else if (step === "mix") {
     // Due first, then still learning, then the least recently met — ten at most.
-    const states = await symbolStates(c.env);
+    const states = await symbolStates(env);
     const seen = states.filter((s) => s.seen);
     const ranked = [...seen.filter((s) => s.due), ...seen.filter((s) => !s.due && s.state !== 2), ...shuffle(seen.filter((s) => !s.due && s.state === 2), seed)];
     exercises = mixDrill(ranked.slice(0, 10).map((s) => s.s), seed);
@@ -773,16 +785,17 @@ zhuyin.post("/step", async (c) => {
   if (!known || !Number.isFinite(total) || !Number.isFinite(correct) || total <= 0 || correct < 0 || correct > total) {
     return c.json({ error: "step, total and correct required" }, 400);
   }
-  const steps = (await getSetting<Record<string, StepRecord>>(c.env, STEPS_KEY)) ?? {};
+  const env = ue(c);
+  const steps = (await getSetting<Record<string, StepRecord>>(env, STEPS_KEY)) ?? {};
   const prev = steps[step];
   const share = correct / total;
   steps[step] = { runs: (prev?.runs ?? 0) + 1, best: Math.max(prev?.best ?? 0, share), at: Math.floor(Date.now() / 1000) };
-  await setSetting(c.env, STEPS_KEY, steps);
+  await setSetting(env, STEPS_KEY, steps);
   return c.json({ ok: true, passed: share >= ZHUYIN_STEP_PASS, record: steps[step] });
 });
 
 zhuyin.get("/sprint", async (c) => {
-  const pool = await loadPool(c.env);
+  const pool = await loadPool(ue(c));
   const deck = sprintDeck(pool, randomSeed());
   if (deck.length === 0) return c.json({ empty: true });
   return c.json({ ...ZHUYIN_SPRINT, questions: Pack.parse(drillPack("ㄅㄆㄇ · Sprint", deck)).exercises });
@@ -794,6 +807,7 @@ type SprintAnswer = { id?: string; type?: string; itemIds?: number[]; correct?: 
 // pass unlocks zhuyin-only readings (stored, so every device picks it up).
 zhuyin.post("/sprint", async (c) => {
   const body = (await c.req.json().catch(() => null)) as { ms?: number; maxCombo?: number; answers?: SprintAnswer[] } | null;
+  const env = ue(c);
   const answers = (Array.isArray(body?.answers) ? body!.answers : []).slice(0, 200);
   const ms = Math.max(0, Math.min(Number(body?.ms) || 0, 10 * 60_000));
   const attempts: AttemptInput[] = answers
@@ -812,15 +826,16 @@ zhuyin.post("/sprint", async (c) => {
 
   const touched = [...new Set(attempts.flatMap((a) => a.itemIds))];
   const before = touched.length
-    ? await c.env.DB.prepare(`SELECT count(*) n FROM mastery WHERE item_id IN (${touched.map(() => "?").join(",")})`)
-        .bind(...touched)
+    ? await env.DB.prepare(`SELECT count(*) n FROM mastery WHERE user_id = ? AND item_id IN (${touched.map(() => "?").join(",")})`)
+        .bind(env.uid, ...touched)
         .first<{ n: number }>()
     : { n: 0 };
-  const { milestones } = await recordAttempts(c.env, attempts, { seconds: ms / 1000 });
-  await c.env.DB.prepare(
-    "INSERT INTO runs (mode, ms, score, answered, correct, max_combo, new_items, detail) VALUES ('zhuyin-sprint', ?, ?, ?, ?, ?, ?, ?)",
+  const { milestones } = await recordAttempts(env, attempts, { seconds: ms / 1000 });
+  await env.DB.prepare(
+    "INSERT INTO runs (user_id, mode, ms, score, answered, correct, max_combo, new_items, detail) VALUES (?, 'zhuyin-sprint', ?, ?, ?, ?, ?, ?, ?)",
   )
     .bind(
+      env.uid,
       Math.round(ms),
       correct,
       attempts.length,
@@ -831,9 +846,9 @@ zhuyin.post("/sprint", async (c) => {
     )
     .run();
 
-  const had = await getSetting<Unlock>(c.env, UNLOCK_KEY);
-  if (passed && !had) await setSetting(c.env, UNLOCK_KEY, { at: Math.floor(Date.now() / 1000), correct } satisfies Unlock);
-  const best = await c.env.DB.prepare("SELECT max(score) n FROM runs WHERE mode = 'zhuyin-sprint'").first<{ n: number }>();
+  const had = await getSetting<Unlock>(env, UNLOCK_KEY);
+  if (passed && !had) await setSetting(env, UNLOCK_KEY, { at: Math.floor(Date.now() / 1000), correct } satisfies Unlock);
+  const best = await env.DB.prepare("SELECT max(score) n FROM runs WHERE user_id = ? AND mode = 'zhuyin-sprint'").bind(env.uid).first<{ n: number }>();
   return c.json({
     correct,
     wrong,
