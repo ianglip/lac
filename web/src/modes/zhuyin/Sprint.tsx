@@ -5,6 +5,8 @@ import { useEffect, useRef, useState } from "react";
 import type { Exercise } from "../../../../shared/schemas";
 import { bufferBackspace, bufferInput, bufferText, checkZhuyin, emptyBuffer, splitZhuyin } from "../../../../shared/zhuyin";
 import { Face } from "../../components/exercises/Pick";
+import { Flame, Lantern } from "../../fx/Lantern";
+import { Burst, LanternSky } from "../../fx/motion";
 import { Reading } from "../../reading";
 import { playSfx, preloadSfx } from "../../sfx";
 import { useSettings } from "../../store";
@@ -14,6 +16,8 @@ import { ZhuyinKeyboard, ZhuyinSlots } from "./Keyboard";
 type Phase = "loading" | "running" | "saving" | "result" | "error";
 type Flash = { ok: boolean; chosen?: number };
 type Rules = { seconds: number; passCorrect: number; maxWrong: number };
+/** Written on the lanterns the first time the sprint is passed. */
+const SYMBOLS = [..."ㄅㄆㄇㄈㄉㄊㄋㄌㄍㄎㄏㄐㄑㄒㄓㄔㄕㄖ"];
 
 export function Sprint({ rules, onExit }: { rules: Rules; onExit: () => void }) {
   const [phase, setPhase] = useState<Phase>("loading");
@@ -157,9 +161,17 @@ export function Sprint({ rules, onExit }: { rules: Rules; onExit: () => void }) 
   if (phase === "result" && result) {
     const short = Math.max(0, rules.passCorrect - result.correct);
     return (
-      <div className="mx-auto flex min-h-dvh w-full max-w-md flex-col items-center justify-center p-6 text-center">
-        <div className="mb-2 text-6xl">{result.passed ? "🏁" : "⏱"}</div>
-        <h1 className="text-4xl font-extrabold">
+      <div className="relative isolate mx-auto flex min-h-dvh w-full max-w-md flex-col items-center justify-center p-6 text-center">
+        {result.passed && (
+          <div className="pointer-events-none fixed inset-0 -z-10">
+            <LanternSky count={result.newlyUnlocked ? 18 : 10} texts={result.newlyUnlocked ? SYMBOLS : undefined} />
+          </div>
+        )}
+        <div className={`relative mb-2 ${result.passed ? "fx-ascend" : "fx-land"}`}>
+          {result.passed && <Burst n={18} spread={110} delay={900} />}
+          <Lantern mood={result.passed ? "cheer" : "idle"} size={132} />
+        </div>
+        <h1 className="fx-land text-4xl font-extrabold" style={{ animationDelay: result.passed ? "600ms" : "120ms" }}>
           <span className="text-green">{result.correct}</span> right
           <span className="text-muted"> · </span>
           <span className={result.wrong > rules.maxWrong ? "text-red" : ""}>{result.wrong}</span> wrong
@@ -218,7 +230,11 @@ export function Sprint({ rules, onExit }: { rules: Rules; onExit: () => void }) 
       <div className="mb-4 flex items-center gap-3 text-sm font-bold">
         <span className="text-green">✓ {score.correct}</span>
         <span className={score.wrong > rules.maxWrong ? "text-red" : "text-muted"}>✗ {score.wrong}</span>
-        {score.combo >= 3 && <span className="text-gold">🔥 {score.combo}</span>}
+        {score.combo >= 3 && (
+          <span key={score.combo} className="fx-count-pop flex items-center gap-1 text-gold">
+            <Flame size={16} /> {score.combo}
+          </span>
+        )}
         <span className="ml-auto text-xs font-normal text-muted">
           pass: {rules.passCorrect} right, ≤ {rules.maxWrong} wrong
         </span>
@@ -242,7 +258,7 @@ export function Sprint({ rules, onExit }: { rules: Rules; onExit: () => void }) 
                   disabled={!!flash}
                   onClick={() => answer(i === q.answer, i)}
                   className={`btn3d relative flex min-h-16 items-center justify-center rounded-xl border-2 border-b-4 px-3 py-3 disabled:opacity-100 ${
-                    right ? "border-green bg-greensoft" : wrongPick ? "border-red bg-redsoft" : "border-line bg-panel"
+                    right ? "fx-pop border-green bg-greensoft" : wrongPick ? "shake border-red bg-redsoft" : "border-line bg-panel"
                   }`}
                 >
                   <span className="absolute left-2 top-1 hidden text-xs text-muted sm:block">{i + 1}</span>

@@ -34,7 +34,7 @@ export function ChoiceWord({ exercise, status, onWire }: Props<"choice_word">) {
               playSfx("tap");
             }}
             className={`btn3d rounded-xl border-2 border-b-4 px-4 py-3 text-2xl font-semibold ${
-              choice === i ? "border-blue bg-bluesoft" : "border-line bg-panel"
+              choice === i ? "fx-tap border-blue bg-bluesoft" : "border-line bg-panel"
             }`}
           >
             <span className="inline-flex flex-col items-center">

@@ -48,10 +48,10 @@ export function TileRow<T>({
       <div className="mb-6 flex min-h-14 flex-wrap items-start gap-2 border-b-2 border-line pb-3">
         {state.picked.map((tileIdx, pos) => (
           <button
-            key={`${tileIdx}-${pos}`}
+            key={tileIdx}
             disabled={disabled}
             onClick={() => state.unpick(pos)}
-            className="btn3d rounded-xl border-2 border-b-4 border-line bg-panel2 px-3 py-2 text-xl font-semibold"
+            className="btn3d fx-tile-in rounded-xl border-2 border-b-4 border-line bg-panel2 px-3 py-2 text-xl font-semibold"
           >
             {render(state.tiles[tileIdx]!)}
           </button>

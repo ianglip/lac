@@ -47,7 +47,7 @@ export function Cloze({ exercise, status, onWire }: Props<"cloze">) {
               playSfx("tap");
             }}
             className={`btn3d rounded-xl border-2 border-b-4 px-4 py-2.5 text-xl font-semibold ${
-              choice === i ? "border-blue bg-bluesoft" : "border-line bg-panel"
+              choice === i ? "fx-tap border-blue bg-bluesoft" : "border-line bg-panel"
             }`}
           >
             <TileFace token={opt} />

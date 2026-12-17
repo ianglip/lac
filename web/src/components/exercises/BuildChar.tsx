@@ -100,7 +100,7 @@ export function BuildChar({ exercise, status, onWire }: Props<"build_char">) {
           const c = given[pos];
           const tone = active
             ? c
-              ? "border-blue bg-bluesoft"
+              ? "fx-tile-in border-blue bg-bluesoft"
               : "border-dashed border-line bg-transparent"
             : c && slotOk(pos)
               ? "border-green bg-greensoft"
@@ -124,7 +124,7 @@ export function BuildChar({ exercise, status, onWire }: Props<"build_char">) {
             <span className="text-xl text-muted">=</span>
             <div
               className={`flex items-center justify-center rounded-xl border-2 font-bold ${size} ${
-                active ? "border-line bg-panel text-muted" : status === "correct" ? "border-green text-green" : "border-gold text-gold"
+                active ? "border-line bg-panel text-muted" : status === "correct" ? "fx-pop border-green text-green" : "fx-pop border-gold text-gold"
               }`}
             >
               {active ? "?" : target.t}

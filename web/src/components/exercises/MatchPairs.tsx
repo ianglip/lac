@@ -48,7 +48,7 @@ export function MatchPairs({ exercise, onWire }: Props<"match_pairs">) {
               }}
               className={`${btn} ${
                 done.has(i)
-                  ? "border-greensoft bg-greensoft text-muted"
+                  ? "fx-pop border-greensoft bg-greensoft text-muted"
                   : leftPick === i
                     ? "border-blue bg-bluesoft"
                     : "border-line bg-panel"
@@ -65,7 +65,7 @@ export function MatchPairs({ exercise, onWire }: Props<"match_pairs">) {
               disabled={done.has(pairIdx)}
               onClick={() => pickRight(pairIdx)}
               className={`${btn} ${shakeIdx === pairIdx ? "shake border-red" : ""} ${
-                done.has(pairIdx) ? "border-greensoft bg-greensoft text-muted" : "border-line bg-panel"
+                done.has(pairIdx) ? "fx-pop border-greensoft bg-greensoft text-muted" : "border-line bg-panel"
               }`}
             >
               {exercise.pairs[pairIdx]!.en}

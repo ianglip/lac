@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import type { Pack } from "../../../../shared/schemas";
 import { api } from "../../api";
 import { Screen, ScreenHeader } from "../../components/ScreenHeader";
+import { Burst } from "../../fx/motion";
 import { loadKit } from "../../kit";
 import type { ScreenProps } from "../../nav";
 
@@ -130,6 +131,7 @@ export function LessonsScreen({ nav, tab: initial = "path" }: ScreenProps & { ta
 }
 
 function PathTab({ path, busy, onPlay }: { path: LessonPath | null; busy: number | null; onPlay: (id: number) => void }) {
+  const fresh = useFreshlyDone(path);
   if (!path) return <p className="text-muted">…</p>;
   const all = path.tracks.flatMap((t) => t.units.flatMap((u) => u.lessons.map((l) => ({ ...l, track: t.title }))));
   if (all.length === 0) return <p className="text-muted">No lessons installed yet.</p>;
@@ -173,7 +175,10 @@ function PathTab({ path, busy, onPlay }: { path: LessonPath | null; busy: number
             </span>
           </div>
           <div className="mb-2 h-1.5 overflow-hidden rounded-full bg-panel2">
-            <div className="h-full rounded-full bg-green" style={{ width: `${t.total ? (100 * t.done) / t.total : 0}%` }} />
+            <div
+              className="fx-bar h-full rounded-full bg-green"
+              style={{ width: `${t.total ? (100 * t.done) / t.total : 0}%` }}
+            />
           </div>
           <p className="mb-3 text-xs text-muted">{t.blurb}</p>
           {t.total === 0 && <p className="text-sm text-muted">Nothing here yet.</p>}
@@ -184,7 +189,14 @@ function PathTab({ path, busy, onPlay }: { path: LessonPath | null; busy: number
               )}
               <div className="flex flex-col gap-2">
                 {u.lessons.map((l) => (
-                  <LessonRow key={l.id} lesson={l} isNext={l.id === t.next} busy={busy} onPlay={onPlay} />
+                  <LessonRow
+                    key={l.id}
+                    lesson={l}
+                    isNext={l.id === t.next}
+                    fresh={fresh.has(l.id)}
+                    busy={busy}
+                    onPlay={onPlay}
+                  />
                 ))}
               </div>
             </div>
@@ -195,14 +207,33 @@ function PathTab({ path, busy, onPlay }: { path: LessonPath | null; busy: number
   );
 }
 
+/** Lessons finished since the path was last loaded (none on the first load). */
+function useFreshlyDone(path: LessonPath | null): ReadonlySet<number> {
+  const known = useRef<Set<number> | null>(null);
+  const [fresh, setFresh] = useState<ReadonlySet<number>>(new Set());
+  useEffect(() => {
+    if (!path) return;
+    const done = new Set(
+      path.tracks.flatMap((t) => t.units.flatMap((u) => u.lessons.filter((l) => l.doneAt !== null).map((l) => l.id))),
+    );
+    const before = known.current;
+    known.current = done;
+    if (before) setFresh(new Set([...done].filter((id) => !before.has(id))));
+  }, [path]);
+  return fresh;
+}
+
 function LessonRow({
   lesson: l,
   isNext,
+  fresh,
   busy,
   onPlay,
 }: {
   lesson: Lesson;
   isNext: boolean;
+  /** Finished a moment ago: its tick pops. */
+  fresh: boolean;
   busy: number | null;
   onPlay: (id: number) => void;
 }) {
@@ -216,11 +247,14 @@ function LessonRow({
       }`}
     >
       <span
-        className={`mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-extrabold ${
+        className={`relative mt-0.5 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-sm font-extrabold ${
+          fresh ? "fx-badge" : ""
+        } ${
           done ? "bg-green text-bg" : isNext ? "border-2 border-green text-green" : "border-2 border-line text-muted"
         }`}
         aria-label={done ? "done" : undefined}
       >
+        {fresh && <Burst n={10} spread={44} delay={200} />}
         {done ? "✓" : l.ord}
       </span>
       <span className="min-w-0 flex-1">

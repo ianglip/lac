@@ -6,6 +6,8 @@ import { MILESTONES } from "../../shared/milestones";
 import type { Pack } from "../../shared/schemas";
 import { api } from "./api";
 import { SettingsModal } from "./components/SettingsModal";
+import { Flame, Lantern } from "./fx/Lantern";
+import { Tick } from "./fx/motion";
 import { loadKit, prefetchKit } from "./kit";
 import type { ScreenProps, View } from "./nav";
 import { useProgress } from "./progress";
@@ -24,6 +26,7 @@ export function Home({ nav }: ScreenProps) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [settings, setSettings] = useState(false);
+  const [hops, setHops] = useState(0); // taps on the lantern
   const [sounds, setSounds] = useState<{ id: number; title: string; rev: string } | null>(null);
   const { progress, refresh } = useProgress();
   const { phonetics, cyclePhonetics } = useSettings();
@@ -77,11 +80,20 @@ export function Home({ nav }: ScreenProps) {
   return (
     <div className="mx-auto flex min-h-dvh w-full max-w-2xl flex-col px-5 py-8">
       <header className="mb-6 flex items-center justify-between">
-        <h1 className="text-3xl font-extrabold tracking-tight text-green">lac</h1>
+        <div className="flex items-center gap-1.5">
+          <h1 className="text-3xl font-extrabold tracking-tight text-green">lac</h1>
+          <button onClick={() => setHops((h) => h + 1)} aria-label="The lantern" className="-my-2 cursor-pointer">
+            <Lantern key={hops} mood={hops > 0 ? "cheer" : "idle"} size={46} />
+          </button>
+        </div>
         <div className="flex items-center gap-2">
           {progress && progress.streak > 0 && (
-            <span className="rounded-xl border-2 border-line bg-panel px-3 py-1.5 text-sm font-bold" title="Day streak">
-              🔥 {progress.streak}
+            <span
+              className="flex items-center gap-1.5 rounded-xl border-2 border-line bg-panel px-3 py-1.5 text-sm font-bold"
+              title={progress.today.cards > 0 ? "Day streak" : "Day streak — nothing done yet today"}
+            >
+              <Flame size={17} lit={progress.today.cards > 0} />
+              <Tick value={progress.streak} />
             </span>
           )}
           <button
@@ -106,7 +118,7 @@ export function Home({ nav }: ScreenProps) {
         {STATS.map((s) => (
           <div key={s.kind} className="rounded-xl border-2 border-line bg-panel px-2 py-2 text-center">
             <div className="text-xl font-extrabold leading-tight">
-              {progress ? known(s.kind) : "…"}
+              {progress ? <Tick value={known(s.kind)} /> : "…"}
               {s.total && <span className="text-xs font-semibold text-muted">/{s.total}</span>}
             </div>
             <div className="text-xs text-muted">{s.label}</div>

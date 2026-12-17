@@ -89,11 +89,11 @@ export function Pick({ exercise, status, onWire }: Props<"pick">) {
               }}
               className={`btn3d rounded-xl border-2 border-b-4 px-4 py-3 ${grid ? "flex items-center justify-center" : "text-left"} ${
                 right
-                  ? "border-green bg-greensoft"
+                  ? "fx-pop border-green bg-greensoft"
                   : wrongPick
-                    ? "border-red bg-redsoft"
+                    ? "shake border-red bg-redsoft"
                     : choice === i
-                      ? "border-blue bg-bluesoft"
+                      ? "fx-tap border-blue bg-bluesoft"
                       : "border-line bg-panel"
               }`}
             >

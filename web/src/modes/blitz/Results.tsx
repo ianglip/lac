@@ -8,6 +8,8 @@ import {
   type RoundSeconds,
 } from "../../../../shared/blitz";
 import { MILESTONES } from "../../../../shared/milestones";
+import { Lantern } from "../../fx/Lantern";
+import { Burst, LanternSky } from "../../fx/motion";
 import { speak } from "../../audio";
 import { Reading } from "../../reading";
 import { useSettings } from "../../store";
@@ -50,7 +52,12 @@ export function Results({
     .filter((m) => m !== undefined);
 
   return (
-    <div className="mx-auto flex min-h-dvh w-full max-w-2xl flex-col px-5 pb-40 pt-8" data-testid="blitz-results">
+    <div className="relative mx-auto flex min-h-dvh w-full max-w-2xl flex-col px-5 pb-40 pt-8" data-testid="blitz-results">
+      {(result?.pb.score || firstRun || reached.length > 0) && (
+        <div className="pointer-events-none fixed inset-0 -z-10">
+          <LanternSky count={result?.pb.score ? 14 : 8} />
+        </div>
+      )}
       <div className="blitz-land text-center">
         <div className="text-sm font-bold uppercase tracking-widest text-muted">{seconds} s · time</div>
         <div className="relative mt-1 inline-block">
@@ -58,9 +65,15 @@ export function Results({
             {score.score.toLocaleString()}
           </div>
           {result?.pb.score && (
-            <span className="blitz-best absolute -right-6 -top-4 rounded-lg bg-red px-2 py-0.5 text-xs font-extrabold text-white">
-              NEW BEST
-            </span>
+            <>
+              <Burst n={18} spread={120} delay={300} />
+              <span className="blitz-best absolute -right-6 -top-4 rounded-lg bg-red px-2 py-0.5 text-xs font-extrabold text-white">
+                NEW BEST
+              </span>
+              <span className="fx-peek absolute -left-12 -top-2 sm:-left-16 sm:-top-3" style={{ animationDelay: "350ms" }}>
+                <Lantern mood="cheer" size={54} />
+              </span>
+            </>
           )}
         </div>
         <div className="mt-2 h-5 text-sm text-muted">
@@ -102,8 +115,9 @@ export function Results({
       {reached.map((m) => (
         <div
           key={m.key}
-          className="blitz-land mt-4 rounded-2xl border-2 border-gold bg-panel px-4 py-3 text-center font-extrabold text-gold"
+          className="blitz-land relative mt-4 rounded-2xl border-2 border-gold bg-panel px-4 py-3 text-center font-extrabold text-gold"
         >
+          <Burst n={12} spread={90} delay={400} />
           🏁 Split reached: {m.label}
         </div>
       ))}

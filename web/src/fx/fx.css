@@ -1,0 +1,338 @@
+/* Motion kit. One motif runs through it: the sky lantern (天燈) and its flame.
+   Everything here answers something the learner did — a tap, a check, a
+   finished session. Colors come from the theme tokens in styles.css. */
+
+:root {
+  --fx-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --fx-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --paper: #f5b52e;
+  --paper-shade: #e09a17;
+  --paper-light: #ffd978;
+  --bamboo: #8a5416;
+  --ink-brown: #3b2507;
+  --flame: #ff8a3c;
+  --flame-core: #ffd65a;
+}
+
+/* ---------- taps and tiles ---------- */
+
+/* an option is chosen */
+@keyframes fx-tap {
+  0% { transform: scale(0.96); }
+  55% { transform: scale(1.035); }
+  100% { transform: scale(1); }
+}
+.fx-tap {
+  animation: fx-tap 200ms ease-out;
+}
+
+/* the right answer, shown */
+@keyframes fx-pop {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.08); }
+  55% { transform: scale(0.97); }
+  78% { transform: scale(1.02); }
+  100% { transform: scale(1); }
+}
+.fx-pop {
+  animation: fx-pop 420ms ease-out;
+}
+
+/* a tile lands in the answer strip or a slot */
+@keyframes fx-tile-in {
+  0% { transform: scale(0.7); opacity: 0; }
+  60% { transform: scale(1.08); opacity: 1; }
+  100% { transform: scale(1); }
+}
+.fx-tile-in {
+  animation: fx-tile-in 200ms ease-out;
+}
+
+/* Check becomes available */
+@keyframes fx-wake {
+  0% { transform: translateY(0); }
+  40% { transform: translateY(-4px); }
+  70% { transform: translateY(1px); }
+  100% { transform: none; }
+}
+.fx-wake {
+  animation: fx-wake 320ms ease-out;
+}
+
+/* ---------- the session player ---------- */
+
+/* the next exercise comes in from the right */
+@keyframes fx-enter {
+  from { transform: translateX(28px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+.fx-enter {
+  animation: fx-enter 260ms var(--fx-out) both;
+}
+
+/* progress bar: springy fill, and a shine each time it grows */
+.fx-bar {
+  transition: width 520ms var(--fx-spring), background-color 300ms ease;
+}
+@keyframes fx-shine {
+  from { transform: translateX(-150%) skewX(-20deg); }
+  to { transform: translateX(1200%) skewX(-20deg); }
+}
+.fx-shine {
+  animation: fx-shine 800ms ease-out 150ms both;
+}
+
+/* feedback sheet */
+.fx-sheet-bg {
+  transition: background-color 180ms ease;
+}
+@keyframes fx-sheet {
+  0% { transform: translateY(22px); opacity: 0; }
+  60% { transform: translateY(-3px); opacity: 1; }
+  100% { transform: none; opacity: 1; }
+}
+.fx-sheet {
+  animation: fx-sheet 300ms ease-out both;
+}
+@keyframes fx-badge {
+  0% { transform: scale(0); }
+  60% { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+.fx-badge {
+  animation: fx-badge 340ms ease-out both;
+}
+@keyframes fx-draw {
+  to { stroke-dashoffset: 0; }
+}
+.fx-draw {
+  stroke-dasharray: 40;
+  stroke-dashoffset: 40;
+  animation: fx-draw 260ms ease-out 140ms forwards;
+}
+/* the lantern pops up from behind the sheet */
+@keyframes fx-peek {
+  0% { transform: translateY(70%) scale(0.5); opacity: 0; }
+  55% { transform: translateY(-8%) scale(1.06); opacity: 1; }
+  100% { transform: none; opacity: 1; }
+}
+.fx-peek {
+  transform-origin: 50% 100%;
+  animation: fx-peek 380ms ease-out both;
+}
+
+/* ---------- sparks ---------- */
+
+@keyframes fx-spark {
+  0% { transform: translate(-50%, -50%) scale(0) rotate(0deg); opacity: 1; }
+  25% { transform: translate(calc(-50% + var(--dx) * 0.6), calc(-50% + var(--dy) * 0.6)) scale(1) rotate(calc(var(--rot) * 0.4)); opacity: 1; }
+  100% { transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy) + var(--fall))) scale(0.15) rotate(var(--rot)); opacity: 0; }
+}
+.fx-spark {
+  position: absolute;
+  left: 0;
+  top: 0;
+  animation: fx-spark var(--dur, 700ms) var(--fx-out) var(--delay, 0ms) both;
+}
+.fx-spark-star {
+  clip-path: polygon(50% 0, 63% 37%, 100% 50%, 63% 63%, 50% 100%, 37% 63%, 0 50%, 37% 37%);
+}
+
+/* ---------- the flame (streaks, combos) ---------- */
+
+@keyframes fx-flicker {
+  0%, 100% { transform: scale(1, 1) rotate(0deg); }
+  30% { transform: scale(0.94, 1.08) rotate(-3deg); }
+  65% { transform: scale(1.05, 0.95) rotate(3deg); }
+}
+.fx-flame {
+  transform-origin: 50% 100%;
+  animation: fx-flicker 900ms ease-in-out infinite;
+}
+@keyframes fx-ignite {
+  0% { transform: scale(0); }
+  55% { transform: scale(1.35); }
+  100% { transform: scale(1); }
+}
+.fx-ignite {
+  transform-origin: 50% 100%;
+  animation: fx-ignite 420ms ease-out both;
+}
+
+/* a number that just went up */
+@keyframes fx-count-pop {
+  0% { transform: scale(1); color: var(--gold); }
+  35% { transform: scale(1.3); color: var(--gold); }
+  100% { transform: scale(1); }
+}
+.fx-count-pop {
+  animation: fx-count-pop 600ms ease-out;
+}
+
+/* ---------- session complete ---------- */
+
+/* the lantern is let go */
+@keyframes fx-ascend {
+  0% { transform: translateY(70vh) scale(0.8); opacity: 0; }
+  15% { opacity: 1; }
+  70% { transform: translateY(-14px) scale(1.03); }
+  100% { transform: none; opacity: 1; }
+}
+.fx-ascend {
+  animation: fx-ascend 1100ms var(--fx-out) both;
+}
+@keyframes fx-land {
+  0% { transform: translateY(22px) scale(0.92); opacity: 0; }
+  60% { transform: translateY(-3px) scale(1.02); opacity: 1; }
+  100% { transform: none; opacity: 1; }
+}
+.fx-land {
+  animation: fx-land 420ms ease-out both;
+}
+.fx-ring {
+  transition: stroke-dashoffset 1000ms var(--fx-out);
+}
+
+/* the sky: paper lanterns drifting up, small ones far away */
+@keyframes fx-rise {
+  from { transform: translateY(0); }
+  to { transform: translateY(calc(-100vh - 220px)); }
+}
+.fx-rise {
+  position: absolute;
+  bottom: -110px;
+  animation: fx-rise linear infinite both;
+}
+@keyframes fx-sway {
+  from { transform: translateX(-10px) rotate(-3deg); }
+  to { transform: translateX(10px) rotate(3deg); }
+}
+.fx-sway {
+  animation: fx-sway ease-in-out infinite alternate;
+}
+
+/* ---------- the lantern ---------- */
+
+.lt {
+  overflow: visible;
+}
+@keyframes lt-float {
+  0%, 100% { transform: translateY(0) rotate(-1.5deg); }
+  50% { transform: translateY(-5px) rotate(1.5deg); }
+}
+.lt-float {
+  animation: lt-float 3.2s ease-in-out infinite;
+}
+.lt-body {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+.lt-glow {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: lt-glow 2.4s ease-in-out infinite;
+}
+@keyframes lt-glow {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.07); opacity: 0.75; }
+}
+.lt-eyes {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: lt-blink 4.6s infinite;
+}
+@keyframes lt-blink {
+  0%, 93%, 100% { transform: scaleY(1); }
+  96% { transform: scaleY(0.1); }
+}
+.lt-flame {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: fx-flicker 900ms ease-in-out infinite;
+}
+.lt-arm-l {
+  transform-origin: 20px 62px;
+  transform: rotate(25deg);
+}
+.lt-arm-r {
+  transform-origin: 100px 62px;
+  transform: rotate(-25deg);
+}
+
+/* right: squash, jump, land, arms up */
+@keyframes lt-jump {
+  0% { transform: none; }
+  14% { transform: translateY(5px) scale(1.1, 0.86); }
+  38% { transform: translateY(-20px) scale(0.93, 1.09); }
+  52% { transform: translateY(-24px) scale(1, 1); }
+  72% { transform: translateY(2px) scale(1.07, 0.92); }
+  86% { transform: translateY(-3px) scale(0.98, 1.02); }
+  100% { transform: none; }
+}
+.lt-cheer .lt-body {
+  animation: lt-jump 760ms cubic-bezier(0.3, 0.7, 0.4, 1) 120ms both;
+}
+@keyframes lt-wave-l {
+  0% { transform: rotate(25deg); }
+  40% { transform: rotate(152deg); }
+  60% { transform: rotate(124deg); }
+  80% { transform: rotate(146deg); }
+  100% { transform: rotate(135deg); }
+}
+@keyframes lt-wave-r {
+  0% { transform: rotate(-25deg); }
+  40% { transform: rotate(-152deg); }
+  60% { transform: rotate(-124deg); }
+  80% { transform: rotate(-146deg); }
+  100% { transform: rotate(-135deg); }
+}
+.lt-cheer .lt-arm-l {
+  animation: lt-wave-l 700ms ease-out 160ms both;
+}
+.lt-cheer .lt-arm-r {
+  animation: lt-wave-r 700ms ease-out 160ms both;
+}
+
+/* wrong: a wobble, the flame burns low */
+@keyframes lt-wobble {
+  0% { transform: none; }
+  20% { transform: rotate(-8deg) translateY(2px); }
+  45% { transform: rotate(6deg); }
+  70% { transform: rotate(-3deg); }
+  100% { transform: none; }
+}
+.lt-oops .lt-body {
+  animation: lt-wobble 620ms ease-in-out 120ms both;
+}
+.lt-oops .lt-flame {
+  animation-duration: 1700ms;
+  opacity: 0.75;
+}
+.lt-oops .lt-glow {
+  opacity: 0.5;
+  animation: none;
+}
+@keyframes lt-drop {
+  0% { transform: translateY(-4px); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translateY(10px); opacity: 0; }
+}
+.lt-drop {
+  animation: lt-drop 1100ms ease-in 300ms both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="fx-"],
+  [class*="lt-"] {
+    animation: none !important;
+    transition: none !important;
+  }
+  .fx-spark,
+  .fx-rise,
+  .lt-drop {
+    display: none;
+  }
+  .fx-draw {
+    stroke-dashoffset: 0;
+  }
+}
