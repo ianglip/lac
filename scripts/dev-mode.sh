@@ -8,7 +8,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-declare -A PORTS=([main]=8787 [zhuyin]=8801 [radicals]=8802 [build]=8803 [origins]=8804 [blitz]=8805 [grammar]=8806 [lessons]=8807)
+declare -A PORTS=([main]=8787 [zhuyin]=8801 [radicals]=8802 [build]=8803 [origins]=8804 [blitz]=8805 [grammar]=8806 [lessons]=8807 [fx]=8808)
 MODE=${1:-}
 PORT=${PORTS[$MODE]:-}
 if [[ -z "$PORT" ]]; then echo "usage: scripts/dev-mode.sh <${!PORTS[*]}> [--fresh]" >&2; exit 1; fi
