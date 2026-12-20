@@ -16,7 +16,7 @@ import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { buildLesson, type BuiltLesson, type LessonDef, type Track, TRACKS, type Where } from "../data/lessons/lib/author";
 import { type Ctx, isHan, levelOf, loadContext } from "../data/lessons/lib/context";
-import { GLOSSARY, type GlossaryEntry } from "../data/lessons/lib/glossary";
+import { GLOSSARY, GLOSSARY_CONFLICTS, type GlossaryEntry } from "../data/lessons/lib/glossary";
 import { introducedBy, type Issue, lintLesson } from "../data/lessons/lib/lint";
 import { plainPinyin } from "../shared/pinyin";
 import { type Exercise, Pack, type Token } from "../shared/schemas";
@@ -104,7 +104,11 @@ export type Build = {
 };
 
 /** Build and lint every lesson under `paths.lessonsDir`. Nothing is written until `write()`. */
-export async function buildAll(paths: Paths = PATHS, glossary: Record<string, GlossaryEntry> = GLOSSARY): Promise<Build> {
+export async function buildAll(
+  paths: Paths = PATHS,
+  glossary: Record<string, GlossaryEntry> = GLOSSARY,
+  opts: { only?: string } = {},
+): Promise<Build> {
   const idLock = new IdLock(paths.idLock);
   const packLock = new PackLock(paths.packLock);
   const ctx = loadContext({
@@ -116,7 +120,12 @@ export async function buildAll(paths: Paths = PATHS, glossary: Record<string, Gl
   const lessons: Build["lessons"] = [];
   const issues: Build["issues"] = [];
   const introduced = new Map<Track, Set<string>>();
-  for (const src of discover(paths.lessonsDir)) {
+  if (glossary === GLOSSARY) for (const c of GLOSSARY_CONFLICTS) issues.push({ rule: "gloss", at: "glossary", message: c, slug: "glossary" });
+  // --only a,b,c: build just the lessons whose slugs start with one of these (checking one unit while
+  // others are being written). Never written.
+  const only = opts.only?.split(",").map((s) => s.trim()).filter(Boolean);
+  const sources = discover(paths.lessonsDir).filter((s) => !only?.length || only.some((p) => s.slug.startsWith(p)));
+  for (const src of sources) {
     const mod = (await import(pathToFileURL(src.file).href)) as { default?: LessonDef };
     if (!mod.default?.body) throw new Error(`${src.slug}: the file must \`export default lesson(…)\``);
     const built = buildLesson(mod.default, src, ctx);
@@ -131,6 +140,7 @@ export async function buildAll(paths: Paths = PATHS, glossary: Record<string, Gl
     .map((w) => ({ id: w.id, trad: w.trad, pinyin: w.pinyin, zhuyin: w.zhuyin, gloss: w.gloss, data: { source: "lesson" as const } }));
 
   const write = () => {
+    if (opts.only) throw new Error("--only builds are for checking; build everything to write");
     if (issues.length) throw new Error("lessons with lint issues are not written");
     if (idLock.added) idLock.save();
     if (packLock.added) packLock.save();
@@ -212,7 +222,8 @@ function review(build: Build, only: string | undefined): void {
 
 async function main(): Promise<void> {
   const args = process.argv.slice(2);
-  const build = await buildAll();
+  const only = args.includes("--only") ? args[args.indexOf("--only") + 1] : undefined;
+  const build = await buildAll(PATHS, GLOSSARY, { only });
   if (args.includes("--review")) review(build, args[args.indexOf("--review") + 1]);
   console.log("");
   for (const l of build.lessons) {
@@ -221,11 +232,12 @@ async function main(): Promise<void> {
     console.log(`${mine.length ? "✗" : "✓"} ${l.id} ${l.slug} — ${l.pack.exercises.length} exercises (${cards} cards) · new: ${introducedBy(l).join(" ") || "—"}`);
     for (const i of mine) console.log(`    [${i.rule}] ${i.at}: ${i.message}`);
   }
+  for (const i of build.issues.filter((i) => i.slug === "glossary")) console.log(`✗ glossary: ${i.message}`);
   if (build.issues.length) {
     console.error(`\n${build.issues.length} issue(s) — nothing written.`);
     process.exit(1);
   }
-  if (args.includes("--check")) {
+  if (args.includes("--check") || only) {
     console.log(`\n${build.lessons.length} lessons pass. (--check: nothing written)`);
     return;
   }

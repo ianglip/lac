@@ -19,8 +19,8 @@ import { anyPinyinToZhuyin } from "../../../shared/pinyin";
 import type { Exercise, Forms, Glyph, Pack, PickFace, Sentence, Token } from "../../../shared/schemas";
 import { type Ctx, entryOf, idsOf, isHan, type Problem, resolve, splitWords, tokenize } from "./context";
 
-export type Track = "foundations" | "grammar" | "life";
-export const TRACKS: readonly Track[] = ["foundations", "grammar", "life"];
+export type Track = "foundations" | "grammar" | "life" | "games";
+export const TRACKS: readonly Track[] = ["foundations", "grammar", "life", "games"];
 
 export type LessonMeta = {
   title: string;
@@ -73,7 +73,7 @@ export const bronze = (c: string, n = 0, sub?: string): FaceSpec => ({ face: "gl
 export const seal = (c: string, n = 0, sub?: string): FaceSpec => ({ face: "glyph", c, form: "seal", n, sub });
 /** The modern character, drawn large. */
 export const big = (c: string, sub?: string): FaceSpec => ({ face: "glyph", c, form: "modern", n: 0, sub });
-/** A simplified form, shown as "the form you already know". The only way simplified gets into a lesson. */
+/** A simplified character or word (地铁), shown as "the form you already know". The only way simplified gets into a lesson. */
 export const simp = (c: string): FaceSpec => ({ face: "simp", c });
 /** A whole sentence as one option (authoring syntax; shown without readings). */
 export const zh = (sentence: string, sub?: string): FaceSpec => ({ face: "zh", zh: sentence, sub });
@@ -194,6 +194,8 @@ export class LessonBuilder {
         return { glyph: { c: spec.c, form: spec.form, n: spec.n }, ...sub };
       case "simp":
         for (const c of spec.c) this.simplifiedShown.add(c);
+        // A whole word (地铁) is text; a single character is drawn large.
+        if ([...spec.c].length > 1) return { text: spec.c, sub: "simplified — the form you know" };
         return { glyph: { c: spec.c, form: "modern", n: 0 }, sub: "simplified — the form you know" };
       case "zh": {
         const tokens = this.toks(spec.zh);

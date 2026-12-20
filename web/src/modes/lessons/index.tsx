@@ -28,7 +28,7 @@ type TrackPath = {
   done: number;
   total: number;
   next: number | null;
-  units: Array<{ unit: number; lessons: Lesson[] }>;
+  units: Array<{ unit: number; title: string | null; lessons: Lesson[] }>;
 };
 type LessonPath = { tracks: TrackPath[]; next: number | null };
 type Archived = { id: number; kind: string; title: string; topic: string | null; created_at: number; rev: string };
@@ -184,8 +184,8 @@ function PathTab({ path, busy, onPlay }: { path: LessonPath | null; busy: number
           {t.total === 0 && <p className="text-sm text-muted">Nothing here yet.</p>}
           {t.units.map((u) => (
             <div key={u.unit} className="mb-3">
-              {t.units.length > 1 && (
-                <h3 className="mb-2 text-xs font-bold uppercase tracking-widest text-muted">Unit {u.unit}</h3>
+              {(t.units.length > 1 || u.title) && (
+                <h3 className="mb-2 text-xs font-bold uppercase tracking-widest text-muted">{u.title ?? `Unit ${u.unit}`}</h3>
               )}
               <div className="flex flex-col gap-2">
                 {u.lessons.map((l) => (

@@ -367,7 +367,9 @@ describe("pathOf", () => {
       row(1002, "grammar", 1),
       row(1003, "life", 1, 1_700_000_100),
     ]);
-    const [foundations, grammar, life] = p.tracks;
+    const byTrack = Object.fromEntries(p.tracks.map((t) => [t.track, t]));
+    const { foundations, grammar, life } = byTrack;
+    expect(p.tracks.map((t) => t.track)).toEqual(["life", "games", "foundations", "grammar"]);
     expect(foundations).toMatchObject({ track: "foundations", done: 2, total: 3, next: 1004 });
     expect(foundations!.units[0]!.lessons.map((l) => [l.id, l.doneAt])).toEqual([
       [1001, 1_700_000_000],
@@ -381,8 +383,16 @@ describe("pathOf", () => {
   });
 
   it("breaks ties by track order and puts a later unit after an earlier one", () => {
-    expect(pathOf([row(1003, "life", 1), row(1002, "grammar", 1), row(1001, "foundations", 1)]).next).toBe(1001);
+    expect(pathOf([row(1003, "life", 1), row(1002, "grammar", 1), row(1001, "foundations", 1)]).next).toBe(1003);
+    expect(pathOf([row(1004, "games", 1), row(1002, "grammar", 1), row(1001, "foundations", 1)]).next).toBe(1004);
     expect(pathOf([row(1001, "foundations", 1, null, 2), row(1002, "grammar", 5)]).next).toBe(1002);
+  });
+
+  it("names units that have a title", () => {
+    const p = pathOf([row(1003, "life", 1), row(1010, "life", 10, null, 2), row(1020, "foundations", 1)]);
+    const life = p.tracks.find((t) => t.track === "life")!;
+    expect(life.units.map((u) => u.title)).toEqual(["Eating and drinking", "Getting around"]);
+    expect(p.tracks.find((t) => t.track === "foundations")!.units[0]!.title).toBeNull();
   });
 
   it("has no next lesson when all are done", () => {

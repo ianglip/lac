@@ -7,12 +7,30 @@ import { type AppEnv, ue } from "../env";
 
 export const lessons = new Hono<AppEnv>();
 
+// Shown in this order. When two tracks have a lesson at the same place, the
+// earlier track's comes first in "next", so scenes and games alternate.
 export const TRACKS = [
+  { track: "life", title: "Conversations", blurb: "Real exchanges in Taiwan, one scene at a time: what you hear, what you say." },
+  { track: "games", title: "Word games", blurb: "Fast vocabulary rounds — Taiwan's words, not the mainland's." },
   { track: "foundations", title: "Foundations", blurb: "One radical family at a time, from its oracle-bone origin to use." },
   { track: "grammar", title: "Grammar", blurb: "One gap at a time, from recognising to producing." },
-  { track: "life", title: "Taiwan life", blurb: "Scenes you walk into every day." },
 ] as const;
 export type Track = (typeof TRACKS)[number]["track"];
+
+/** Unit names per track (a unit without one is shown as "Unit n"). */
+export const UNIT_TITLES: Partial<Record<Track, Record<number, string>>> = {
+  life: {
+    1: "Eating and drinking",
+    2: "Getting around",
+    3: "Meeting people",
+    4: "Shopping and errands",
+    5: "Everyday life",
+  },
+  games: {
+    1: "Taiwan says it differently",
+    2: "Theme rounds",
+  },
+};
 
 export type LessonRow = {
   id: number;
@@ -46,7 +64,7 @@ export type LessonPath = {
     done: number;
     total: number;
     next: number | null; // first lesson on the track not yet done
-    units: Array<{ unit: number; lessons: LessonInfo[] }>;
+    units: Array<{ unit: number; title: string | null; lessons: LessonInfo[] }>;
   }>;
   next: number | null; // the lesson to do now
 };
@@ -87,7 +105,7 @@ export function pathOf(rows: LessonRow[]): LessonPath {
       done: mine.filter((r) => r.done_at !== null).length,
       total: mine.length,
       next: mine.find((r) => r.done_at === null)?.id ?? null,
-      units: [...units.entries()].map(([unit, lessons]) => ({ unit, lessons })),
+      units: [...units.entries()].map(([unit, lessons]) => ({ unit, title: UNIT_TITLES[t.track]?.[unit] ?? null, lessons })),
     };
   });
   const candidates = tracks
