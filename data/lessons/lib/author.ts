@@ -106,6 +106,16 @@ const fullForms = (f: Partial<Forms> | undefined): Forms => ({
   clerical: f?.clerical ?? 0,
 });
 const text = (tokens: Token[]): string => tokens.map((t) => t.t).join("");
+/** The first of `need` that `have` cannot supply (each tile used once), or undefined. */
+function containsAll(have: string[], need: string[]): string | undefined {
+  const left = [...have];
+  for (const n of need) {
+    const i = left.indexOf(n);
+    if (i < 0) return n;
+    left.splice(i, 1);
+  }
+  return undefined;
+}
 /** English sentence → answer tiles: words, with sentence punctuation dropped. */
 export const englishTiles = (en: string): string[] =>
   en.replace(/[.,!?;:“”"()]/g, " ").split(/\s+/).filter(Boolean);
@@ -211,8 +221,12 @@ export class LessonBuilder {
 
   // ----- teaching cards -----
 
-  /** Introduce a new word: how it sounds and what it means, before anything tests it. */
-  word(w: string, note?: string): void {
+  /**
+   * Introduce a new word: how it sounds and what it means, before anything tests it.
+   * `meanings` overrides a character's meaning on the card where the glossary's sense would mislead
+   * (子 in 原子筆 is "particle", not the noun ending).
+   */
+  word(w: string, note?: string, meanings: Record<string, string> = {}): void {
     const id = this.id("sound_card");
     const word = this.tok(w);
     const chars = [...word.t].filter(isHan);
@@ -221,7 +235,7 @@ export class LessonBuilder {
       chars.length > 1 && syls.length === chars.length
         ? chars.map((c, i) => {
             const p = syls[i]!.toLowerCase();
-            const g = this.ctx.glossary.get(c)?.g;
+            const g = meanings[c] ?? this.ctx.glossary.get(c)?.g;
             return { t: c, p, z: anyPinyinToZhuyin(p) ?? undefined, ...(g ? { g } : {}) };
           })
         : [];
@@ -450,12 +464,23 @@ export class LessonBuilder {
     this.push({ id, itemIds: this.ids(sentence.tokens), type: "translate_to_en", sentence, bank: this.mix([...answer, ...extra], id), answer });
   }
 
-  /** Read English, assemble the Chinese from tiles. `extra` are distractor words. */
-  toZh(s: string, en: string, extra: string[]): void {
+  /**
+   * Read English, assemble the Chinese from tiles. `extra` are distractor words.
+   * `accept` lists other natural orders of the same tiles that are also right, in authoring
+   * syntax (「珍珠奶茶 大杯」 for 「大杯 珍珠奶茶」). An optional 的 and a moved time word are
+   * accepted without listing them (shared/answers.ts).
+   */
+  toZh(s: string, en: string, extra: string[], o: { accept?: string[] } = {}): void {
     const id = this.id("translate_to_zh");
     const sentence = this.sentence(s, en, { tiles: true });
     const bank = this.mix([...sentence.tokens, ...extra.map((w) => this.tok(w))], id);
-    this.push({ id, itemIds: this.ids(sentence.tokens), type: "translate_to_zh", sentence, bank });
+    const accept = (o.accept ?? []).map((a) => {
+      const tiles = this.toks(a).filter((t) => !PUNCT.test(t.t));
+      const missing = containsAll(bank.map((t) => t.t), tiles.map((t) => t.t));
+      if (missing) this.fail(`accept 「${a}」 cannot be built from the tiles: ${missing} is missing`, "bank");
+      return text(tiles);
+    });
+    this.push({ id, itemIds: this.ids(sentence.tokens), type: "translate_to_zh", sentence, bank, ...(accept.length ? { accept } : {}) });
   }
 
   /** Hear Chinese, assemble what was said from tiles. */

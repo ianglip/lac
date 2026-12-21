@@ -16,6 +16,8 @@ const TIME = [
   "今天", "明天", "昨天", "後天", "前天", "現在", "每天", "早上", "上午", "中午", "下午", "晚上",
   "今年", "明年", "去年", "這個週末", "週末", "這個星期", "下個星期", "上個星期", "下個月", "上個月",
   "以後", "以前", "剛才", "等一下",
+  "這個禮拜", "下個禮拜", "上個禮拜",
+  ...["一", "二", "三", "四", "五", "六", "天", "日"].flatMap((d) => [`禮拜${d}`, `星期${d}`]),
 ];
 
 const PUNCT = /[\s。，、？！；：「」『』（）.,?!;:"'()…]/g;
@@ -39,12 +41,19 @@ function deVariants(s: string): string[] {
   return [...out];
 }
 
+/** What may stand before the subject without changing the rule: 請問你們禮拜一… ⇄ 請問禮拜一你們… */
+const OPENERS = ["請問", "不好意思", "老闆", ""];
+
 /** Swap a leading subject and time word: 我今天… ⇄ 今天我… */
 function timeVariants(s: string): string[] {
-  for (const p of PRONOUNS) {
-    for (const t of TIME) {
-      if (s.startsWith(p + t)) return [t + p + s.slice(p.length + t.length)];
-      if (s.startsWith(t + p)) return [p + t + s.slice(p.length + t.length)];
+  for (const o of OPENERS) {
+    if (!s.startsWith(o)) continue;
+    const rest = s.slice(o.length);
+    for (const p of PRONOUNS) {
+      for (const t of TIME) {
+        if (rest.startsWith(p + t)) return [o + t + p + rest.slice(p.length + t.length)];
+        if (rest.startsWith(t + p)) return [o + p + t + rest.slice(p.length + t.length)];
+      }
     }
   }
   return [];

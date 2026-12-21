@@ -130,7 +130,7 @@ export function levelOf(ctx: Ctx, t: string): number {
   return Math.max(...chars.map((c) => ctx.lex.words.get(c)?.level ?? ctx.lex.chars.get(c)?.level ?? UNLISTED));
 }
 
-export type Problem = { rule: "gloss" | "reading" | "syntax"; message: string };
+export type Problem = { rule: "gloss" | "reading" | "syntax" | "bank"; message: string };
 
 /** The lexicon word or character behind a token, if any. */
 export function entryOf(ctx: Ctx, t: string): Entry | undefined {

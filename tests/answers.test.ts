@@ -26,6 +26,9 @@ describe("accepted tile answers", () => {
     expect(isAccepted("今天我去台北", "我今天去台北。")).toBe(true);
     expect(isAccepted("我明天要上班", "明天我要上班。")).toBe(true);
     expect(isAccepted("我去台北今天", "我今天去台北。")).toBe(false);
+    expect(isAccepted("請問禮拜一你們有開嗎", "請問你們禮拜一有開嗎？")).toBe(true); // 請問 may stay in front
+    expect(isAccepted("禮拜一你們有開嗎", "你們禮拜一有開嗎？")).toBe(true);
+    expect(isAccepted("星期天我們去爬山", "我們星期天去爬山。")).toBe(true);
   });
   test("authored alternatives", () => {
     expect(isAccepted("台北我去過", "我去過台北。", ["台北我去過。"])).toBe(true);

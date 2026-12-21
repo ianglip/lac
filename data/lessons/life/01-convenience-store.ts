@@ -21,7 +21,7 @@ export default lesson(
     l.hear("需要 袋子 嗎 ？", "Do you need a bag?", ["Do you have a bag?", "Is this your bag?", "Do you want it heated?"]);
     l.toZh("我 要 一 個 袋子 。", "I'd like a bag.", ["不用", "有", "這個"]);
 
-    l.word("加熱", "Rice balls, lunch boxes and buns: the clerk will microwave them for you.");
+    l.word("加熱", "Lunch boxes and buns: the clerk will microwave them for you.");
     l.hear("這個 要 加熱 嗎 ？", "Do you want this heated up?", ["Do you need a bag for this?", "Is this one hot?", "Do you want one more?"], "What is the clerk asking?");
     l.cloze("這個 要 [加熱] 嗎 ？", "Do you want this heated up?", ["袋子", "需要", "謝謝"]);
 
@@ -43,6 +43,8 @@ export default lesson(
       say: "需要 袋子 嗎 ？",
       tests: ["不用"],
     });
-    l.toZh("不用 袋子 ， 謝謝 。 我 用 悠遊卡 。", "No bag, thanks. I'll pay by EasyCard.", ["需要", "發票", "加熱"]);
+    l.toZh("不用 袋子 ， 謝謝 。 我 用 悠遊卡 。", "No bag, thanks. I'll pay by EasyCard.", ["需要", "發票", "加熱"], {
+      accept: ["袋子 不用 ， 謝謝 。 我 用 悠遊卡 。"],
+    });
   },
 );

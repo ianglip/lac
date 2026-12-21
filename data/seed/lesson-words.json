@@ -61,5 +61,707 @@
   "data": {
    "source": "lesson"
   }
+ },
+ {
+  "trad": "大杯",
+  "pinyin": "dà bēi",
+  "zhuyin": "ㄉㄚˋ ㄅㄟ",
+  "gloss": "large (cup)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "中杯",
+  "pinyin": "zhōng bēi",
+  "zhuyin": "ㄓㄨㄥ ㄅㄟ",
+  "gloss": "medium (cup)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "甜度",
+  "pinyin": "tián dù",
+  "zhuyin": "ㄊㄧㄢˊ ㄉㄨˋ",
+  "gloss": "sugar level",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "無糖",
+  "pinyin": "wú táng",
+  "zhuyin": "ㄨˊ ㄊㄤˊ",
+  "gloss": "no sugar",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "早餐店",
+  "pinyin": "zǎo cān diàn",
+  "zhuyin": "ㄗㄠˇ ㄘㄢ ㄉㄧㄢˋ",
+  "gloss": "breakfast shop",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "蛋餅",
+  "pinyin": "dàn bǐng",
+  "zhuyin": "ㄉㄢˋ ㄅㄧㄥˇ",
+  "gloss": "egg crepe",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "飯糰",
+  "pinyin": "fàn tuán",
+  "zhuyin": "ㄈㄢˋ ㄊㄨㄢˊ",
+  "gloss": "rice roll",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "點餐",
+  "pinyin": "diǎn cān",
+  "zhuyin": "ㄉㄧㄢˇ ㄘㄢ",
+  "gloss": "to order (food)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "白飯",
+  "pinyin": "bái fàn",
+  "zhuyin": "ㄅㄞˊ ㄈㄢˋ",
+  "gloss": "plain rice",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "雞排",
+  "pinyin": "jī pái",
+  "zhuyin": "ㄐㄧ ㄆㄞˊ",
+  "gloss": "fried chicken cutlet",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "多少錢",
+  "pinyin": "duō shǎo qián",
+  "zhuyin": "ㄉㄨㄛ ㄕㄠˇ ㄑㄧㄢˊ",
+  "gloss": "how much (money)?",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "小辣",
+  "pinyin": "xiǎo là",
+  "zhuyin": "ㄒㄧㄠˇ ㄌㄚˋ",
+  "gloss": "a little spicy",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "豬肉",
+  "pinyin": "zhū ròu",
+  "zhuyin": "ㄓㄨ ㄖㄡˋ",
+  "gloss": "pork",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "牛肉",
+  "pinyin": "niú ròu",
+  "zhuyin": "ㄋㄧㄡˊ ㄖㄡˋ",
+  "gloss": "beef",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "香菜",
+  "pinyin": "xiāng cài",
+  "zhuyin": "ㄒㄧㄤ ㄘㄞˋ",
+  "gloss": "cilantro",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "下車",
+  "pinyin": "xià chē",
+  "zhuyin": "ㄒㄧㄚˋ ㄔㄜ",
+  "gloss": "to get off (a bus, train)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "轉車",
+  "pinyin": "zhuǎn chē",
+  "zhuyin": "ㄓㄨㄢˇ ㄔㄜ",
+  "gloss": "to change (trains, buses)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "士林夜市",
+  "pinyin": "Shì lín yè shì",
+  "zhuyin": "ㄕˋ ㄌㄧㄣˊ ㄧㄝˋ ㄕˋ",
+  "gloss": "Shilin Night Market",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "劍潭",
+  "pinyin": "Jiàn tán",
+  "zhuyin": "ㄐㄧㄢˋ ㄊㄢˊ",
+  "gloss": "Jiantan (MRT stop)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "上車",
+  "pinyin": "shàng chē",
+  "zhuyin": "ㄕㄤˋ ㄔㄜ",
+  "gloss": "to get on (a bus, train)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "公車站",
+  "pinyin": "gōng chē zhàn",
+  "zhuyin": "ㄍㄨㄥ ㄔㄜ ㄓㄢˋ",
+  "gloss": "bus stop",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "下一站",
+  "pinyin": "xià yí zhàn",
+  "zhuyin": "ㄒㄧㄚˋ ㄧˊ ㄓㄢˋ",
+  "gloss": "next stop",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "小黃",
+  "pinyin": "xiǎo huáng",
+  "zhuyin": "ㄒㄧㄠˇ ㄏㄨㄤˊ",
+  "gloss": "taxi (slang: little yellow)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "直走",
+  "pinyin": "zhí zǒu",
+  "zhuyin": "ㄓˊ ㄗㄡˇ",
+  "gloss": "to go straight on",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "左轉",
+  "pinyin": "zuǒ zhuǎn",
+  "zhuyin": "ㄗㄨㄛˇ ㄓㄨㄢˇ",
+  "gloss": "to turn left",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "右轉",
+  "pinyin": "yòu zhuǎn",
+  "zhuyin": "ㄧㄡˋ ㄓㄨㄢˇ",
+  "gloss": "to turn right",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "第二",
+  "pinyin": "dì èr",
+  "zhuyin": "ㄉㄧˋ ㄦˋ",
+  "gloss": "second",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "台鐵",
+  "pinyin": "Tái tiě",
+  "zhuyin": "ㄊㄞˊ ㄊㄧㄝˇ",
+  "gloss": "Taiwan Railway (regular trains)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "台中",
+  "pinyin": "Tái zhōng",
+  "zhuyin": "ㄊㄞˊ ㄓㄨㄥ",
+  "gloss": "Taichung",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "單程",
+  "pinyin": "dān chéng",
+  "zhuyin": "ㄉㄢ ㄔㄥˊ",
+  "gloss": "one-way",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "花蓮",
+  "pinyin": "Huā lián",
+  "zhuyin": "ㄏㄨㄚ ㄌㄧㄢˊ",
+  "gloss": "Hualien",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "對號座",
+  "pinyin": "duì hào zuò",
+  "zhuyin": "ㄉㄨㄟˋ ㄏㄠˋ ㄗㄨㄛˋ",
+  "gloss": "reserved seat",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "自由座",
+  "pinyin": "zì yóu zuò",
+  "zhuyin": "ㄗˋ ㄧㄡˊ ㄗㄨㄛˋ",
+  "gloss": "non-reserved seat",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "借車",
+  "pinyin": "jiè chē",
+  "zhuyin": "ㄐㄧㄝˋ ㄔㄜ",
+  "gloss": "to rent a bike",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "還車",
+  "pinyin": "huán chē",
+  "zhuyin": "ㄏㄨㄢˊ ㄔㄜ",
+  "gloss": "to return a bike",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "安全帽",
+  "pinyin": "ān quán mào",
+  "zhuyin": "ㄢ ㄑㄩㄢˊ ㄇㄠˋ",
+  "gloss": "helmet",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "英國",
+  "pinyin": "Yīng guó",
+  "zhuyin": "ㄧㄥ ㄍㄨㄛˊ",
+  "gloss": "the UK; Britain",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "耍廢",
+  "pinyin": "shuǎ fèi",
+  "zhuyin": "ㄕㄨㄚˇ ㄈㄟˋ",
+  "gloss": "to laze around (slang)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "打球",
+  "pinyin": "dǎ qiú",
+  "zhuyin": "ㄉㄚˇ ㄑㄧㄡˊ",
+  "gloss": "to play ball (basketball etc.)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "要不要",
+  "pinyin": "yào bú yào",
+  "zhuyin": "ㄧㄠˋ ㄅㄨˊ ㄧㄠˋ",
+  "gloss": "want to …? how about …?",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "一百五",
+  "pinyin": "yì bǎi wǔ",
+  "zhuyin": "ㄧˋ ㄅㄞˇ ㄨˇ",
+  "gloss": "a hundred and fifty",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "兩百",
+  "pinyin": "liǎng bǎi",
+  "zhuyin": "ㄌㄧㄤˇ ㄅㄞˇ",
+  "gloss": "two hundred",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "試穿",
+  "pinyin": "shì chuān",
+  "zhuyin": "ㄕˋ ㄔㄨㄢ",
+  "gloss": "to try on (clothes)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "試衣間",
+  "pinyin": "shì yī jiān",
+  "zhuyin": "ㄕˋ ㄧ ㄐㄧㄢ",
+  "gloss": "fitting room",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "傳統市場",
+  "pinyin": "chuán tǒng shì chǎng",
+  "zhuyin": "ㄔㄨㄢˊ ㄊㄨㄥˇ ㄕˋ ㄔㄤˇ",
+  "gloss": "traditional market",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "芭樂",
+  "pinyin": "bā lè",
+  "zhuyin": "ㄅㄚ ㄌㄜˋ",
+  "gloss": "guava",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "預付卡",
+  "pinyin": "yù fù kǎ",
+  "zhuyin": "ㄩˋ ㄈㄨˋ ㄎㄚˇ",
+  "gloss": "prepaid SIM card",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "吃到飽",
+  "pinyin": "chī dào bǎo",
+  "zhuyin": "ㄔ ㄉㄠˋ ㄅㄠˇ",
+  "gloss": "all-you-can-eat; unlimited",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "沒電",
+  "pinyin": "méi diàn",
+  "zhuyin": "ㄇㄟˊ ㄉㄧㄢˋ",
+  "gloss": "out of battery",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "飯後",
+  "pinyin": "fàn hòu",
+  "zhuyin": "ㄈㄢˋ ㄏㄡˋ",
+  "gloss": "after meals",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "颱風假",
+  "pinyin": "tái fēng jià",
+  "zhuyin": "ㄊㄞˊ ㄈㄥ ㄐㄧㄚˋ",
+  "gloss": "typhoon day off",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "幾點",
+  "pinyin": "jǐ diǎn",
+  "zhuyin": "ㄐㄧˇ ㄉㄧㄢˇ",
+  "gloss": "what time",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "開門",
+  "pinyin": "kāi mén",
+  "zhuyin": "ㄎㄞ ㄇㄣˊ",
+  "gloss": "to open (for business)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "營業時間",
+  "pinyin": "yíng yè shí jiān",
+  "zhuyin": "ㄧㄥˊ ㄧㄝˋ ㄕˊ ㄐㄧㄢ",
+  "gloss": "opening hours",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "公休",
+  "pinyin": "gōng xiū",
+  "zhuyin": "ㄍㄨㄥ ㄒㄧㄡ",
+  "gloss": "regular day off (of a shop)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "禮拜一",
+  "pinyin": "lǐ bài yī",
+  "zhuyin": "ㄌㄧˇ ㄅㄞˋ ㄧ",
+  "gloss": "Monday",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "健保卡",
+  "pinyin": "jiàn bǎo kǎ",
+  "zhuyin": "ㄐㄧㄢˋ ㄅㄠˇ ㄎㄚˇ",
+  "gloss": "NHI card (health insurance card)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "脫鞋",
+  "pinyin": "tuō xié",
+  "zhuyin": "ㄊㄨㄛ ㄒㄧㄝˊ",
+  "gloss": "to take off one's shoes",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "等一下",
+  "pinyin": "děng yí xià",
+  "zhuyin": "ㄉㄥˇ ㄧˊ ㄒㄧㄚˋ",
+  "gloss": "wait a moment; in a moment",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "已讀不回",
+  "pinyin": "yǐ dú bù huí",
+  "zhuyin": "ㄧˇ ㄉㄨˊ ㄅㄨˋ ㄏㄨㄟˊ",
+  "gloss": "read but no reply (on LINE)",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "借過",
+  "pinyin": "jiè guò",
+  "zhuyin": "ㄐㄧㄝˋ ㄍㄨㄛˋ",
+  "gloss": "excuse me, coming through",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "不會",
+  "pinyin": "bú huì",
+  "zhuyin": "ㄅㄨˊ ㄏㄨㄟˋ",
+  "gloss": "not at all; won't; can't",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "優格",
+  "pinyin": "yōu gé",
+  "zhuyin": "ㄧㄡ ㄍㄜˊ",
+  "gloss": "yogurt",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "高麗菜",
+  "pinyin": "gāo lì cài",
+  "zhuyin": "ㄍㄠ ㄌㄧˋ ㄘㄞˋ",
+  "gloss": "cabbage",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "印表機",
+  "pinyin": "yìn biǎo jī",
+  "zhuyin": "ㄧㄣˋ ㄅㄧㄠˇ ㄐㄧ",
+  "gloss": "printer",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "塑膠袋",
+  "pinyin": "sù jiāo dài",
+  "zhuyin": "ㄙㄨˋ ㄐㄧㄠ ㄉㄞˋ",
+  "gloss": "plastic bag",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "寶特瓶",
+  "pinyin": "bǎo tè píng",
+  "zhuyin": "ㄅㄠˇ ㄊㄜˋ ㄆㄧㄥˊ",
+  "gloss": "plastic bottle",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "洗衣精",
+  "pinyin": "xǐ yī jīng",
+  "zhuyin": "ㄒㄧˇ ㄧ ㄐㄧㄥ",
+  "gloss": "laundry liquid",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "手搖飲",
+  "pinyin": "shǒu yáo yǐn",
+  "zhuyin": "ㄕㄡˇ ㄧㄠˊ ㄧㄣˇ",
+  "gloss": "drink-stand drinks",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "一百",
+  "pinyin": "yì bǎi",
+  "zhuyin": "ㄧˋ ㄅㄞˇ",
+  "gloss": "one hundred",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "一千",
+  "pinyin": "yì qiān",
+  "zhuyin": "ㄧˋ ㄑㄧㄢ",
+  "gloss": "one thousand",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "禮拜二",
+  "pinyin": "lǐ bài èr",
+  "zhuyin": "ㄌㄧˇ ㄅㄞˋ ㄦˋ",
+  "gloss": "Tuesday",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "禮拜三",
+  "pinyin": "lǐ bài sān",
+  "zhuyin": "ㄌㄧˇ ㄅㄞˋ ㄙㄢ",
+  "gloss": "Wednesday",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "禮拜四",
+  "pinyin": "lǐ bài sì",
+  "zhuyin": "ㄌㄧˇ ㄅㄞˋ ㄙˋ",
+  "gloss": "Thursday",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "禮拜五",
+  "pinyin": "lǐ bài wǔ",
+  "zhuyin": "ㄌㄧˇ ㄅㄞˋ ㄨˇ",
+  "gloss": "Friday",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "禮拜六",
+  "pinyin": "lǐ bài liù",
+  "zhuyin": "ㄌㄧˇ ㄅㄞˋ ㄌㄧㄡˋ",
+  "gloss": "Saturday",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "粉紅色",
+  "pinyin": "fěn hóng sè",
+  "zhuyin": "ㄈㄣˇ ㄏㄨㄥˊ ㄙㄜˋ",
+  "gloss": "pink",
+  "data": {
+   "source": "lesson"
+  }
+ },
+ {
+  "trad": "咖啡色",
+  "pinyin": "kā fēi sè",
+  "zhuyin": "ㄎㄚ ㄈㄟ ㄙㄜˋ",
+  "gloss": "brown",
+  "data": {
+   "source": "lesson"
+  }
  }
 ]

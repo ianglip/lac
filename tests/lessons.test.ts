@@ -5,12 +5,13 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
-import { buildLesson, type BuiltLesson, lesson, type LessonBuilder, type LessonMeta, oracle, simp } from "../data/lessons/lib/author";
+import { buildLesson, type BuiltLesson, lesson, type LessonBuilder, type LessonMeta, oracle, simp, TRACKS } from "../data/lessons/lib/author";
 import { type Ctx, loadContext, type Problem, resolve, tokenize } from "../data/lessons/lib/context";
 import { GLOSSARY } from "../data/lessons/lib/glossary";
 import { type Issue, lintLesson, MAX_EXERCISES, MAX_NEW_WORDS, MIN_EXERCISES, type Rule } from "../data/lessons/lib/lint";
 import { type Build, buildAll, FIRST_PACK_ID, lessonsSql, PATHS, type Paths, RESERVED_PACK_ID } from "../scripts/build-lessons";
 import { IdLock, LESSON_WORD_FIRST } from "../scripts/ids";
+import { isAccepted } from "../shared/answers";
 import { type Exercise, Pack } from "../shared/schemas";
 import { type LessonRow, pathOf } from "../src/worker/modes/lessons";
 
@@ -103,9 +104,14 @@ describe("the pilot lessons", () => {
     expect(built.issues).toEqual([]);
   });
 
-  it("are three lessons on the pack ids packs.lock.json gives them", () => {
-    expect(built.lessons.map((l) => l.id)).toEqual([FIRST_PACK_ID, FIRST_PACK_ID + 1, FIRST_PACK_ID + 2]);
+  it("sit on the pack ids packs.lock.json gives them, the pilots first", () => {
+    expect(built.lessons.length).toBeGreaterThanOrEqual(3);
     expect(Object.fromEntries(built.lessons.map((l) => [l.slug, l.id]))).toEqual(realPacks);
+    expect([realPacks["foundations/speech"], realPacks["grammar/bi"], realPacks["life/convenience-store"]]).toEqual([
+      FIRST_PACK_ID,
+      FIRST_PACK_ID + 1,
+      FIRST_PACK_ID + 2,
+    ]);
   });
 
   it(`have ${MIN_EXERCISES}–${MAX_EXERCISES} exercises and parse as packs`, () => {
@@ -169,8 +175,9 @@ describe("ids across rebuilds", () => {
   it("a new lesson takes the next pack id and a new word the next word id; nothing else moves and the locks only grow", async () => {
     // A copy of data/lessons with every lesson file pointing at the real lib/, plus one new lesson.
     const dir = path.join(tmp, "with-new", "lessons");
-    for (const track of ["foundations", "grammar", "life"]) {
+    for (const track of TRACKS) {
       const from = path.join(PATHS.lessonsDir, track);
+      if (!fs.existsSync(from)) continue;
       fs.mkdirSync(path.join(dir, track), { recursive: true });
       for (const f of fs.readdirSync(from)) {
         const src = fs.readFileSync(path.join(from, f), "utf8").replaceAll('from "../lib/', `from "${LIB}/`);
@@ -221,6 +228,19 @@ describe("ids across rebuilds", () => {
 
 // ----- the lint -----
 
+describe("other accepted orders (toZh accept)", () => {
+  it("are carried on the exercise without punctuation and accepted when graded", () => {
+    const b = build(base({ last: (l) => l.toZh("我 不 要 袋子 。", "I don't want a bag.", ["茶"], { accept: ["袋子 我 不 要 。"] }) }));
+    expect(lintLesson(b, ctx)).toEqual([]);
+    const ex = b.pack.exercises.filter((e) => e.type === "translate_to_zh").at(-1) as Extract<Exercise, { type: "translate_to_zh" }>;
+    expect(ex.accept).toEqual(["袋子我不要"]);
+    const answer = ex.sentence.tokens.map((t) => t.t).join("");
+    expect(isAccepted("袋子我不要", answer, ex.accept)).toBe(true);
+    expect(isAccepted("我不要袋子", answer, ex.accept)).toBe(true);
+    expect(isAccepted("我要袋子", answer, ex.accept)).toBe(false);
+  });
+});
+
 describe("the lint", () => {
   it("passes the minimal base lesson (so each fixture below fails for its own reason)", () => {
     const b = build();
@@ -245,7 +265,7 @@ describe("the lint", () => {
         b.pack.exercises[3]!.id = b.pack.exercises[2]!.id;
       },
     },
-    { rule: "reading", why: "a polyphone (都 dōu / dū) the glossary does not confirm", body: base({ middle: (l) => l.means("都{|all}", ["tea", "coffee"]) }) },
+    { rule: "reading", why: "a polyphone (分 fēn / fèn) the glossary does not confirm", body: base({ middle: (l) => l.means("分{|minute}", ["tea", "coffee"]) }) },
     // The builder only emits tokens with both readings or reports a problem.
     {
       rule: "reading",
@@ -254,7 +274,12 @@ describe("the lint", () => {
         delete exerciseOf(b, "translate_to_en").sentence.tokens[0]!.z;
       },
     },
-    { rule: "gloss", why: "a word with no vetted gloss (吃)", body: base({ middle: (l) => l.means("吃", ["to drink", "to see"], "to eat") }) },
+    { rule: "gloss", why: "a word with no vetted gloss (忙)", body: base({ middle: (l) => l.means("忙", ["to drink", "to see"], "busy") }) },
+    {
+      rule: "bank",
+      why: "another accepted order that needs a tile the bank lacks",
+      body: base({ last: (l) => l.toZh("我 要 茶 。", "I want tea.", ["你"], { accept: ["茶 我 要 喝 。"] }) }),
+    },
     { rule: "syntax", why: "a cloze with no [blank]", body: base({ middle: (l) => l.cloze("我 要 茶 。", "I want tea.", ["很", "是"]) }) },
     // The builder always puts the answer's tiles in the bank.
     {
